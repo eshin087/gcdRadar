@@ -1,5 +1,133 @@
 [
   {
+    "id": "AIR-2026-2247",
+    "slug": "cve-2026-138092-integer-overflow-in-llama-cpp-up-to-0-8-0",
+    "title": "CVE-2026-138092: Integer overflow in llama.cpp up to 0.8.0",
+    "summary": "An integer overflow was found in the ggml_roll function of llama.cpp versions up to 0.8.0. The flaw is exploitable locally and can be fixed by upgrading to version 0.9.0.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-11-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-29",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138092",
+        "publisher": "NVD",
+        "title": "CVE-2026-138092: A security flaw has been discovered in ggml-org llama.cpp up to 0.8.0.",
+        "published_at": "2026-11-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-138092",
+      "llama.cpp",
+      "integer_overflow",
+      "infra_vuln"
+    ],
+    "created_at": "2026-11-29T01:11:11.522Z",
+    "updated_at": "2026-11-29T01:11:11.522Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-11-29",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-138092"
+    ],
+    "affected": [
+      "llama.cpp <= 0.8.0"
+    ],
+    "fixed_in": [
+      "0.9.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-29",
+        "title": "CVE-2026-138092: A security flaw has been discovered in ggml-org llama.cpp up to 0.8.0.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138092",
+        "added_at": "2026-11-29T01:11:11.522Z"
+      }
+    ],
+    "action": "Upgrade llama.cpp to version 0.9.0",
+    "severity_note": "Disclosed CVE with CVSS 4.8, no exploitation reported",
+    "cvss": 4.8
+  },
+  {
+    "id": "AIR-2026-2246",
+    "slug": "cve-2026-138094-numeric-truncation-error-in-llama-cpp-up-to",
+    "title": "CVE-2026-138094: Numeric truncation error in llama.cpp up to 0.6.0",
+    "summary": "A numeric truncation error was discovered in the ggml_acc_impl function of llama.cpp versions up to 0.6.0. The issue can be exploited locally and is mitigated by upgrading to version 0.7.0.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-11-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-29",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138094",
+        "publisher": "NVD",
+        "title": "CVE-2026-138094: A security vulnerability has been detected in ggml-org llama.cpp up to 0.6.0.",
+        "published_at": "2026-11-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-138094",
+      "llama.cpp",
+      "numeric_truncation",
+      "infra_vuln"
+    ],
+    "created_at": "2026-11-29T01:11:11.522Z",
+    "updated_at": "2026-11-29T01:11:11.522Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-11-29",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-138094"
+    ],
+    "affected": [
+      "llama.cpp <= 0.6.0"
+    ],
+    "fixed_in": [
+      "0.7.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-29",
+        "title": "CVE-2026-138094: A security vulnerability has been detected in ggml-org llama.cpp up to 0.6.0.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138094",
+        "added_at": "2026-11-29T01:11:11.522Z"
+      }
+    ],
+    "action": "Upgrade llama.cpp to version 0.7.0",
+    "severity_note": "Disclosed CVE with CVSS 4.8, no exploitation reported",
+    "cvss": 4.8
+  },
+  {
     "id": "AIR-2026-2245",
     "slug": "college-board-confirms-data-breach-after-unauthorized-passwo",
     "title": "College Board confirms data breach after unauthorized password changes",
