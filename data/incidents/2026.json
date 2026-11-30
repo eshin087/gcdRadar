@@ -2271,9 +2271,15 @@
         "publisher": "BleepingComputer",
         "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
         "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks",
+        "publisher": "SecurityWeek",
+        "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+        "published_at": "2026-11-30"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -2284,7 +2290,7 @@
       "unauthenticated"
     ],
     "created_at": "2026-11-27T06:21:50.161Z",
-    "updated_at": "2026-11-27T17:06:28.952Z",
+    "updated_at": "2026-11-30T18:51:30.221Z",
     "lane": "research",
     "state": "live",
     "closed_at": null,
@@ -2300,6 +2306,12 @@
         "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
         "source_url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
         "added_at": "2026-11-27T06:21:50.161Z"
+      },
+      {
+        "date": "2026-11-30",
+        "title": "Active exploitation in the wild confirmed for the unauthenticated command execution vulnerability.",
+        "source_url": "https://securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks",
+        "added_at": "2026-11-30T18:51:30.221Z"
       }
     ],
     "action": "Disable guest access or restrict unauthenticated HTTP access to Cacti servers until a patch is released.",
