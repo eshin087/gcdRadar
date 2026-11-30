@@ -1,0 +1,162 @@
+{
+  "week": "2026-W48",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "counts": {
+    "records": 61,
+    "incidents": 42,
+    "real_world": 5,
+    "disclosed_vulnerabilities": 19,
+    "by_type": {
+      "attack_on_ai": 33,
+      "ai_enabled_attack": 9
+    },
+    "by_family": {
+      "injection": 9,
+      "infra": 3,
+      "exposure": 5,
+      "agent": 5,
+      "supply": 12,
+      "social": 0,
+      "offense": 6,
+      "other": 2
+    },
+    "by_severity": {
+      "1": 37,
+      "2": 0,
+      "3": 5,
+      "4": 0
+    }
+  },
+  "previous": {
+    "week": "2026-W47",
+    "incidents": 48,
+    "real_world": 13,
+    "disclosed_vulnerabilities": 23
+  },
+  "deltas": {
+    "incidents": {
+      "now": 42,
+      "before": 48,
+      "change": -6,
+      "pct": -12.5
+    },
+    "real_world": {
+      "now": 5,
+      "before": 13,
+      "change": -8,
+      "pct": -61.53846153846154
+    },
+    "disclosed_vulnerabilities": {
+      "now": 19,
+      "before": 23,
+      "change": -4,
+      "pct": -17.391304347826086
+    }
+  },
+  "busiest_family": {
+    "family": "supply",
+    "count": 12
+  },
+  "top_targets": [
+    {
+      "target": "open_weight_model",
+      "count": 19
+    },
+    {
+      "target": "framework_or_tooling",
+      "count": 12
+    },
+    {
+      "target": "enterprise_deployment",
+      "count": 4
+    }
+  ],
+  "notable": [
+    {
+      "id": "AIR-2026-2153",
+      "slug": "check-point-security-management-servers-hacked-in-ai-assiste",
+      "title": "Check Point Security Management Servers Hacked in AI‑Assisted Campaign",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "n/a"
+      ],
+      "first_reported": "2026-11-24",
+      "source_count": 3
+    },
+    {
+      "id": "AIR-2026-2183",
+      "slug": "palo-alto-networks-patches-fragnesia-flaw-used-in-attacks",
+      "title": "Palo Alto Networks Patches Fragnesia Flaw Used in Attacks",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "n/a"
+      ],
+      "first_reported": "2026-11-25",
+      "source_count": 2
+    },
+    {
+      "id": "AIR-2026-2231",
+      "slug": "switzerland-confirms-ai-assisted-attacks-on-critical-infrast",
+      "title": "Switzerland Confirms AI-Assisted Attacks on Critical Infrastructure",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "enterprise_deployment"
+      ],
+      "first_reported": "2026-11-27",
+      "source_count": 1
+    },
+    {
+      "id": "AIR-2026-2163",
+      "slug": "who-is-prompt-injecting-coding-agents-an-empirical-study-of",
+      "title": "Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub",
+      "type": "attack_on_ai",
+      "category": "prompt_injection",
+      "family": "injection",
+      "severity": 3,
+      "targets": [
+        "enterprise_deployment"
+      ],
+      "first_reported": "2026-11-24",
+      "source_count": 1
+    },
+    {
+      "id": "AIR-2026-2122",
+      "slug": "ai-assisted-cyberattacks-target-indian-banks-and-fintech-fir",
+      "title": "AI-Assisted Cyberattacks Target Indian Banks and Fintech Firms for Unauthorized Payments",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "individual_victims",
+        "enterprise_deployment"
+      ],
+      "first_reported": "2026-11-23",
+      "source_count": 1
+    }
+  ],
+  "generated_at": "2026-11-30T19:46:36.406Z",
+  "narrative": {
+    "headline": "AI-Assisted Attacks Target Critical Infrastructure and Servers",
+    "text": "The week had 42 incidents, down 6 from 48, including 5 real-world incidents, down 8 from 13. Threat actors compromised Check Point Security Management Servers and Palo Alto Networks servers using AI-assisted attacks. Switzerland confirmed AI-assisted attacks on critical infrastructure operators, resulting in no major operational disruptions. In India, AI-assisted cyberattacks targeted banks and fintech firms, causing unauthorized financial transactions. Researchers also found hidden prompt-injection attacks against coding agents on GitHub, and a prompt-injection in a job application that caused AI recruiting agents to leak salaries. Supply chain and poisoning was the busiest family, while open-weight model was the most-listed target. The week also had 19 disclosed vulnerabilities, down 4 from 23.",
+    "provider": "gemini-lite",
+    "model": "gemini-3.5-flash-lite",
+    "generated_at": "2026-11-30T19:46:36.406Z"
+  },
+  "notes": [],
+  "dataset": {
+    "records": 2413,
+    "incidents": 741,
+    "last_collector_run": "2026-11-30T19:42:08.809Z"
+  }
+}
