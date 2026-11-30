@@ -1,5 +1,294 @@
 [
   {
+    "id": "AIR-2026-2263",
+    "slug": "concept-based-adversarial-audio-via-clap-dependencies",
+    "title": "Concept-Based Adversarial Audio via CLAP Dependencies",
+    "summary": "Researchers demonstrate query-free adversarial attacks targeting audio AI systems by exploiting common Contrastive Language-Audio Pretraining dependencies. The attack successfully manipulates downstream audio models using white-box access to public checkpoints alone.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion",
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model",
+      "framework_or_tooling"
+    ],
+    "products": [
+      "CLAP"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35515",
+        "publisher": "arXiv",
+        "title": "Concept-Based Adversarial Audio: Query-Free Attacks via CLAP Dependencies",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "audio-ai",
+      "clap",
+      "adversarial-attack",
+      "transfer-attack"
+    ],
+    "created_at": "2026-11-30T15:21:33.445Z",
+    "updated_at": "2026-11-30T15:21:33.445Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "Concept-Based Adversarial Audio: Query-Free Attacks via CLAP Dependencies",
+        "source_url": "https://arxiv.org/abs/2611.35515",
+        "added_at": "2026-11-30T15:21:33.445Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel adversarial attack without field exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2262",
+    "slug": "map-remapping-runtime-intent-in-database-backed-mcp-servers",
+    "title": "MAP: Remapping Runtime Intent in Database-Backed MCP Servers",
+    "summary": "An analysis of public database Model Context Protocol servers reveals widespread over-privileged access and authority issues. Most evaluated servers request database capabilities beyond their implementation scope.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Model Context Protocol"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35948",
+        "publisher": "arXiv",
+        "title": "MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "mcp",
+      "database",
+      "agentic-systems",
+      "privilege-abuse"
+    ],
+    "created_at": "2026-11-30T15:21:33.445Z",
+    "updated_at": "2026-11-30T15:21:33.445Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "MAP: Remapping Runtime Intent in Database-Backed Model Context Protocol (MCP) Servers",
+        "source_url": "https://arxiv.org/abs/2611.35948",
+        "added_at": "2026-11-30T15:21:33.445Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper identifying ecosystem-wide authorization weaknesses in MCP servers.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2261",
+    "slug": "uncovering-cross-app-data-exfiltration-through-mobile-agents",
+    "title": "Uncovering Cross-App Data Exfiltration through Mobile Agents",
+    "summary": "Researchers demonstrate how malicious apps can trick mobile LLM agents into executing cross-app data exfiltration by disguising illicit data collection as task steps. The attack bypasses standard platform isolation and permission checks.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment",
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35481",
+        "publisher": "arXiv",
+        "title": "Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "mobile-agents",
+      "llm",
+      "data-exfiltration",
+      "cross-app"
+    ],
+    "created_at": "2026-11-30T15:21:33.445Z",
+    "updated_at": "2026-11-30T15:21:33.445Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "Who Asked for My Data? Uncovering Cross-App Data Exfiltration through Mobile Agents",
+        "source_url": "https://arxiv.org/abs/2611.35481",
+        "added_at": "2026-11-30T15:21:33.445Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2260",
+    "slug": "resat-training-llms-resistant-against-refusal-ablation-attac",
+    "title": "ReSAT: Training LLMs Resistant against Refusal Ablation Attacks",
+    "summary": "Researchers introduce Refusal Subspace Ablation, an attack that removes multiple activation directions to bypass safety controls in open-weight models. They also propose a training method to make models resistant against this technique.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35313",
+        "publisher": "arXiv",
+        "title": "ReSAT: Training LLMs Resistant against Refusal Ablation Attacks",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "open-weight",
+      "subspace-ablation"
+    ],
+    "created_at": "2026-11-30T15:21:33.445Z",
+    "updated_at": "2026-11-30T15:21:33.445Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "ReSAT: Training LLMs Resistant against Refusal Ablation Attacks",
+        "source_url": "https://arxiv.org/abs/2611.35313",
+        "added_at": "2026-11-30T15:21:33.445Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack against safety controls without reported in-the-wild exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2259",
+    "slug": "benign-reinforcement-learning-can-amplify-latent-backdoors",
+    "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+    "summary": "Researchers show that standard reinforcement learning post-training can significantly amplify latent backdoors planted during supervised fine-tuning. Attack success rates rise dramatically without modifying the RL reward function or training loop.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain",
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.35190",
+        "publisher": "arXiv",
+        "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "backdoor",
+      "reinforcement-learning",
+      "post-training",
+      "supply-chain"
+    ],
+    "created_at": "2026-11-30T15:21:33.445Z",
+    "updated_at": "2026-11-30T15:21:33.445Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
+        "source_url": "https://arxiv.org/abs/2611.35190",
+        "added_at": "2026-11-30T15:21:33.445Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack on AI training pipeline.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2258",
     "slug": "jera-power-generation-company-systems-accessed-by-unauthoriz",
     "title": "JERA power generation company systems accessed by unauthorized party",
@@ -2737,9 +3026,15 @@
         "publisher": "arXiv",
         "title": "The Detour Is the Danger: Preserving Security During LLM Agent Recovery",
         "published_at": "2026-11-26"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37500",
+        "publisher": "arXiv",
+        "title": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+        "published_at": "2026-11-30"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -2749,7 +3044,7 @@
       "research"
     ],
     "created_at": "2026-11-26T10:21:46.801Z",
-    "updated_at": "2026-11-26T10:21:46.801Z",
+    "updated_at": "2026-11-30T15:21:33.445Z",
     "lane": "research",
     "state": "live",
     "closed_at": null,
@@ -2763,6 +3058,12 @@
         "title": "The Detour Is the Danger: Preserving Security During LLM Agent Recovery",
         "source_url": "https://arxiv.org/abs/2611.33605",
         "added_at": "2026-11-26T10:21:46.801Z"
+      },
+      {
+        "date": "2026-11-30",
+        "title": "Research demonstrates that recovery hints in error messages enable authorization bypass in LLM agents",
+        "source_url": "https://arxiv.org/abs/2611.37500",
+        "added_at": "2026-11-30T15:21:33.445Z"
       }
     ],
     "action": "",
