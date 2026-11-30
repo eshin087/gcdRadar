@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2254",
+    "slug": "rubygems-fixed-critical-flaw-allowing-remote-code-execution",
+    "title": "RubyGems Fixed Critical Flaw Allowing Remote Code Execution via Metadata",
+    "summary": "RubyGems fixed a critical vulnerability allowing push-capable API keys to inject malicious regular expressions into gem metadata. Maintainers demonstrated this could be chained with a memory corruption bug to achieve remote code execution.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "RubyGems"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+        "publisher": "The Hacker News",
+        "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rubygems",
+      "rce",
+      "regex",
+      "memory-corruption"
+    ],
+    "created_at": "2026-11-30T10:51:50.728Z",
+    "updated_at": "2026-11-30T10:51:50.728Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+        "source_url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+        "added_at": "2026-11-30T10:51:50.728Z"
+      }
+    ],
+    "action": "Update RubyGems to the latest patched version.",
+    "severity_note": "Critical vulnerability rated by vendor with a fix.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2253",
     "slug": "madape-phishing-kit-steals-microsoft-365-access-via-device-c",
     "title": "MadApe phishing kit steals Microsoft 365 access via device code abuse",
