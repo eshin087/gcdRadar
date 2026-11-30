@@ -1,5 +1,383 @@
 [
   {
+    "id": "AIR-2026-2274",
+    "slug": "cve-2026-102735-mcp-server-kubernetes-host-header-validation",
+    "title": "CVE-2026-102735: mcp-server-kubernetes Host header validation flaw",
+    "summary": "The SSE transport in mcp-server-kubernetes before version 4.0.8 fails to validate incoming Host headers, exposing it to DNS rebinding attacks. A patched version has been released to address this issue.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "mcp-server-kubernetes"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102735",
+        "publisher": "NVD",
+        "title": "CVE-2026-102735: mcp-server-kubernetes is a Model Context Protocol server for Kubernetes cluster management.",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-102735",
+      "dns-rebinding",
+      "model-context-protocol"
+    ],
+    "created_at": "2026-11-30T19:42:02.342Z",
+    "updated_at": "2026-11-30T19:42:02.342Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-11-30",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-102735"
+    ],
+    "affected": [
+      "mcp-server-kubernetes < 4.0.8"
+    ],
+    "fixed_in": [
+      "mcp-server-kubernetes 4.0.8"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "CVE-2026-102735: mcp-server-kubernetes is a Model Context Protocol server for Kubernetes cluster management.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102735",
+        "added_at": "2026-11-30T19:42:02.342Z"
+      }
+    ],
+    "action": "Update to version 4.0.8.",
+    "severity_note": "High severity vulnerability with a patch available and no confirmed exploitation.",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2273",
+    "slug": "cve-2026-137184-powershell-mcp-credential-exposure-vulnerabi",
+    "title": "CVE-2026-137184: PowerShell MCP credential exposure vulnerability",
+    "summary": "PowerShell MCP prior to 0.5.3 places WinRM username and plaintext passwords directly in process command-line arguments when using explicit credentials. Local users or monitoring tools can recover these credentials from process telemetry.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "PowerShell MCP"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137184",
+        "publisher": "NVD",
+        "title": "CVE-2026-137184: PowerShell MCP is a Model Context Protocol server for headless Windows operations.",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-137184",
+      "credential-exposure",
+      "mcp"
+    ],
+    "created_at": "2026-11-30T19:42:02.342Z",
+    "updated_at": "2026-11-30T19:42:02.342Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-11-30",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-137184"
+    ],
+    "affected": [
+      "PowerShell MCP < 0.5.3"
+    ],
+    "fixed_in": [
+      "PowerShell MCP 0.5.3"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "CVE-2026-137184: PowerShell MCP is a Model Context Protocol server for headless Windows operations.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137184",
+        "added_at": "2026-11-30T19:42:02.342Z"
+      }
+    ],
+    "action": "Update PowerShell MCP to version 0.5.3 or later.",
+    "severity_note": "Disclosed vulnerability with a fix and no confirmed exploitation.",
+    "cvss": 7.8
+  },
+  {
+    "id": "AIR-2026-2272",
+    "slug": "cve-2026-139818-vllm-project-vllm-data-authenticity-verifica",
+    "title": "CVE-2026-139818: vllm-project vLLM data authenticity verification vulnerability",
+    "summary": "vLLM up to 0.34.0 has insufficient verification of data authenticity in ProcessorInputs.get_mm_hashes via the uuid argument. Remote attackers can trigger this vulnerability and an upgrade is available.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "vLLM"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139818",
+        "publisher": "NVD",
+        "title": "CVE-2026-139818: A weakness has been identified in vllm-project vLLM up to 0.34.0.",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-139818",
+      "vllm",
+      "multimodal"
+    ],
+    "created_at": "2026-11-30T19:42:02.342Z",
+    "updated_at": "2026-11-30T19:42:02.342Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-11-30",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-139818"
+    ],
+    "affected": [
+      "vLLM <= 0.34.0"
+    ],
+    "fixed_in": [
+      "vLLM 0.34.1rc0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "CVE-2026-139818: A weakness has been identified in vllm-project vLLM up to 0.34.0.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139818",
+        "added_at": "2026-11-30T19:42:02.342Z"
+      }
+    ],
+    "action": "Update vLLM to version 0.34.1rc0 or later.",
+    "severity_note": "Disclosed medium vulnerability with a fix and no confirmed exploitation.",
+    "cvss": 5.3
+  },
+  {
+    "id": "AIR-2026-2271",
+    "slug": "cve-2026-137189-jupyter-mcp-server-host-header-validation-vu",
+    "title": "CVE-2026-137189: Jupyter MCP Server host header validation vulnerability",
+    "summary": "Jupyter MCP Server prior to 2.1.3 checks request.url.hostname instead of the TCP peer for access control, allowing remote callers to bypass restrictions using a localhost Host header. Depending on the mode, this enables configuration replacement or unauthorized access.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Jupyter MCP Server"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137189",
+        "publisher": "NVD",
+        "title": "CVE-2026-137189: Jupyter MCP Server is a Model Context Protocol server for Jupyter.",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-137189",
+      "host-header-injection",
+      "mcp"
+    ],
+    "created_at": "2026-11-30T19:42:02.342Z",
+    "updated_at": "2026-11-30T19:42:02.342Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-11-30",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-137189"
+    ],
+    "affected": [
+      "Jupyter MCP Server < 2.1.3"
+    ],
+    "fixed_in": [
+      "Jupyter MCP Server 2.1.3"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "CVE-2026-137189: Jupyter MCP Server is a Model Context Protocol server for Jupyter.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137189",
+        "added_at": "2026-11-30T19:42:02.342Z"
+      }
+    ],
+    "action": "Update Jupyter MCP Server to version 2.1.3 or later.",
+    "severity_note": "Disclosed vulnerability with a fix and no confirmed exploitation.",
+    "cvss": 9.3
+  },
+  {
+    "id": "AIR-2026-2270",
+    "slug": "cve-2026-137187-zereight-mcp-gitlab-project-allowlist-bypass",
+    "title": "CVE-2026-137187: @zereight/mcp-gitlab project allowlist bypass vulnerability",
+    "summary": "@zereight/mcp-gitlab between 2.2.5 and 2.3.7 fails to enforce project allowlists when API relative paths cannot extract a project ID. Callers can bypass intended project restrictions on various GitLab API operations.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "@zereight/mcp-gitlab"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137187",
+        "publisher": "NVD",
+        "title": "CVE-2026-137187: @zereight/mcp-gitlab is a Model Context Protocol server for GitLab.",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-137187",
+      "authorization-bypass",
+      "mcp"
+    ],
+    "created_at": "2026-11-30T19:42:02.342Z",
+    "updated_at": "2026-11-30T19:42:02.342Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-11-30",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-137187"
+    ],
+    "affected": [
+      "@zereight/mcp-gitlab >= 2.2.5, < 2.3.8"
+    ],
+    "fixed_in": [
+      "@zereight/mcp-gitlab 2.3.8"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "CVE-2026-137187: @zereight/mcp-gitlab is a Model Context Protocol server for GitLab.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137187",
+        "added_at": "2026-11-30T19:42:02.342Z"
+      }
+    ],
+    "action": "Update @zereight/mcp-gitlab to version 2.3.8 or later.",
+    "severity_note": "Disclosed vulnerability with a fix and no confirmed exploitation.",
+    "cvss": 5.4
+  },
+  {
+    "id": "AIR-2026-2269",
+    "slug": "cve-2026-137186-pluggedin-app-rce-vulnerability-in-model-con",
+    "title": "CVE-2026-137186: pluggedin-app RCE vulnerability in Model Context Protocol manager",
+    "summary": "pluggedin-app before 4.0.0 fails to reject shell metacharacters when installing MCP servers via STDIO. This allows authenticated users to execute arbitrary OS commands before sandboxing is applied.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "pluggedin-app"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137186",
+        "publisher": "NVD",
+        "title": "CVE-2026-137186: pluggedin-app is a self-hostable web interface for managing Model Context Protocol servers.",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-137186",
+      "rce",
+      "mcp"
+    ],
+    "created_at": "2026-11-30T19:42:02.342Z",
+    "updated_at": "2026-11-30T19:42:02.342Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-11-30",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-137186"
+    ],
+    "affected": [
+      "pluggedin-app < 4.0.0"
+    ],
+    "fixed_in": [
+      "pluggedin-app 4.0.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "CVE-2026-137186: pluggedin-app is a self-hostable web interface for managing Model Context Protocol servers.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137186",
+        "added_at": "2026-11-30T19:42:02.342Z"
+      }
+    ],
+    "action": "Update pluggedin-app to version 4.0.0 or later.",
+    "severity_note": "Disclosed vulnerability with a fix and no confirmed exploitation.",
+    "cvss": 8.7
+  },
+  {
     "id": "AIR-2026-2268",
     "slug": "weight2shell-attack-hides-ai-backdoors-that-activate-on-spec",
     "title": "Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
