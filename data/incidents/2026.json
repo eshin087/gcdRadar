@@ -1,5 +1,125 @@
 [
   {
+    "id": "AIR-2026-2266",
+    "slug": "trojanpony-supply-chain-attack-targets-ai-coding-tools-acros",
+    "title": "TrojanPony Supply Chain Attack Targets AI Coding Tools Across Repos",
+    "summary": "Attackers compromised the software supply chain by injecting poisoned coding-agent skills and plugins under the TrojanPony campaign. The campaign spreads MopsStealer infections across hundreds of code repositories.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "supply_chain",
+      "ai_assisted_intrusion"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "TrojanPony",
+      "MopsStealer"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+        "publisher": "Dark Reading",
+        "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "trojanpony",
+      "mopsstealer",
+      "supply-chain",
+      "coding-agents"
+    ],
+    "created_at": "2026-11-30T16:21:42.930Z",
+    "updated_at": "2026-11-30T16:21:42.930Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+        "source_url": "https://darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+        "added_at": "2026-11-30T16:21:42.930Z"
+      }
+    ],
+    "action": "Audit AI coding agent plugins and repository dependencies for unauthorized or malicious additions.",
+    "severity_note": "Confirmed widespread supply chain campaign affecting multiple repositories.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2265",
+    "slug": "cve-2026-125812-wp-rocket-caching-plugin-flaw-exploited",
+    "title": "CVE-2026-125812: WP Rocket Caching Plugin Flaw Exploited",
+    "summary": "Hackers are actively exploiting a critical remote code execution vulnerability in the WP Rocket caching plugin for WordPress sites. The flaw allows attackers to execute arbitrary PHP code on vulnerable websites.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "WP Rocket"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
+        "publisher": "BleepingComputer",
+        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-125812",
+      "rce",
+      "wordpress",
+      "active-exploitation"
+    ],
+    "created_at": "2026-11-30T16:21:42.930Z",
+    "updated_at": "2026-11-30T16:21:42.930Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-125812"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+        "source_url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
+        "added_at": "2026-11-30T16:21:42.930Z"
+      }
+    ],
+    "action": "Update the WP Rocket plugin to the latest patched version immediately.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": 9.8
+  },
+  {
     "id": "AIR-2026-2264",
     "slug": "bilimclass-education-platform-suffers-second-cyberattack",
     "title": "BilimClass education platform suffers second cyberattack",
@@ -1223,9 +1343,15 @@
         "publisher": "BleepingComputer",
         "title": "easyDNS data breach exposes customer personal info, AWS keys",
         "published_at": "2026-11-30"
+      },
+      {
+        "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+        "publisher": "The Hacker News",
+        "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+        "published_at": "2026-11-30"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -1235,7 +1361,7 @@
       "unauthorized-access"
     ],
     "created_at": "2026-11-27T21:51:42.782Z",
-    "updated_at": "2026-11-30T09:06:48.481Z",
+    "updated_at": "2026-11-30T16:21:42.930Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -1255,9 +1381,15 @@
         "title": "Attackers stole personal information and AWS keys during the breach.",
         "source_url": "https://bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys",
         "added_at": "2026-11-30T09:06:48.481Z"
+      },
+      {
+        "date": "2026-11-30",
+        "title": "The breach exposed stored customer AWS keys and mail password hashes, with unauthorized key use reported.",
+        "source_url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+        "added_at": "2026-11-30T16:21:42.930Z"
       }
     ],
-    "action": "Review account security settings and monitor for suspicious activity.",
+    "action": "Rotate any AWS keys and mail passwords previously stored with the provider.",
     "severity_note": "Confirmed unauthorized access and customer data exposure.",
     "cvss": null
   },
