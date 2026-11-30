@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2252",
+    "slug": "godfather-tech-android-banking-malware-targets-182-financial",
+    "title": "Godfather Tech Android Banking Malware Targets 182 Financial Institutions",
+    "summary": "Researchers discovered development files for an Android banking malware targeting numerous international financial and crypto platforms. The threat actors utilize automated tooling to identify high-value victims.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion",
+      "other"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "Godfather Tech"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+        "publisher": "The Hacker News",
+        "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "android",
+      "malware",
+      "banking-trojan",
+      "cloudsek"
+    ],
+    "created_at": "2026-11-30T09:06:48.481Z",
+    "updated_at": "2026-11-30T09:06:48.481Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+        "source_url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+        "added_at": "2026-11-30T09:06:48.481Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed active malware campaign discovered by security researchers.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2251",
     "slug": "cve-2026-124286-critical-erlang-otp-tls-flaw-lets-attackers",
     "title": "CVE-2026-124286: Critical Erlang/OTP TLS flaw lets attackers intercept encrypted traffic",
@@ -442,9 +501,15 @@
         "publisher": "easydns.com",
         "title": "EasyDNS Data Breach",
         "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys",
+        "publisher": "BleepingComputer",
+        "title": "easyDNS data breach exposes customer personal info, AWS keys",
+        "published_at": "2026-11-30"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -454,7 +519,7 @@
       "unauthorized-access"
     ],
     "created_at": "2026-11-27T21:51:42.782Z",
-    "updated_at": "2026-11-27T21:51:42.782Z",
+    "updated_at": "2026-11-30T09:06:48.481Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -468,6 +533,12 @@
         "title": "EasyDNS Data Breach",
         "source_url": "https://easydns.com/blog/2026/11/27/easydns-data-breach",
         "added_at": "2026-11-27T21:51:42.782Z"
+      },
+      {
+        "date": "2026-11-30",
+        "title": "Attackers stole personal information and AWS keys during the breach.",
+        "source_url": "https://bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys",
+        "added_at": "2026-11-30T09:06:48.481Z"
       }
     ],
     "action": "Review account security settings and monitor for suspicious activity.",
