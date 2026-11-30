@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2258",
+    "slug": "jera-power-generation-company-systems-accessed-by-unauthoriz",
+    "title": "JERA power generation company systems accessed by unauthorized party",
+    "summary": "Japan's largest power generation company JERA reported that an unauthorized party accessed its corporate systems. The extent of the intrusion and potential impact are currently being assessed.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "JERA"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://therecord.media/japan-jera-cyberattack-energy",
+        "publisher": "The Record",
+        "title": "Japan’s JERA power company says it was hacked",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "intrusion",
+      "breach",
+      "jera"
+    ],
+    "created_at": "2026-11-30T13:51:44.451Z",
+    "updated_at": "2026-11-30T13:51:44.451Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "Japan’s JERA power company says it was hacked",
+        "source_url": "https://therecord.media/japan-jera-cyberattack-energy",
+        "added_at": "2026-11-30T13:51:44.451Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed unauthorized access at a major power company.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2257",
     "slug": "ghsa-cfvg-5q96-8mhm-rabbitmq-oauth2-flaw-grants-unauthorized",
     "title": "GHSA-cfvg-5q96-8mhm: RabbitMQ OAuth2 Flaw Grants Unauthorized Admin Access",
