@@ -1,5 +1,68 @@
 [
   {
+    "id": "AIR-2026-2257",
+    "slug": "ghsa-cfvg-5q96-8mhm-rabbitmq-oauth2-flaw-grants-unauthorized",
+    "title": "GHSA-cfvg-5q96-8mhm: RabbitMQ OAuth2 Flaw Grants Unauthorized Admin Access",
+    "summary": "A critical vulnerability in RabbitMQ allows unauthorized users with access to the management port to mint privileged access tokens. Fixed releases have been made available by the maintainers.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "RabbitMQ"
+    ],
+    "incident_date": "2026-11-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+        "publisher": "The Hacker News",
+        "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rabbitmq",
+      "oauth2",
+      "authentication_bypass",
+      "ghsa-cfvg-5q96-8mhm"
+    ],
+    "created_at": "2026-11-30T13:21:22.923Z",
+    "updated_at": "2026-11-30T13:21:22.923Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [
+      "RabbitMQ"
+    ],
+    "fixed_in": [
+      "4.4.1",
+      "4.3.8"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+        "source_url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+        "added_at": "2026-11-30T13:21:22.923Z"
+      }
+    ],
+    "action": "Update RabbitMQ to version 4.4.1, 4.3.8 or later.",
+    "severity_note": "Critical rating with official patched releases available.",
+    "cvss": 9.8
+  },
+  {
     "id": "AIR-2026-2256",
     "slug": "react2keys-campaign-uses-ai-to-steal-credentials-from-400-or",
     "title": "React2Keys campaign uses AI to steal credentials from 400 organizations",
