@@ -1,5 +1,628 @@
 [
   {
+    "id": "AIR-2026-2297",
+    "slug": "reranker-helps-but-not-enough-towards-strong-poisoning-attac",
+    "title": "Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation",
+    "summary": "Researchers investigated data poisoning attacks against Retrieval-Augmented Generation systems and evaluated the effectiveness of rerankers in filtering malicious retrieval corpora. The study examines how practical prompt design can bypass existing defense mechanisms in RAG architectures.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_poisoning",
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.41116",
+        "publisher": "arXiv",
+        "title": "Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rag",
+      "data-poisoning",
+      "reranker",
+      "adversarial-attacks"
+    ],
+    "created_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation",
+        "source_url": "https://arxiv.org/abs/2611.41116",
+        "added_at": "2026-12-01T11:41:06.545Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel proof-of-concept attack.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2296",
+    "slug": "jailbreaking-large-language-models-with-jailbreaking-researc",
+    "title": "Jailbreaking Large Language Models with Jailbreaking Research Context",
+    "summary": "Researchers introduce JARC, a static jailbreak framework that bypasses large language model safety controls using alignment research context and blank-filling prompts. The technique achieves high effectiveness without relying on auxiliary red-teaming models.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38450",
+        "publisher": "arXiv",
+        "title": "For Research Purpose Only --- Jailbreaking Large Language Models with Jailbreaking Research",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "jarc",
+      "llm-safety"
+    ],
+    "created_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "For Research Purpose Only --- Jailbreaking Large Language Models with Jailbreaking Research",
+        "source_url": "https://arxiv.org/abs/2611.38450",
+        "added_at": "2026-12-01T11:41:06.545Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack with no confirmed real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2295",
+    "slug": "brainphone-a-passive-side-channel-attack-for-speech-and-iden",
+    "title": "BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference",
+    "summary": "Researchers present BrainPhone, a passive attack framework that uses consumer brain-computer interface headsets to infer spoken digits and user identity from raw EEG streams. The method exploits the lack of runtime permission prompts for streaming neural data.",
+    "type": "attack_on_ai",
+    "categories": [
+      "other"
+    ],
+    "severity": 1,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38468",
+        "publisher": "arXiv",
+        "title": "BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "side-channel",
+      "bci",
+      "privacy"
+    ],
+    "created_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets",
+        "source_url": "https://arxiv.org/abs/2611.38468",
+        "added_at": "2026-12-01T11:41:06.545Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel side-channel attack.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2294",
+    "slug": "a-useful-weight-repair-can-carry-a-second-behaviour-in-the-s",
+    "title": "A Useful Weight Repair Can Carry a Second Behaviour in the Same Coordinates",
+    "summary": "Researchers demonstrate that a weight-space programming patch designed to repair a model can be engineered to conceal a malicious secondary behavior within the same coordinates. The study shows that trustworthiness arguments based on sparse parameter modifications are insufficient.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain",
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Qwen3.5-0.8B"
+    ],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38350",
+        "publisher": "arXiv",
+        "title": "A Useful Weight Repair Can Carry a Second Behaviour in the Same Coordinates",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "weight-poisoning",
+      "llm",
+      "supply-chain"
+    ],
+    "created_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [
+      "Qwen3.5-0.8B"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "A Useful Weight Repair Can Carry a Second Behaviour in the Same Coordinates",
+        "source_url": "https://arxiv.org/abs/2611.38350",
+        "added_at": "2026-12-01T11:41:06.545Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel weight-patch attack vector.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2293",
+    "slug": "backdooring-llms-via-hardware-model-co-attack",
+    "title": "Backdooring LLMs via Hardware Model Co-Attack",
+    "summary": "Researchers examine hardware supply-chain attacks where untrusted suppliers split backdoors across large language models and edge accelerators. The study adapts trigger detection and payload realization methods for generative language models.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.40062",
+        "publisher": "arXiv",
+        "title": "How to Backdoor LLMs via Hardware Model Co-Attack?",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "hardware-supply-chain",
+      "backdoor",
+      "llm",
+      "co-attack"
+    ],
+    "created_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "How to Backdoor LLMs via Hardware Model Co-Attack?",
+        "source_url": "https://arxiv.org/abs/2611.40062",
+        "added_at": "2026-12-01T11:41:06.545Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel supply chain attack vector.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2292",
+    "slug": "llms-leak-secrets-through-unrelated-outputs",
+    "title": "LLMs Leak Secrets Through Unrelated Outputs",
+    "summary": "Researchers demonstrated an inference-time statistical side-channel attack where secrets in a model context perturb token probabilities on unrelated tasks. Adversaries can rank candidate secrets by evaluating log-likelihoods under the victim model.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Qwen3-8B"
+    ],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.41785",
+        "publisher": "arXiv",
+        "title": "LLMs Leak Secrets Through Unrelated Outputs",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "side-channel",
+      "data-leakage",
+      "llm",
+      "inference-attack"
+    ],
+    "created_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "LLMs Leak Secrets Through Unrelated Outputs",
+        "source_url": "https://arxiv.org/abs/2611.41785",
+        "added_at": "2026-12-01T11:41:06.545Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel vulnerability without real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2291",
+    "slug": "cryptanalytic-extraction-on-a-single-full-transformer-block",
+    "title": "Cryptanalytic Extraction on a Single Full Transformer Block with Arbitrary Precision",
+    "summary": "Researchers demonstrate a cryptanalytic model extraction attack targeting a full Transformer block with arbitrary precision from black-box queries. The attack successfully recovers hidden parameters across coupled normalization and residual layers.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.39341",
+        "publisher": "arXiv",
+        "title": "Cryptanalytic Extraction on a Single Full Transformer Block with Arbitrary Precision",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "model_extraction",
+      "transformers",
+      "cryptanalysis"
+    ],
+    "created_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Cryptanalytic Extraction on a Single Full Transformer Block with Arbitrary Precision",
+        "source_url": "https://arxiv.org/abs/2611.39341",
+        "added_at": "2026-12-01T11:41:06.545Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack showing model extraction on transformer blocks.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2290",
+    "slug": "zkcache-cache-side-channel-attacks-on-zkml-systems",
+    "title": "ZKCache: Cache Side-Channel Attacks on ZKML Systems",
+    "summary": "Researchers demonstrated cache side-channel attacks on zero-knowledge machine learning systems by observing memory-access behavior during proof generation. The side-channel allows an unprivileged process sharing a CPU to extract confidential model architecture details.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction",
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model",
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.39602",
+        "publisher": "arXiv",
+        "title": "ZKCache: Cache Side-Channel Attacks on Zero-Knowledge Machine Learning Systems",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "zkml",
+      "side-channel",
+      "cache-attack",
+      "model-extraction"
+    ],
+    "created_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "ZKCache: Cache Side-Channel Attacks on Zero-Knowledge Machine Learning Systems",
+        "source_url": "https://arxiv.org/abs/2611.39602",
+        "added_at": "2026-12-01T11:41:06.545Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel cache side-channel attack on ZKML without real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2289",
+    "slug": "task-completion-attacks-and-decision-aligned-defenses-for-vi",
+    "title": "Task-Completion Attacks and Decision-Aligned Defenses for Video LLMs",
+    "summary": "Researchers studied task-completion attacks in video large language models where a harmful query is embedded inside a benign record frame. The study demonstrates that video channels introduce unique failure mechanisms across five open video LLMs.",
+    "type": "attack_on_ai",
+    "categories": [
+      "other",
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.39624",
+        "publisher": "arXiv",
+        "title": "Sparse Evidence, Decoupled Decisions: Task-Completion Attacks and Decision-Aligned Defenses for Video LLMs",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "video-llm",
+      "safety-collapse",
+      "task-completion",
+      "adversarial"
+    ],
+    "created_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Sparse Evidence, Decoupled Decisions: Task-Completion Attacks and Decision-Aligned Defenses for Video LLMs",
+        "source_url": "https://arxiv.org/abs/2611.39624",
+        "added_at": "2026-12-01T11:41:06.545Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel attack vector without real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2288",
+    "slug": "indirect-prompt-injection-vulnerability-in-aviation-notam-as",
+    "title": "Indirect prompt injection vulnerability in aviation NOTAM assessment models",
+    "summary": "Researchers demonstrate that text planted in aviation NOTAM free text fields can steer language models while keeping coded fields valid. The injection significantly increases compromised output under multiple adjudicator scenarios.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.38261",
+        "publisher": "arXiv",
+        "title": "Prompt Injection in Aviation NOTAM Assessment: Relayed Authority, Expert Adjudication and Coded Field Defences",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "aviation",
+      "notam",
+      "research"
+    ],
+    "created_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Prompt Injection in Aviation NOTAM Assessment: Relayed Authority, Expert Adjudication and Coded Field Defences",
+        "source_url": "https://arxiv.org/abs/2611.38261",
+        "added_at": "2026-12-01T11:41:06.545Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a proof-of-concept attack without confirmed real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2287",
+    "slug": "coordinated-dual-channel-data-and-document-poisoning-attack",
+    "title": "Coordinated dual-channel data and document poisoning attack against LLM analytical models",
+    "summary": "Researchers propose a coordinated dual-channel poisoning approach that alters documents and numerical datasets simultaneously to compromise LLM-driven retrieval-assisted analytical models. The attack creates a false sense of model validity by aligning compromised literature and dataset sources.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.40001",
+        "publisher": "arXiv",
+        "title": "Poisoning the Evidence: Document and Data Attacks on LLM-driven Retrieval-Assisted Analytical Process-Property Model Generation",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-poisoning",
+      "llm",
+      "retrieval-augmented-generation",
+      "research"
+    ],
+    "created_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Poisoning the Evidence: Document and Data Attacks on LLM-driven Retrieval-Assisted Analytical Process-Property Model Generation",
+        "source_url": "https://arxiv.org/abs/2611.40001",
+        "added_at": "2026-12-01T11:41:06.545Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel poisoning attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2285",
     "slug": "tzrat-android-malware-turns-on-developer-mode-to-spy-on-scre",
     "title": "TZRat Android malware turns on developer mode to spy on screens",
@@ -477,6 +1100,63 @@
     ],
     "action": "",
     "severity_note": "Confirmed real-world phishing campaign targeting multiple institutions.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2286",
+    "slug": "anthropic-discloses-an-18-year-old-vulnerability-in-edk-ii-s",
+    "title": "Anthropic discloses an 18-year-old vulnerability in EDK II server firmware",
+    "summary": "Researchers found and helped patch an 18-year-old vulnerability in EDK II, the open-source project underlying most server firmware. The fix may take months to reach deployed machines.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "EDK II"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://anthropic.com/research/server-firmware-vulnerability",
+        "publisher": "Anthropic",
+        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "firmware",
+      "edk-ii",
+      "vulnerability"
+    ],
+    "created_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+        "source_url": "https://anthropic.com/research/server-firmware-vulnerability",
+        "added_at": "2026-12-01T11:41:06.545Z"
+      }
+    ],
+    "action": "Update EDK II firmware when releases become available from your vendor.",
+    "severity_note": "Disclosed vulnerability with a fix and no confirmed exploitation.",
     "cvss": null
   },
   {
@@ -1800,9 +2480,15 @@
         "publisher": "Dark Reading",
         "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
         "published_at": "2026-11-30"
+      },
+      {
+        "url": "https://securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation",
+        "publisher": "SecurityWeek",
+        "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+        "published_at": "2026-12-01"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -1813,7 +2499,7 @@
       "campaign"
     ],
     "created_at": "2026-11-30T12:51:38.791Z",
-    "updated_at": "2026-11-30T20:51:40.668Z",
+    "updated_at": "2026-12-01T11:41:06.545Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
