@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2303",
+    "slug": "suspected-chinese-speaking-hackers-spy-on-android-phones-in",
+    "title": "Suspected Chinese-speaking hackers spy on Android phones in Romania and UAE",
+    "summary": "Chinese-speaking threat actors targeted Android devices in Romania and the UAE with newly developed surveillance malware. ESET researchers uncovered the active espionage campaign.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "Android"
+    ],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://therecord.media/android-malware-chinese-speaking-hackers-financial-motvation",
+        "publisher": "The Record",
+        "title": "Suspected Chinese-speaking hackers spy on Android phones in Romania, UAE",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "android",
+      "malware",
+      "espionage"
+    ],
+    "created_at": "2026-12-01T16:51:30.285Z",
+    "updated_at": "2026-12-01T16:51:30.285Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Suspected Chinese-speaking hackers spy on Android phones in Romania, UAE",
+        "source_url": "https://therecord.media/android-malware-chinese-speaking-hackers-financial-motvation",
+        "added_at": "2026-12-01T16:51:30.285Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world targeted intrusion campaign.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2302",
     "slug": "pro-iran-adversary-cyberav3ngers-builds-attack-platform-to-t",
     "title": "Pro-Iran Adversary CyberAv3ngers Builds Attack Platform to Target US Water Systems",
@@ -1418,24 +1475,33 @@
         "publisher": "Anthropic",
         "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
         "published_at": "2026-11-30"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+        "publisher": "The Hacker News",
+        "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+        "published_at": "2026-12-01"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
     "tags": [
       "firmware",
       "edk-ii",
-      "vulnerability"
+      "vulnerability",
+      "CVE-2026-97631"
     ],
     "created_at": "2026-12-01T11:41:06.545Z",
-    "updated_at": "2026-12-01T11:41:06.545Z",
+    "updated_at": "2026-12-01T16:51:30.285Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
     "patch_status": "patched",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-97631"
+    ],
     "affected": [],
     "fixed_in": [],
     "timeline": [
@@ -1444,6 +1510,12 @@
         "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
         "source_url": "https://anthropic.com/research/server-firmware-vulnerability",
         "added_at": "2026-12-01T11:41:06.545Z"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Details reveal Google and Anthropic AI models independently discovered the EDK II network-boot flaw tracked as CVE-2026-97631",
+        "source_url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+        "added_at": "2026-12-01T16:51:30.285Z"
       }
     ],
     "action": "Update EDK II firmware when releases become available from your vendor.",
