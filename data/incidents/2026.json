@@ -1,5 +1,120 @@
 [
   {
+    "id": "AIR-2026-2302",
+    "slug": "pro-iran-adversary-cyberav3ngers-builds-attack-platform-to-t",
+    "title": "Pro-Iran Adversary CyberAv3ngers Builds Attack Platform to Target US Water Systems",
+    "summary": "The CyberAv3ngers group shifted its operational focus from industrial display defacements to actively targeting operational technology systems and programmable logic controllers. Researchers report the group is building specialized platforms to compromise critical infrastructure.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+        "publisher": "Dark Reading",
+        "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "cyberav3ngers",
+      "ot",
+      "plc",
+      "critical-infrastructure"
+    ],
+    "created_at": "2026-12-01T16:22:01.883Z",
+    "updated_at": "2026-12-01T16:22:01.883Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+        "source_url": "https://darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+        "added_at": "2026-12-01T16:22:01.883Z"
+      }
+    ],
+    "action": "Monitor OT networks for suspicious activity associated with CyberAv3ngers and secure exposed PLCs.",
+    "severity_note": "Confirmed campaign targeting real-world OT systems and water infrastructure.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2301",
+    "slug": "docker-sandboxes-flaw-lets-ai-agent-kit-updates-steal-api-ke",
+    "title": "Docker Sandboxes Flaw Lets AI Agent Kit Updates Steal API Keys",
+    "summary": "A vulnerability in Docker Sandboxes allowed malicious AI agent kit updates to exfiltrate developers' API keys after initial approval. Endor Labs disclosed the issue affecting credential isolation within the virtual machine environment.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "supply_chain"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Docker Sandboxes"
+    ],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+        "publisher": "The Hacker News",
+        "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "docker",
+      "api-keys",
+      "credential-theft",
+      "ai-agents"
+    ],
+    "created_at": "2026-12-01T16:22:01.883Z",
+    "updated_at": "2026-12-01T16:22:01.883Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+        "source_url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+        "added_at": "2026-12-01T16:22:01.883Z"
+      }
+    ],
+    "action": "Review third-party AI agent updates and check connected API keys for unauthorized access.",
+    "severity_note": "Vendor advisory / researcher finding disclosed without confirmed real-world exploitation stated.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2300",
     "slug": "anthropic-discloses-ai-discovered-theoretical-quantum-attack",
     "title": "Anthropic Discloses AI-Discovered Theoretical Quantum Attack on PQC",
