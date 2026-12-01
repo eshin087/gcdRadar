@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2310",
+    "slug": "edr-tampering-via-pplhost-poc",
+    "title": "EDR Tampering via PPLhost PoC",
+    "summary": "Researchers published a proof-of-concept tool named PPLhost that demonstrates EDR tampering via Protected Process Light bypass. The technique relies on BYOVSDLL and custom service routines after administrative compromise.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "PPLhost",
+      "Windows"
+    ],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost",
+        "publisher": "Unit 42",
+        "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "edr-tampering",
+      "ppl",
+      "windows",
+      "poc"
+    ],
+    "created_at": "2026-12-01T23:06:30.252Z",
+    "updated_at": "2026-12-01T23:06:30.252Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+        "source_url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost",
+        "added_at": "2026-12-01T23:06:30.252Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2309",
     "slug": "shopify-sites-inject-promotional-prompt-text-into-robots-txt",
     "title": "Shopify sites inject promotional prompt text into robots.txt files",
