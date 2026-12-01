@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2280",
+    "slug": "global-affairs-canada-breaches-nexcol-system-in-cyber-incide",
+    "title": "Global Affairs Canada Breaches NEXCOL System in Cyber Incident",
+    "summary": "Hackers breached Canada's online system for military and strategic export permits during weeks of unauthorized network activity. Global Affairs Canada took the system offline before restoring it.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "New Export Controls Online"
+    ],
+    "incident_date": "2026-11-25",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "breach",
+      "canada",
+      "nexcol",
+      "unauthorized-access"
+    ],
+    "created_at": "2026-12-01T07:21:56.274Z",
+    "updated_at": "2026-12-01T07:21:56.274Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+        "source_url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+        "added_at": "2026-12-01T07:21:56.274Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "A confirmed breach and unauthorized access on a government export control system.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2279",
     "slug": "ai-agent-campaign-leverages-leaked-secrets-to-breach-microso",
     "title": "AI agent campaign leverages leaked secrets to breach Microsoft Entra ID",
@@ -871,9 +929,15 @@
         "publisher": "BleepingComputer",
         "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
         "published_at": "2026-11-30"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+        "published_at": "2026-12-01"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -884,25 +948,33 @@
       "active-exploitation"
     ],
     "created_at": "2026-11-30T16:21:42.930Z",
-    "updated_at": "2026-11-30T16:21:42.930Z",
+    "updated_at": "2026-12-01T07:21:56.274Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
-    "patch_status": "unknown",
+    "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-125812"
     ],
     "affected": [],
-    "fixed_in": [],
+    "fixed_in": [
+      "3.24.2"
+    ],
     "timeline": [
       {
         "date": "2026-11-30",
         "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
         "source_url": "https://bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites",
         "added_at": "2026-11-30T16:21:42.930Z"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "Vendor releases version 3.24.2 fixing the critical remote code execution vulnerability.",
+        "source_url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+        "added_at": "2026-12-01T07:21:56.274Z"
       }
     ],
-    "action": "Update the WP Rocket plugin to the latest patched version immediately.",
+    "action": "Update the WP Rocket plugin to version 3.24.2 or later immediately.",
     "severity_note": "Confirmed exploitation in the wild.",
     "cvss": 9.8
   },
