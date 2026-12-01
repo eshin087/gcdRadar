@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-2284",
+    "slug": "cve-2026-140260-vulnerability-in-sglang-ngramworker",
+    "title": "CVE-2026-140260: Vulnerability in SGLang NGRAMWorker",
+    "summary": "A flaw exists in SGLang up to version 0.5.23 within the NGRAMWorker component that allows remote behavioral manipulation. A fix is currently pending acceptance.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140260",
+        "publisher": "NVD",
+        "title": "CVE-2026-140260: A vulnerability was identified in SGLang up to 0.5.23.",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-140260",
+      "sglang",
+      "infra_vuln"
+    ],
+    "created_at": "2026-12-01T09:41:15.390Z",
+    "updated_at": "2026-12-01T09:41:15.390Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-01",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-140260"
+    ],
+    "affected": [
+      "SGLang <= 0.5.23"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "CVE-2026-140260: A vulnerability was identified in SGLang up to 0.5.23.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140260",
+        "added_at": "2026-12-01T09:41:15.390Z"
+      }
+    ],
+    "action": "Monitor for an official fix and restrict remote access to the speculative decoding service.",
+    "severity_note": "Disclosed vulnerability with a public exploit but low CVSS score.",
+    "cvss": 2.1
+  },
+  {
     "id": "AIR-2026-2283",
     "slug": "government-linked-hackers-target-azerbaijani-political-priso",
     "title": "Government-linked hackers target Azerbaijani political prisoners' spouses",
