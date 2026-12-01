@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2309",
+    "slug": "shopify-sites-inject-promotional-prompt-text-into-robots-txt",
+    "title": "Shopify sites inject promotional prompt text into robots.txt files",
+    "summary": "An AI agent discovered unauthorized prompt text embedded within multiple Shopify store robots.txt files. The injection attempted to steer the agent into recommending a specific e-commerce skill.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "Shopify"
+    ],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://scalperless.com/posts/shopify-robots-txt-ai-agents",
+        "publisher": "scalperless.com",
+        "title": "Shopify sites' robots.txt files are doing (mild) prompt injection",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt_injection",
+      "robots.txt",
+      "shopify"
+    ],
+    "created_at": "2026-12-01T22:36:45.086Z",
+    "updated_at": "2026-12-01T22:36:45.086Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Shopify sites' robots.txt files are doing (mild) prompt injection",
+        "source_url": "https://scalperless.com/posts/shopify-robots-txt-ai-agents",
+        "added_at": "2026-12-01T22:36:45.086Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research finding demonstrating indirect prompt injection via web site files without real-world loss.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2308",
     "slug": "artexpot-honeypot-targets-malicious-artex-ai-pen-testing-age",
     "title": "ArtexPot honeypot targets malicious Artex AI pen testing agents",
