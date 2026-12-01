@@ -1,5 +1,129 @@
 [
   {
+    "id": "AIR-2026-2308",
+    "slug": "artexpot-honeypot-targets-malicious-artex-ai-pen-testing-age",
+    "title": "ArtexPot honeypot targets malicious Artex AI pen testing agents",
+    "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers. The tool aims to turn the tables on automated penetration testing threats.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion",
+      "other"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "ArtexPot"
+    ],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+        "publisher": "Dark Reading",
+        "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.8,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "honeypot",
+      "ai-agents",
+      "pen-testing"
+    ],
+    "created_at": "2026-12-01T21:40:54.865Z",
+    "updated_at": "2026-12-01T21:40:54.865Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+        "source_url": "https://darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+        "added_at": "2026-12-01T21:40:54.865Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research proof of concept and defensive system demonstration with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2307",
+    "slug": "cve-2026-85259-google-gemini-cli-and-github-action-code-inje",
+    "title": "CVE-2026-85259: Google Gemini CLI and GitHub Action code injection vulnerability",
+    "summary": "Google Gemini CLI and run-gemini-cli GitHub Action contain a code injection vulnerability in automated triage workflows. Attackers can execute arbitrary commands using crafted GitHub issue inputs.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "Google",
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Google Gemini CLI",
+      "run-gemini-cli"
+    ],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85259",
+        "publisher": "NVD",
+        "title": "CVE-2026-85259: A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior…",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-85259",
+      "code-injection",
+      "github-actions"
+    ],
+    "created_at": "2026-12-01T21:40:54.865Z",
+    "updated_at": "2026-12-01T21:40:54.865Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-01",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-85259"
+    ],
+    "affected": [
+      "Google Gemini CLI < 2026-05-12",
+      "run-gemini-cli < 2026-05-12"
+    ],
+    "fixed_in": [
+      "2026-05-12"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "CVE-2026-85259: A Code Injection vulnerability in automated triage workflows in Google Gemini CLI and run-gemini-cli GitHub Action versions prior…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85259",
+        "added_at": "2026-12-01T21:40:54.865Z"
+      }
+    ],
+    "action": "Update Google Gemini CLI and run-gemini-cli GitHub Action to versions released on or after 2026-05-12.",
+    "severity_note": "Critical rating with a CVSS score of 10.",
+    "cvss": 10
+  },
+  {
     "id": "AIR-2026-2305",
     "slug": "uk-department-for-work-and-pensions-compromised-in-suspected",
     "title": "UK Department for Work and Pensions compromised in suspected AI-powered cyberattack",
@@ -65318,6 +65442,65 @@
     "action": "",
     "severity_note": "",
     "cvss": 10
+  },
+  {
+    "id": "AIR-2026-2306",
+    "slug": "cve-2026-94570-sglang-input-validation-flaw-in-decode-worker",
+    "title": "CVE-2026-94570: SGLang input validation flaw in Decode worker ZeroMQ messages",
+    "summary": "SGLang lacks input validation for ZeroMQ control messages in the Decode worker. Unauthenticated attackers can cause a denial of service or controlled writes.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-09-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-09-22",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94570",
+        "publisher": "NVD",
+        "title": "CVE-2026-94570: SGLang contains a vulnerability caused by missing input validation for AUX_DATA ZeroMQ control messages in the Decode worker,…",
+        "published_at": "2026-09-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-94570",
+      "denial-of-service",
+      "zeromq"
+    ],
+    "created_at": "2026-12-01T21:40:54.865Z",
+    "updated_at": "2026-12-01T21:40:54.865Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-09-22",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-94570"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-09-22",
+        "title": "CVE-2026-94570: SGLang contains a vulnerability caused by missing input validation for AUX_DATA ZeroMQ control messages in the Decode worker,…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94570",
+        "added_at": "2026-12-01T21:40:54.865Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a medium CVSS score and no exploitation confirmed.",
+    "cvss": 5.9
   },
   {
     "id": "AIR-2026-0194",
