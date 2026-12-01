@@ -1,5 +1,116 @@
 [
   {
+    "id": "AIR-2026-2283",
+    "slug": "government-linked-hackers-target-azerbaijani-political-priso",
+    "title": "Government-linked hackers target Azerbaijani political prisoners' spouses",
+    "summary": "Researchers uncovered a malicious campaign where government-linked hackers targeted the spouses of political prisoners and think tank members. The attacks used socially engineered lures to deliver spyware.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners",
+        "publisher": "CyberScoop",
+        "title": "Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "spearphishing",
+      "spyware",
+      "azerbaijan"
+    ],
+    "created_at": "2026-12-01T09:06:25.657Z",
+    "updated_at": "2026-12-01T09:06:25.657Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware",
+        "source_url": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners",
+        "added_at": "2026-12-01T09:06:25.657Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world targeting of individuals with malware.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2282",
+    "slug": "azerbaijani-civil-society-figures-targeted-with-novel-window",
+    "title": "Azerbaijani civil society figures targeted with novel Windows spyware",
+    "summary": "Civil society figures and spouses of political prisoners in Azerbaijan were targeted in a spearphishing campaign. Attackers deployed a novel Windows-based malware designed for espionage.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
+        "publisher": "The Record",
+        "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
+        "published_at": "2026-12-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "spearphishing",
+      "spyware",
+      "windows",
+      "azerbaijan"
+    ],
+    "created_at": "2026-12-01T09:06:25.657Z",
+    "updated_at": "2026-12-01T09:06:25.657Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
+        "source_url": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
+        "added_at": "2026-12-01T09:06:25.657Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world targeting of specific victims with custom malware.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2281",
     "slug": "usb2shell-linux-kernel-flaw-allows-root-access-via-malicious",
     "title": "USB2Shell Linux Kernel Flaw Allows Root Access via Malicious USB",
@@ -1407,9 +1518,15 @@
         "publisher": "The Record",
         "title": "Japan’s JERA power company says it was hacked",
         "published_at": "2026-11-30"
+      },
+      {
+        "url": "https://securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera",
+        "publisher": "SecurityWeek",
+        "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+        "published_at": "2026-12-01"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -1419,7 +1536,7 @@
       "jera"
     ],
     "created_at": "2026-11-30T13:51:44.451Z",
-    "updated_at": "2026-11-30T13:51:44.451Z",
+    "updated_at": "2026-12-01T09:06:25.657Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -1433,6 +1550,12 @@
         "title": "Japan’s JERA power company says it was hacked",
         "source_url": "https://therecord.media/japan-jera-cyberattack-energy",
         "added_at": "2026-11-30T13:51:44.451Z"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "The company confirms attackers exfiltrated four hundred records containing email addresses and business partner information.",
+        "source_url": "https://securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera",
+        "added_at": "2026-12-01T09:06:25.657Z"
       }
     ],
     "action": "",
