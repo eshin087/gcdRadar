@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2328",
+    "slug": "hpe-networking-central-on-premises-platform-hardcoded-creden",
+    "title": "HPE Networking Central On-Premises platform hardcoded credentials flaws",
+    "summary": "Hewlett Packard Enterprise disclosed two maximum‑severity hardcoded credential vulnerabilities in its Networking Central On-Premises (COP) management platform. The company released security updates to patch the flaws and mitigate potential unauthorized access.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Networking Central On-Premises"
+    ],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials",
+        "publisher": "BleepingComputer",
+        "title": "HPE warns of hardcoded credentials in Networking COP platform",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "hardcoded_credentials",
+      "networking",
+      "hpe",
+      "patch"
+    ],
+    "created_at": "2026-12-02T11:40:55.331Z",
+    "updated_at": "2026-12-02T11:40:55.331Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "HPE warns of hardcoded credentials in Networking COP platform",
+        "source_url": "https://bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials",
+        "added_at": "2026-12-02T11:40:55.331Z"
+      }
+    ],
+    "action": "Apply the released security updates to the Networking Central On-Premises platform",
+    "severity_note": "Critical hardcoded‑credential flaws with a vendor‑issued patch",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2327",
     "slug": "tpg-data-breach-geneva-webshop-leak-fuelled-phishing-campaig",
     "title": "TPG data breach: Geneva webshop leak fuelled phishing campaign",
