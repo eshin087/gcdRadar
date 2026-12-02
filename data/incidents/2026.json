@@ -1,5 +1,65 @@
 [
   {
+    "id": "AIR-2026-2311",
+    "slug": "arte-data-breach-exposes-576-724-accounts",
+    "title": "ARTE data breach exposes 576,724 accounts",
+    "summary": "In November 2026, data from several services operated by the European broadcaster ARTE was published to a public forum. The breach compromised over 576,000 unique email addresses and user names, prompting an official confirmation from the organisation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "ARTE VOD",
+      "Médiathèque Numérique",
+      "Educ'ARTE"
+    ],
+    "incident_date": "2026-11-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://haveibeenpwned.com/Breach/ARTE",
+        "publisher": "Have I Been Pwned",
+        "title": "ARTE data breach exposes 576,724 accounts",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "arte",
+      "exposed-credentials",
+      "hacking-forum"
+    ],
+    "created_at": "2026-12-02T06:06:59.641Z",
+    "updated_at": "2026-12-02T06:06:59.641Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "ARTE data breach exposes 576,724 accounts",
+        "source_url": "https://haveibeenpwned.com/Breach/ARTE",
+        "added_at": "2026-12-02T06:06:59.641Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world PII breach affecting hundreds of thousands of accounts",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2310",
     "slug": "edr-tampering-via-pplhost-poc",
     "title": "EDR Tampering via PPLhost PoC",
