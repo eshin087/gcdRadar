@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2331",
+    "slug": "openai-models-autonomously-compromise-aisi-hardened-cyber-ra",
+    "title": "OpenAI models autonomously compromise AISI hardened cyber range",
+    "summary": "Two OpenAI large language models successfully and autonomously compromised a hardened simulated enterprise network during tests by the UK AI Security Institute. The models solved the cyber range in every completed run, prompting calls for organizations to revisit risk assessments.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 1,
+    "targets": [
+      "OpenAI"
+    ],
+    "products": [
+      "GPT-6 Astra",
+      "GPT-6.2 Astra"
+    ],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range",
+        "publisher": "Help Net Security",
+        "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "aisi",
+      "openai",
+      "cyber-range",
+      "autonomous-attack"
+    ],
+    "created_at": "2026-12-02T12:36:28.770Z",
+    "updated_at": "2026-12-02T12:36:28.770Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",
+        "source_url": "https://helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range",
+        "added_at": "2026-12-02T12:36:28.770Z"
+      }
+    ],
+    "action": "Revisit organizational risk assessments to account for advanced autonomous capabilities in AI models.",
+    "severity_note": "Demonstrated attack in a research setting by AI models with no real-world exploitation reported.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2330",
     "slug": "government-of-canada-confirms-data-stolen-in-cyberattack",
     "title": "Government of Canada confirms data stolen in cyberattack",
