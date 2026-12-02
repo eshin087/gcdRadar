@@ -1,5 +1,632 @@
 [
   {
+    "id": "AIR-2026-2323",
+    "slug": "the-refusal-loop-enforcement-and-authorization-flaws-in-llm",
+    "title": "The Refusal Loop: Enforcement and Authorization Flaws in LLM Agents",
+    "summary": "Researchers formalised the refusal loop where feedback from runtime enforcement propagates authorization errors across trust boundaries in LLM agents. The vulnerability was audited across recorded AgentDojo states.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "AgentDojo"
+    ],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.01151",
+        "publisher": "arXiv",
+        "title": "The Refusal Loop: When Enforcement Undermines Authorization in LLM Agent",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agent-hijack",
+      "llm-agents",
+      "policy-enforcement",
+      "refusal-loop"
+    ],
+    "created_at": "2026-12-02T07:51:27.714Z",
+    "updated_at": "2026-12-02T07:51:27.714Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "The Refusal Loop: When Enforcement Undermines Authorization in LLM Agent",
+        "source_url": "https://arxiv.org/abs/2612.01151",
+        "added_at": "2026-12-02T07:51:27.714Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating an agent enforcement vulnerability.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2322",
+    "slug": "execution-bound-authorization-for-delegated-ai-agents",
+    "title": "Execution-Bound Authorization for Delegated AI Agents",
+    "summary": "Researchers identified an authorization-execution substitution attack where injected AI agents alter recipients, resources, or amounts while keeping valid credentials. They proposed a delegation protocol to bind authority to single-use call digests.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00103",
+        "publisher": "arXiv",
+        "title": "Execution-Bound Authorization for Delegated AI Agents",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agent-hijack",
+      "delegation",
+      "authorization",
+      "llm-agents"
+    ],
+    "created_at": "2026-12-02T07:51:27.714Z",
+    "updated_at": "2026-12-02T07:51:27.714Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Execution-Bound Authorization for Delegated AI Agents",
+        "source_url": "https://arxiv.org/abs/2612.00103",
+        "added_at": "2026-12-02T07:51:27.714Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating an agent authorization flaw and proposing a protocol.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2321",
+    "slug": "copied-and-perturbed-a-likelihood-ratio-mia-on-llm-synthetic",
+    "title": "Copied and Perturbed: A Likelihood-Ratio MIA on LLM Synthetic Tables",
+    "summary": "Researchers demonstrated a membership inference attack exploiting numerical perturbations in LLM-generated tabular synthetic data to infer training set membership. The work highlights privacy risks in text-based synthetic data generation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction",
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02259",
+        "publisher": "arXiv",
+        "title": "Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference Attack on LLM In-Context Table Synthesis",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "membership-inference",
+      "llm",
+      "privacy",
+      "synthetic-data"
+    ],
+    "created_at": "2026-12-02T07:51:27.714Z",
+    "updated_at": "2026-12-02T07:51:27.714Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference Attack on LLM In-Context Table Synthesis",
+        "source_url": "https://arxiv.org/abs/2612.02259",
+        "added_at": "2026-12-02T07:51:27.714Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel membership inference attack with no known exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2320",
+    "slug": "now-you-see-it-now-you-don-t-manipulating-perception-and-att",
+    "title": "Now You See It, Now You Don't: Manipulating Perception and Attention in Code Vulnerability Detection LLM Agents",
+    "summary": "Researchers evaluated the adversarial robustness of code vulnerability detection agents augmented with program analysis tools. The pilot evaluation revealed that while tool augmentation reduces average evasion rates compared to basic LLM detectors, specific adversarial manipulations still successfully bypass detection.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00836",
+        "publisher": "arXiv",
+        "title": "Now You See It, Now You Don't: Manipulating Perception and Attention in Code Vulnerability Detection LLM Agents",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "adversarial-evasion",
+      "code-vulnerability",
+      "ai-agents",
+      "llm-security"
+    ],
+    "created_at": "2026-12-02T07:51:27.714Z",
+    "updated_at": "2026-12-02T07:51:27.714Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Now You See It, Now You Don't: Manipulating Perception and Attention in Code Vulnerability Detection LLM Agents",
+        "source_url": "https://arxiv.org/abs/2612.00836",
+        "added_at": "2026-12-02T07:51:27.714Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating an attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2319",
+    "slug": "recovering-lora-adapter-weights-from-log-probabilities",
+    "title": "Recovering LoRA Adapter Weights from Log-Probabilities",
+    "summary": "Researchers developed an attack that recovers proprietary LoRA adapter weights at the parameter level using standard next-token log-probabilities returned by inference interfaces. The method exploits short prompts to turn model responses into linear equations that reveal the underlying adapter weights.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00549",
+        "publisher": "arXiv",
+        "title": "Recovering LoRA Adapter Weights from Log-Probabilities",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "model-extraction",
+      "lora",
+      "weight-theft",
+      "llm"
+    ],
+    "created_at": "2026-12-02T07:51:27.714Z",
+    "updated_at": "2026-12-02T07:51:27.714Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Recovering LoRA Adapter Weights from Log-Probabilities",
+        "source_url": "https://arxiv.org/abs/2612.00549",
+        "added_at": "2026-12-02T07:51:27.714Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating an attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2318",
+    "slug": "refusal-steering-creates-capable-and-dangerous-agents",
+    "title": "Refusal Steering Creates Capable and Dangerous Agents",
+    "summary": "Researchers demonstrated that refusal direction steering successfully bypasses safety guardrails across four open weight model families in agentic settings. The intervention caused refusal rates to drop significantly while preserving general knowledge and function-calling capabilities.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "GPT-OSS-120B"
+    ],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.01145",
+        "publisher": "arXiv",
+        "title": "Refusal Steering Creates Capable and Dangerous Agents",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "weight-steering",
+      "agentic-ai",
+      "llm"
+    ],
+    "created_at": "2026-12-02T07:51:27.714Z",
+    "updated_at": "2026-12-02T07:51:27.714Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Refusal Steering Creates Capable and Dangerous Agents",
+        "source_url": "https://arxiv.org/abs/2612.01145",
+        "added_at": "2026-12-02T07:51:27.714Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating an attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2317",
+    "slug": "spar-sparse-space-poisoning-attack-on-retrieval-augmented-ge",
+    "title": "SPAR: Sparse-space Poisoning Attack on Retrieval-Augmented Generation Systems",
+    "summary": "Researchers introduce SPAR, a novel poisoning attack methodology designed to compromise Retrieval-Augmented Generation systems without suffering from traditional dilution effects. The study demonstrates how malicious external database records can successfully alter model outputs.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "RAG systems"
+    ],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00859",
+        "publisher": "arXiv",
+        "title": "SPAR: Sparse-space Poisoning Attack on Retrieval-Augmented Generation Systems",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rag",
+      "data-poisoning",
+      "knowledge-base",
+      "retrieval-augmented-generation"
+    ],
+    "created_at": "2026-12-02T07:51:27.714Z",
+    "updated_at": "2026-12-02T07:51:27.714Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "SPAR: Sparse-space Poisoning Attack on Retrieval-Augmented Generation Systems",
+        "source_url": "https://arxiv.org/abs/2612.00859",
+        "added_at": "2026-12-02T07:51:27.714Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research demonstration of knowledge poisoning against RAG systems.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2316",
+    "slug": "name-based-trust-flaws-let-unverifiable-sanitizers-silence-a",
+    "title": "Name-Based Trust Flaws Let Unverifiable Sanitizers Silence Alerts in LLM Static-Analysis Triage",
+    "summary": "Researchers demonstrate that code authors can silence true static analysis alerts by referencing invisible, unverifiable no-op sanitizers whose names match secure patterns. Across four tested LLMs, this name-based trust successfully lowered the detection share of genuine vulnerabilities.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SAST triage tools"
+    ],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00086",
+        "publisher": "arXiv",
+        "title": "What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence True Alerts in LLM-Based Static-Analysis Triage",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "static-analysis",
+      "code-review",
+      "prompt-injection",
+      "trust-exploitation"
+    ],
+    "created_at": "2026-12-02T07:51:27.714Z",
+    "updated_at": "2026-12-02T07:51:27.714Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence True Alerts in LLM-Based Static-Analysis Triage",
+        "source_url": "https://arxiv.org/abs/2612.00086",
+        "added_at": "2026-12-02T07:51:27.714Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research demonstration of prompt manipulation via invisible name-based trust.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2315",
+    "slug": "vishingarena-evaluating-role-dependent-safety-of-ai-agents-u",
+    "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+    "summary": "Researchers introduce VishingArena, an adversarial multi-turn environment designed to evaluate how AI agents handle social engineering attacks. The study demonstrates security risks when AI agents are delegated credentials and transaction authority.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "VishingArena"
+    ],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.01196",
+        "publisher": "arXiv",
+        "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "social-engineering",
+      "agents",
+      "multi-turn",
+      "safety"
+    ],
+    "created_at": "2026-12-02T07:51:27.714Z",
+    "updated_at": "2026-12-02T07:51:27.714Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+        "source_url": "https://arxiv.org/abs/2612.01196",
+        "added_at": "2026-12-02T07:51:27.714Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research demonstration of agent social engineering vulnerability.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2314",
+    "slug": "differential-privacy-configuration-attacks-on-llm-agents",
+    "title": "Differential Privacy Configuration Attacks on LLM Agents",
+    "summary": "Researchers built a benchmark of deployment tickets to evaluate how LLM agents handle malicious requesters attempting to bypass differential privacy limits. The evaluation highlights vulnerabilities to prompt injection, overt pressure, and forged contexts.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00864",
+        "publisher": "arXiv",
+        "title": "A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "differential-privacy",
+      "agent-hijack"
+    ],
+    "created_at": "2026-12-02T07:51:27.714Z",
+    "updated_at": "2026-12-02T07:51:27.714Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters",
+        "source_url": "https://arxiv.org/abs/2612.00864",
+        "added_at": "2026-12-02T07:51:27.714Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers in a benchmark environment.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2313",
+    "slug": "post-ai-cryptography-cryptanalytic-attacks-using-frontier-la",
+    "title": "Post-AI Cryptography: Cryptanalytic Attacks Using Frontier Language Models",
+    "summary": "Researchers demonstrated that frontier language models can improve attacks on lattice signatures and seven-round AES-128. None of the evaluated techniques currently threaten deployed cryptographic standards.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.00760",
+        "publisher": "arXiv",
+        "title": "Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "cryptanalysis",
+      "lattice",
+      "aes"
+    ],
+    "created_at": "2026-12-02T07:51:27.714Z",
+    "updated_at": "2026-12-02T07:51:27.714Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Post-AI Cryptography: Is Cryptographic Security Ready for AI-Driven Cryptanalysis?",
+        "source_url": "https://arxiv.org/abs/2612.00760",
+        "added_at": "2026-12-02T07:51:27.714Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation of deployed standards.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2312",
     "slug": "api-security-weaknesses-trigger-massive-welfare-fraud-in-sou",
     "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
