@@ -1,5 +1,67 @@
 [
   {
+    "id": "AIR-2026-2337",
+    "slug": "google-fixes-android-video-decoder-and-ims-remote-code-execu",
+    "title": "Google Fixes Android Video Decoder and IMS Remote Code Execution Flaws",
+    "summary": "Google addressed multiple vulnerabilities in the Android video decoder and IMS components allowing remote code execution without user interaction. Users can secure their devices by applying the December 2026 security patch level update.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Android"
+    ],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+        "publisher": "The Hacker News",
+        "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rce",
+      "android",
+      "ims",
+      "video-decoder"
+    ],
+    "created_at": "2026-12-02T17:07:00.089Z",
+    "updated_at": "2026-12-02T17:07:00.089Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [
+      "Android prior to 2026-12-01 security patch"
+    ],
+    "fixed_in": [
+      "Android 17 QPR2 security patch level 2026-12-01"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+        "source_url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+        "added_at": "2026-12-02T17:07:00.089Z"
+      }
+    ],
+    "action": "Update to Android security patch level 2026-12-01 or later.",
+    "severity_note": "Disclosed vulnerability with vendor patch and no confirmed exploitation stated.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2336",
     "slug": "artex-prompt-injection-flaw-enables-remote-command-execution",
     "title": "Artex prompt injection flaw enables remote command execution",
