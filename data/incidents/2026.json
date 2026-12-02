@@ -1,5 +1,73 @@
 [
   {
+    "id": "AIR-2026-2333",
+    "slug": "cve-2026-124827-django-rce-vulnerability-in-geodjango-form-v",
+    "title": "CVE-2026-124827: Django RCE Vulnerability in GeoDjango Form Validation",
+    "summary": "A critical remote code execution vulnerability exists in Django's GeoDjango component due to an incomplete fix. The maintainers have released patched versions to address the flaw.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Django"
+    ],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+        "publisher": "The Hacker News",
+        "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-124827",
+      "django4shell",
+      "rce",
+      "geodjango"
+    ],
+    "created_at": "2026-12-02T14:36:52.519Z",
+    "updated_at": "2026-12-02T14:36:52.519Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-124827"
+    ],
+    "affected": [
+      "Django < 5.2.20",
+      "Django < 6.0.11",
+      "Django < 6.1.4"
+    ],
+    "fixed_in": [
+      "Django 5.2.20",
+      "Django 6.0.11",
+      "Django 6.1.4"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+        "source_url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+        "added_at": "2026-12-02T14:36:52.519Z"
+      }
+    ],
+    "action": "Update Django to version 5.2.20, 6.0.11, or 6.1.4 immediately.",
+    "severity_note": "Rated critical with a CVSS score of 9.0 and a vendor fix available.",
+    "cvss": 9
+  },
+  {
     "id": "AIR-2026-2332",
     "slug": "proliance-surgeons-and-omni-insurance-data-breaches-affect-o",
     "title": "Proliance Surgeons and Omni Insurance Data Breaches Affect Over 3 Million Individuals",
