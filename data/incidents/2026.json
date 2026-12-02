@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2334",
+    "slug": "neural-override-rat-uses-ai-to-plan-attacks-against-scada",
+    "title": "Neural Override RAT Uses AI to Plan Attacks Against SCADA",
+    "summary": "Researchers analyzed Neural Override, a Windows remote access trojan that leverages AI for planning attacks, deploying ransomware, and targeting SCADA systems. The malware communicates via Telegram to execute commands and exfiltrate credentials.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion",
+      "ai_generated_malware"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Neural Override"
+    ],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat",
+        "publisher": "Unit 42",
+        "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rat",
+      "scada",
+      "telegram",
+      "ransomware"
+    ],
+    "created_at": "2026-12-02T15:06:31.572Z",
+    "updated_at": "2026-12-02T15:06:31.572Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+        "source_url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat",
+        "added_at": "2026-12-02T15:06:31.572Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "A confirmed AI-powered tool analyzed in research with active threat capabilities.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2333",
     "slug": "cve-2026-124827-django-rce-vulnerability-in-geodjango-form-v",
     "title": "CVE-2026-124827: Django RCE Vulnerability in GeoDjango Form Validation",
