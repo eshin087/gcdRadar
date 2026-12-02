@@ -1,5 +1,118 @@
 [
   {
+    "id": "AIR-2026-2336",
+    "slug": "artex-prompt-injection-flaw-enables-remote-command-execution",
+    "title": "Artex prompt injection flaw enables remote command execution",
+    "summary": "A prompt-injection vulnerability in the Artex AI penetration testing tool allows attackers to execute shell commands via malicious instructions on a website. The flaw turns target websites into platforms for unauthorized command execution.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Artex"
+    ],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+        "publisher": "Dark Reading",
+        "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "rce",
+      "artex"
+    ],
+    "created_at": "2026-12-02T15:51:55.465Z",
+    "updated_at": "2026-12-02T15:51:55.465Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+        "source_url": "https://darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+        "added_at": "2026-12-02T15:51:55.465Z"
+      }
+    ],
+    "action": "Check for updates from the vendor and apply any available patches.",
+    "severity_note": "Disclosed vulnerability in AI penetration testing tool allowing RCE.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2335",
+    "slug": "russian-hackers-target-kyiv-electric-utility-website-amid-bl",
+    "title": "Russian hackers target Kyiv electric utility website amid blackouts",
+    "summary": "Hackers targeted the website of Kyiv's electricity distribution company, disrupting services used during prolonged power outages. The attack occurred amid ongoing infrastructure strikes in Ukraine.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+        "publisher": "The Record",
+        "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "critical-infrastructure",
+      "ddos",
+      "ukraine"
+    ],
+    "created_at": "2026-12-02T15:51:55.465Z",
+    "updated_at": "2026-12-02T15:51:55.465Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+        "source_url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+        "added_at": "2026-12-02T15:51:55.465Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Targeted attack against critical utility infrastructure confirmed.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2334",
     "slug": "neural-override-rat-uses-ai-to-plan-attacks-against-scada",
     "title": "Neural Override RAT Uses AI to Plan Attacks Against SCADA",
