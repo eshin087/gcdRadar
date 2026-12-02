@@ -110,7 +110,7 @@ export async function commitAndPush(message: string, opts: { push?: boolean; dep
     try {
       await git(["push", "origin", `HEAD:${branch}`]);
       log.info("git: pushed", { branch, attempt });
-      if (opts.deploy !== false && !message.includes(NO_SITE_CHANGE)) await pingDeployHook();
+      if (opts.deploy !== false && !message.split("\n", 1)[0]!.includes(NO_SITE_CHANGE)) await pingDeployHook();
       else log.info("git: bookkeeping-only commit, deploy hook not pinged");
       return { committed: true, pushed: true, sha };
     } catch (err) {

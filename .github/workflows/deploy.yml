@@ -30,9 +30,10 @@ jobs:
           HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = "push" ]; then
-            # commits in this push whose message lacks the marker; an empty list (a force push) counts as a change
+            # commits in this push whose subject (first line) lacks the marker; a body that merely mentions it
+            # does not count; an empty list (a force push) counts as a change
             total=$(jq '.commits | length' "$GITHUB_EVENT_PATH")
-            needs=$(jq '[.commits[].message | select(contains("[no site change]") | not)] | length' "$GITHUB_EVENT_PATH")
+            needs=$(jq '[.commits[].message | split("\n")[0] | select(contains("[no site change]") | not)] | length' "$GITHUB_EVENT_PATH")
             if [ "$total" -gt 0 ] && [ "$needs" -eq 0 ]; then
               echo "Every commit in this push is marked [no site change]: no deploy."
               exit 0
