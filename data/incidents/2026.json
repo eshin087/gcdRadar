@@ -383,9 +383,15 @@
         "publisher": "BleepingComputer",
         "title": "HPE warns of hardcoded credentials in Networking COP platform",
         "published_at": "2026-12-02"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+        "publisher": "The Hacker News",
+        "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+        "published_at": "2026-12-02"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -393,15 +399,18 @@
       "hardcoded_credentials",
       "networking",
       "hpe",
-      "patch"
+      "patch",
+      "CVE-2026-137285"
     ],
     "created_at": "2026-12-02T11:40:55.331Z",
-    "updated_at": "2026-12-02T11:40:55.331Z",
+    "updated_at": "2026-12-02T15:21:37.123Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
     "patch_status": "patched",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-137285"
+    ],
     "affected": [],
     "fixed_in": [],
     "timeline": [
@@ -414,7 +423,7 @@
     ],
     "action": "Apply the released security updates to the Networking Central On-Premises platform",
     "severity_note": "Critical hardcoded‑credential flaws with a vendor‑issued patch",
-    "cvss": null
+    "cvss": 10
   },
   {
     "id": "AIR-2026-2327",
