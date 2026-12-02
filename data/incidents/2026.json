@@ -1,5 +1,65 @@
 [
   {
+    "id": "AIR-2026-2325",
+    "slug": "cve-2026-59336-spring-ai-bedrock-converse-ssrf-vulnerability",
+    "title": "CVE-2026-59336: spring-ai-bedrock-converse SSRF vulnerability via media URLs",
+    "summary": "Applications using spring-ai-bedrock-converse for Amazon Bedrock multi-modal chat requests are vulnerable to server-side request forgery via media URLs. An incomplete blocklist in the URL validator allows crafted URLs to reach internal network destinations.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "Amazon",
+      "framework_or_tooling"
+    ],
+    "products": [
+      "spring-ai-bedrock-converse"
+    ],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59336",
+        "publisher": "NVD",
+        "title": "CVE-2026-59336: Applications using spring-ai-bedrock-converse to build multi-modal chat requests for Amazon Bedrock are vulnerable to a…",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-59336",
+      "ssrf",
+      "spring-ai"
+    ],
+    "created_at": "2026-12-02T09:41:45.573Z",
+    "updated_at": "2026-12-02T09:41:45.573Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-02",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-59336"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "CVE-2026-59336: Applications using spring-ai-bedrock-converse to build multi-modal chat requests for Amazon Bedrock are vulnerable to a…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59336",
+        "added_at": "2026-12-02T09:41:45.573Z"
+      }
+    ],
+    "action": "Check for vendor updates and apply patches for spring-ai-bedrock-converse.",
+    "severity_note": "Disclosed vulnerability with a CVE record and no confirmed wild exploitation.",
+    "cvss": 3.5
+  },
+  {
     "id": "AIR-2026-2324",
     "slug": "osaic-wealth-data-breach-affects-3-3-million-individuals",
     "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
