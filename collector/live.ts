@@ -21,7 +21,8 @@ import { errorMessage, log } from "./lib/log";
  * hundred a day. The branch carries its own vercel.json with deployments
  * switched off, so a sweep can publish every fifteen minutes without
  * touching that budget (checked on 2026-11-20 with a throwaway branch: no
- * deployment was created for it).
+ * deployment was created for it). Since 2026-12-02 main is deployed only
+ * through the deploy hook, but the branch keeps its switch either way.
  *
  * The commit is made with git's plumbing through a scratch index, so the
  * working tree, the real index and the checked-out branch are never

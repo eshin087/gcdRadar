@@ -12,7 +12,9 @@ collector run with new data rebuilt and redeployed all ~3,400 pages, about 30 de
 1. **Data commits don't deploy on their own.** A scheduled collector run rebuilds the site at most once per deploy
    window (06 and 18 UTC, `DEFAULT_DEPLOY_HOURS_UTC` in `collector/cli.ts`): the windows are deadlines, and a run
    rebuilds only when one has opened since the last commit that rebuilt the site; every other run commits with
-   `[no site change]` and `vercel.json`'s `ignoreCommand` skips the build. Keep that marker on any new automated
+   `[no site change]` and the deploy hook is not pinged. Since 2026-12-02 Vercel does not deploy `main` on push
+   (`"main": false` in `vercel.json`): `main` deploys only through the deploy hook (secret `VERCEL_DEPLOY_HOOK`),
+   which the collector and `.github/workflows/deploy.yml` ping for commits without the marker. Don't remove that rule. Keep that marker on any new automated
    commit that does not need the site rebuilt (stats refreshes, backfills, bookkeeping), and never add a schedule,
    workflow or deploy hook that deploys more often without the user's yes. A sweep that found nothing is not
    committed. Every sweep publishes the live files to the branch `live`, which Vercel must never deploy: its own

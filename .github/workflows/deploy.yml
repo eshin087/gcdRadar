@@ -1,0 +1,45 @@
+name: deploy
+
+# Since 2026-12-02 Vercel does not deploy main on push (vercel.json: git.deploymentEnabled "main": false),
+# so the ~50 bookkeeping commits a day no longer each start a build machine just to be cancelled.
+# main is deployed through the Vercel deploy hook (secret VERCEL_DEPLOY_HOOK) instead:
+#  - the collector pings it itself after a commit that needs the site rebuilt (collector/git.ts);
+#    its pushes use GITHUB_TOKEN, which does not start this workflow, so nothing deploys twice;
+#  - this workflow pings it for every other push to main (merges, the owner's pushes, local
+#    `npm run collect` / review runs) unless every pushed commit carries "[no site change]".
+# A manual run (Actions → deploy → Run workflow) redeploys main's tip.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping the Vercel deploy hook
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            # commits in this push whose message lacks the marker; an empty list (a force push) counts as a change
+            total=$(jq '.commits | length' "$GITHUB_EVENT_PATH")
+            needs=$(jq '[.commits[].message | select(contains("[no site change]") | not)] | length' "$GITHUB_EVENT_PATH")
+            if [ "$total" -gt 0 ] && [ "$needs" -eq 0 ]; then
+              echo "Every commit in this push is marked [no site change]: no deploy."
+              exit 0
+            fi
+          fi
+          if [ -z "$HOOK" ]; then
+            echo "::error::VERCEL_DEPLOY_HOOK secret is not set, so main was not deployed"
+            exit 1
+          fi
+          curl -fsS -X POST "$HOOK" -o /dev/null -w "deploy hook answered %{http_code}\n"

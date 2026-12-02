@@ -16,7 +16,7 @@ export interface CommitResult {
   sha?: string;
 }
 
-/** Appended to the commit subject when only bookkeeping files changed; vercel.json's ignoreCommand skips the build on it. */
+/** Appended to the commit subject when the site need not be rebuilt for it; such a commit never pings the deploy hook. */
 export const NO_SITE_CHANGE = "[no site change]";
 
 /**
@@ -74,7 +74,10 @@ export async function mainActivity(now = Date.now()): Promise<{ sinceLastCommit:
  * Stages the data directory, commits as the configured identity (the repo
  * owner's, so Vercel's Hobby plan deploys the push) and pushes with a
  * rebase-and-retry loop. Never force-pushes. Pings the deploy hook if set,
- * unless `deploy: false` (a bookkeeping-only commit the site need not rebuild for).
+ * unless `deploy: false` or the message carries NO_SITE_CHANGE. Since
+ * 2026-12-02 the hook is the only way main is deployed (vercel.json turns
+ * off Vercel's own deployments of main), so a commit that needs the site
+ * rebuilt must reach this ping.
  */
 export async function commitAndPush(message: string, opts: { push?: boolean; deploy?: boolean } = {}): Promise<CommitResult> {
   await git(["add", "--", "data"]);
@@ -107,7 +110,7 @@ export async function commitAndPush(message: string, opts: { push?: boolean; dep
     try {
       await git(["push", "origin", `HEAD:${branch}`]);
       log.info("git: pushed", { branch, attempt });
-      if (opts.deploy !== false) await pingDeployHook();
+      if (opts.deploy !== false && !message.includes(NO_SITE_CHANGE)) await pingDeployHook();
       else log.info("git: bookkeeping-only commit, deploy hook not pinged");
       return { committed: true, pushed: true, sha };
     } catch (err) {
@@ -129,7 +132,11 @@ export async function commitAndPush(message: string, opts: { push?: boolean; dep
 
 async function pingDeployHook(): Promise<void> {
   const hook = process.env.VERCEL_DEPLOY_HOOK;
-  if (!hook) return;
+  if (!hook) {
+    // in Actions this means the site is not rebuilt; a local run's push is deployed by .github/workflows/deploy.yml
+    log.warn("VERCEL_DEPLOY_HOOK is not set: the deploy hook was not pinged for this commit");
+    return;
+  }
   try {
     const res = await fetch(hook, { method: "POST" });
     log.info("vercel deploy hook pinged", { status: res.status });

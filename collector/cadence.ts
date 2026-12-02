@@ -9,7 +9,10 @@ import { FILES } from "./lib/state";
  * hundred a day (Vercel's project settings docs: "Canceled builds are
  * counted as full deployments"). At two sweeps an hour the project spent
  * about 52 of them a day; four an hour committing every time would spend
- * about 96 and leave nothing for a merge or a preview.
+ * about 96 and leave nothing for a merge or a preview. (Since 2026-12-02
+ * Vercel does not deploy main on push at all, only through the deploy hook,
+ * so a push to main no longer counts; the cadence still keeps main's history
+ * short.)
  *
  * So a sweep that found nothing is not committed. Its result still reaches
  * the page: every sweep publishes the live files to their own branch

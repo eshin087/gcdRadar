@@ -127,7 +127,8 @@ export function windowOpenedSince(sinceAt: string, startedAt: string, hours: rea
 
 /**
  * The data commit's subject: what the run changed. The subject ends with the
- * marker vercel.json's ignoreCommand looks for, so no build is spent on it,
+ * marker that keeps the deploy hook from being pinged (collector/git.ts and
+ * .github/workflows/deploy.yml), so no build is spent on it,
  * when only bookkeeping files changed (the run ledger, seen and pending lists,
  * collector state) or when no deploy window has opened since the site was
  * last rebuilt (`deployNow` false; see windowOpenedSince).

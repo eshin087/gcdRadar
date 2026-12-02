@@ -2,10 +2,10 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "git": {
     "deploymentEnabled": {
+      "main": false,
       "dependabot/**": false
     }
   },
-  "ignoreCommand": "node -e \"process.exit(/\\[no site change\\]/.test(process.env.VERCEL_GIT_COMMIT_MESSAGE || '') ? 0 : 1)\"",
   "headers": [
     {
       "source": "/(.*)",
