@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2369",
+    "slug": "lunex-stealer-targets-european-hospitality-firms-with-fake-g",
+    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+    "summary": "Threat actors are distributing the Lunex information stealer to European hospitality firms using a fake Google Translate browser extension. The campaign relies on obfuscated JScript and PowerShell stagers to deploy the malware.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Lunex Stealer"
+    ],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+        "publisher": "The Hacker News",
+        "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "infostealer",
+      "malware-as-a-service",
+      "powershell",
+      "hospitality"
+    ],
+    "created_at": "2026-12-03T14:36:51.003Z",
+    "updated_at": "2026-12-03T14:36:51.003Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+        "source_url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+        "added_at": "2026-12-03T14:36:51.003Z"
+      }
+    ],
+    "action": "Monitor endpoints for suspicious PowerShell execution and unauthorized browser extensions.",
+    "severity_note": "Confirmed real-world attack campaign targeting specific sector.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2368",
     "slug": "device-code-phishing-campaign-plants-rogue-devices-in-305-en",
     "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
