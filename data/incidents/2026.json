@@ -1,5 +1,69 @@
 [
   {
+    "id": "AIR-2026-2344",
+    "slug": "cve-2026-141554-ag2-sandboxshelltool-ignores-restrictions-du",
+    "title": "CVE-2026-141554: AG2 SandboxShellTool ignores restrictions during recursive grep",
+    "summary": "AG2 SandboxShellTool allows recursive grep or diff commands to read files that match ignore patterns despite readonly mode. A patch or workaround is required to prevent unintended file exposure.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "AG2 SandboxShellTool"
+    ],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7",
+        "publisher": "GitHub Advisory Database",
+        "title": "CVE-2026-141554: AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_ghsa",
+    "tags": [
+      "CVE-2026-141554",
+      "sandbox",
+      "infravuln"
+    ],
+    "created_at": "2026-12-03T00:07:28.325Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-02",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-141554"
+    ],
+    "affected": [
+      "ag2 >= 0.13.3, <= 1.3.3",
+      "autogen >= 0.13.3, <= 0.14.1"
+    ],
+    "fixed_in": [
+      "ag2 1.3.4"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "CVE-2026-141554: AG2 SandboxShellTool: files hidden with `ignore` are still readable through recursive `grep` / `diff` in readonly mode",
+        "source_url": "https://github.com/advisories/GHSA-xhqj-2fcc-8vf7",
+        "added_at": "2026-12-03T00:07:28.325Z"
+      }
+    ],
+    "action": "Review the advisory and update or configure SandboxShellTool to prevent recursive file reads.",
+    "severity_note": "Disclosed vulnerability with an advisory, no confirmed exploitation stated.",
+    "cvss": 3.1
+  },
+  {
     "id": "AIR-2026-2343",
     "slug": "autonomous-ai-attack-targeted-perplexity-to-steal-cloud-cred",
     "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
@@ -17986,10 +18050,10 @@
       "unsafe-reflection"
     ],
     "created_at": "2026-11-18T22:04:47.800Z",
-    "updated_at": "2026-11-18T22:04:47.800Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-02",
     "patch_status": "no_fix_needed",
     "cve_ids": [
       "CVE-2026-90436"
@@ -18164,10 +18228,10 @@
       "scam"
     ],
     "created_at": "2026-11-18T21:13:31.339Z",
-    "updated_at": "2026-11-18T21:13:31.339Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-02",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -18481,10 +18545,10 @@
       "bit-flip"
     ],
     "created_at": "2026-11-18T19:41:51.600Z",
-    "updated_at": "2026-11-18T19:41:51.600Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-02",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [
@@ -18541,10 +18605,10 @@
       "vulnerability-exploitation"
     ],
     "created_at": "2026-11-18T19:41:51.600Z",
-    "updated_at": "2026-11-18T19:41:51.600Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-02",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18599,10 +18663,10 @@
       "config_attack"
     ],
     "created_at": "2026-11-18T19:41:51.600Z",
-    "updated_at": "2026-11-18T19:41:51.600Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-02",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [
@@ -18656,10 +18720,10 @@
       "adversarial_evasion"
     ],
     "created_at": "2026-11-18T19:41:51.600Z",
-    "updated_at": "2026-11-18T19:41:51.600Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-02",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18712,10 +18776,10 @@
       "research"
     ],
     "created_at": "2026-11-18T19:41:51.600Z",
-    "updated_at": "2026-11-18T19:41:51.600Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-02",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18769,10 +18833,10 @@
       "research"
     ],
     "created_at": "2026-11-18T19:41:51.600Z",
-    "updated_at": "2026-11-18T19:41:51.600Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-02",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [
@@ -18893,10 +18957,10 @@
       "cyberattack"
     ],
     "created_at": "2026-11-18T15:12:06.177Z",
-    "updated_at": "2026-11-18T15:12:06.177Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-02",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -18952,10 +19016,10 @@
       "hardware-attack"
     ],
     "created_at": "2026-11-18T13:41:51.252Z",
-    "updated_at": "2026-11-18T13:41:51.252Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-02",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19190,10 +19254,10 @@
       "winrar"
     ],
     "created_at": "2026-11-18T06:11:35.153Z",
-    "updated_at": "2026-11-18T06:11:35.153Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-02",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -21999,10 +22063,10 @@
       "uber"
     ],
     "created_at": "2026-11-16T11:41:05.999Z",
-    "updated_at": "2026-11-17T08:42:58.341Z",
+    "updated_at": "2026-12-03T00:07:28.325Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-02",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
