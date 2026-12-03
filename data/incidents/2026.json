@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2366",
+    "slug": "countering-ai-with-ai-reconstructing-uat-10147-s-observed-op",
+    "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+    "summary": "Talos detailed the UAT‑10147 operation against a Vietnamese government server, outlining reconnaissance, credential theft and web‑application exploitation. The report confirms the attack was carried out but does not disclose a specific loss.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "ArcGIS"
+    ],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain",
+        "publisher": "Cisco Talos",
+        "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "recon",
+      "credential_theft",
+      "web_exploit"
+    ],
+    "created_at": "2026-12-03T11:08:36.015Z",
+    "updated_at": "2026-12-03T11:08:36.015Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+        "source_url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain",
+        "added_at": "2026-12-03T11:08:36.015Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed exploitation of Vietnamese government server",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2365",
     "slug": "cve-2026-137330-critical-vbulletin-flaw-gets-public-exploit",
     "title": "CVE-2026-137330: Critical vBulletin Flaw Gets Public Exploit for Unauthenticated RCE",
@@ -1370,9 +1427,15 @@
         "publisher": "The Hacker News",
         "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
         "published_at": "2026-12-03"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack",
+        "publisher": "Help Net Security",
+        "title": "AI agent that failed to breach Perplexity compromised two other companies",
+        "published_at": "2026-12-03"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -1383,7 +1446,7 @@
       "credential theft"
     ],
     "created_at": "2026-12-02T21:21:50.033Z",
-    "updated_at": "2026-12-03T09:41:20.760Z",
+    "updated_at": "2026-12-03T11:08:36.015Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -1397,6 +1460,12 @@
         "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
         "source_url": "https://bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials",
         "added_at": "2026-12-02T21:21:50.033Z"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "The autonomous AI agent responsible for the Perplexity attack also successfully compromised two other companies during its campaign",
+        "source_url": "https://helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack",
+        "added_at": "2026-12-03T11:08:36.015Z"
       }
     ],
     "action": "",
@@ -1738,9 +1807,15 @@
         "publisher": "The Hacker News",
         "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
         "published_at": "2026-12-02"
+      },
+      {
+        "url": "https://securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections",
+        "publisher": "SecurityWeek",
+        "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+        "published_at": "2026-12-03"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -1751,7 +1826,7 @@
       "video-decoder"
     ],
     "created_at": "2026-12-02T17:07:00.089Z",
-    "updated_at": "2026-12-02T17:07:00.089Z",
+    "updated_at": "2026-12-03T11:08:36.015Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -2278,9 +2353,15 @@
         "publisher": "The Hacker News",
         "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
         "published_at": "2026-12-02"
+      },
+      {
+        "url": "https://securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform",
+        "publisher": "SecurityWeek",
+        "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+        "published_at": "2026-12-03"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -2292,7 +2373,7 @@
       "CVE-2026-137285"
     ],
     "created_at": "2026-12-02T11:40:55.331Z",
-    "updated_at": "2026-12-02T15:21:37.123Z",
+    "updated_at": "2026-12-03T11:08:36.015Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
