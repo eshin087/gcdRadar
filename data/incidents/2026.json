@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2368",
+    "slug": "device-code-phishing-campaign-plants-rogue-devices-in-305-en",
+    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+    "summary": "Threat actors utilized a device-code phishing campaign to register over 400 rogue Windows devices across 305 Microsoft Entra ID environments. The ongoing intrusions led to unauthorized tenant access.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Microsoft Entra ID"
+    ],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants",
+        "publisher": "BleepingComputer",
+        "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "phishing",
+      "entra-id",
+      "device-code",
+      "unauthorized-access"
+    ],
+    "created_at": "2026-12-03T14:21:40.636Z",
+    "updated_at": "2026-12-03T14:21:40.636Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+        "source_url": "https://bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants",
+        "added_at": "2026-12-03T14:21:40.636Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed compromise of 305 organisations via rogue device registrations.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2367",
     "slug": "releak-zero-click-attacks-enable-data-theft-in-microsoft-365",
     "title": "ReLeak zero-click attacks enable data theft in Microsoft 365 Copilot",
