@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2376",
+    "slug": "linux-kernel-vulnerability-allows-remote-firewall-bypass-via",
+    "title": "Linux kernel vulnerability allows remote firewall bypass via IPv6 packets",
+    "summary": "A long-standing flaw in the Linux kernel allows remote attackers to bypass firewall rules using crafted IPv6 packets. Users should review security updates and apply patches when available.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Linux kernel"
+    ],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules",
+        "publisher": "BleepingComputer",
+        "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "linux",
+      "ipv6",
+      "firewall",
+      "kernel"
+    ],
+    "created_at": "2026-12-03T19:36:48.714Z",
+    "updated_at": "2026-12-03T19:36:48.714Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+        "source_url": "https://bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules",
+        "added_at": "2026-12-03T19:36:48.714Z"
+      }
+    ],
+    "action": "Apply the latest security patches from your Linux distribution.",
+    "severity_note": "Rated critical by researchers.",
+    "cvss": 9.8
+  },
+  {
     "id": "AIR-2026-2375",
     "slug": "cve-2026-87887-acronis-backup-authorization-flaw-exploited",
     "title": "CVE-2026-87887: Acronis Backup Authorization Flaw Exploited",
