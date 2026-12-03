@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2375",
+    "slug": "cve-2026-87887-acronis-backup-authorization-flaw-exploited",
+    "title": "CVE-2026-87887: Acronis Backup Authorization Flaw Exploited",
+    "summary": "Acronis Backup extensions for cPanel, WHM, and Plesk contain an incorrect authorization vulnerability leading to sensitive information disclosure. Exploitation in the wild has been confirmed by CISA.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Acronis Backup"
+    ],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887",
+        "publisher": "CISA",
+        "title": "CVE-2026-87887: Acronis Acronis Backup — Acronis Acronis Backup Incorrect Authorization Vulnerability",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-87887",
+      "cisa-kev",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-03T18:21:48.797Z",
+    "updated_at": "2026-12-03T18:21:48.797Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-87887"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "CVE-2026-87887: Acronis Acronis Backup — Acronis Acronis Backup Incorrect Authorization Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887",
+        "added_at": "2026-12-03T18:21:48.797Z"
+      }
+    ],
+    "action": "Apply mitigations and updates in accordance with vendor instructions and CISA guidance.",
+    "severity_note": "Added to CISA KEV with confirmed exploitation in the wild.",
+    "cvss": 7.5
+  },
+  {
     "id": "AIR-2026-2374",
     "slug": "fake-mcp-servers-on-github-target-claude-and-cursor-users-wi",
     "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
