@@ -373,9 +373,15 @@
         "publisher": "The Hacker News",
         "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
         "published_at": "2026-12-03"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed",
+        "publisher": "Help Net Security",
+        "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+        "published_at": "2026-12-03"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -385,11 +391,11 @@
       "authentication-bypass"
     ],
     "created_at": "2026-12-03T07:41:24.501Z",
-    "updated_at": "2026-12-03T07:41:24.501Z",
+    "updated_at": "2026-12-03T14:51:25.682Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
-    "patch_status": "unknown",
+    "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-136858"
     ],
@@ -403,6 +409,12 @@
         "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
         "source_url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
         "added_at": "2026-12-03T07:41:24.501Z"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Vendor releases a patch addressing the authentication bypass vulnerability",
+        "source_url": "https://helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed",
+        "added_at": "2026-12-03T14:51:25.682Z"
       }
     ],
     "action": "Check JetBrains advisories and apply the provided updates for TeamCity.",
