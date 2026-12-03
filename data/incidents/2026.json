@@ -1,5 +1,193 @@
 [
   {
+    "id": "AIR-2026-2374",
+    "slug": "fake-mcp-servers-on-github-target-claude-and-cursor-users-wi",
+    "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+    "summary": "Attackers published fake Model Context Protocol servers on GitHub that execute crypto-stealing malware when invoked by AI coding agents. Users cloning and pointing Claude or Cursor at these servers are compromised.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "supply_chain"
+    ],
+    "severity": 3,
+    "targets": [
+      "Anthropic",
+      "framework_or_tooling",
+      "individual_victims"
+    ],
+    "products": [
+      "Claude",
+      "Cursor",
+      "Cline"
+    ],
+    "incident_date": "2026-11-26",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+        "publisher": "The Hacker News",
+        "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "mcp",
+      "github",
+      "stealer",
+      "crypto-theft",
+      "ai-agents"
+    ],
+    "created_at": "2026-12-03T17:56:36.333Z",
+    "updated_at": "2026-12-03T17:56:36.333Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [
+      "GitHub repositories posing as MCP servers"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+        "source_url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+        "added_at": "2026-12-03T17:56:36.333Z"
+      }
+    ],
+    "action": "Avoid cloning untrusted Model Context Protocol servers and inspect code before running with AI coding assistants.",
+    "severity_note": "Confirmed malicious campaign targeting AI coding agent workflows.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2373",
+    "slug": "8-malicious-pypi-packages-use-python-dependencies-as-keys-to",
+    "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+    "summary": "An active malicious campaign on PyPI uses victim dependencies as decryption keys to deploy hidden malware across multiple waves. Eight packages were identified in this ongoing supply chain attack.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "PyPI"
+    ],
+    "incident_date": "2026-09-25",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+        "publisher": "The Hacker News",
+        "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "pypi",
+      "supply-chain",
+      "malicious-package",
+      "devgating"
+    ],
+    "created_at": "2026-12-03T17:56:36.333Z",
+    "updated_at": "2026-12-03T17:56:36.333Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [
+      "PyPI repository (8 packages)"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+        "source_url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+        "added_at": "2026-12-03T17:56:36.333Z"
+      }
+    ],
+    "action": "Remove any affected packages from Python environments and review project dependencies.",
+    "severity_note": "Confirmed malicious packages deployed in an active campaign.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2372",
+    "slug": "critical-codesys-flaw-lets-hackers-take-over-industrial-cont",
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+    "summary": "A critical flaw in CODESYS Control runtime software permits unauthenticated remote code execution on industrial controllers with network access. Some affected products have received patches while others remain unpatched.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "CODESYS Control"
+    ],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+        "publisher": "The Hacker News",
+        "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "codesys",
+      "plc",
+      "rce",
+      "industrial-control"
+    ],
+    "created_at": "2026-12-03T17:56:36.333Z",
+    "updated_at": "2026-12-03T17:56:36.333Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [],
+    "affected": [
+      "CODESYS Control (26 products affected)"
+    ],
+    "fixed_in": [
+      "13 products fixed"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+        "source_url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+        "added_at": "2026-12-03T17:56:36.333Z"
+      }
+    ],
+    "action": "Check vendor advisories and update affected CODESYS Control products to their latest fixed versions.",
+    "severity_note": "Critical vulnerability rated by the vendor with partial patches available.",
+    "cvss": 9.8
+  },
+  {
     "id": "AIR-2026-2371",
     "slug": "cyberattack-on-french-bank-bred-exposes-customer-data-and-di",
     "title": "Cyberattack on French bank BRED exposes customer data and disrupts transactions",
@@ -434,9 +622,15 @@
         "publisher": "BleepingComputer",
         "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
         "published_at": "2026-12-03"
+      },
+      {
+        "url": "https://therecord.media/rotterdam-port-cyberattack-data",
+        "publisher": "The Record",
+        "title": "Port of Rotterdam investigating theft of employee data",
+        "published_at": "2026-12-03"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -446,7 +640,7 @@
       "port of rotterdam"
     ],
     "created_at": "2026-12-03T09:21:31.121Z",
-    "updated_at": "2026-12-03T09:21:31.121Z",
+    "updated_at": "2026-12-03T17:56:36.333Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
