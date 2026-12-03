@@ -6606,9 +6606,15 @@
         "publisher": "BleepingComputer",
         "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
         "published_at": "2026-11-28"
+      },
+      {
+        "url": "https://microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor",
+        "publisher": "Microsoft Security",
+        "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+        "published_at": "2026-12-03"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -6619,7 +6625,7 @@
       "softwareok"
     ],
     "created_at": "2026-11-27T11:21:39.965Z",
-    "updated_at": "2026-11-28T15:36:45.210Z",
+    "updated_at": "2026-12-03T03:06:46.132Z",
     "lane": "supply_chain",
     "state": "live",
     "closed_at": null,
@@ -6636,6 +6642,12 @@
         "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
         "source_url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
         "added_at": "2026-11-27T11:21:39.965Z"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Technical analysis reveals tampered installers deploy Python-based backdoors enabling persistent remote access",
+        "source_url": "https://microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor",
+        "added_at": "2026-12-03T03:06:46.132Z"
       }
     ],
     "action": "Check downloaded installation files from SoftwareOK and verify integrity before running.",
