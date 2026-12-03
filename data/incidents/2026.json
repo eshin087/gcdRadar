@@ -1,5 +1,65 @@
 [
   {
+    "id": "AIR-2026-2365",
+    "slug": "cve-2026-137330-critical-vbulletin-flaw-gets-public-exploit",
+    "title": "CVE-2026-137330: Critical vBulletin Flaw Gets Public Exploit for Unauthenticated RCE",
+    "summary": "A public proof-of-concept exploit was released for a critical remote code execution vulnerability in vBulletin affecting unauthenticated users. The vendor patched the issue in November, and security researchers have now published full technical analysis.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "vBulletin"
+    ],
+    "incident_date": "2026-11-19",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+        "publisher": "The Hacker News",
+        "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-137330",
+      "rce",
+      "vbulletin",
+      "unauthenticated"
+    ],
+    "created_at": "2026-12-03T09:41:20.760Z",
+    "updated_at": "2026-12-03T09:41:20.760Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-137330"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+        "source_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+        "added_at": "2026-12-03T09:41:20.760Z"
+      }
+    ],
+    "action": "Update vBulletin to the latest patched version.",
+    "severity_note": "Critical vulnerability with a vendor fix and a public proof-of-concept exploit.",
+    "cvss": 9.8
+  },
+  {
     "id": "AIR-2026-2364",
     "slug": "port-of-rotterdam-authority-discloses-data-breach-after-cybe",
     "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
@@ -1304,9 +1364,15 @@
         "publisher": "BleepingComputer",
         "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
         "published_at": "2026-12-02"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+        "publisher": "The Hacker News",
+        "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+        "published_at": "2026-12-03"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -1317,7 +1383,7 @@
       "credential theft"
     ],
     "created_at": "2026-12-02T21:21:50.033Z",
-    "updated_at": "2026-12-02T21:21:50.033Z",
+    "updated_at": "2026-12-03T09:41:20.760Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
