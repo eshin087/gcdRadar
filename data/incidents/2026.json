@@ -24,9 +24,15 @@
         "publisher": "BleepingComputer",
         "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
         "published_at": "2026-12-03"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+        "publisher": "The Hacker News",
+        "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+        "published_at": "2026-12-03"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -34,15 +40,18 @@
       "linux",
       "ipv6",
       "firewall",
-      "kernel"
+      "kernel",
+      "CVE-2026-139281"
     ],
     "created_at": "2026-12-03T19:36:48.714Z",
-    "updated_at": "2026-12-03T19:36:48.714Z",
+    "updated_at": "2026-12-03T21:56:19.173Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
     "patch_status": "unknown",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-139281"
+    ],
     "affected": [],
     "fixed_in": [],
     "timeline": [
@@ -51,6 +60,12 @@
         "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
         "source_url": "https://bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules",
         "added_at": "2026-12-03T19:36:48.714Z"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "Researchers disclose CVE-2026-139281, a critical 21-year-old Linux kernel Netfilter flaw allowing remote IPv6 firewall bypass",
+        "source_url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+        "added_at": "2026-12-03T21:56:19.173Z"
       }
     ],
     "action": "Apply the latest security patches from your Linux distribution.",
