@@ -1,5 +1,67 @@
 [
   {
+    "id": "AIR-2026-2388",
+    "slug": "unpatched-zimbra-collaboration-suite-vulnerability-retains-m",
+    "title": "Unpatched Zimbra Collaboration Suite Vulnerability Retains Mailbox Access",
+    "summary": "Researchers discovered multiple vulnerabilities in Zimbra Collaboration Suite, including a flaw allowing attackers to maintain mailbox access following password resets. Zimbra issued a partial update while several vulnerabilities remain unpatched.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Zimbra Collaboration Suite"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+        "publisher": "The Hacker News",
+        "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "zimbra",
+      "rapid7",
+      "persistence",
+      "unpatched"
+    ],
+    "created_at": "2026-12-04T08:06:39.050Z",
+    "updated_at": "2026-12-04T08:06:39.050Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [],
+    "affected": [
+      "Zimbra Collaboration Suite"
+    ],
+    "fixed_in": [
+      "10.1.22"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+        "source_url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+        "added_at": "2026-12-04T08:06:39.050Z"
+      }
+    ],
+    "action": "Update to version 10.1.22 and review mailboxes for unauthorized access persistence.",
+    "severity_note": "Disclosed vulnerability with multiple flaws, some currently unpatched.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2387",
     "slug": "dan-murphy-s-customer-information-accessed-in-membership-pla",
     "title": "Dan Murphy's customer information accessed in membership platform breach",
@@ -683,9 +745,15 @@
         "publisher": "BleepingComputer",
         "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
         "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks",
+        "publisher": "SecurityWeek",
+        "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+        "published_at": "2026-12-04"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -695,7 +763,7 @@
       "information-disclosure"
     ],
     "created_at": "2026-12-03T18:21:48.797Z",
-    "updated_at": "2026-12-04T07:55:59.582Z",
+    "updated_at": "2026-12-04T08:06:39.050Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
