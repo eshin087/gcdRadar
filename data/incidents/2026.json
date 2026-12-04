@@ -1,5 +1,185 @@
 [
   {
+    "id": "AIR-2026-2403",
+    "slug": "cve-2026-80326-ping-identity-pingidm-privilege-escalation-vi",
+    "title": "CVE-2026-80326: Ping Identity PingIDM Privilege Escalation via Object Copying",
+    "summary": "An improper preservation of permissions vulnerability in Ping Identity PingIDM enables low-privileged users to bypass field-level access controls. CISA added the flaw to its Known Exploited Vulnerabilities catalog following confirmed active exploitation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "PingIDM"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+        "publisher": "CISA",
+        "title": "CVE-2026-80326: Ping Identity PingIDM — Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-80326",
+      "cisa-kev",
+      "pingidm",
+      "privilege-escalation"
+    ],
+    "created_at": "2026-12-04T19:36:36.848Z",
+    "updated_at": "2026-12-04T19:36:36.848Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-80326"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "CVE-2026-80326: Ping Identity PingIDM — Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80326",
+        "added_at": "2026-12-04T19:36:36.848Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor guidance to prevent unauthorized privilege escalation.",
+    "severity_note": "Exploitation confirmed in the wild by CISA KEV.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2402",
+    "slug": "cve-2026-80325-ping-identity-pingidm-script-execution-via-po",
+    "title": "CVE-2026-80325: Ping Identity PingIDM Script Execution via Policy Object Validation",
+    "summary": "Ping Identity PingIDM contains an incorrect permission assignment vulnerability that lets authenticated attackers execute arbitrary scripts on the server. Active exploitation led to its inclusion in the CISA Known Exploited Vulnerabilities catalog.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "PingIDM"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+        "publisher": "CISA",
+        "title": "CVE-2026-80325: Ping Identity PingIDM — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-80325",
+      "cisa-kev",
+      "pingidm",
+      "rce"
+    ],
+    "created_at": "2026-12-04T19:36:36.848Z",
+    "updated_at": "2026-12-04T19:36:36.848Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-80325"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "CVE-2026-80325: Ping Identity PingIDM — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-80325",
+        "added_at": "2026-12-04T19:36:36.848Z"
+      }
+    ],
+    "action": "Apply mitigations according to Ping Identity instructions and verify application integrity.",
+    "severity_note": "Exploitation confirmed in the wild by CISA KEV.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2401",
+    "slug": "cve-2026-139934-microsoft-azure-api-management-incorrect-aut",
+    "title": "CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability",
+    "summary": "An incorrect authorization flaw in Microsoft Azure API Management Classic instances allows unauthenticated remote attackers to perform administrative operations. The vulnerability has been added to CISA's Known Exploited Vulnerabilities catalog following active exploitation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Azure API Management"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+        "publisher": "CISA",
+        "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) — Microsoft Azure API Management Incorrect Authorization Vulnerability",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-139934",
+      "cisa-kev",
+      "azure",
+      "authorization-bypass"
+    ],
+    "created_at": "2026-12-04T19:36:36.848Z",
+    "updated_at": "2026-12-04T19:36:36.848Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-139934"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) — Microsoft Azure API Management Incorrect Authorization Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
+        "added_at": "2026-12-04T19:36:36.848Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with Microsoft vendor instructions and CISA guidance.",
+    "severity_note": "Exploitation confirmed in the wild by CISA KEV.",
+    "cvss": 9.8
+  },
+  {
     "id": "AIR-2026-2400",
     "slug": "cve-2026-145073-laradashboard-ssrf-vulnerability-in-ollamaur",
     "title": "CVE-2026-145073: LaraDashboard SSRF vulnerability in OllamaUrlValidator",
