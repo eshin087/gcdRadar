@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2389",
+    "slug": "veeam-vulnerabilities-exploited-despite-august-patches",
+    "title": "Veeam vulnerabilities exploited despite August patches",
+    "summary": "Two critical Veeam flaws patched in August are now being actively exploited in the wild, according to the Canadian Centre for Cyber Security. The attacks target unpatched Veeam installations, risking data loss and system compromise.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Veeam Backup & Replication"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august",
+        "publisher": "BleepingComputer",
+        "title": "Hackers now exploiting critical Veeam flaws patched in August",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.96,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "veeam",
+      "cve",
+      "exploitation",
+      "critical"
+    ],
+    "created_at": "2026-12-04T10:52:04.626Z",
+    "updated_at": "2026-12-04T10:52:04.626Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "Hackers now exploiting critical Veeam flaws patched in August",
+        "source_url": "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august",
+        "added_at": "2026-12-04T10:52:04.626Z"
+      }
+    ],
+    "action": "Apply the August security patches for Veeam and ensure all installations are updated.",
+    "severity_note": "Exploitation confirmed in the wild against a critical vulnerability.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2388",
     "slug": "unpatched-zimbra-collaboration-suite-vulnerability-retains-m",
     "title": "Unpatched Zimbra Collaboration Suite Vulnerability Retains Mailbox Access",
