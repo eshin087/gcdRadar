@@ -1,5 +1,118 @@
 [
   {
+    "id": "AIR-2026-2391",
+    "slug": "acquia-data-breach-exposes-customer-credentials-across-cloud",
+    "title": "Acquia Data Breach Exposes Customer Credentials Across Cloud Environments",
+    "summary": "Acquia disclosed a data security incident that compromised customer credentials stored across its hosting environments and deployment pipelines. The company advised all affected customers to promptly revoke and reissue exposed secrets.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk",
+        "publisher": "SecurityWeek",
+        "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "acquia",
+      "data-breach",
+      "credential-leak"
+    ],
+    "created_at": "2026-12-04T11:55:49.494Z",
+    "updated_at": "2026-12-04T11:55:49.494Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+        "source_url": "https://securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk",
+        "added_at": "2026-12-04T11:55:49.494Z"
+      }
+    ],
+    "action": "Revoke and rotate all API keys, access tokens, and credentials stored within Acquia environments and CI/CD pipelines",
+    "severity_note": "Confirmed real-world security incident involving compromised customer secrets",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2390",
+    "slug": "thousands-of-exposed-artex-consoles-detected-following-publi",
+    "title": "Thousands of Exposed ARTEX Consoles Detected Following Public Repository Takedown",
+    "summary": "Researchers discovered more than 7,500 exposed instances of the LLM-driven penetration testing framework ARTEX after its public code repository was removed. The tool had previously been linked to intrusions by state-aligned threat actors.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 3,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "ARTEX"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+        "publisher": "The Hacker News",
+        "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "artex",
+      "llm-agent",
+      "c2",
+      "reconnaissance"
+    ],
+    "created_at": "2026-12-04T11:55:49.494Z",
+    "updated_at": "2026-12-04T11:55:49.494Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+        "source_url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+        "added_at": "2026-12-04T11:55:49.494Z"
+      }
+    ],
+    "action": "Monitor network perimeters for connections to exposed ARTEX command consoles and assess systems for unauthorized testing activity",
+    "severity_note": "Framework actively deployed and observed in state-aligned intrusions against targets",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2389",
     "slug": "veeam-vulnerabilities-exploited-despite-august-patches",
     "title": "Veeam vulnerabilities exploited despite August patches",
