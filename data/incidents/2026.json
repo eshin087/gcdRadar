@@ -1,5 +1,402 @@
 [
   {
+    "id": "AIR-2026-2383",
+    "slug": "cve-2026-118743-microsoft-copilot-elevation-of-privilege-vul",
+    "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
+    "summary": "A server-side request forgery vulnerability in Microsoft Copilot allows an authorized attacker to elevate privileges over a network. Microsoft has released an update to address the security flaw.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "Microsoft"
+    ],
+    "products": [
+      "Microsoft Copilot"
+    ],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
+        "publisher": "MSRC",
+        "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-118743",
+      "ssrf",
+      "elevation-of-privilege"
+    ],
+    "created_at": "2026-12-04T00:07:31.939Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-03",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-118743"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
+        "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
+        "added_at": "2026-12-04T00:07:31.939Z"
+      }
+    ],
+    "action": "Apply the security update provided by Microsoft.",
+    "severity_note": "Disclosed vendor advisory with no reported in-the-wild exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2382",
+    "slug": "behavioral-hijacking-of-world-models-via-imperceptible-pertu",
+    "title": "Behavioral Hijacking of World Models via Imperceptible Perturbations",
+    "summary": "Researchers showed that video-generative world models can be manipulated via imperceptible perturbations on initial observations. The attack induces specific unauthorized behaviors without modifying model weights.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04135",
+        "publisher": "arXiv",
+        "title": "Behavioral Hijacking of World Models",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "world-models",
+      "adversarial-perturbation",
+      "behavioral-hijacking"
+    ],
+    "created_at": "2026-12-04T00:07:31.939Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Behavioral Hijacking of World Models",
+        "source_url": "https://arxiv.org/abs/2612.04135",
+        "added_at": "2026-12-04T00:07:31.939Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating adversarial evasion and hijacking.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2381",
+    "slug": "partial-parameter-recovery-from-gemma-style-architectures-vi",
+    "title": "Partial Parameter Recovery from Gemma-Style Architectures via Black-Box Queries",
+    "summary": "Researchers demonstrated partial parameter recovery from Gemma-style architectures using black-box queries through inference APIs. The findings show that tied readouts can leak internal model parameters.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model",
+      "Google"
+    ],
+    "products": [
+      "gemma"
+    ],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04026",
+        "publisher": "arXiv",
+        "title": "Partial Parameter Recovery from Gemma-Style Architectures via Black-Box Queries: Identifiability and Limits",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "model-extraction",
+      "black-box-attack",
+      "parameter-recovery"
+    ],
+    "created_at": "2026-12-04T00:07:31.939Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Partial Parameter Recovery from Gemma-Style Architectures via Black-Box Queries: Identifiability and Limits",
+        "source_url": "https://arxiv.org/abs/2612.04026",
+        "added_at": "2026-12-04T00:07:31.939Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating parameter extraction via API queries.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2380",
+    "slug": "multi-surface-attack-an-agent-is-only-as-safe-as-its-weakest",
+    "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+    "summary": "Researchers studied how delivering prompt injection attacks across different surfaces of an LLM agent affects success rates. The work demonstrates vulnerability to multi-surface attack vectors in language agents.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04309",
+        "publisher": "arXiv",
+        "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "agent-hijack",
+      "llm-agents"
+    ],
+    "created_at": "2026-12-04T00:07:31.939Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+        "source_url": "https://arxiv.org/abs/2612.04309",
+        "added_at": "2026-12-04T00:07:31.939Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating attack methodology with no real-world exploitation reported.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2379",
+    "slug": "living-off-the-agent-enforcing-mcp-to-kernel-capability-boun",
+    "title": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
+    "summary": "Researchers formalized Living-off-the-Agent compromises involving autonomous coding agents connected via the Model Context Protocol. The study establishes boundaries to mitigate ungrounded secret reads, persistence writes, and process escapes.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Model Context Protocol"
+    ],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.03557",
+        "publisher": "arXiv",
+        "title": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "mcp",
+      "autonomous_agents",
+      "living_off_the_land"
+    ],
+    "created_at": "2026-12-04T00:07:31.939Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
+        "source_url": "https://arxiv.org/abs/2612.03557",
+        "added_at": "2026-12-04T00:07:31.939Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper exploring agent capability boundary compromises.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2378",
+    "slug": "forensic-visibility-of-malicious-model-context-protocol-mcp",
+    "title": "Forensic Visibility of Malicious Model Context Protocol (MCP) Servers",
+    "summary": "Researchers investigated the forensic evidence left behind by malicious Model Context Protocol servers interacting with LLM agents. Using a testbed of virtual machines, they evaluated how victim-side trust boundaries capture data exfiltration attempts.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Model Context Protocol"
+    ],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02513",
+        "publisher": "arXiv",
+        "title": "Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "mcp",
+      "forensics",
+      "agent_security"
+    ],
+    "created_at": "2026-12-04T00:07:31.939Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries",
+        "source_url": "https://arxiv.org/abs/2612.02513",
+        "added_at": "2026-12-04T00:07:31.939Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper analyzing forensic traces of malicious MCP server attacks.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2377",
+    "slug": "assessing-data-leakage-risk-in-fine-tuned-llms-via-membershi",
+    "title": "Assessing Data Leakage Risk in Fine-Tuned LLMs via Membership Inference Attacks",
+    "summary": "Researchers proposed formal upper bounds at sequence and token levels to measure data leakage through membership inference attacks on fine-tuned LLMs. The study establishes theoretical limits on how much private training data an adversary can extract.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.02536",
+        "publisher": "arXiv",
+        "title": "Assessing Data Leakage Risk in Fine-Tuned LLMs via Membership Inference Attacks",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "membership_inference",
+      "data_leakage",
+      "llm"
+    ],
+    "created_at": "2026-12-04T00:07:31.939Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "Assessing Data Leakage Risk in Fine-Tuned LLMs via Membership Inference Attacks",
+        "source_url": "https://arxiv.org/abs/2612.02536",
+        "added_at": "2026-12-04T00:07:31.939Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating theoretical upper bounds for membership inference attacks.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2376",
     "slug": "linux-kernel-vulnerability-allows-remote-firewall-bypass-via",
     "title": "Linux kernel vulnerability allows remote firewall bypass via IPv6 packets",
@@ -18593,10 +18990,10 @@
       "remote code execution"
     ],
     "created_at": "2026-11-19T21:41:26.992Z",
-    "updated_at": "2026-11-19T21:41:26.992Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "patched",
     "cve_ids": [],
     "affected": [
@@ -18842,10 +19239,10 @@
       "ai_assisted_intrusion"
     ],
     "created_at": "2026-11-19T17:12:22.633Z",
-    "updated_at": "2026-11-19T17:12:22.633Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18899,10 +19296,10 @@
       "privacy"
     ],
     "created_at": "2026-11-19T16:50:40.862Z",
-    "updated_at": "2026-11-19T16:50:40.862Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18956,10 +19353,10 @@
       "adversarial-attack"
     ],
     "created_at": "2026-11-19T16:50:40.862Z",
-    "updated_at": "2026-11-19T16:50:40.862Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19014,10 +19411,10 @@
       "attack"
     ],
     "created_at": "2026-11-19T16:15:34.005Z",
-    "updated_at": "2026-11-19T16:15:34.005Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19072,10 +19469,10 @@
       "attack"
     ],
     "created_at": "2026-11-19T16:15:34.005Z",
-    "updated_at": "2026-11-19T16:15:34.005Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19267,10 +19664,10 @@
       "zero-day"
     ],
     "created_at": "2026-11-19T14:41:36.811Z",
-    "updated_at": "2026-11-19T14:41:36.811Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "no_fix_needed",
     "cve_ids": [
       "CVE-2026-102764"
@@ -19327,10 +19724,10 @@
       "financial_loss"
     ],
     "created_at": "2026-11-19T14:11:05.756Z",
-    "updated_at": "2026-11-19T14:11:05.756Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -19631,10 +20028,10 @@
       "llmjacking"
     ],
     "created_at": "2026-11-19T10:42:43.321Z",
-    "updated_at": "2026-11-19T10:42:43.321Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19689,10 +20086,10 @@
       "disruption"
     ],
     "created_at": "2026-11-19T10:42:43.321Z",
-    "updated_at": "2026-11-19T10:42:43.321Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -19809,10 +20206,10 @@
       "gentlemen"
     ],
     "created_at": "2026-11-19T09:41:40.987Z",
-    "updated_at": "2026-11-19T14:41:36.811Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -19878,10 +20275,10 @@
       "memory-corruption"
     ],
     "created_at": "2026-11-19T09:11:32.698Z",
-    "updated_at": "2026-11-19T09:11:32.698Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19943,10 +20340,10 @@
       "CVE-2026-132825"
     ],
     "created_at": "2026-11-19T09:11:32.698Z",
-    "updated_at": "2026-11-20T11:02:32.782Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [
       "CVE-2026-132825"
@@ -21599,10 +21996,10 @@
       "vulnerability"
     ],
     "created_at": "2026-11-19T13:11:05.476Z",
-    "updated_at": "2026-11-23T19:51:46.406Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-115560"
@@ -22414,10 +22811,10 @@
       "CVE-2026-114938"
     ],
     "created_at": "2026-11-17T22:41:09.132Z",
-    "updated_at": "2026-11-24T23:21:34.654Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-114938"
@@ -22566,10 +22963,10 @@
       "rce"
     ],
     "created_at": "2026-11-17T21:42:29.664Z",
-    "updated_at": "2026-11-19T13:19:56.132Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "unknown",
     "cve_ids": [
       "CVE-2026-115731"
@@ -22833,10 +23230,10 @@
       "cloud-compromise"
     ],
     "created_at": "2026-11-17T16:11:20.934Z",
-    "updated_at": "2026-11-19T15:18:16.498Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -26288,10 +26685,10 @@
       "credential-theft"
     ],
     "created_at": "2026-11-13T15:23:22.184Z",
-    "updated_at": "2026-11-19T10:42:43.321Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -52967,10 +53364,10 @@
       "cisa-kev"
     ],
     "created_at": "2026-10-26T14:52:59.139Z",
-    "updated_at": "2026-11-19T16:50:40.862Z",
+    "updated_at": "2026-12-04T00:07:31.939Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-03",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-109619",
