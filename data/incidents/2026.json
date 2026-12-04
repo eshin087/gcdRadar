@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2392",
+    "slug": "openemr-vulnerabilities-exploited-for-credential-theft",
+    "title": "OpenEMR vulnerabilities exploited for credential theft",
+    "summary": "Threat actors actively exploited multiple vulnerabilities in the OpenEMR electronic health records system shortly after disclosure. The attacks resulted in credential theft targeting healthcare deployments.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "OpenEMR"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft",
+        "publisher": "BleepingComputer",
+        "title": "OpenEMR healthcare software bugs exploited for credential theft",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "openemr",
+      "credential-theft",
+      "exploitation"
+    ],
+    "created_at": "2026-12-04T13:06:59.197Z",
+    "updated_at": "2026-12-04T13:06:59.197Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "OpenEMR healthcare software bugs exploited for credential theft",
+        "source_url": "https://bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft",
+        "added_at": "2026-12-04T13:06:59.197Z"
+      }
+    ],
+    "action": "Check the OpenEMR advisories and apply available security updates immediately.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2391",
     "slug": "acquia-data-breach-exposes-customer-credentials-across-cloud",
     "title": "Acquia Data Breach Exposes Customer Credentials Across Cloud Environments",
