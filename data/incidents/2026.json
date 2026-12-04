@@ -1,5 +1,383 @@
 [
   {
+    "id": "AIR-2026-2400",
+    "slug": "cve-2026-145073-laradashboard-ssrf-vulnerability-in-ollamaur",
+    "title": "CVE-2026-145073: LaraDashboard SSRF vulnerability in OllamaUrlValidator",
+    "summary": "LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability allowing Superadmins to bypass cloud metadata blocklists via crafted IPv6 addresses. The flaw enables requests to metadata services, exposing cloud instance credentials.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LaraDashboard",
+      "Ollama"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
+        "publisher": "NVD",
+        "title": "CVE-2026-145073: LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to…",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145073",
+      "ssrf",
+      "ollama"
+    ],
+    "created_at": "2026-12-04T18:26:03.784Z",
+    "updated_at": "2026-12-04T18:26:03.784Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-04",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-145073"
+    ],
+    "affected": [
+      "LaraDashboard <= 1.5.2"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "CVE-2026-145073: LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
+        "added_at": "2026-12-04T18:26:03.784Z"
+      }
+    ],
+    "action": "Check for updates to LaraDashboard and restrict Ollama base URL configurations.",
+    "severity_note": "High severity disclosed vulnerability with a CVSS score of 8.2 and no confirmed exploitation.",
+    "cvss": 8.2
+  },
+  {
+    "id": "AIR-2026-2399",
+    "slug": "cve-2026-144771-sglang-unified-radix-cache-use-after-free-vu",
+    "title": "CVE-2026-144771: SGLang Unified Radix Cache use-after-free vulnerability",
+    "summary": "A use-after-free flaw exists in the try_match_prefix function of SGLang's Unified Radix Cache component. Remote attackers can trigger this issue through request manipulation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144771",
+        "publisher": "NVD",
+        "title": "CVE-2026-144771: A flaw has been found in SGLang up to 0.5.23.",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-144771",
+      "use-after-free",
+      "sglang"
+    ],
+    "created_at": "2026-12-04T18:26:03.784Z",
+    "updated_at": "2026-12-04T18:26:03.784Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-04",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-144771"
+    ],
+    "affected": [
+      "SGLang <= 0.5.23"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "CVE-2026-144771: A flaw has been found in SGLang up to 0.5.23.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144771",
+        "added_at": "2026-12-04T18:26:03.784Z"
+      }
+    ],
+    "action": "Monitor for official patches from the vendor.",
+    "severity_note": "CVSS 2.1 low rating with no exploitation in the wild",
+    "cvss": 2.1
+  },
+  {
+    "id": "AIR-2026-2398",
+    "slug": "cve-2026-145037-vllm-chat-template-protection-mechanism-bypa",
+    "title": "CVE-2026-145037: vLLM chat template protection mechanism bypass",
+    "summary": "vLLM contains a protection mechanism bypass allowing remote callers to supply untrusted chat templates. Attackers can inject special tokens or turn boundaries into serialized prompts.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "vLLM"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145037",
+        "publisher": "NVD",
+        "title": "CVE-2026-145037: vLLM from 0.32.0rc0 before 0.34.0 contains a protection mechanism bypass that allows remote callers to supply untrusted chat…",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145037",
+      "bypass",
+      "vllm"
+    ],
+    "created_at": "2026-12-04T18:26:03.784Z",
+    "updated_at": "2026-12-04T18:26:03.784Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-04",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-145037"
+    ],
+    "affected": [
+      "vLLM >= 0.32.0rc0, < 0.34.0"
+    ],
+    "fixed_in": [
+      "0.34.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "CVE-2026-145037: vLLM from 0.32.0rc0 before 0.34.0 contains a protection mechanism bypass that allows remote callers to supply untrusted chat…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145037",
+        "added_at": "2026-12-04T18:26:03.784Z"
+      }
+    ],
+    "action": "Update vLLM to version 0.34.0 or later.",
+    "severity_note": "CVSS 7.1 high rating with no exploitation confirmed",
+    "cvss": 7.1
+  },
+  {
+    "id": "AIR-2026-2397",
+    "slug": "cve-2026-144770-vllm-v2-gpu-suffix-speculative-decoding-reso",
+    "title": "CVE-2026-144770: vLLM V2 GPU Suffix Speculative Decoding resource exposure",
+    "summary": "A resource exposure flaw affects the SuffixSpeculator component in vLLM due to improper handling in speculative decoding. Remote attackers can exploit the flaw publicly.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "vLLM"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144770",
+        "publisher": "NVD",
+        "title": "CVE-2026-144770: A vulnerability was detected in vLLM Project vLLM up to 0.34.0.",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-144770",
+      "resource-exposure",
+      "vllm"
+    ],
+    "created_at": "2026-12-04T18:26:03.784Z",
+    "updated_at": "2026-12-04T18:26:03.784Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-04",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-144770"
+    ],
+    "affected": [
+      "vLLM <= 0.34.0"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "CVE-2026-144770: A vulnerability was detected in vLLM Project vLLM up to 0.34.0.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144770",
+        "added_at": "2026-12-04T18:26:03.784Z"
+      }
+    ],
+    "action": "Monitor for official patches and apply updates when available.",
+    "severity_note": "CVSS 2.1 low rating with no exploitation in the wild",
+    "cvss": 2.1
+  },
+  {
+    "id": "AIR-2026-2396",
+    "slug": "cve-2026-144769-vllm-moriio-connector-information-disclosure",
+    "title": "CVE-2026-144769: vLLM MoRIIO Connector information disclosure vulnerability",
+    "summary": "A vulnerability exists in the MoRIIO Connector component of vLLM within the validate_transfer_block_ids function. Remote attackers can trigger information disclosure via parameter manipulation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "vLLM"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144769",
+        "publisher": "NVD",
+        "title": "CVE-2026-144769: A security vulnerability has been detected in vllm-project vLLM up to 0.31.0.",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-144769",
+      "information-disclosure",
+      "vllm"
+    ],
+    "created_at": "2026-12-04T18:26:03.784Z",
+    "updated_at": "2026-12-04T18:26:03.784Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-04",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-144769"
+    ],
+    "affected": [
+      "vLLM <= 0.31.0"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "CVE-2026-144769: A security vulnerability has been detected in vllm-project vLLM up to 0.31.0.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144769",
+        "added_at": "2026-12-04T18:26:03.784Z"
+      }
+    ],
+    "action": "Apply available mitigations or wait for the official pull request acceptance.",
+    "severity_note": "CVSS 5.5 medium rating with no exploitation in the wild",
+    "cvss": 5.5
+  },
+  {
+    "id": "AIR-2026-2395",
+    "slug": "cve-2026-145153-langchain4j-embedding-store-metadata-filter",
+    "title": "CVE-2026-145153: LangChain4j embedding store metadata filter injection vulnerability",
+    "summary": "LangChain4j contains an injection vulnerability in embedding store metadata filters allowing unescaped non-String values. Attackers can inject SQL or query operators to read or delete data across tenants.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "agent_hijack"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LangChain4j"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
+        "publisher": "NVD",
+        "title": "CVE-2026-145153: LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in…",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145153",
+      "injection",
+      "vector-store"
+    ],
+    "created_at": "2026-12-04T18:26:03.784Z",
+    "updated_at": "2026-12-04T18:26:03.784Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-04",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-145153"
+    ],
+    "affected": [
+      "LangChain4j < 1.5.4-beta11",
+      "LangChain4j 1.11.0 to 1.11.12-beta19",
+      "LangChain4j 1.19.0 to 1.19.4-beta29",
+      "LangChain4j 1.23.0-beta33"
+    ],
+    "fixed_in": [
+      "1.5.4-beta11",
+      "1.11.12-beta19",
+      "1.19.4-beta29",
+      "1.23.0-beta33"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "CVE-2026-145153: LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
+        "added_at": "2026-12-04T18:26:03.784Z"
+      }
+    ],
+    "action": "Update LangChain4j to the latest patched version.",
+    "severity_note": "CVSS 9.2 critical rating",
+    "cvss": 9.2
+  },
+  {
     "id": "AIR-2026-2394",
     "slug": "hackers-use-820-youtube-videos-to-spread-roblox-themed-malwa",
     "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
