@@ -2422,6 +2422,64 @@
     "cvss": 8.8
   },
   {
+    "id": "AIR-2026-2385",
+    "slug": "lifestance-health-data-breach-exposes-1-683-676-accounts",
+    "title": "LifeStance Health data breach exposes 1,683,676 accounts",
+    "summary": "The Redwire ransomware group published data stolen from LifeStance Health, exposing over 1.6 million accounts containing personal health information and contact details. Attackers directly emailed patients to demand extortion after the company refused payment.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "LifeStance Health"
+    ],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://haveibeenpwned.com/Breach/LifeStance",
+        "publisher": "Have I Been Pwned",
+        "title": "LifeStance data breach exposes 1,683,676 accounts",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ransomware",
+      "data-breach",
+      "redwire",
+      "lifestance"
+    ],
+    "created_at": "2026-12-04T04:21:45.271Z",
+    "updated_at": "2026-12-04T04:21:45.271Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "LifeStance data breach exposes 1,683,676 accounts",
+        "source_url": "https://haveibeenpwned.com/Breach/LifeStance",
+        "added_at": "2026-12-04T04:21:45.271Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed large-scale PII and PHI data breach published by ransomware group",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2344",
     "slug": "cve-2026-141554-ag2-sandboxshelltool-ignores-restrictions-du",
     "title": "CVE-2026-141554: AG2 SandboxShellTool ignores restrictions during recursive grep",
