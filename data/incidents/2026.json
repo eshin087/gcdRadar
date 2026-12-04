@@ -1,5 +1,61 @@
 [
   {
+    "id": "AIR-2026-2387",
+    "slug": "dan-murphy-s-customer-information-accessed-in-membership-pla",
+    "title": "Dan Murphy's customer information accessed in membership platform breach",
+    "summary": "The personal information of thousands of customers was compromised following unauthorized access to Dan Murphy's membership platform. The company is responding to the security incident.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Dan Murphy's membership platform"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://abc.net.au/news/2026-12-03/dan-murphys-my-dans-customer-information-data-breach/107459406",
+        "publisher": "abc.net.au",
+        "title": "Dan Murphy's customer information accessed in breach of membership platform",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "unauthorized-access"
+    ],
+    "created_at": "2026-12-04T05:36:34.069Z",
+    "updated_at": "2026-12-04T05:36:34.069Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "Dan Murphy's customer information accessed in breach of membership platform",
+        "source_url": "https://abc.net.au/news/2026-12-03/dan-murphys-my-dans-customer-information-data-breach/107459406",
+        "added_at": "2026-12-04T05:36:34.069Z"
+      }
+    ],
+    "action": "Monitor accounts for suspicious activity and follow guidance from Dan Murphy's.",
+    "severity_note": "Confirmed breach affecting customer information at a named organization.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2386",
     "slug": "woolworths-database-breach-exposes-14-million-customer-recor",
     "title": "Woolworths Database Breach Exposes 14 Million Customer Records",
@@ -82,9 +138,15 @@
         "publisher": "BleepingComputer",
         "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
         "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk",
+        "publisher": "cnn.com",
+        "title": "DoorDash says customer data exposed in AI-assisted breach",
+        "published_at": "2026-12-04"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -94,7 +156,7 @@
       "ai-assisted-intrusion"
     ],
     "created_at": "2026-12-04T01:21:44.803Z",
-    "updated_at": "2026-12-04T01:21:44.803Z",
+    "updated_at": "2026-12-04T05:36:34.069Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
