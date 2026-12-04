@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2411",
+    "slug": "g-skill-website-compromised-to-distribute-backdoor-malware",
+    "title": "G.SKILL website compromised to distribute backdoor malware",
+    "summary": "Attackers breached the official G.SKILL website and modified software download links to distribute a Windows backdoor. Users who downloaded software during the incident are potentially exposed to malware infection.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "G.SKILL website"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads",
+        "publisher": "BleepingComputer",
+        "title": "G.SKILL website hacked to distribute malware in software downloads",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "backdoor",
+      "website-compromise",
+      "malware-distribution"
+    ],
+    "created_at": "2026-12-04T22:06:48.713Z",
+    "updated_at": "2026-12-04T22:06:48.713Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "G.SKILL website hacked to distribute malware in software downloads",
+        "source_url": "https://bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads",
+        "added_at": "2026-12-04T22:06:48.713Z"
+      }
+    ],
+    "action": "Check downloaded software from G.SKILL and scan devices for unauthorized backdoors.",
+    "severity_note": "Confirmed malicious distribution of malware via compromised website downloads",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2410",
     "slug": "prompt-injection-as-a-systemic-vulnerability-in-llm-based-to",
     "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
