@@ -821,9 +821,15 @@
         "publisher": "SecurityWeek",
         "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
         "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887",
+        "publisher": "Help Net Security",
+        "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+        "published_at": "2026-12-04"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -833,7 +839,7 @@
       "information-disclosure"
     ],
     "created_at": "2026-12-03T18:21:48.797Z",
-    "updated_at": "2026-12-04T08:06:39.050Z",
+    "updated_at": "2026-12-04T11:21:34.204Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -1553,9 +1559,15 @@
         "publisher": "Help Net Security",
         "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
         "published_at": "2026-12-03"
+      },
+      {
+        "url": "https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure",
+        "publisher": "SecurityWeek",
+        "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+        "published_at": "2026-12-04"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -1565,7 +1577,7 @@
       "authentication-bypass"
     ],
     "created_at": "2026-12-03T07:41:24.501Z",
-    "updated_at": "2026-12-03T14:51:25.682Z",
+    "updated_at": "2026-12-04T11:21:34.204Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -1589,6 +1601,12 @@
         "title": "Vendor releases a patch addressing the authentication bypass vulnerability",
         "source_url": "https://helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed",
         "added_at": "2026-12-03T14:51:25.682Z"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Exploitation in the wild confirmed one day after disclosure",
+        "source_url": "https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure",
+        "added_at": "2026-12-04T11:21:34.204Z"
       }
     ],
     "action": "Check JetBrains advisories and apply the provided updates for TeamCity.",
