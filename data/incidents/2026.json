@@ -1,5 +1,350 @@
 [
   {
+    "id": "AIR-2026-2410",
+    "slug": "prompt-injection-as-a-systemic-vulnerability-in-llm-based-to",
+    "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
+    "summary": "The study formalizes prompt injection as a control‑boundary violation in LLM agents and demonstrates successful attacks across multiple tool integrations. It also proposes mitigation techniques.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "jailbreak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model",
+      "enterprise_deployment"
+    ],
+    "products": [
+      "LLM"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04847",
+        "publisher": "arXiv",
+        "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "llm",
+      "security"
+    ],
+    "created_at": "2026-12-04T20:25:55.367Z",
+    "updated_at": "2026-12-04T20:25:55.367Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
+        "source_url": "https://arxiv.org/abs/2612.04847",
+        "added_at": "2026-12-04T20:25:55.367Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof‑of‑concept attacks, no confirmed real‑world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2409",
+    "slug": "system-prompt-extraction-against-vision-language-models",
+    "title": "System Prompt Extraction against Vision-Language Models",
+    "summary": "Researchers show that confidential system prompts embedded in vision-language models can be extracted via crafted queries. The attack reveals proprietary model instructions without authorization.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak",
+      "infra_vuln"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model",
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Vision-Language Model"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.05070",
+        "publisher": "arXiv",
+        "title": "System Prompt Extraction against Vision-Language Models",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-extraction",
+      "vllm",
+      "data-leak"
+    ],
+    "created_at": "2026-12-04T20:25:55.367Z",
+    "updated_at": "2026-12-04T20:25:55.367Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "System Prompt Extraction against Vision-Language Models",
+        "source_url": "https://arxiv.org/abs/2612.05070",
+        "added_at": "2026-12-04T20:25:55.367Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof‑of‑concept extraction attack, no confirmed exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2408",
+    "slug": "hyenas-scalable-repository-wide-vulnerability-discovery-with",
+    "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+    "summary": "The authors present Hyenas, an agentic system that uses large language models to scan code repositories for vulnerabilities. The paper demonstrates the system’s ability to discover real bugs across multiple projects.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion",
+      "other"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Hyenas"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04546",
+        "publisher": "arXiv",
+        "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "vulnerability-discovery",
+      "ai-agents",
+      "repo-scan"
+    ],
+    "created_at": "2026-12-04T20:25:55.367Z",
+    "updated_at": "2026-12-04T20:25:55.367Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+        "source_url": "https://arxiv.org/abs/2612.04546",
+        "added_at": "2026-12-04T20:25:55.367Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrates AI-assisted vulnerability discovery, no known real-world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2407",
+    "slug": "typographic-response-jailbreak-exploits-safety-blind-spot-in",
+    "title": "Typographic Response Jailbreak Exploits Safety Blind Spot in Image Editing Models",
+    "summary": "Researchers demonstrated a technique where image editing models bypass textual safety filters by rendering prohibited responses directly as text within output images. The attack exploits safety alignment gaps between text generation and visual editing capabilities.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak",
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.05114",
+        "publisher": "arXiv",
+        "title": "Typographic Response Jailbreak: A Safety Blind Spot in Image Editing Models",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "image-editing",
+      "multimodal",
+      "typographic-attack"
+    ],
+    "created_at": "2026-12-04T20:25:55.367Z",
+    "updated_at": "2026-12-04T20:25:55.367Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "Typographic Response Jailbreak: A Safety Blind Spot in Image Editing Models",
+        "source_url": "https://arxiv.org/abs/2612.05114",
+        "added_at": "2026-12-04T20:25:55.367Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated proof of concept in academic research without known real-world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2406",
+    "slug": "enhanced-two-phase-membership-inference-attacks-on-large-lan",
+    "title": "Enhanced two‑phase membership inference attacks on large language models",
+    "summary": "The authors improve membership inference techniques to more reliably determine if specific data were used to train large language models. The attack is demonstrated on public models, but no real‑world breach is reported.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak",
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.05728",
+        "publisher": "arXiv",
+        "title": "Enhanced Two-Phase Membership Inference Attacks on Large Language Models",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "membership_inference",
+      "privacy",
+      "llm"
+    ],
+    "created_at": "2026-12-04T20:25:55.367Z",
+    "updated_at": "2026-12-04T20:25:55.367Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "Enhanced Two-Phase Membership Inference Attacks on Large Language Models",
+        "source_url": "https://arxiv.org/abs/2612.05728",
+        "added_at": "2026-12-04T20:25:55.367Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research‑level privacy attack on LLMs; no confirmed exploitation beyond the study.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2405",
+    "slug": "genwebsec-framework-uses-llm-agents-to-harden-web-applicatio",
+    "title": "GenWebSec framework uses LLM agents to harden web application firewalls",
+    "summary": "GenWebSec pairs LLM-based attack and defense agents in a loop to automatically generate and test web exploits, improving WAF rule sets. The study is a research prototype and does not report real-world deployment or exploitation.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion",
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.04641",
+        "publisher": "arXiv",
+        "title": "GenWebSec: Adaptive Web Application Firewall Hardening with Co-Evolving LLM Attack and Defense Agents",
+        "published_at": "2026-12-04"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "genwebsec",
+      "llm",
+      "waf"
+    ],
+    "created_at": "2026-12-04T20:25:55.367Z",
+    "updated_at": "2026-12-04T20:25:55.367Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "GenWebSec: Adaptive Web Application Firewall Hardening with Co-Evolving LLM Attack and Defense Agents",
+        "source_url": "https://arxiv.org/abs/2612.04641",
+        "added_at": "2026-12-04T20:25:55.367Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof‑of‑concept showing AI‑generated attacks against WAFs; no confirmed exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2403",
     "slug": "cve-2026-80326-ping-identity-pingidm-privilege-escalation-vi",
     "title": "CVE-2026-80326: Ping Identity PingIDM Privilege Escalation via Object Copying",
@@ -1186,6 +1531,61 @@
     ],
     "action": "",
     "severity_note": "Confirmed real-world data breach with customer information stolen.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2404",
+    "slug": "tokenbreak-attack-bypasses-ai-token-safeguards",
+    "title": "TokenBreak Attack bypasses AI token safeguards",
+    "summary": "The TokenBreak attack manipulates token processing in large language models to bypass safety mechanisms and cause unintended behavior. The paper demonstrates the technique but no real-world exploitation has been observed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak",
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://hiddenlayer.com/research/the-tokenbreak-attack",
+        "publisher": "HiddenLayer",
+        "title": "The TokenBreak Attack",
+        "published_at": "2026-12-03"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "tokenbreak",
+      "jailbreak"
+    ],
+    "created_at": "2026-12-04T20:25:55.367Z",
+    "updated_at": "2026-12-04T20:25:55.367Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "title": "The TokenBreak Attack",
+        "source_url": "https://hiddenlayer.com/research/the-tokenbreak-attack",
+        "added_at": "2026-12-04T20:25:55.367Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research demonstration of a token manipulation attack; no confirmed exploitation.",
     "cvss": null
   },
   {
