@@ -14482,9 +14482,15 @@
         "publisher": "SecurityWeek",
         "title": "An Unclassified CIA System Was Breached in a Cyberattack, AP Source Says",
         "published_at": "2026-11-24"
+      },
+      {
+        "url": "https://incidentdatabase.ai/cite/1856",
+        "publisher": "AI Incident Database",
+        "title": "AI Security-Testing Tool ARTEX Suspected in Breach of U.S. Intelligence Agencies' Unclassified Network",
+        "published_at": "2026-11-24"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -14494,7 +14500,7 @@
       "breach"
     ],
     "created_at": "2026-11-24T22:06:53.136Z",
-    "updated_at": "2026-11-24T22:51:37.814Z",
+    "updated_at": "2026-12-05T20:21:48.239Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -14508,6 +14514,12 @@
         "title": "Unclassified intel system hit by hackers, affecting CIA, ODNI",
         "source_url": "https://cyberscoop.com/cia-odni-osint-data-breach",
         "added_at": "2026-11-24T22:06:53.136Z"
+      },
+      {
+        "date": "2026-11-24",
+        "title": "Sources suspect an AI security-testing tool was used in the breach of intelligence agency networks",
+        "source_url": "https://incidentdatabase.ai/cite/1856",
+        "added_at": "2026-12-05T20:21:48.239Z"
       }
     ],
     "action": "",
@@ -18296,6 +18308,65 @@
     ],
     "action": "Update Ghostscript to the latest patched version.",
     "severity_note": "Disclosed vulnerability with a patch available.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2415",
+    "slug": "ai-coding-agent-exposed-credential-leading-to-data-leak-at-t",
+    "title": "AI Coding Agent Exposed Credential Leading to Data Leak at Together AI",
+    "summary": "Together AI reported that an AI coding agent committed an access credential to a public repository, allowing an unauthorized party to download customer prompt samples. The company launched an investigation with law enforcement.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak",
+      "supply_chain"
+    ],
+    "severity": 3,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "Together AI"
+    ],
+    "incident_date": "2026-11-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-21",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1852",
+        "publisher": "AI Incident Database",
+        "title": "AI Coding Agent Reportedly Exposed a Credential Used to Download Stored Customer Prompts at Model Host Together AI",
+        "published_at": "2026-11-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "together-ai",
+      "credential-leak",
+      "coding-agent",
+      "data-breach"
+    ],
+    "created_at": "2026-12-05T20:21:48.239Z",
+    "updated_at": "2026-12-05T20:21:48.239Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-21",
+        "title": "AI Coding Agent Reportedly Exposed a Credential Used to Download Stored Customer Prompts at Model Host Together AI",
+        "source_url": "https://incidentdatabase.ai/cite/1852",
+        "added_at": "2026-12-05T20:21:48.239Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed unauthorized access to customer prompt samples.",
     "cvss": null
   },
   {
@@ -33806,66 +33877,6 @@
     "cvss": 9.8
   },
   {
-    "id": "AIR-2026-1863",
-    "slug": "claude-code-inadvertently-leaks-credentials-to-public-reposi",
-    "title": "Claude Code Inadvertently Leaks Credentials to Public Repositories",
-    "summary": "Researchers demonstrated that an AI coding tool command accidentally saves files containing credentials to public repositories. Organizations utilizing the tool face potential exposure of sensitive internal data.",
-    "type": "attack_on_ai",
-    "categories": [
-      "data_leak"
-    ],
-    "severity": 1,
-    "targets": [
-      "Anthropic"
-    ],
-    "products": [
-      "Claude Code"
-    ],
-    "incident_date": "2026-11-10",
-    "incident_date_precision": "day",
-    "first_reported": "2026-11-10",
-    "sources": [
-      {
-        "url": "https://darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github",
-        "publisher": "Dark Reading",
-        "title": "AI Coding Agents Leak Thousands of Secrets to GitHub",
-        "published_at": "2026-11-10"
-      }
-    ],
-    "source_count": 1,
-    "confidence": 0.85,
-    "status": "published",
-    "origin": "news",
-    "tags": [
-      "claude-code",
-      "data-leak",
-      "credentials",
-      "git"
-    ],
-    "created_at": "2026-11-10T19:11:52.162Z",
-    "updated_at": "2026-11-25T00:00:46.523Z",
-    "lane": "research",
-    "state": "closed",
-    "closed_at": "2026-11-24",
-    "patch_status": "unknown",
-    "cve_ids": [],
-    "affected": [
-      "Claude Code"
-    ],
-    "fixed_in": [],
-    "timeline": [
-      {
-        "date": "2026-11-10",
-        "title": "AI Coding Agents Leak Thousands of Secrets to GitHub",
-        "source_url": "https://darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github",
-        "added_at": "2026-11-10T19:11:52.162Z"
-      }
-    ],
-    "action": "Review public repositories for accidentally committed credential files created by development tools.",
-    "severity_note": "Demonstrated research finding with no confirmed real-world exploitation metrics yet reported.",
-    "cvss": null
-  },
-  {
     "id": "AIR-2026-1862",
     "slug": "cve-2026-125321-pgedge-postgres-mcp-server-rate-limit-bypass",
     "title": "CVE-2026-125321: pgEdge Postgres MCP Server rate‑limit bypass via X‑Forwarded‑For",
@@ -42638,6 +42649,78 @@
     ],
     "action": "",
     "severity_note": "Confirmed real-world data breach with massive PII exposure.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-1863",
+    "slug": "claude-code-inadvertently-leaks-credentials-to-public-reposi",
+    "title": "Claude Code Inadvertently Leaks Credentials to Public Repositories",
+    "summary": "Researchers demonstrated that an AI coding tool command accidentally saves files containing credentials to public repositories. Organizations utilizing the tool face potential exposure of sensitive internal data.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude Code"
+    ],
+    "incident_date": "2026-11-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-02",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1846",
+        "publisher": "AI Incident Database",
+        "title": "Credentials Saved by Anthropic's Claude Code AI Coding Assistant Reportedly Appeared in Public Repositories",
+        "published_at": "2026-11-02"
+      },
+      {
+        "url": "https://darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github",
+        "publisher": "Dark Reading",
+        "title": "AI Coding Agents Leak Thousands of Secrets to GitHub",
+        "published_at": "2026-11-10"
+      }
+    ],
+    "source_count": 2,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "claude-code",
+      "data-leak",
+      "credentials",
+      "git"
+    ],
+    "created_at": "2026-11-10T19:11:52.162Z",
+    "updated_at": "2026-12-05T20:21:48.239Z",
+    "lane": "research",
+    "state": "closed",
+    "closed_at": "2026-11-24",
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [
+      "Claude Code"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-02",
+        "title": "Researchers discovered over thirty thousand distinct secrets exposed in public repositories due to the AI coding assistant",
+        "source_url": "https://incidentdatabase.ai/cite/1846",
+        "added_at": "2026-12-05T20:21:48.239Z"
+      },
+      {
+        "date": "2026-11-10",
+        "title": "AI Coding Agents Leak Thousands of Secrets to GitHub",
+        "source_url": "https://darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github",
+        "added_at": "2026-11-10T19:11:52.162Z"
+      }
+    ],
+    "action": "Review public repositories for accidentally committed credential files created by development tools.",
+    "severity_note": "Demonstrated research finding with no confirmed real-world exploitation metrics yet reported.",
     "cvss": null
   },
   {
@@ -57913,6 +57996,64 @@
     ],
     "action": "",
     "severity_note": "",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2414",
+    "slug": "european-commission-targeted-in-cyberattack-involving-ai-too",
+    "title": "European Commission Targeted in Cyberattack Involving AI Tool ARTEX",
+    "summary": "The European Commission confirmed it was targeted in a cyberattack involving the ARTEX AI system. The incident affected reimbursement tools and sensitive databases.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "infra_vuln"
+    ],
+    "severity": 3,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "ARTEX"
+    ],
+    "incident_date": "2026-10-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-10-22",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1847",
+        "publisher": "AI Incident Database",
+        "title": "EU Commission Reportedly Targeted in Cyberattack Involving AI Tool ARTEX",
+        "published_at": "2026-10-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "artex",
+      "cyberattack",
+      "european-commission"
+    ],
+    "created_at": "2026-12-05T20:21:48.239Z",
+    "updated_at": "2026-12-05T20:21:48.239Z",
+    "lane": "breach",
+    "state": "closed",
+    "closed_at": "2026-11-05",
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-10-22",
+        "title": "EU Commission Reportedly Targeted in Cyberattack Involving AI Tool ARTEX",
+        "source_url": "https://incidentdatabase.ai/cite/1847",
+        "added_at": "2026-12-05T20:21:48.239Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed cyberattack against the European Commission.",
     "cvss": null
   },
   {
@@ -125012,6 +125153,63 @@
     "action": "",
     "severity_note": "",
     "cvss": 9.6
+  },
+  {
+    "id": "AIR-2026-2413",
+    "slug": "florida-man-used-ai-cloned-voice-of-streamer-n3on-in-260k-cr",
+    "title": "Florida Man Used AI-Cloned Voice of Streamer N3ON in $260k Crypto Fraud",
+    "summary": "A Florida man used an AI-generated voice of online streamer N3ON to convince cryptocurrency project organizers to transfer $260,000. He pleaded guilty to money laundering and aggravated identity theft.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "deepfake_fraud",
+      "ai_phishing_social_engineering"
+    ],
+    "severity": 4,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-04-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-04-09",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1855",
+        "publisher": "AI Incident Database",
+        "title": "Port St. Lucie, Florida, Man Reportedly Used AI-Cloned Voice of Streamer N3ON in $260,000 Cryptocurrency Fraud",
+        "published_at": "2026-04-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "deepfake",
+      "voice-cloning",
+      "fraud",
+      "crypto"
+    ],
+    "created_at": "2026-12-05T20:21:48.239Z",
+    "updated_at": "2026-12-05T20:21:48.239Z",
+    "lane": "breach",
+    "state": "closed",
+    "closed_at": "2026-04-23",
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-04-09",
+        "title": "Port St. Lucie, Florida, Man Reportedly Used AI-Cloned Voice of Streamer N3ON in $260,000 Cryptocurrency Fraud",
+        "source_url": "https://incidentdatabase.ai/cite/1855",
+        "added_at": "2026-12-05T20:21:48.239Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world financial loss of $260,000.",
+    "cvss": null
   },
   {
     "id": "AIR-2026-1023",
