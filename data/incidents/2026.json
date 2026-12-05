@@ -1301,9 +1301,15 @@
         "publisher": "SecurityWeek",
         "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
         "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+        "published_at": "2026-12-05"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.96,
     "status": "published",
     "origin": "news",
@@ -1311,17 +1317,22 @@
       "veeam",
       "cve",
       "exploitation",
-      "critical"
+      "critical",
+      "CVE-2026-58072"
     ],
     "created_at": "2026-12-04T10:52:04.626Z",
-    "updated_at": "2026-12-04T15:21:45.020Z",
+    "updated_at": "2026-12-05T11:50:24.484Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
     "patch_status": "patched",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-58072"
+    ],
     "affected": [],
-    "fixed_in": [],
+    "fixed_in": [
+      "Veeam Service Provider Console 9.3.0.35057"
+    ],
     "timeline": [
       {
         "date": "2026-12-04",
