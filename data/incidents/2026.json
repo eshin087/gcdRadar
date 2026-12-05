@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2412",
+    "slug": "gl-inet-confirms-reverse-shell-connections-to-customer-route",
+    "title": "GL.iNet confirms reverse shell connections to customer routers during incident response",
+    "summary": "GL.iNet confirmed it opened reverse-shell connections to customer routers while handling a November security breach. The connections utilized an IP address that security researchers had previously flagged as suspicious.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "GL.iNet routers"
+    ],
+    "incident_date": "2026-11",
+    "incident_date_precision": "month",
+    "first_reported": "2026-12-05",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response",
+        "publisher": "BleepingComputer",
+        "title": "GL.iNet admits using reverse shells on routers during breach response",
+        "published_at": "2026-12-05"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "gl.inet",
+      "routers",
+      "reverse-shell",
+      "incident-response"
+    ],
+    "created_at": "2026-12-05T15:21:37.503Z",
+    "updated_at": "2026-12-05T15:21:37.503Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-05",
+        "title": "GL.iNet admits using reverse shells on routers during breach response",
+        "source_url": "https://bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response",
+        "added_at": "2026-12-05T15:21:37.503Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed unauthorized or unexpected remote access connections established by the vendor during breach response.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2411",
     "slug": "g-skill-website-compromised-to-distribute-backdoor-malware",
     "title": "G.SKILL website compromised to distribute backdoor malware",
