@@ -1,5 +1,415 @@
 [
   {
+    "id": "AIR-2026-2422",
+    "slug": "cve-2026-145676-litellm-authentication-bypass-via-password-h",
+    "title": "CVE-2026-145676: LiteLLM authentication bypass via password hash replay",
+    "summary": "LiteLLM before 1.83.0 contains an authentication bypass vulnerability allowing users to log in as others via exposed password hashes. Attackers can retrieve these hashes from specific endpoints and submit them to escalate privileges.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-12-06",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-06",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145676",
+        "publisher": "NVD",
+        "title": "CVE-2026-145676: LiteLLM before 1.83.0 contains an authentication bypass vulnerability that allows authenticated users to log in as other users by…",
+        "published_at": "2026-12-06"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145676",
+      "authentication-bypass",
+      "litellm"
+    ],
+    "created_at": "2026-12-06T02:40:42.609Z",
+    "updated_at": "2026-12-06T02:40:42.609Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-06",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-145676"
+    ],
+    "affected": [
+      "LiteLLM < 1.83.0"
+    ],
+    "fixed_in": [
+      "LiteLLM 1.83.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-06",
+        "title": "CVE-2026-145676: LiteLLM before 1.83.0 contains an authentication bypass vulnerability that allows authenticated users to log in as other users by…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145676",
+        "added_at": "2026-12-06T02:40:42.609Z"
+      }
+    ],
+    "action": "Update LiteLLM to version 1.83.0 or later.",
+    "severity_note": "Disclosed vulnerability with CVSS 8.6 and no confirmed exploitation.",
+    "cvss": 8.6
+  },
+  {
+    "id": "AIR-2026-2421",
+    "slug": "cve-2026-145671-berriai-litellm-request-blocklist-bypass-lea",
+    "title": "CVE-2026-145671: BerriAI LiteLLM request blocklist bypass leaks environment secrets",
+    "summary": "BerriAI LiteLLM features an incomplete request body blocklist that omits Azure Entra ID credential parameters. Authenticated users can query model endpoints to trigger error messages that leak internal master keys.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-12-06",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-06",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145671",
+        "publisher": "NVD",
+        "title": "CVE-2026-145671: BerriAI LiteLLM before 1.106.9, and later branches before 1.108.6, 1.109.1, and 1.110.0-rc.2, has an incomplete proxy…",
+        "published_at": "2026-12-06"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145671",
+      "litellm",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-06T02:40:42.609Z",
+    "updated_at": "2026-12-06T02:40:42.609Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-06",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-145671"
+    ],
+    "affected": [
+      "BerriAI LiteLLM < 1.106.9",
+      "BerriAI LiteLLM 1.108.x < 1.108.6",
+      "BerriAI LiteLLM 1.109.x < 1.109.1",
+      "BerriAI LiteLLM 1.110.0-rc.1 and earlier"
+    ],
+    "fixed_in": [
+      "1.106.9",
+      "1.108.6",
+      "1.109.1",
+      "1.110.0-rc.2"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-06",
+        "title": "CVE-2026-145671: BerriAI LiteLLM before 1.106.9, and later branches before 1.108.6, 1.109.1, and 1.110.0-rc.2, has an incomplete proxy…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145671",
+        "added_at": "2026-12-06T02:40:42.609Z"
+      }
+    ],
+    "action": "Update BerriAI LiteLLM to the latest fixed version.",
+    "severity_note": "High severity advisory with a patch and no confirmed wild exploitation.",
+    "cvss": 8.3
+  },
+  {
+    "id": "AIR-2026-2420",
+    "slug": "cve-2026-145675-berriai-litellm-authorization-flaw-in-key-in",
+    "title": "CVE-2026-145675: BerriAI LiteLLM authorization flaw in key info endpoint",
+    "summary": "BerriAI LiteLLM contains an authorization flaw in its key information endpoint, allowing certain non-admin virtual keys to access records of other userless keys. This can expose team configurations, allowed models, and budget data.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-12-06",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-06",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145675",
+        "publisher": "NVD",
+        "title": "CVE-2026-145675: BerriAI LiteLLM before 1.106.12, 1.108.x before 1.108.13, 1.109.x before 1.109.3, and 1.110.x before 1.110.2 contains an…",
+        "published_at": "2026-12-06"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145675",
+      "litellm",
+      "authorization-bypass"
+    ],
+    "created_at": "2026-12-06T02:40:42.609Z",
+    "updated_at": "2026-12-06T02:40:42.609Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-06",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-145675"
+    ],
+    "affected": [
+      "BerriAI LiteLLM < 1.106.12",
+      "BerriAI LiteLLM 1.108.x < 1.108.13",
+      "BerriAI LiteLLM 1.109.x < 1.109.3",
+      "BerriAI LiteLLM 1.110.x < 1.110.2"
+    ],
+    "fixed_in": [
+      "1.106.12",
+      "1.108.13",
+      "1.109.3",
+      "1.110.2"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-06",
+        "title": "CVE-2026-145675: BerriAI LiteLLM before 1.106.12, 1.108.x before 1.108.13, 1.109.x before 1.109.3, and 1.110.x before 1.110.2 contains an…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145675",
+        "added_at": "2026-12-06T02:40:42.609Z"
+      }
+    ],
+    "action": "Update BerriAI LiteLLM to the latest patched version.",
+    "severity_note": "Medium severity vulnerability with a fix and no exploitation.",
+    "cvss": 5.3
+  },
+  {
+    "id": "AIR-2026-2419",
+    "slug": "cve-2026-145674-berriai-litellm-cross-site-scripting-in-sso",
+    "title": "CVE-2026-145674: BerriAI LiteLLM cross-site scripting in SSO callback",
+    "summary": "BerriAI LiteLLM contains a reflected cross-site scripting vulnerability in its unauthenticated SSO callback endpoint. Attackers can leverage identity-provider claims to inject malicious scripts, enabling session cookie theft and account takeover.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-12-06",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-06",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145674",
+        "publisher": "NVD",
+        "title": "CVE-2026-145674: BerriAI LiteLLM from 1.65.5 before 1.85.0 contains a reflected cross-site scripting vulnerability in the unauthenticated…",
+        "published_at": "2026-12-06"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145674",
+      "litellm",
+      "xss",
+      "sso"
+    ],
+    "created_at": "2026-12-06T02:40:42.609Z",
+    "updated_at": "2026-12-06T02:40:42.609Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-06",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-145674"
+    ],
+    "affected": [
+      "BerriAI LiteLLM 1.65.5 to 1.84.x"
+    ],
+    "fixed_in": [
+      "1.85.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-06",
+        "title": "CVE-2026-145674: BerriAI LiteLLM from 1.65.5 before 1.85.0 contains a reflected cross-site scripting vulnerability in the unauthenticated…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145674",
+        "added_at": "2026-12-06T02:40:42.609Z"
+      }
+    ],
+    "action": "Update BerriAI LiteLLM to 1.85.0 or later.",
+    "severity_note": "Disclosed vulnerability with a fix and no exploitation.",
+    "cvss": 7.6
+  },
+  {
+    "id": "AIR-2026-2418",
+    "slug": "cve-2026-145672-berriai-litellm-unauthenticated-file-read-an",
+    "title": "CVE-2026-145672: BerriAI LiteLLM unauthenticated file read and privilege escalation",
+    "summary": "BerriAI LiteLLM Enterprise-licensed proxies contain an unauthenticated file read vulnerability via callback parameters. Remote attackers can read local files to obtain master and API keys, granting full administrative access.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-12-06",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-06",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
+        "publisher": "NVD",
+        "title": "CVE-2026-145672: BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an…",
+        "published_at": "2026-12-06"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145672",
+      "litellm",
+      "unauthenticated-file-read",
+      "cvss-10"
+    ],
+    "created_at": "2026-12-06T02:40:42.609Z",
+    "updated_at": "2026-12-06T02:40:42.609Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-06",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-145672"
+    ],
+    "affected": [
+      "BerriAI LiteLLM < 1.103.10",
+      "BerriAI LiteLLM 1.104.x < 1.104.8",
+      "BerriAI LiteLLM 1.105.x < 1.105.6",
+      "BerriAI LiteLLM 1.106.x < 1.106.5"
+    ],
+    "fixed_in": [
+      "1.103.10",
+      "1.104.8",
+      "1.105.6",
+      "1.106.5"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-06",
+        "title": "CVE-2026-145672: BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
+        "added_at": "2026-12-06T02:40:42.609Z"
+      }
+    ],
+    "action": "Update BerriAI LiteLLM to the latest patched version.",
+    "severity_note": "Critical rating with a fix and no confirmed exploitation.",
+    "cvss": 10
+  },
+  {
+    "id": "AIR-2026-2417",
+    "slug": "cve-2026-145673-berriai-litellm-credential-handling-flaw-all",
+    "title": "CVE-2026-145673: BerriAI LiteLLM credential handling flaw allows local file read",
+    "summary": "BerriAI LiteLLM contains an input validation flaw where authenticated users can pass specific credentials to request endpoints. This allows attackers to make the proxy read local files and send them to an external URL, potentially exposing master keys.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-12-06",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-06",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145673",
+        "publisher": "NVD",
+        "title": "CVE-2026-145673: BerriAI LiteLLM before 1.88.6, 1.89.x before 1.89.7, 1.90.x before 1.90.7, 1.91.x before 1.91.5, 1.92.x before 1.92.2, 1.93.x…",
+        "published_at": "2026-12-06"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145673",
+      "litellm",
+      "local-file-read"
+    ],
+    "created_at": "2026-12-06T02:40:42.609Z",
+    "updated_at": "2026-12-06T02:40:42.609Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-06",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-145673"
+    ],
+    "affected": [
+      "BerriAI LiteLLM < 1.88.6",
+      "BerriAI LiteLLM 1.89.x < 1.89.7",
+      "BerriAI LiteLLM 1.90.x < 1.90.7",
+      "BerriAI LiteLLM 1.91.x < 1.91.5",
+      "BerriAI LiteLLM 1.92.x < 1.92.2",
+      "BerriAI LiteLLM 1.93.x < 1.93.2",
+      "BerriAI LiteLLM 1.94.x < 1.94.3"
+    ],
+    "fixed_in": [
+      "1.88.6",
+      "1.89.7",
+      "1.90.7",
+      "1.91.5",
+      "1.92.2",
+      "1.93.2",
+      "1.94.3"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-06",
+        "title": "CVE-2026-145673: BerriAI LiteLLM before 1.88.6, 1.89.x before 1.89.7, 1.90.x before 1.90.7, 1.91.x before 1.91.5, 1.92.x before 1.92.2, 1.93.x…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145673",
+        "added_at": "2026-12-06T02:40:42.609Z"
+      }
+    ],
+    "action": "Update BerriAI LiteLLM to the latest patched version.",
+    "severity_note": "Disclosed vulnerability with vendor patches available and no confirmed wild exploitation.",
+    "cvss": 8.6
+  },
+  {
     "id": "AIR-2026-2416",
     "slug": "mixpanel-discloses-new-security-breach-impacting-customers",
     "title": "Mixpanel discloses new security breach impacting customers",
