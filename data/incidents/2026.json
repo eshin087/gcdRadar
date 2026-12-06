@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2423",
+    "slug": "unpatched-buffer-overflow-in-zoom-video-decoder",
+    "title": "Unpatched buffer overflow in Zoom video decoder",
+    "summary": "A security researcher disclosed an unpatched buffer overflow vulnerability within Zoom's in-house H.264 video decoder. Zoom closed the vulnerability report with an informative status without issuing a fix.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Zoom"
+    ],
+    "incident_date": "2026-12-06",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-06",
+    "sources": [
+      {
+        "url": "https://mrbruh.com/zoom",
+        "publisher": "mrbruh.com",
+        "title": "Finding a zero-day RCE in Zoom's custom video codec",
+        "published_at": "2026-12-06"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rce",
+      "buffer-overflow",
+      "zero-day",
+      "zoom"
+    ],
+    "created_at": "2026-12-06T14:21:41.438Z",
+    "updated_at": "2026-12-06T14:21:41.438Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-06",
+        "title": "Finding a zero-day RCE in Zoom's custom video codec",
+        "source_url": "https://mrbruh.com/zoom",
+        "added_at": "2026-12-06T14:21:41.438Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researcher with no known patch or real-world exploitation confirmed",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2422",
     "slug": "cve-2026-145676-litellm-authentication-bypass-via-password-h",
     "title": "CVE-2026-145676: LiteLLM authentication bypass via password hash replay",
