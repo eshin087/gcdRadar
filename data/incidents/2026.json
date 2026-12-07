@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2439",
+    "slug": "teamviewer-warns-customers-to-patch-max-severity-rce-vulnera",
+    "title": "TeamViewer warns customers to patch max severity RCE vulnerability chain",
+    "summary": "TeamViewer urged users to apply immediate patches for a chain of maximum severity vulnerabilities allowing remote code execution. No active exploitation was mentioned in the initial warning.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "TeamViewer"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain",
+        "publisher": "BleepingComputer",
+        "title": "TeamViewer urges customers to patch max severity RCE chain",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "teamviewer",
+      "rce",
+      "remote-code-execution"
+    ],
+    "created_at": "2026-12-07T12:28:52.057Z",
+    "updated_at": "2026-12-07T12:28:52.057Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "TeamViewer urges customers to patch max severity RCE chain",
+        "source_url": "https://bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain",
+        "added_at": "2026-12-07T12:28:52.057Z"
+      }
+    ],
+    "action": "Update TeamViewer to the latest patched version immediately.",
+    "severity_note": "Critical rating with a vendor fix available.",
+    "cvss": 9.8
+  },
+  {
     "id": "AIR-2026-2438",
     "slug": "nrg-energy-discloses-data-breach-exposing-customer-informati",
     "title": "NRG Energy Discloses Data Breach Exposing Customer Information",
@@ -1383,9 +1440,15 @@
         "publisher": "BleepingComputer",
         "title": "Mixpanel discloses new security breach impacting customers",
         "published_at": "2026-12-05"
+      },
+      {
+        "url": "https://securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack",
+        "publisher": "SecurityWeek",
+        "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+        "published_at": "2026-12-07"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -1395,7 +1458,7 @@
       "third-party"
     ],
     "created_at": "2026-12-05T20:41:24.470Z",
-    "updated_at": "2026-12-05T20:41:24.470Z",
+    "updated_at": "2026-12-07T12:28:52.057Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -3068,9 +3131,15 @@
         "publisher": "SecurityWeek",
         "title": "DoorDash User Information Compromised in AI-Assisted Attack",
         "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+        "publisher": "Have I Been Pwned",
+        "title": "DoorDash (2026) data breach exposes 273,905,108 accounts",
+        "published_at": "2026-12-07"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -3080,7 +3149,7 @@
       "ai-assisted-intrusion"
     ],
     "created_at": "2026-12-04T01:21:44.803Z",
-    "updated_at": "2026-12-04T12:06:41.432Z",
+    "updated_at": "2026-12-07T12:28:52.057Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -3100,6 +3169,12 @@
         "title": "Attackers accessed names, email addresses, phone numbers, and delivery locations.",
         "source_url": "https://securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack",
         "added_at": "2026-12-04T12:06:41.432Z"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Breach confirmed to affect over 273 million user accounts",
+        "source_url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+        "added_at": "2026-12-07T12:28:52.057Z"
       }
     ],
     "action": "",
