@@ -1971,9 +1971,15 @@
         "publisher": "CISA",
         "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) — Microsoft Azure API Management Incorrect Authorization Vulnerability",
         "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability",
+        "publisher": "BleepingComputer",
+        "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+        "published_at": "2026-12-07"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -1984,7 +1990,7 @@
       "authorization-bypass"
     ],
     "created_at": "2026-12-04T19:36:36.848Z",
-    "updated_at": "2026-12-04T19:36:36.848Z",
+    "updated_at": "2026-12-07T09:51:50.346Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -2000,6 +2006,12 @@
         "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) — Microsoft Azure API Management Incorrect Authorization Vulnerability",
         "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934",
         "added_at": "2026-12-04T19:36:36.848Z"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Exploitation confirmed to involve stealing API credentials",
+        "source_url": "https://bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability",
+        "added_at": "2026-12-07T09:51:50.346Z"
       }
     ],
     "action": "Apply mitigations in accordance with Microsoft vendor instructions and CISA guidance.",
