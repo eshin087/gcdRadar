@@ -1,5 +1,61 @@
 [
   {
+    "id": "AIR-2026-2438",
+    "slug": "nrg-energy-discloses-data-breach-exposing-customer-informati",
+    "title": "NRG Energy Discloses Data Breach Exposing Customer Information",
+    "summary": "Fortune 500 company NRG Energy disclosed a data breach involving stolen personal information. The attackers compromised customer data of an unknown number of individuals.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "NRG Energy"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information",
+        "publisher": "BleepingComputer",
+        "title": "NRG Energy discloses data breach exposing customer information",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "nrg-energy"
+    ],
+    "created_at": "2026-12-07T11:21:49.315Z",
+    "updated_at": "2026-12-07T11:21:49.315Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "NRG Energy discloses data breach exposing customer information",
+        "source_url": "https://bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information",
+        "added_at": "2026-12-07T11:21:49.315Z"
+      }
+    ],
+    "action": "Monitor accounts for potential misuse and follow notifications from NRG Energy.",
+    "severity_note": "A confirmed data breach affecting a named company.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2437",
     "slug": "keep-this-secret-how-confidentiality-instructions-reshape-se",
     "title": "Keep This Secret: How Confidentiality Instructions Reshape Secret Leakage",
@@ -1983,9 +2039,15 @@
         "publisher": "BleepingComputer",
         "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev",
+        "publisher": "SecurityWeek",
+        "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+        "published_at": "2026-12-07"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -1996,7 +2058,7 @@
       "authorization-bypass"
     ],
     "created_at": "2026-12-04T19:36:36.848Z",
-    "updated_at": "2026-12-07T09:51:50.346Z",
+    "updated_at": "2026-12-07T11:21:49.315Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
