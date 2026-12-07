@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-2447",
+    "slug": "hashicorp-github-breach-exposes-keys-used-to-publish-softwar",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "summary": "Hackers compromised two HashiCorp bot accounts to execute credential-stealing workflows across 12 repositories. The incident likely resulted in the theft of sensitive release-signing credentials.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Vault",
+      "Terraform"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software",
+        "publisher": "BleepingComputer",
+        "title": "HashiCorp GitHub breach exposes keys used to publish software",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "hashicorp",
+      "github",
+      "supply-chain",
+      "credential-theft",
+      "vault",
+      "terraform"
+    ],
+    "created_at": "2026-12-07T18:36:37.619Z",
+    "updated_at": "2026-12-07T18:36:37.619Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "HashiCorp GitHub breach exposes keys used to publish software",
+        "source_url": "https://bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software",
+        "added_at": "2026-12-07T18:36:37.619Z"
+      }
+    ],
+    "action": "Revoke and rotate any compromised release-signing keys and review repository access logs.",
+    "severity_note": "Confirmed compromise of repositories and bot accounts with potential exposure of signing keys.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2446",
     "slug": "cve-2026-145373-ssrf-vulnerability-in-attachment-tools-of-mc",
     "title": "CVE-2026-145373: SSRF vulnerability in attachment tools of MCP Atlassian",
@@ -387,9 +448,15 @@
         "publisher": "CyberScoop",
         "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+        "publisher": "The Hacker News",
+        "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+        "published_at": "2026-12-07"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -399,7 +466,7 @@
       "ai-assisted-intrusion"
     ],
     "created_at": "2026-12-07T14:06:40.867Z",
-    "updated_at": "2026-12-07T14:06:40.867Z",
+    "updated_at": "2026-12-07T18:36:37.619Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -413,6 +480,12 @@
         "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
         "source_url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools",
         "added_at": "2026-12-07T14:06:40.867Z"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Breach confirmed to affect Apereo CAS servers resulting in the theft of about 9,000 MFA secrets",
+        "source_url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+        "added_at": "2026-12-07T18:36:37.619Z"
       }
     ],
     "action": "",
@@ -1071,9 +1144,15 @@
         "publisher": "Dark Reading",
         "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145693",
+        "publisher": "CISA",
+        "title": "CVE-2026-145693: Microsoft Exchange Server — Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+        "published_at": "2026-12-07"
       }
     ],
-    "source_count": 7,
+    "source_count": 8,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -1081,10 +1160,11 @@
       "CVE-2026-145693",
       "zero-day",
       "active-exploitation",
-      "remote-code-execution"
+      "remote-code-execution",
+      "cisa-kev"
     ],
     "created_at": "2026-12-07T07:06:41.423Z",
-    "updated_at": "2026-12-07T16:21:40.614Z",
+    "updated_at": "2026-12-07T18:36:37.619Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -1108,6 +1188,12 @@
         "title": "Microsoft published mitigation advice for the actively exploited zero-day flaw.",
         "source_url": "https://bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks",
         "added_at": "2026-12-07T08:41:00.691Z"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145693",
+        "added_at": "2026-12-07T18:36:37.619Z"
       }
     ],
     "action": "Apply the official Microsoft mitigations for Outlook Web Access immediately.",
@@ -2573,9 +2659,15 @@
         "publisher": "SecurityWeek",
         "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks",
+        "publisher": "BleepingComputer",
+        "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+        "published_at": "2026-12-07"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -2586,7 +2678,7 @@
       "authorization-bypass"
     ],
     "created_at": "2026-12-04T19:36:36.848Z",
-    "updated_at": "2026-12-07T11:21:49.315Z",
+    "updated_at": "2026-12-07T18:36:37.619Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -3608,9 +3700,15 @@
         "publisher": "BleepingComputer",
         "title": "DoorDash hack allegedly exposed 274 million email addresses",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses",
+        "publisher": "TechCrunch",
+        "title": "DoorDash data breach leaks over 273M users' addresses",
+        "published_at": "2026-12-07"
       }
     ],
-    "source_count": 6,
+    "source_count": 7,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -3620,7 +3718,7 @@
       "ai-assisted-intrusion"
     ],
     "created_at": "2026-12-04T01:21:44.803Z",
-    "updated_at": "2026-12-07T14:57:23.085Z",
+    "updated_at": "2026-12-07T18:36:37.619Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
