@@ -1,5 +1,60 @@
 [
   {
+    "id": "AIR-2026-2440",
+    "slug": "apereo-breach-campaign-highlights-ai-assisted-intrusion-tact",
+    "title": "Apereo breach campaign highlights AI-assisted intrusion tactics",
+    "summary": "CrowdStrike research revealed an AI-assisted attack campaign that successfully breached three organizations within five days. The threat actor iteratively improved techniques through human feedback.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 3,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools",
+        "publisher": "CyberScoop",
+        "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "crowdstrike",
+      "apereo",
+      "ai-assisted-intrusion"
+    ],
+    "created_at": "2026-12-07T14:06:40.867Z",
+    "updated_at": "2026-12-07T14:06:40.867Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
+        "source_url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools",
+        "added_at": "2026-12-07T14:06:40.867Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world intrusion campaign against multiple organizations.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2439",
     "slug": "teamviewer-warns-customers-to-patch-max-severity-rce-vulnera",
     "title": "TeamViewer warns customers to patch max severity RCE vulnerability chain",
