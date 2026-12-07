@@ -1,5 +1,257 @@
 [
   {
+    "id": "AIR-2026-2446",
+    "slug": "cve-2026-145373-ssrf-vulnerability-in-attachment-tools-of-mc",
+    "title": "CVE-2026-145373: SSRF vulnerability in attachment tools of MCP Atlassian",
+    "summary": "A server-side request forgery vulnerability in MCP Atlassian before version 0.22.0 permits internal network reconnaissance via unvalidated attachment download URLs. A fix is available in version 0.22.0.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "MCP Atlassian"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373",
+        "publisher": "NVD",
+        "title": "CVE-2026-145373: MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira).",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145373",
+      "ssrf",
+      "mcp"
+    ],
+    "created_at": "2026-12-07T17:12:02.311Z",
+    "updated_at": "2026-12-07T17:12:02.311Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-07",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-145373"
+    ],
+    "affected": [
+      "MCP Atlassian < 0.22.0"
+    ],
+    "fixed_in": [
+      "MCP Atlassian 0.22.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "CVE-2026-145373: MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira).",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373",
+        "added_at": "2026-12-07T17:12:02.311Z"
+      }
+    ],
+    "action": "Update MCP Atlassian to version 0.22.0.",
+    "severity_note": "CVE advisory with high severity score and a patch; no exploitation confirmed.",
+    "cvss": 8.7
+  },
+  {
+    "id": "AIR-2026-2445",
+    "slug": "cve-2026-145477-cross-site-scripting-vulnerability-in-mcp-at",
+    "title": "CVE-2026-145477: Cross-site scripting vulnerability in MCP Atlassian",
+    "summary": "An unvalidated content storage flaw in MCP Atlassian prior to version 0.22.0 allows JavaScript injection via AI agent interactions. The vulnerability is fixed in version 0.22.0.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "MCP Atlassian"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145477",
+        "publisher": "NVD",
+        "title": "CVE-2026-145477: MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira).",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145477",
+      "xss",
+      "mcp"
+    ],
+    "created_at": "2026-12-07T17:12:02.311Z",
+    "updated_at": "2026-12-07T17:12:02.311Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-07",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-145477"
+    ],
+    "affected": [
+      "MCP Atlassian < 0.22.0"
+    ],
+    "fixed_in": [
+      "MCP Atlassian 0.22.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "CVE-2026-145477: MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira).",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145477",
+        "added_at": "2026-12-07T17:12:02.311Z"
+      }
+    ],
+    "action": "Update MCP Atlassian to version 0.22.0.",
+    "severity_note": "Disclosed medium vulnerability with a patch and no known exploitation.",
+    "cvss": 6.9
+  },
+  {
+    "id": "AIR-2026-2444",
+    "slug": "cve-2026-145476-jql-injection-vulnerability-in-mcp-atlassian",
+    "title": "CVE-2026-145476: JQL injection vulnerability in MCP Atlassian",
+    "summary": "An improper input parameterization flaw in MCP Atlassian before version 0.22.0 allows JQL injection and data exfiltration. The vulnerability has been resolved in version 0.22.0.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "MCP Atlassian"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145476",
+        "publisher": "NVD",
+        "title": "CVE-2026-145476: MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira).",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145476",
+      "jql",
+      "injection"
+    ],
+    "created_at": "2026-12-07T17:12:02.311Z",
+    "updated_at": "2026-12-07T17:12:02.311Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-07",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-145476"
+    ],
+    "affected": [
+      "MCP Atlassian < 0.22.0"
+    ],
+    "fixed_in": [
+      "MCP Atlassian 0.22.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "CVE-2026-145476: MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira).",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145476",
+        "added_at": "2026-12-07T17:12:02.311Z"
+      }
+    ],
+    "action": "Update MCP Atlassian to version 0.22.0.",
+    "severity_note": "Disclosed medium vulnerability with a patch and no known exploitation.",
+    "cvss": 6.9
+  },
+  {
+    "id": "AIR-2026-2443",
+    "slug": "cve-2026-77245-server-side-request-forgery-vulnerability-in",
+    "title": "CVE-2026-77245: Server-side request forgery vulnerability in MCP Atlassian",
+    "summary": "A server-side request forgery flaw in MCP Atlassian prior to version 0.22.0 allows attackers to make outbound HTTP requests via the icon_url parameter. The issue has been addressed in version 0.22.0.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "MCP Atlassian"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245",
+        "publisher": "NVD",
+        "title": "CVE-2026-77245: MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira).",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-77245",
+      "ssrf",
+      "mcp"
+    ],
+    "created_at": "2026-12-07T17:12:02.311Z",
+    "updated_at": "2026-12-07T17:12:02.311Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-07",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-77245"
+    ],
+    "affected": [
+      "MCP Atlassian < 0.22.0"
+    ],
+    "fixed_in": [
+      "MCP Atlassian 0.22.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "CVE-2026-77245: MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira).",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245",
+        "added_at": "2026-12-07T17:12:02.311Z"
+      }
+    ],
+    "action": "Update MCP Atlassian to version 0.22.0 or later.",
+    "severity_note": "CVE advisory with a high CVSS score and an available patch; no exploitation reported.",
+    "cvss": 8.7
+  },
+  {
     "id": "AIR-2026-2442",
     "slug": "unhcr-data-breach-exposes-personal-details-of-660-000-indivi",
     "title": "UNHCR data breach exposes personal details of 660,000 individuals",
