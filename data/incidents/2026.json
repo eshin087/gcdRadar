@@ -1,5 +1,395 @@
 [
   {
+    "id": "AIR-2026-2437",
+    "slug": "keep-this-secret-how-confidentiality-instructions-reshape-se",
+    "title": "Keep This Secret: How Confidentiality Instructions Reshape Secret Leakage",
+    "summary": "Researchers investigate how confidentiality instructions affect in-context secret leakage in language models across open-weight models. The study uses black-box attacks and white-box measures to show unintended disclosure risks.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06374",
+        "publisher": "arXiv",
+        "title": "Keep This Secret: How Confidentiality Instructions Reshape In-Context Secret Leakage",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data_leak",
+      "prompt_instructions",
+      "language_models"
+    ],
+    "created_at": "2026-12-07T09:21:46.484Z",
+    "updated_at": "2026-12-07T09:21:46.484Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "Keep This Secret: How Confidentiality Instructions Reshape In-Context Secret Leakage",
+        "source_url": "https://arxiv.org/abs/2612.06374",
+        "added_at": "2026-12-07T09:21:46.484Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2436",
+    "slug": "the-nullspace-attack-adversarial-perturbations-hiding-in-err",
+    "title": "The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes",
+    "summary": "Researchers introduce the NullSpace attack, showing that error codes on communication links in cyber-physical systems can guide adversaries to bypass integrity checks. The technique bypasses ML models combined with error codes.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06438",
+        "publisher": "arXiv",
+        "title": "The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "adversarial_evasion",
+      "cyber_physical_systems",
+      "satellites"
+    ],
+    "created_at": "2026-12-07T09:21:46.484Z",
+    "updated_at": "2026-12-07T09:21:46.484Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems",
+        "source_url": "https://arxiv.org/abs/2612.06438",
+        "added_at": "2026-12-07T09:21:46.484Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2435",
+    "slug": "phantom-robustness-gradient-evaluations-give-false-assurance",
+    "title": "Phantom Robustness: Gradient Evaluations Give False Assurance for Detectors",
+    "summary": "Researchers show that gradient evaluations give false assurance for motion-vector detectors of AI-generated video. The study demonstrates that standard robustness measures fail when adversaries alter clips.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06432",
+        "publisher": "arXiv",
+        "title": "Phantom Robustness: Gradient Evaluations Give False Assurance for Motion-Vector Detectors of AI-Generated Video",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "adversarial_evasion",
+      "video_detectors",
+      "gradient_attack"
+    ],
+    "created_at": "2026-12-07T09:21:46.484Z",
+    "updated_at": "2026-12-07T09:21:46.484Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "Phantom Robustness: Gradient Evaluations Give False Assurance for Motion-Vector Detectors of AI-Generated Video",
+        "source_url": "https://arxiv.org/abs/2612.06432",
+        "added_at": "2026-12-07T09:21:46.484Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2434",
+    "slug": "councilattack-red-teaming-llms-with-a-deliberative-council-o",
+    "title": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Multi-Turn Dialogues",
+    "summary": "Researchers introduce CouncilAttack, a closed-loop automated red-teaming framework where a council of attacker LLMs generates and refines multi-turn dialogue attacks. The paper demonstrates successful automated jailbreak testing on target models without real-world external exploitation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "CouncilAttack"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.07401",
+        "publisher": "arXiv",
+        "title": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "red-teaming",
+      "llm"
+    ],
+    "created_at": "2026-12-07T09:21:46.484Z",
+    "updated_at": "2026-12-07T09:21:46.484Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
+        "source_url": "https://arxiv.org/abs/2612.07401",
+        "added_at": "2026-12-07T09:21:46.484Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack framework with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2433",
+    "slug": "cryptanalytic-extraction-of-deeper-quantized-neural-networks",
+    "title": "Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64",
+    "summary": "Researchers analyze cryptanalytic model extraction attacks to recover neural network parameters from black-box queries. The study addresses limitations regarding network depth and evaluation precision for deployed models.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.07540",
+        "publisher": "arXiv",
+        "title": "Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "model-extraction",
+      "cryptanalysis",
+      "neural-networks"
+    ],
+    "created_at": "2026-12-07T09:21:46.484Z",
+    "updated_at": "2026-12-07T09:21:46.484Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64",
+        "source_url": "https://arxiv.org/abs/2612.07540",
+        "added_at": "2026-12-07T09:21:46.484Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research paper on cryptanalytic extraction of neural networks.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2432",
+    "slug": "adaptive-layer-skipping-defeats-unlearning-in-vision-languag",
+    "title": "Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models",
+    "summary": "Researchers demonstrate an inference-time attack that bypasses machine unlearning in vision-language models by adaptively changing processing layers. The technique recovers sensitive information that appeared inaccessible under standard decoding.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06638",
+        "publisher": "arXiv",
+        "title": "Too Many Paths to Forget: Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "machine-unlearning",
+      "vision-language-models",
+      "inference-attack"
+    ],
+    "created_at": "2026-12-07T09:21:46.484Z",
+    "updated_at": "2026-12-07T09:21:46.484Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "Too Many Paths to Forget: Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models",
+        "source_url": "https://arxiv.org/abs/2612.06638",
+        "added_at": "2026-12-07T09:21:46.484Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research finding on bypassing model unlearning via layer skipping.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2431",
+    "slug": "ambient-authority-and-cross-context-disclosure-drift-in-self",
+    "title": "Ambient Authority and Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+    "summary": "Researchers demonstrate that self-evolving LLM agents reusing memory notes across authorization contexts leak policy-denied data without any direct adversarial prompt or data poisoning. The study measures this ambient authority leakage across multiple open models.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model",
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.07857",
+        "publisher": "arXiv",
+        "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "llm-agents",
+      "ambient-authority",
+      "data-leak",
+      "memory-injection"
+    ],
+    "created_at": "2026-12-07T09:21:46.484Z",
+    "updated_at": "2026-12-07T09:21:46.484Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+        "source_url": "https://arxiv.org/abs/2612.07857",
+        "added_at": "2026-12-07T09:21:46.484Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research finding on ambient authority drift in LLM agents.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2430",
     "slug": "cve-2026-129817-apache-submarine-critical-authentication-byp",
     "title": "CVE-2026-129817: Apache Submarine Critical Authentication Bypass",
