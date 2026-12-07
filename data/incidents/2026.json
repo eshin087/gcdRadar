@@ -91,9 +91,15 @@
         "publisher": "SecurityWeek",
         "title": "Microsoft Warns of Exploited Exchange Zero-Day",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks",
+        "publisher": "BleepingComputer",
+        "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+        "published_at": "2026-12-07"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -104,11 +110,11 @@
       "remote-code-execution"
     ],
     "created_at": "2026-12-07T07:06:41.423Z",
-    "updated_at": "2026-12-07T07:51:40.771Z",
+    "updated_at": "2026-12-07T08:41:00.691Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
-    "patch_status": "unpatched",
+    "patch_status": "partial",
     "cve_ids": [
       "CVE-2026-145693"
     ],
@@ -122,9 +128,15 @@
         "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
         "source_url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
         "added_at": "2026-12-07T07:06:41.423Z"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Microsoft published mitigation advice for the actively exploited zero-day flaw.",
+        "source_url": "https://bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks",
+        "added_at": "2026-12-07T08:41:00.691Z"
       }
     ],
-    "action": "Monitor Microsoft advisories and apply mitigations as soon as an update is available.",
+    "action": "Apply the official Microsoft mitigations for Outlook Web Access immediately.",
     "severity_note": "Confirmed exploitation in the wild with CVSS 9.3.",
     "cvss": 9.3
   },
