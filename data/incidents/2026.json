@@ -136,24 +136,33 @@
         "publisher": "BleepingComputer",
         "title": "TeamViewer urges customers to patch max severity RCE chain",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+        "publisher": "The Hacker News",
+        "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+        "published_at": "2026-12-07"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
     "tags": [
       "teamviewer",
       "rce",
-      "remote-code-execution"
+      "remote-code-execution",
+      "CVE-2026-125690"
     ],
     "created_at": "2026-12-07T12:28:52.057Z",
-    "updated_at": "2026-12-07T12:28:52.057Z",
+    "updated_at": "2026-12-07T15:06:51.534Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
     "patch_status": "patched",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-125690"
+    ],
     "affected": [],
     "fixed_in": [],
     "timeline": [
@@ -162,6 +171,12 @@
         "title": "TeamViewer urges customers to patch max severity RCE chain",
         "source_url": "https://bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain",
         "added_at": "2026-12-07T12:28:52.057Z"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "The vulnerability is assigned CVE-2026-125690 with a maximum CVSS score of 10.0",
+        "source_url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+        "added_at": "2026-12-07T15:06:51.534Z"
       }
     ],
     "action": "Update TeamViewer to the latest patched version immediately.",
