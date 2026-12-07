@@ -1,5 +1,128 @@
 [
   {
+    "id": "AIR-2026-2430",
+    "slug": "cve-2026-129817-apache-submarine-critical-authentication-byp",
+    "title": "CVE-2026-129817: Apache Submarine Critical Authentication Bypass",
+    "summary": "Apache disclosed a critical unpatched vulnerability in Submarine that allows attackers to bypass API access restrictions. The issue stems from improper authentication mechanisms in the machine learning platform.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Apache Submarine"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+        "publisher": "The Hacker News",
+        "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.98,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-129817",
+      "authentication-bypass",
+      "machine-learning"
+    ],
+    "created_at": "2026-12-07T07:06:41.423Z",
+    "updated_at": "2026-12-07T07:06:41.423Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-129817"
+    ],
+    "affected": [
+      "Apache Submarine"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+        "source_url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+        "added_at": "2026-12-07T07:06:41.423Z"
+      }
+    ],
+    "action": "Restrict network access to the Apache Submarine API endpoints until a fix or mitigation is provided.",
+    "severity_note": "Critical rating of 9.8 with no patch planned.",
+    "cvss": 9.8
+  },
+  {
+    "id": "AIR-2026-2429",
+    "slug": "cve-2026-145693-microsoft-exchange-zero-day-under-active-att",
+    "title": "CVE-2026-145693: Microsoft Exchange Zero-Day Under Active Attack",
+    "summary": "Attackers are actively exploiting a zero-day vulnerability in the Outlook Web Access interface of on-premises Microsoft Exchange Server. A crafted email can execute malicious JavaScript in a victim's session.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Microsoft Exchange Server"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "publisher": "The Hacker News",
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.98,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-145693",
+      "zero-day",
+      "active-exploitation",
+      "remote-code-execution"
+    ],
+    "created_at": "2026-12-07T07:06:41.423Z",
+    "updated_at": "2026-12-07T07:06:41.423Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-145693"
+    ],
+    "affected": [
+      "Microsoft Exchange Server"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "source_url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "added_at": "2026-12-07T07:06:41.423Z"
+      }
+    ],
+    "action": "Monitor Microsoft advisories and apply mitigations as soon as an update is available.",
+    "severity_note": "Confirmed exploitation in the wild with CVSS 9.3.",
+    "cvss": 9.3
+  },
+  {
     "id": "AIR-2026-2428",
     "slug": "university-of-florida-researchers-demonstrate-prompt-injecti",
     "title": "University of Florida researchers demonstrate prompt injection in AI agent plans",
