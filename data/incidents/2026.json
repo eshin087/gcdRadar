@@ -395,9 +395,15 @@
         "publisher": "BleepingComputer",
         "title": "HashiCorp GitHub breach exposes keys used to publish software",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+        "publisher": "The Hacker News",
+        "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+        "published_at": "2026-12-08"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -410,7 +416,7 @@
       "terraform"
     ],
     "created_at": "2026-12-07T18:36:37.619Z",
-    "updated_at": "2026-12-07T18:36:37.619Z",
+    "updated_at": "2026-12-08T13:22:47.199Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -424,6 +430,12 @@
         "title": "HashiCorp GitHub breach exposes keys used to publish software",
         "source_url": "https://bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software",
         "added_at": "2026-12-07T18:36:37.619Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+        "source_url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+        "added_at": "2026-12-08T13:22:47.199Z"
       }
     ],
     "action": "Revoke and rotate any compromised release-signing keys and review repository access logs.",
@@ -893,9 +905,15 @@
         "publisher": "The Hacker News",
         "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690",
+        "publisher": "Help Net Security",
+        "title": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
+        "published_at": "2026-12-08"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -906,7 +924,7 @@
       "CVE-2026-125690"
     ],
     "created_at": "2026-12-07T12:28:52.057Z",
-    "updated_at": "2026-12-07T15:06:51.534Z",
+    "updated_at": "2026-12-08T13:22:47.199Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -928,6 +946,12 @@
         "title": "The vulnerability is assigned CVE-2026-125690 with a maximum CVSS score of 10.0",
         "source_url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
         "added_at": "2026-12-07T15:06:51.534Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
+        "source_url": "https://helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690",
+        "added_at": "2026-12-08T13:22:47.199Z"
       }
     ],
     "action": "Update TeamViewer to the latest patched version immediately.",
@@ -1520,9 +1544,21 @@
         "publisher": "CISA",
         "title": "CVE-2026-145693: Microsoft Exchange Server — Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+        "publisher": "The Hacker News",
+        "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+        "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://cert.europa.eu/publications/security-advisories/2026-023",
+        "publisher": "CERT-EU",
+        "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+        "published_at": "2026-12-08"
       }
     ],
-    "source_count": 8,
+    "source_count": 10,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -1534,7 +1570,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-07T07:06:41.423Z",
-    "updated_at": "2026-12-07T18:36:37.619Z",
+    "updated_at": "2026-12-08T13:22:47.199Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -1564,6 +1600,18 @@
         "title": "Added to the CISA KEV catalog (exploitation confirmed)",
         "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145693",
         "added_at": "2026-12-07T18:36:37.619Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+        "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+        "added_at": "2026-12-08T13:22:47.199Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+        "source_url": "https://cert.europa.eu/publications/security-advisories/2026-023",
+        "added_at": "2026-12-08T13:22:47.199Z"
       }
     ],
     "action": "Apply the official Microsoft mitigations for Outlook Web Access immediately.",
@@ -3994,9 +4042,15 @@
         "publisher": "BleepingComputer",
         "title": "Woolworths discloses data breach affecting 14 million Australians",
         "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach",
+        "publisher": "BleepingComputer",
+        "title": "Woolworths shuts down website, online shopping after new breach",
+        "published_at": "2026-12-08"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -4006,7 +4060,7 @@
       "retail"
     ],
     "created_at": "2026-12-04T05:06:41.045Z",
-    "updated_at": "2026-12-04T08:52:15.777Z",
+    "updated_at": "2026-12-08T13:22:47.199Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -4020,6 +4074,12 @@
         "title": "Woolworths Data Breach (Australia)",
         "source_url": "https://abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
         "added_at": "2026-12-04T05:06:41.045Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "Woolworths shuts down website, online shopping after new breach",
+        "source_url": "https://bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach",
+        "added_at": "2026-12-08T13:22:47.199Z"
       }
     ],
     "action": "",
