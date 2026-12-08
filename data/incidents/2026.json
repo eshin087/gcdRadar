@@ -1,5 +1,311 @@
 [
   {
+    "id": "AIR-2026-2453",
+    "slug": "interac-reports-data-breach-affecting-users",
+    "title": "Interac reports data breach affecting users",
+    "summary": "Interac announced a data breach affecting its systems and customers. The organisation is investigating the incident and notifying impacted individuals.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Interac"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://cbc.ca/player/play/video/9.7451235",
+        "publisher": "cbc.ca",
+        "title": "Interac reports AI-assisted data breach",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "interac",
+      "data-breach",
+      "financial"
+    ],
+    "created_at": "2026-12-08T02:10:06.808Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Interac reports AI-assisted data breach",
+        "source_url": "https://cbc.ca/player/play/video/9.7451235",
+        "added_at": "2026-12-08T02:10:06.808Z"
+      }
+    ],
+    "action": "Check for official notifications from Interac and monitor accounts for suspicious activity.",
+    "severity_note": "Confirmed data breach at a named financial service.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2452",
+    "slug": "hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor",
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+    "summary": "NHN Cloud confirmed a compromise of its infrastructure after attackers exploited vulnerabilities in NVIDIA GPU drivers. The breach affected the cloud computing company's hypervisor environment.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "NVIDIA GPU drivers"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach",
+        "publisher": "BleepingComputer",
+        "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "nhn-cloud",
+      "nvidia",
+      "hypervisor",
+      "breach"
+    ],
+    "created_at": "2026-12-08T02:10:06.808Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [
+      "NVIDIA GPU drivers"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+        "source_url": "https://bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach",
+        "added_at": "2026-12-08T02:10:06.808Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world exploitation resulting in an organizational breach.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2451",
+    "slug": "cve-2026-129298-mcp-searxng-credential-exposure-vulnerabilit",
+    "title": "CVE-2026-129298: mcp-searxng credential exposure vulnerability",
+    "summary": "mcp-searxng before 1.12.0 logs embedded credentials in configuration URLs to stderr and MCP notifications. This exposes sensitive information during startup and client connection.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "mcp-searxng"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129298",
+        "publisher": "NVD",
+        "title": "CVE-2026-129298: mcp-searxng is a Model Context Protocol server that gives AI assistants web search and URL-reading capabilities through SearXNG.",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-129298",
+      "credential-disclosure",
+      "mcp"
+    ],
+    "created_at": "2026-12-08T02:10:06.808Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-07",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-129298"
+    ],
+    "affected": [
+      "mcp-searxng < 1.12.0"
+    ],
+    "fixed_in": [
+      "mcp-searxng 1.12.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "CVE-2026-129298: mcp-searxng is a Model Context Protocol server that gives AI assistants web search and URL-reading capabilities through SearXNG.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129298",
+        "added_at": "2026-12-08T02:10:06.808Z"
+      }
+    ],
+    "action": "Update mcp-searxng to version 1.12.0 or later.",
+    "severity_note": "Disclosed vulnerability with a patch available and no confirmed exploitation.",
+    "cvss": 5.5
+  },
+  {
+    "id": "AIR-2026-2450",
+    "slug": "cve-2026-67534-frontmcp-package-installation-path-traversal",
+    "title": "CVE-2026-67534: FrontMCP package installation path traversal vulnerability",
+    "summary": "FrontMCP before 1.5.7 fails to properly validate package names during installation. This can allow path traversal and arbitrary file overwriting when installing malicious packages.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "FrontMCP"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67534",
+        "publisher": "NVD",
+        "title": "CVE-2026-67534: FrontMCP is a TypeScript-first framework for the Model Context Protocol (MCP).",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-67534",
+      "path-traversal",
+      "mcp"
+    ],
+    "created_at": "2026-12-08T02:10:06.808Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-07",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-67534"
+    ],
+    "affected": [
+      "FrontMCP < 1.5.7"
+    ],
+    "fixed_in": [
+      "FrontMCP 1.5.7"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "CVE-2026-67534: FrontMCP is a TypeScript-first framework for the Model Context Protocol (MCP).",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67534",
+        "added_at": "2026-12-08T02:10:06.808Z"
+      }
+    ],
+    "action": "Update FrontMCP to version 1.5.7 or later.",
+    "severity_note": "Disclosed vulnerability with a patch available and no confirmed exploitation.",
+    "cvss": 8.4
+  },
+  {
+    "id": "AIR-2026-2449",
+    "slug": "cve-2026-67533-frontmcp-spec-poller-url-bypass-vulnerability",
+    "title": "CVE-2026-67533: FrontMCP spec poller URL bypass vulnerability",
+    "summary": "FrontMCP before 1.5.6 allows attackers to bypass safe fetch protections in the OpenAPI spec poller. This requires polling to be enabled with an untrusted URL.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "FrontMCP"
+    ],
+    "incident_date": "2026-12-07",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67533",
+        "publisher": "NVD",
+        "title": "CVE-2026-67533: FrontMCP is a TypeScript-first framework for the Model Context Protocol (MCP).",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-67533",
+      "ssrf",
+      "mcp"
+    ],
+    "created_at": "2026-12-08T02:10:06.808Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-07",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-67533"
+    ],
+    "affected": [
+      "FrontMCP < 1.5.6"
+    ],
+    "fixed_in": [
+      "FrontMCP 1.5.6"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "title": "CVE-2026-67533: FrontMCP is a TypeScript-first framework for the Model Context Protocol (MCP).",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67533",
+        "added_at": "2026-12-08T02:10:06.808Z"
+      }
+    ],
+    "action": "Update FrontMCP to version 1.5.6 or later.",
+    "severity_note": "Disclosed vulnerability with a patch available and no confirmed exploitation.",
+    "cvss": 5.9
+  },
+  {
     "id": "AIR-2026-2448",
     "slug": "cve-2026-140117-open-webui-prompt-injection-and-unauthorized",
     "title": "CVE-2026-140117: Open WebUI prompt injection and unauthorized fetch vulnerability",
@@ -2729,9 +3035,15 @@
         "publisher": "BleepingComputer",
         "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+        "publisher": "Dark Reading",
+        "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+        "published_at": "2026-12-07"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -2742,11 +3054,11 @@
       "authorization-bypass"
     ],
     "created_at": "2026-12-04T19:36:36.848Z",
-    "updated_at": "2026-12-07T18:36:37.619Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
-    "patch_status": "partial",
+    "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-139934"
     ],
@@ -2764,9 +3076,15 @@
         "title": "Exploitation confirmed to involve stealing API credentials",
         "source_url": "https://bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability",
         "added_at": "2026-12-07T09:51:50.346Z"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "CISA adds Azure API Management flaw to KEV catalog and notes Microsoft issued a platform-side fix in November",
+        "source_url": "https://darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+        "added_at": "2026-12-08T02:10:06.808Z"
       }
     ],
-    "action": "Apply mitigations in accordance with Microsoft vendor instructions and CISA guidance.",
+    "action": "Deploy the November platform-side fix to all Azure API Management instances",
     "severity_note": "Exploitation confirmed in the wild by CISA KEV.",
     "cvss": 9.8
   },
@@ -9198,9 +9516,15 @@
         "publisher": "Dark Reading",
         "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
         "published_at": "2026-12-02"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks",
+        "publisher": "BleepingComputer",
+        "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+        "published_at": "2026-12-07"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -9210,7 +9534,7 @@
       "supply-chain"
     ],
     "created_at": "2026-12-01T13:21:42.283Z",
-    "updated_at": "2026-12-02T22:37:35.271Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -9230,9 +9554,15 @@
         "title": "Platform removes 3500 malicious pages pushing fake game cheat malware",
         "source_url": "https://darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
         "added_at": "2026-12-02T22:37:35.271Z"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Hackers flood GitHub with fake Windows application repositories distributing infostealer malware",
+        "source_url": "https://bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks",
+        "added_at": "2026-12-08T02:10:06.808Z"
       }
     ],
-    "action": "",
+    "action": "Increase monitoring of GitHub repositories for fake Windows applications and block malicious ones",
     "severity_note": "Confirmed active malware distribution campaign.",
     "cvss": null
   },
@@ -18608,10 +18938,10 @@
       "donor_info"
     ],
     "created_at": "2026-11-23T23:40:44.767Z",
-    "updated_at": "2026-11-23T23:40:44.767Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -18727,10 +19057,10 @@
       "php"
     ],
     "created_at": "2026-11-23T22:36:38.953Z",
-    "updated_at": "2026-11-23T22:36:38.953Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-126714"
@@ -18787,10 +19117,10 @@
       "ai‑assisted"
     ],
     "created_at": "2026-11-23T22:21:47.717Z",
-    "updated_at": "2026-11-23T22:21:47.717Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18843,10 +19173,10 @@
       "privacy"
     ],
     "created_at": "2026-11-23T22:21:47.717Z",
-    "updated_at": "2026-11-23T22:21:47.717Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18902,10 +19232,10 @@
       "supply-chain"
     ],
     "created_at": "2026-11-23T22:06:45.927Z",
-    "updated_at": "2026-11-23T22:06:45.927Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18958,10 +19288,10 @@
       "runtime_verification"
     ],
     "created_at": "2026-11-23T21:40:35.111Z",
-    "updated_at": "2026-11-23T21:40:35.111Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19013,10 +19343,10 @@
       "weight_editing"
     ],
     "created_at": "2026-11-23T21:40:35.111Z",
-    "updated_at": "2026-11-23T21:40:35.111Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19071,10 +19401,10 @@
       "data_poisoning"
     ],
     "created_at": "2026-11-23T21:40:35.111Z",
-    "updated_at": "2026-11-23T21:40:35.111Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19606,10 +19936,10 @@
       "phparsershell"
     ],
     "created_at": "2026-11-23T14:07:08.468Z",
-    "updated_at": "2026-11-23T14:07:08.468Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19664,10 +19994,10 @@
       "critical"
     ],
     "created_at": "2026-11-23T13:51:34.291Z",
-    "updated_at": "2026-11-23T13:51:34.291Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-134814"
@@ -19794,10 +20124,10 @@
       "government"
     ],
     "created_at": "2026-11-23T12:20:09.656Z",
-    "updated_at": "2026-11-23T12:20:09.656Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -19851,10 +20181,10 @@
       "bromcom"
     ],
     "created_at": "2026-11-23T11:35:45.945Z",
-    "updated_at": "2026-11-23T11:35:45.945Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -20061,10 +20391,10 @@
       "ai-assisted-attack"
     ],
     "created_at": "2026-11-23T08:51:42.625Z",
-    "updated_at": "2026-11-23T08:51:42.625Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -20249,10 +20579,10 @@
       "remote-access"
     ],
     "created_at": "2026-11-22T18:51:49.594Z",
-    "updated_at": "2026-11-23T10:21:39.048Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -20318,10 +20648,10 @@
       "credit-card"
     ],
     "created_at": "2026-11-22T15:51:26.352Z",
-    "updated_at": "2026-11-23T13:06:50.238Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -20387,10 +20717,10 @@
       "openrouter"
     ],
     "created_at": "2026-11-22T06:21:41.735Z",
-    "updated_at": "2026-11-23T20:06:54.337Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -20701,10 +21031,10 @@
       "microsoft"
     ],
     "created_at": "2026-11-21T18:06:47.028Z",
-    "updated_at": "2026-11-23T10:51:34.261Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -20830,10 +21160,10 @@
       "malware"
     ],
     "created_at": "2026-11-21T15:25:45.844Z",
-    "updated_at": "2026-11-23T11:51:35.554Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -21760,10 +22090,10 @@
       "universities"
     ],
     "created_at": "2026-11-20T17:51:38.694Z",
-    "updated_at": "2026-11-23T10:51:34.261Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -22549,10 +22879,10 @@
       "CVE-2026-134624"
     ],
     "created_at": "2026-11-20T09:21:21.282Z",
-    "updated_at": "2026-11-23T15:21:27.812Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "no_fix_needed",
     "cve_ids": [
       "CVE-2026-134624"
@@ -33365,10 +33695,10 @@
       "CVE-2026-84869"
     ],
     "created_at": "2026-11-11T23:11:05.000Z",
-    "updated_at": "2026-11-23T12:51:49.650Z",
+    "updated_at": "2026-12-08T02:10:06.808Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-07",
     "patch_status": "no_fix_needed",
     "cve_ids": [
       "CVE-2026-84869"
