@@ -1,5 +1,122 @@
 [
   {
+    "id": "AIR-2026-2455",
+    "slug": "attacking-llms-with-shared-backbone-decision-models-demonstr",
+    "title": "Attacking LLMs with Shared-backbone Decision Models Demonstrates New Jailbreak Technique",
+    "summary": "Researchers show that decision models sharing a backbone with large language models can be used as low‑cost surrogates to perform jailbreak and prompt‑injection attacks. The paper provides a proof‑of‑concept but reports no real‑world exploitation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak",
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11370",
+        "publisher": "arXiv",
+        "title": "Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.92,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "prompt-injection",
+      "decision-model",
+      "surrogate"
+    ],
+    "created_at": "2026-12-08T21:03:53.303Z",
+    "updated_at": "2026-12-08T21:03:53.303Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models",
+        "source_url": "https://arxiv.org/abs/2612.11370",
+        "added_at": "2026-12-08T21:03:53.303Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof‑of‑concept attack without known exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2454",
+    "slug": "charset-induced-smuggling-attack-on-llm-application-pipeline",
+    "title": "Charset‑Induced Smuggling Attack on LLM Application Pipelines",
+    "summary": "The study reveals charset‑processing gaps between security scanners and downstream LLM applications that enable smuggling attacks. It demonstrates the technique on systems such as SkillSpector and LlamaIndex, showing how crafted inputs can bypass defenses.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model",
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SkillSpector",
+      "LlamaIndex"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.10582",
+        "publisher": "arXiv",
+        "title": "What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version)",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "charset",
+      "smuggling",
+      "llm",
+      "adversarial_evasion"
+    ],
+    "created_at": "2026-12-08T21:03:53.303Z",
+    "updated_at": "2026-12-08T21:03:53.303Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM Application Pipelines (Extended Version)",
+        "source_url": "https://arxiv.org/abs/2612.10582",
+        "added_at": "2026-12-08T21:03:53.303Z"
+      }
+    ],
+    "action": "Mitigate charset handling mismatches in scanners and downstream consumers",
+    "severity_note": "research proof‑of‑concept attack, no known exploitation",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2453",
     "slug": "interac-reports-data-breach-affecting-users",
     "title": "Interac reports data breach affecting users",
