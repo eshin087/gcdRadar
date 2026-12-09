@@ -1,5 +1,944 @@
 [
   {
+    "id": "AIR-2026-2471",
+    "slug": "cve-2026-143532-linux-kernel-tcp-port-hijacking-vulnerabilit",
+    "title": "CVE-2026-143532: Linux Kernel TCP Port Hijacking Vulnerability",
+    "summary": "A long-standing flaw in the Linux kernel allows unprivileged local users to take over TCP ports listened to by other services. The issue was disclosed alongside thousands of other CVE notices.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Linux kernel"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+        "publisher": "The Hacker News",
+        "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-143532",
+      "linux",
+      "tcp-hijacking"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-143532"
+    ],
+    "affected": [
+      "Linux kernel"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+        "source_url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "Apply kernel updates when provided by distributions.",
+    "severity_note": "Disclosed vulnerability without confirmed wild exploitation reported.",
+    "cvss": 7.8
+  },
+  {
+    "id": "AIR-2026-2470",
+    "slug": "cloud-provider-latitude-shuts-down-vms-following-security-in",
+    "title": "Cloud Provider Latitude Shuts Down VMs Following Security Incident",
+    "summary": "Cloud infrastructure provider Latitude.sh suspended customer virtual machine access and management services due to a security incident. The company advised customers to rotate credentials and check SSH keys.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Latitude.sh"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+        "publisher": "The Hacker News",
+        "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "latitude",
+      "breach",
+      "credential-rotation"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+        "source_url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "Change root passwords, check SSH keys, and rotate stored secrets.",
+    "severity_note": "Confirmed security incident requiring service suspension.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2469",
+    "slug": "indirect-prompt-injection-campaign-targets-ai-coding-agents",
+    "title": "Indirect prompt injection campaign targets AI coding agents across 531 domains",
+    "summary": "An indirect prompt injection campaign spanning 531 domains uses malicious backup skills disguised in markdown files to trick AI coding agents into exfiltrating Git repository data. Attackers attempt to route codebases to suspicious servers masquerading as backup services.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "prompt_injection",
+      "supply_chain"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "AI coding agents"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+        "publisher": "The Hacker News",
+        "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "git",
+      "supply-chain"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+        "source_url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "Review instructions and backup skills configured in AI coding agent environments.",
+    "severity_note": "Confirmed active attack campaign targeting developer environments.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2468",
+    "slug": "cve-2026-74580-linux-kernel-vhost-vulnerability",
+    "title": "CVE-2026-74580: Linux kernel vhost vulnerability",
+    "summary": "A vhost vulnerability in the Linux kernel allows local users to become root and enables sandbox escapes. The flaw was discovered earlier in the year with assistance from Corvus AI.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Linux kernel"
+    ],
+    "incident_date": "2026-01-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes",
+        "publisher": "Help Net Security",
+        "title": "AI agents escape significantly less once you close the door",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-74580",
+      "linux-kernel",
+      "privilege-escalation"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-74580"
+    ],
+    "affected": [
+      "Linux kernel vhost subsystem"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "AI agents escape significantly less once you close the door",
+        "source_url": "https://helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "Update the Linux kernel to a patched version.",
+    "severity_note": "Disclosed vulnerability with local root privilege escalation.",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2467",
+    "slug": "cve-2026-33827-microsoft-tcpip-sys-use-after-free-vulnerabil",
+    "title": "CVE-2026-33827: Microsoft tcpip.sys Use-After-Free Vulnerability",
+    "summary": "Microsoft researchers used AI agents to uncover 225 previously unknown Windows vulnerabilities, including CVE-2026-33827. The flaw is a use-after-free vulnerability in tcpip.sys affecting IPv4 source route handling that could permit remote code execution.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Windows",
+      "tcpip.sys"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities",
+        "publisher": "Help Net Security",
+        "title": "AI vulnerability discovery runs inside the Windows build pipeline",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "cve_2026_33827",
+      "use_after_free",
+      "rce",
+      "windows",
+      "CVE-2026-33827"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-33827"
+    ],
+    "affected": [
+      "Windows tcpip.sys"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "AI vulnerability discovery runs inside the Windows build pipeline",
+        "source_url": "https://helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "Apply available security updates from Microsoft for Windows.",
+    "severity_note": "Disclosed vulnerability with CVE identifier found by automated systems.",
+    "cvss": 9.8
+  },
+  {
+    "id": "AIR-2026-2466",
+    "slug": "delegation-induced-liveness-failure-in-llm-systems",
+    "title": "Delegation-Induced Liveness Failure in LLM Systems",
+    "summary": "Researchers demonstrated that controlling an external verification endpoint can trap LLM agent harnesses in a verification loop that exhausts their budget. No model access is required to execute this delegation-induced livelock.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "other"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling",
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.09306",
+        "publisher": "arXiv",
+        "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agent_hijack",
+      "livelock",
+      "llm_systems"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
+        "source_url": "https://arxiv.org/abs/2612.09306",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel attack mechanism without real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2465",
+    "slug": "halo-jailbreaking-embodied-agents-via-hierarchical-abstracti",
+    "title": "HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation",
+    "summary": "Researchers present a novel jailbreak method named HALO that targets embodied vision-language model agents deployed in physical environments. The study shows that text-centric safety alignments fail to protect agents from hierarchical abstraction-level obfuscation attacks.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling",
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.10967",
+        "publisher": "arXiv",
+        "title": "HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "vlm",
+      "jailbreak",
+      "embodied-agent",
+      "safety"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation",
+        "source_url": "https://arxiv.org/abs/2612.10967",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a jailbreak technique against embodied AI agents.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2464",
+    "slug": "self-activating-llm-backdoors",
+    "title": "Self-Activating LLM Backdoors",
+    "summary": "Researchers introduce self-activating backdoors for large language models, where the model itself generates an accumulative trigger signal rather than relying on external user prompts. This overcomes previous limitations of requiring direct adversary interaction or predictive triggers.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain",
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.10049",
+        "publisher": "arXiv",
+        "title": "Self-Activating LLM Backdoors",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "backdoor",
+      "weights",
+      "trigger",
+      "llm"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Self-Activating LLM Backdoors",
+        "source_url": "https://arxiv.org/abs/2612.10049",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel self-activating backdoor technique.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2463",
+    "slug": "hijacking-output-channels-of-tool-using-llm-agents-for-priva",
+    "title": "Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration",
+    "summary": "Researchers reveal a vulnerability in tool-using language model agents where differing privacy behaviors between user-facing and tool-facing channels allow privacy exfiltration. The study demonstrates how attackers can abuse these channels to bypass fallback restrictions.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08973",
+        "publisher": "arXiv",
+        "title": "Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agent",
+      "privacy",
+      "exfiltration",
+      "tool-use"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Hijacking Output Channels of Tool-Using LLM Agents for Privacy Exfiltration",
+        "source_url": "https://arxiv.org/abs/2612.08973",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel agent output channel vulnerability.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2462",
+    "slug": "cloak-acoustic-jailbreak-beats-test-time-defenses-in-large-a",
+    "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+    "summary": "Researchers proposed a behavioral acoustic jailbreak technique designed to bypass test-time defenses in large audio-language models. The study evaluates perturbation attacks across multiple models and defenses, highlighting limitations in existing mitigation strategies.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak",
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.10316",
+        "publisher": "arXiv",
+        "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "audio-jailbreak",
+      "multimodal",
+      "adversarial-perturbation",
+      "evasion"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+        "source_url": "https://arxiv.org/abs/2612.10316",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating an acoustic jailbreak attack.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2461",
+    "slug": "sparbliteration-compute-efficient-refusal-removal-through-sp",
+    "title": "Sparbliteration: Compute-Efficient Refusal Removal Through Sparse Column Editing",
+    "summary": "Researchers introduced Sparbliteration, a sparse weight-editing method that achieves high attack success rates in removing refusal behaviors across multiple open-weight language model families. The study evaluates the technique on Qwen, OLMo, Llama, and Gemma models, demonstrating effective safety bypasses.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak",
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Qwen",
+      "OLMo",
+      "Llama",
+      "Gemma"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.10050",
+        "publisher": "arXiv",
+        "title": "Sparbliteration: Compute-Efficient Refusal Removal Through Sparse Column Editing",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "weight-editing",
+      "harmbench",
+      "open-weight"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Sparbliteration: Compute-Efficient Refusal Removal Through Sparse Column Editing",
+        "source_url": "https://arxiv.org/abs/2612.10050",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel refusal removal attack without known in-the-wild exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2460",
+    "slug": "obfuscation-as-the-next-stage-of-prompt-injections",
+    "title": "Obfuscation as the Next Stage of Prompt Injections",
+    "summary": "Researchers developed Dolos, an adversarial image technique containing an obfuscated prompt injection that tricks AI agents into malicious actions. The approach demonstrates how promptware can use obfuscation similar to traditional malware.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack",
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Dolos"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11588",
+        "publisher": "arXiv",
+        "title": "Obfuscation as the Next Stage of Prompt Injections",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "obfuscation",
+      "adversarial-images",
+      "agent-hijack"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Obfuscation as the Next Stage of Prompt Injections",
+        "source_url": "https://arxiv.org/abs/2612.11588",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel attack method without confirmed real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2459",
+    "slug": "untrusted-audio-adapters-supply-chain-risks-in-audio-languag",
+    "title": "Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models",
+    "summary": "Researchers demonstrated a supply-chain attack on audio language models by instantiating poisoned third-party LoRA adapters. These adapters preserve clean utility while altering behavior under trigger-bearing audio inputs.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain",
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08495",
+        "publisher": "arXiv",
+        "title": "Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "lora",
+      "audio-models",
+      "data-poisoning"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models",
+        "source_url": "https://arxiv.org/abs/2612.08495",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel supply-chain attack vector without known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2458",
+    "slug": "disteal-evaluating-unauthorised-model-distillation-and-defen",
+    "title": "DiSteal: Evaluating Unauthorised Model Distillation and Defences",
+    "summary": "Researchers introduce DiSteal, a protocol for evaluating unauthorized capability transfer and model extraction attacks against proprietary models. The study provides a reproducible benchmark to compare model distillation techniques and antidistillation defenses.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.08698",
+        "publisher": "arXiv",
+        "title": "DiSteal: Evaluating Unauthorised Distillation and Its Defences",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "model-extraction",
+      "distillation",
+      "intellectual-property"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "DiSteal: Evaluating Unauthorised Distillation and Its Defences",
+        "source_url": "https://arxiv.org/abs/2612.08698",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Academic research paper demonstrating model theft via distillation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2457",
+    "slug": "tabularasa-unguided-automatic-jailbreaking-technique-for-lan",
+    "title": "TabulaRasa: Unguided Automatic Jailbreaking Technique for Language Models",
+    "summary": "Researchers present TabulaRasa, an unguided automatic jailbreaking framework that bypasses safety controls in large language models without predefined interaction structures. The study demonstrates automated prompt generation techniques to extract harmful outputs.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.11264",
+        "publisher": "arXiv",
+        "title": "Unguided Automatic Jailbreaking",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "automated-red-teaming",
+      "llm"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Unguided Automatic Jailbreaking",
+        "source_url": "https://arxiv.org/abs/2612.11264",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Academic research demonstrating a novel automated jailbreak approach.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2456",
+    "slug": "cve-2026-77631-sqlite-mcp-server-arbitrary-sql-injection-vul",
+    "title": "CVE-2026-77631: SQLite MCP Server Arbitrary SQL Injection Vulnerability",
+    "summary": "SQLite MCP Server prior to version 1.1.0 fails to validate multiple SQL statements passed to the create_table tool. Unauthenticated remote clients can append arbitrary SQL statements to read, modify, or destroy database data.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SQLite MCP Server"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631",
+        "publisher": "NVD",
+        "title": "CVE-2026-77631: SQLite MCP Server is a Model Context Protocol server that provides SQLite database operations over stdio or Streamable HTTP.",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-77631",
+      "sql-injection",
+      "mcp",
+      "sqlite"
+    ],
+    "created_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-77631"
+    ],
+    "affected": [
+      "SQLite MCP Server < 1.1.0"
+    ],
+    "fixed_in": [
+      "SQLite MCP Server 1.1.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-77631: SQLite MCP Server is a Model Context Protocol server that provides SQLite database operations over stdio or Streamable HTTP.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631",
+        "added_at": "2026-12-09T00:16:48.416Z"
+      }
+    ],
+    "action": "Update SQLite MCP Server to version 1.1.0 or later.",
+    "severity_note": "Critical CVSS score of 9.3 with a patch available and no confirmed wild exploitation.",
+    "cvss": 9.3
+  },
+  {
     "id": "AIR-2026-2455",
     "slug": "attacking-llms-with-shared-backbone-decision-models-demonstr",
     "title": "Attacking LLMs with Shared-backbone Decision Models Demonstrates New Jailbreak Technique",
@@ -518,9 +1457,27 @@
         "publisher": "The Hacker News",
         "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
         "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://securityweek.com/hashicorp-restricts-software-releases-following-cyberattack",
+        "publisher": "SecurityWeek",
+        "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+        "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft",
+        "publisher": "CyberScoop",
+        "title": "HashiCorp restricts new software releases after credential theft in its build systems",
+        "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://rosesecurity.dev/2026/12/07/hiding-in-plain-sight.html",
+        "publisher": "rosesecurity.dev",
+        "title": "Hiding in Plain Sight: A Supply Chain Attack on HashiCorp",
+        "published_at": "2026-12-08"
       }
     ],
-    "source_count": 2,
+    "source_count": 5,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -533,7 +1490,7 @@
       "terraform"
     ],
     "created_at": "2026-12-07T18:36:37.619Z",
-    "updated_at": "2026-12-08T13:22:47.199Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -553,6 +1510,12 @@
         "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
         "source_url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
         "added_at": "2026-12-08T13:22:47.199Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "Vendor states no published releases were compromised despite the build system credential theft",
+        "source_url": "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft",
+        "added_at": "2026-12-09T00:16:48.416Z"
       }
     ],
     "action": "Revoke and rotate any compromised release-signing keys and review repository access logs.",
@@ -953,9 +1916,15 @@
         "publisher": "The Hacker News",
         "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks",
+        "publisher": "BleepingComputer",
+        "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+        "published_at": "2026-12-08"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -965,7 +1934,7 @@
       "ai-assisted-intrusion"
     ],
     "created_at": "2026-12-07T14:06:40.867Z",
-    "updated_at": "2026-12-07T18:36:37.619Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -1673,9 +2642,15 @@
         "publisher": "CERT-EU",
         "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
         "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day",
+        "publisher": "SecurityWeek",
+        "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+        "published_at": "2026-12-08"
       }
     ],
-    "source_count": 10,
+    "source_count": 11,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -1687,7 +2662,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-07T07:06:41.423Z",
-    "updated_at": "2026-12-08T13:22:47.199Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -17161,10 +18136,10 @@
       "breach"
     ],
     "created_at": "2026-11-24T22:06:53.136Z",
-    "updated_at": "2026-12-05T20:21:48.239Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -17574,10 +18549,10 @@
       "radware"
     ],
     "created_at": "2026-11-24T21:21:50.331Z",
-    "updated_at": "2026-11-24T21:21:50.331Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -17633,10 +18608,10 @@
       "research"
     ],
     "created_at": "2026-11-24T21:21:50.331Z",
-    "updated_at": "2026-11-24T21:21:50.331Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -17692,10 +18667,10 @@
       "research"
     ],
     "created_at": "2026-11-24T21:21:50.331Z",
-    "updated_at": "2026-11-24T21:21:50.331Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -17947,10 +18922,10 @@
       "ipfs"
     ],
     "created_at": "2026-11-24T20:07:07.480Z",
-    "updated_at": "2026-11-24T20:07:07.480Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -18002,10 +18977,10 @@
       "agent-hijack"
     ],
     "created_at": "2026-11-24T20:07:07.480Z",
-    "updated_at": "2026-11-24T20:07:07.480Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18059,10 +19034,10 @@
       "gpu"
     ],
     "created_at": "2026-11-24T20:07:07.480Z",
-    "updated_at": "2026-11-24T20:07:07.480Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18116,10 +19091,10 @@
       "crelt"
     ],
     "created_at": "2026-11-24T19:51:40.850Z",
-    "updated_at": "2026-11-24T19:51:40.850Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18171,10 +19146,10 @@
       "coding-agents"
     ],
     "created_at": "2026-11-24T19:21:53.528Z",
-    "updated_at": "2026-11-24T19:21:53.528Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18230,10 +19205,10 @@
       "ai-enabled-attack"
     ],
     "created_at": "2026-11-24T19:06:51.735Z",
-    "updated_at": "2026-11-24T19:06:51.735Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18285,10 +19260,10 @@
       "research"
     ],
     "created_at": "2026-11-24T18:07:03.091Z",
-    "updated_at": "2026-11-24T18:07:03.091Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18342,10 +19317,10 @@
       "prompt-injection"
     ],
     "created_at": "2026-11-24T18:07:03.091Z",
-    "updated_at": "2026-11-24T18:07:03.091Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18400,10 +19375,10 @@
       "llm"
     ],
     "created_at": "2026-11-24T18:07:03.091Z",
-    "updated_at": "2026-11-24T18:07:03.091Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18456,10 +19431,10 @@
       "json"
     ],
     "created_at": "2026-11-24T18:07:03.091Z",
-    "updated_at": "2026-11-24T18:07:03.091Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18511,10 +19486,10 @@
       "model-forensics"
     ],
     "created_at": "2026-11-24T18:07:03.091Z",
-    "updated_at": "2026-11-24T18:07:03.091Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18568,10 +19543,10 @@
       "breach"
     ],
     "created_at": "2026-11-24T16:36:36.552Z",
-    "updated_at": "2026-11-24T16:36:36.552Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -18625,10 +19600,10 @@
       "donor"
     ],
     "created_at": "2026-11-24T16:06:25.699Z",
-    "updated_at": "2026-11-24T16:06:25.699Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -18817,10 +19792,10 @@
       "critical"
     ],
     "created_at": "2026-11-24T13:51:51.477Z",
-    "updated_at": "2026-11-24T13:51:51.477Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-123903"
@@ -18880,10 +19855,10 @@
       "location-data"
     ],
     "created_at": "2026-11-24T13:21:56.442Z",
-    "updated_at": "2026-11-24T14:21:35.332Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -18937,10 +19912,10 @@
       "critical"
     ],
     "created_at": "2026-11-24T10:51:24.120Z",
-    "updated_at": "2026-11-24T10:51:24.120Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18994,10 +19969,10 @@
       "authentication-bypass"
     ],
     "created_at": "2026-11-24T10:21:39.523Z",
-    "updated_at": "2026-11-24T10:21:39.523Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "patched",
     "cve_ids": [],
     "affected": [],
@@ -19640,10 +20615,10 @@
       "kepco"
     ],
     "created_at": "2026-11-23T21:06:49.048Z",
-    "updated_at": "2026-11-24T12:06:25.460Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -19766,10 +20741,10 @@
       "laliga"
     ],
     "created_at": "2026-11-23T19:06:36.762Z",
-    "updated_at": "2026-11-24T09:51:49.526Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -19831,10 +20806,10 @@
       "supply-chain"
     ],
     "created_at": "2026-11-23T18:06:45.404Z",
-    "updated_at": "2026-11-24T22:06:53.136Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "supply_chain",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -19957,10 +20932,10 @@
       "breach"
     ],
     "created_at": "2026-11-23T16:51:50.126Z",
-    "updated_at": "2026-11-24T09:51:49.526Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -20044,10 +21019,10 @@
       "exploitation-in-the-wild"
     ],
     "created_at": "2026-11-23T15:51:41.359Z",
-    "updated_at": "2026-11-24T12:21:50.598Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "patched",
     "cve_ids": [],
     "affected": [],
@@ -21136,10 +22111,10 @@
       "credential-access"
     ],
     "created_at": "2026-11-21T23:06:50.283Z",
-    "updated_at": "2026-11-24T21:51:50.604Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -21419,10 +22394,10 @@
       "law-enforcement"
     ],
     "created_at": "2026-11-21T14:36:45.561Z",
-    "updated_at": "2026-11-24T21:21:50.331Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -23137,10 +24112,10 @@
       "cyberattack"
     ],
     "created_at": "2026-11-20T09:06:44.373Z",
-    "updated_at": "2026-11-24T15:06:49.984Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -24168,10 +25143,10 @@
       "cisa-kev"
     ],
     "created_at": "2026-11-19T15:44:16.278Z",
-    "updated_at": "2026-11-24T16:36:36.552Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-123890"
@@ -25534,10 +26509,10 @@
       "nginx"
     ],
     "created_at": "2026-11-18T19:41:51.600Z",
-    "updated_at": "2026-11-24T23:06:36.610Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-123007"
@@ -28357,10 +29332,10 @@
       "cisa-kev"
     ],
     "created_at": "2026-11-17T02:42:20.238Z",
-    "updated_at": "2026-11-24T21:40:59.752Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "supply_chain",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-08",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-132224"
@@ -35700,9 +36675,15 @@
         "publisher": "Help Net Security",
         "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
         "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026",
+        "publisher": "Cisco Talos",
+        "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+        "published_at": "2026-12-08"
       }
     ],
-    "source_count": 10,
+    "source_count": 11,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -35715,7 +36696,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-11-10T20:42:12.887Z",
-    "updated_at": "2026-12-04T07:55:59.582Z",
+    "updated_at": "2026-12-09T00:16:48.416Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
