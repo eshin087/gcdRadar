@@ -1,5 +1,296 @@
 [
   {
+    "id": "AIR-2026-2482",
+    "slug": "cve-2026-100966-nvidia-nemoclaw-for-linux-isolation-vulnerab",
+    "title": "CVE-2026-100966: NVIDIA NemoClaw for Linux isolation vulnerability",
+    "summary": "NVIDIA’s NemoClaw for Linux has a vulnerability that can break isolation, potentially leading to code execution, privilege escalation, and data tampering. The CVE is rated 8.8 HIGH but no exploitation has been reported.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NVIDIA NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100966",
+        "publisher": "NVD",
+        "title": "CVE-2026-100966: NVIDIA NemoClaw for Linux contains a vulnerability where a user may cause an improper isolation or compartmentalization issue .",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-100966",
+      "nvidia",
+      "infra_vuln"
+    ],
+    "created_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-100966"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-100966: NVIDIA NemoClaw for Linux contains a vulnerability where a user may cause an improper isolation or compartmentalization issue .",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100966",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      }
+    ],
+    "action": "Monitor for patches and apply them when available to mitigate the isolation issue",
+    "severity_note": "Disclosed CVE with high CVSS, no known exploitation",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2481",
+    "slug": "texas-workforce-commission-outage-after-account-hijack-repor",
+    "title": "Texas Workforce Commission outage after account hijack reports",
+    "summary": "The Texas Workforce Commission’s unemployment benefits portal was taken offline after attackers hijacked user accounts, changing email addresses, bank details, and MFA settings. The incident caused a multi‑day outage while the agency performed emergency maintenance.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports",
+        "publisher": "BleepingComputer",
+        "title": "Texas Workforce Commission down for days amid account hijack reports",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "account_hijack",
+      "texas_workforce_commission",
+      "breach"
+    ],
+    "created_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Texas Workforce Commission down for days amid account hijack reports",
+        "source_url": "https://bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      }
+    ],
+    "action": "Investigate the hijack, reset compromised accounts and strengthen MFA controls",
+    "severity_note": "Confirmed account hijack resulting in personal data breach",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2480",
+    "slug": "cve-2026-110349-nvidia-nemoclaw-for-linux-contains-a-vulnera",
+    "title": "CVE-2026-110349: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check",
+    "summary": "NVIDIA’s NemoClaw for Linux contains a vulnerability that allows an attacker to download code without integrity checks, potentially leading to code execution and privilege escalation. The CVSS score is 7.5 (HIGH) and no exploitation has been reported.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NVIDIA NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110349",
+        "publisher": "NVD",
+        "title": "CVE-2026-110349: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check.",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-110349",
+      "nvidia",
+      "infra_vuln"
+    ],
+    "created_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-110349"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-110349: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110349",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 7.5, no known exploitation",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2479",
+    "slug": "cve-2026-110348-nvidia-nemoclaw-for-linux-contains-a-vulnera",
+    "title": "CVE-2026-110348: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check",
+    "summary": "NVIDIA’s NemoClaw for Linux contains a vulnerability that allows an attacker to download code without integrity checks, potentially leading to code execution and privilege escalation. The CVSS score is 7.5 (HIGH) and no exploitation has been reported.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NVIDIA NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110348",
+        "publisher": "NVD",
+        "title": "CVE-2026-110348: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check.",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-110348",
+      "nvidia",
+      "infra_vuln"
+    ],
+    "created_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-110348"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-110348: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110348",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 7.5, no known exploitation",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2478",
+    "slug": "cve-2026-110346-nvidia-nemoclaw-for-linux-contains-a-vulnera",
+    "title": "CVE-2026-110346: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check",
+    "summary": "NVIDIA’s NemoClaw for Linux contains a vulnerability that allows an attacker to download code without integrity checks, potentially leading to code execution and privilege escalation. The CVSS score is 7.5 (HIGH) and no exploitation has been reported.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NVIDIA NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110346",
+        "publisher": "NVD",
+        "title": "CVE-2026-110346: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check.",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-110346",
+      "nvidia",
+      "infra_vuln"
+    ],
+    "created_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-110346"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-110346: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110346",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 7.5, no known exploitation",
+    "cvss": 7.5
+  },
+  {
     "id": "AIR-2026-2471",
     "slug": "cve-2026-143532-linux-kernel-tcp-port-hijacking-vulnerabilit",
     "title": "CVE-2026-143532: Linux Kernel TCP Port Hijacking Vulnerability",
@@ -2648,9 +2939,21 @@
         "publisher": "SecurityWeek",
         "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
         "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days",
+        "publisher": "BleepingComputer",
+        "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+        "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
+        "publisher": "Krebs on Security",
+        "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+        "published_at": "2026-12-09"
       }
     ],
-    "source_count": 11,
+    "source_count": 13,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -2662,7 +2965,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-07T07:06:41.423Z",
-    "updated_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -2704,6 +3007,18 @@
         "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
         "source_url": "https://cert.europa.eu/publications/security-advisories/2026-023",
         "added_at": "2026-12-08T13:22:47.199Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+        "source_url": "https://bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+        "source_url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
+        "added_at": "2026-12-09T11:35:25.759Z"
       }
     ],
     "action": "Apply the official Microsoft mitigations for Outlook Web Access immediately.",
@@ -14022,6 +14337,463 @@
     ],
     "action": "",
     "severity_note": "Confirmed data breach affecting named organisation systems.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2477",
+    "slug": "leftoverlocals-reconstructing-llm-responses-from-residual-gp",
+    "title": "LeftoverLocals: Reconstructing LLM Responses from Residual GPU Memory",
+    "summary": "Researchers demonstrated LeftoverLocals, a technique that reads residual GPU memory to recover intermediate model data and reconstruct LLM responses. The attack requires only the ability to run GPU compute code on the same device and does not need elevated privileges.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "WizardLM-7B",
+      "llama.cpp"
+    ],
+    "incident_date": "2016-01-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-27",
+    "sources": [
+      {
+        "url": "https://atlas.mitre.org/studies/AML.CS0081",
+        "publisher": "MITRE ATLAS",
+        "title": "LeftoverLocals: Reconstructing LLM Responses from Residual GPU Memory",
+        "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://blog.trailofbits.com/2024/01/16/leftoverlocals-listening-to-llm-responses-through-leaked-gpu-local-memory",
+        "publisher": "Trail of Bits",
+        "title": "LeftoverLocals: Listening to LLM responses through leaked GPU local memory",
+        "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2023-4969",
+        "publisher": "NVD",
+        "title": "CVE-2023-4969",
+        "published_at": "2026-11-27"
+      }
+    ],
+    "source_count": 3,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_atlas",
+    "tags": [
+      "CVE-2023-4969",
+      "gpu",
+      "llm"
+    ],
+    "created_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2023-4969"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "title": "LeftoverLocals: Reconstructing LLM Responses from Residual GPU Memory",
+        "source_url": "https://atlas.mitre.org/studies/AML.CS0081",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "LeftoverLocals: Listening to LLM responses through leaked GPU local memory",
+        "source_url": "https://blog.trailofbits.com/2024/01/16/leftoverlocals-listening-to-llm-responses-through-leaked-gpu-local-memory",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "CVE-2023-4969",
+        "source_url": "https://nvd.nist.gov/vuln/detail/cve-2023-4969",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof of concept demonstrated without known real-world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2476",
+    "slug": "ai-assistant-response-leakage-via-token-length-side-channel",
+    "title": "AI Assistant Response Leakage via Token-Length Side Channel",
+    "summary": "A token‑length side‑channel attack was used to infer portions of AI assistant responses from encrypted traffic by feeding lengths to fine‑tuned language models. The method reconstructs response text without breaking encryption.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2016-01-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-27",
+    "sources": [
+      {
+        "url": "https://atlas.mitre.org/studies/AML.CS0080",
+        "publisher": "MITRE ATLAS",
+        "title": "AI Assistant Response Leakage via Token-Length Side Channel",
+        "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://usenix.org/conference/usenixsecurity24/presentation/weiss",
+        "publisher": "usenix.org",
+        "title": "What Was Your Prompt? A Remote Keylogging Attack on AI Assistants",
+        "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://github.com/royweiss1/GPT_Keylogger",
+        "publisher": "GitHub",
+        "title": "GPT Keylogger: Official Research Artifact",
+        "published_at": "2026-11-27"
+      }
+    ],
+    "source_count": 3,
+    "confidence": 0.91,
+    "status": "published",
+    "origin": "seed_atlas",
+    "tags": [
+      "side-channel",
+      "token-length",
+      "response-leak"
+    ],
+    "created_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "title": "AI Assistant Response Leakage via Token-Length Side Channel",
+        "source_url": "https://atlas.mitre.org/studies/AML.CS0080",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "What Was Your Prompt? A Remote Keylogging Attack on AI Assistants",
+        "source_url": "https://usenix.org/conference/usenixsecurity24/presentation/weiss",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "GPT Keylogger: Official Research Artifact",
+        "source_url": "https://github.com/royweiss1/GPT_Keylogger",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof of concept side‑channel leaking AI assistant responses, no known exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2475",
+    "slug": "hardware-trojan-backdoors-in-traffic-sign-recognition-accele",
+    "title": "Hardware-Trojan Backdoors in Traffic-Sign Recognition Accelerator",
+    "summary": "A hardware trojan was inserted into a Xilinx Vitis AI FPGA accelerator, altering selected model weights to trigger misclassification of traffic‑sign images with a visual trigger. The backdoor remains hidden from software‑only checks.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain",
+      "infra_vuln"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Vitis AI accelerator"
+    ],
+    "incident_date": "2016-01-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-27",
+    "sources": [
+      {
+        "url": "https://atlas.mitre.org/studies/AML.CS0082",
+        "publisher": "MITRE ATLAS",
+        "title": "Hardware-Trojan Backdoors in Traffic-Sign Recognition",
+        "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://arxiv.org/abs/2304.08411v3",
+        "publisher": "arXiv",
+        "title": "Evil from Within: Machine Learning Backdoors through Hardware Trojans",
+        "published_at": "2026-11-27"
+      }
+    ],
+    "source_count": 2,
+    "confidence": 0.92,
+    "status": "published",
+    "origin": "seed_atlas",
+    "tags": [
+      "hardware-trojan",
+      "fpga",
+      "backdoor"
+    ],
+    "created_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "title": "Hardware-Trojan Backdoors in Traffic-Sign Recognition",
+        "source_url": "https://atlas.mitre.org/studies/AML.CS0082",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "Evil from Within: Machine Learning Backdoors through Hardware Trojans",
+        "source_url": "https://arxiv.org/abs/2304.08411v3",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof of concept hardware trojan inserting backdoor into AI accelerator, no real‑world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2474",
+    "slug": "breaking-safetycore-on-device-model-extraction-and-adversari",
+    "title": "Breaking SafetyCore: On-Device Model Extraction and Adversarial Evasion",
+    "summary": "Researchers extracted the on‑device Google SafetyCore model from a Pixel 6 and crafted adversarial images that bypass its nudity detection. The proof‑of‑concept shows both model theft and evasion of on‑device AI safeguards.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction",
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "Google"
+    ],
+    "products": [
+      "SafetyCore",
+      "Pixel 6"
+    ],
+    "incident_date": "2016-01-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-27",
+    "sources": [
+      {
+        "url": "https://atlas.mitre.org/studies/AML.CS0077",
+        "publisher": "MITRE ATLAS",
+        "title": "Breaking SafetyCore: On-Device Model Extraction and Adversarial Evasion",
+        "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://arxiv.org/abs/2509.06371",
+        "publisher": "arXiv",
+        "title": "Breaking SafetyCore: Exploring the Risks of On-Device AI Deployment",
+        "published_at": "2026-11-27"
+      }
+    ],
+    "source_count": 2,
+    "confidence": 0.93,
+    "status": "published",
+    "origin": "seed_atlas",
+    "tags": [
+      "model-extraction",
+      "adversarial-evasion",
+      "safetycore"
+    ],
+    "created_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "title": "Breaking SafetyCore: On-Device Model Extraction and Adversarial Evasion",
+        "source_url": "https://atlas.mitre.org/studies/AML.CS0077",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "Breaking SafetyCore: Exploring the Risks of On-Device AI Deployment",
+        "source_url": "https://arxiv.org/abs/2509.06371",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof of concept extracting model and creating adversarial inputs, no known exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2473",
+    "slug": "vapor-panda-uses-artex-to-coordinate-parallel-intrusions",
+    "title": "VAPOR PANDA Uses ARTEX to Coordinate Parallel Intrusions",
+    "summary": "VAPOR PANDA leveraged the LLM‑driven ARTEX framework, using DeepSeek and another commercial LLM, to coordinate simultaneous intrusions across at least 14 countries. The campaign targeted government and private‑sector organizations over an 11‑day period.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 3,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "ARTEX",
+      "DeepSeek"
+    ],
+    "incident_date": "2026-10-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-27",
+    "sources": [
+      {
+        "url": "https://atlas.mitre.org/studies/AML.CS0083",
+        "publisher": "MITRE ATLAS",
+        "title": "VAPOR PANDA Uses ARTEX to Coordinate Parallel Intrusions",
+        "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign",
+        "publisher": "CrowdStrike",
+        "title": "VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign - CrowdStrike",
+        "published_at": "2026-11-27"
+      }
+    ],
+    "source_count": 2,
+    "confidence": 0.94,
+    "status": "published",
+    "origin": "seed_atlas",
+    "tags": [
+      "artex",
+      "vapor_panda",
+      "llm",
+      "intrusion"
+    ],
+    "created_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "title": "VAPOR PANDA Uses ARTEX to Coordinate Parallel Intrusions",
+        "source_url": "https://atlas.mitre.org/studies/AML.CS0083",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign - CrowdStrike",
+        "source_url": "https://crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed exploitation of multiple targets via LLM‑driven multi‑agent framework",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2472",
+    "slug": "gpuhammer-rowhammer-based-bit-flip-attacks-on-ai-model-weigh",
+    "title": "GPUHammer: Rowhammer-Based Bit-Flip Attacks on AI Model Weights",
+    "summary": "Researchers demonstrated GPUHammer, a Rowhammer attack that flips bits in GPU memory to corrupt AI model weights and degrade inference accuracy. The attack runs user‑level CUDA code on an RTX A6000 with ECC disabled, showing a new integrity risk for AI workloads.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "RTX A6000",
+      "PyTorch"
+    ],
+    "incident_date": "2016-01-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-27",
+    "sources": [
+      {
+        "url": "https://atlas.mitre.org/studies/AML.CS0079",
+        "publisher": "MITRE ATLAS",
+        "title": "GPUHammer: Rowhammer-Based Bit-Flip Attacks",
+        "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://arxiv.org/html/2507.08166v2",
+        "publisher": "arXiv",
+        "title": "GPUHammer: Rowhammer Attacks on GPU Memories are Practical",
+        "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://github.com/sith-lab/gpuhammer",
+        "publisher": "GitHub",
+        "title": "GPUHammer research artifact",
+        "published_at": "2026-11-27"
+      }
+    ],
+    "source_count": 3,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_atlas",
+    "tags": [
+      "rowhammer",
+      "gpu",
+      "model-weight-corruption"
+    ],
+    "created_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "title": "GPUHammer: Rowhammer-Based Bit-Flip Attacks",
+        "source_url": "https://atlas.mitre.org/studies/AML.CS0079",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "GPUHammer: Rowhammer Attacks on GPU Memories are Practical",
+        "source_url": "https://arxiv.org/html/2507.08166v2",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "GPUHammer research artifact",
+        "source_url": "https://github.com/sith-lab/gpuhammer",
+        "added_at": "2026-12-09T11:35:25.759Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof of concept showing model weight corruption via GPU Rowhammer, no known exploitation",
     "cvss": null
   },
   {
@@ -38207,9 +38979,15 @@
         "publisher": "SecurityWeek",
         "title": "SAP Patches Critical ICM2SHELL, ProxyGate Vulnerabilities",
         "published_at": "2026-11-10"
+      },
+      {
+        "url": "https://securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day",
+        "publisher": "SecurityWeek",
+        "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+        "published_at": "2026-12-08"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -38221,10 +38999,10 @@
       "cvss-10"
     ],
     "created_at": "2026-11-10T10:11:16.823Z",
-    "updated_at": "2026-11-25T00:00:46.523Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
     "lane": "patch",
-    "state": "closed",
-    "closed_at": "2026-11-24",
+    "state": "live",
+    "closed_at": null,
     "patch_status": "patched",
     "cve_ids": [],
     "affected": [],
@@ -38241,6 +39019,12 @@
         "title": "SAP's November 2026 update also patched a maximum‑severity flaw in the Gateway component, expanding the scope beyond NetWeaver and Web Dispatcher.",
         "source_url": "https://bleepingcomputer.com/news/security/sap-patches-four-maximum-severity-security-vulnerabilities",
         "added_at": "2026-11-10T12:41:58.757Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+        "source_url": "https://securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day",
+        "added_at": "2026-12-09T11:35:25.759Z"
       }
     ],
     "action": "Apply the November 2026 SAP security updates to the Gateway component.",
@@ -74567,9 +75351,15 @@
         "publisher": "AI Incident Database",
         "title": "Attackers Reportedly Used ARTEX, an AI Security-Testing Tool, to Steal Data from South Korean Financial Institutions",
         "published_at": "2026-09-27"
+      },
+      {
+        "url": "https://atlas.mitre.org/studies/AML.CS0084",
+        "publisher": "MITRE ATLAS",
+        "title": "AI-Driven ARTEX Attack Targeting South Korean Financial Organizations",
+        "published_at": "2026-11-27"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "seed_aiid",
@@ -74580,10 +75370,10 @@
       "ai-assisted-intrusion"
     ],
     "created_at": "2026-10-30T13:27:13.057Z",
-    "updated_at": "2026-10-30T13:27:13.057Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
     "lane": "breach",
-    "state": "closed",
-    "closed_at": "2026-10-11",
+    "state": "live",
+    "closed_at": null,
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -74594,6 +75384,12 @@
         "title": "Attackers Reportedly Used ARTEX, an AI Security-Testing Tool, to Steal Data from South Korean Financial Institutions",
         "source_url": "https://incidentdatabase.ai/cite/1782",
         "added_at": "2026-10-30T13:27:13.057Z"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "AI-Driven ARTEX Attack Targeting South Korean Financial Organizations",
+        "source_url": "https://atlas.mitre.org/studies/AML.CS0084",
+        "added_at": "2026-12-09T11:35:25.759Z"
       }
     ],
     "action": "",
@@ -115888,9 +116684,15 @@
         "publisher": "NVD",
         "title": "CVE-2026-45829: A pre-authentication, code injection vulnerability in version 1.0.0 or later of the ChromaDB Python project allows an…",
         "published_at": "2026-05-18"
+      },
+      {
+        "url": "https://atlas.mitre.org/studies/AML.CS0078",
+        "publisher": "MITRE ATLAS",
+        "title": "ChromaToast: Pre-Auth RCE via Malicious Model Loading in ChromaDB",
+        "published_at": "2026-11-27"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_ghsa",
@@ -115900,7 +116702,7 @@
       "chromadb"
     ],
     "created_at": "2026-10-18T06:33:31.967Z",
-    "updated_at": "2026-10-18T10:04:21.885Z",
+    "updated_at": "2026-12-09T11:35:25.759Z",
     "lane": "patch",
     "state": "closed",
     "closed_at": "2026-05-18",
@@ -115922,6 +116724,12 @@
         "title": "CVE-2026-45829: A pre-authentication, code injection vulnerability in version 1.0.0 or later of the ChromaDB Python project allows an…",
         "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45829",
         "added_at": "2026-10-18T06:33:31.967Z"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "ChromaToast: Pre-Auth RCE via Malicious Model Loading in ChromaDB",
+        "source_url": "https://atlas.mitre.org/studies/AML.CS0078",
+        "added_at": "2026-12-09T11:35:25.759Z"
       }
     ],
     "action": "",

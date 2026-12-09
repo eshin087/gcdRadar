@@ -128,21 +128,6 @@
     }
   },
   {
-    "key": "2e2072d7e97e572a",
-    "source_id": "securityweek",
-    "origin": "news",
-    "url": "https://securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day",
-    "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-    "published_at": "2026-12-08",
-    "publisher": "SecurityWeek",
-    "hint": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities.",
-    "cve_ids": [],
-    "discovered_at": "2026-12-09T00:11:37.355Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
     "key": "d1c952bbcf776e45",
     "source_id": "securityweek",
     "origin": "news",
@@ -153,36 +138,6 @@
     "hint": "Transnet Port Terminals said a key operating system was taken offline after the attack.",
     "cve_ids": [],
     "discovered_at": "2026-12-09T00:11:37.355Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
-    "key": "e1b770f7816f36c4",
-    "source_id": "bleepingcomputer",
-    "origin": "news",
-    "url": "https://bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days",
-    "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-    "published_at": "2026-12-08",
-    "publisher": "BleepingComputer",
-    "hint": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks.…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-09T00:11:37.410Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
-    "key": "aaef3b8be57633d2",
-    "source_id": "bleepingcomputer",
-    "origin": "news",
-    "url": "https://bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports",
-    "title": "Texas Workforce Commission down for days amid account hijack reports",
-    "published_at": "2026-12-08",
-    "publisher": "BleepingComputer",
-    "hint": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings.…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-09T00:11:37.410Z",
     "extra": {
       "ai_hint": false
     }
@@ -308,21 +263,6 @@
     }
   },
   {
-    "key": "5824d38c886b2443",
-    "source_id": "cyberscoop",
-    "origin": "news",
-    "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities",
-    "title": "Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation",
-    "published_at": "2026-12-08",
-    "publisher": "CyberScoop",
-    "hint": "Microsoft’s December Patch Tuesday addresses 1,329 vulnerabilities across its product lines, including two that the company says show signs of active exploitation, according to its Security Response Center. The release also fixes two vulnerabilities that were publicly known before the patch cycle. Windows accounts for the largest share, with 811 of the 1,329 vulnerabilities addressed…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-09T00:11:37.549Z",
-    "extra": {
-      "ai_hint": false
-    }
-  },
-  {
     "key": "32a73805d6620782",
     "source_id": "openai",
     "origin": "news",
@@ -333,6 +273,21 @@
     "hint": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
     "cve_ids": [],
     "discovered_at": "2026-12-09T00:11:37.705Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "ebc1544cf3efad3c",
+    "source_id": "darkreading",
+    "origin": "news",
+    "url": "https://darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+    "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+    "published_at": "2026-12-08",
+    "publisher": "Dark Reading",
+    "hint": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T00:11:37.720Z",
     "extra": {
       "ai_hint": true
     }
@@ -350,21 +305,6 @@
     "discovered_at": "2026-12-09T00:11:37.720Z",
     "extra": {
       "ai_hint": false
-    }
-  },
-  {
-    "key": "ebc1544cf3efad3c",
-    "source_id": "darkreading",
-    "origin": "news",
-    "url": "https://darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-    "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-    "published_at": "2026-12-08",
-    "publisher": "Dark Reading",
-    "hint": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
-    "cve_ids": [],
-    "discovered_at": "2026-12-09T00:11:37.720Z",
-    "extra": {
-      "ai_hint": true
     }
   },
   {
@@ -421,94 +361,6 @@
       "matched_keyword": "GitHub Copilot",
       "incident_date": "2026-12-08",
       "ai_hint": true
-    }
-  },
-  {
-    "key": "77487a77b7a7cb4a",
-    "source_id": "nvd",
-    "origin": "seed_nvd",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110346",
-    "title": "CVE-2026-110346: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check.",
-    "published_at": "2026-12-08",
-    "publisher": "NVD",
-    "hint": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check. A successful exploit of this vulnerability might lead to code execution, escalation of privileges, data tampering; information disclosure, and denial of service. CVSS 7.5 HIGH. Published 2026-12-08.",
-    "cve_ids": [
-      "CVE-2026-110346"
-    ],
-    "discovered_at": "2026-12-09T00:16:10.029Z",
-    "extra": {
-      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
-      "cvss": 7.5,
-      "kev": false,
-      "matched_keyword": "NVIDIA NeMo",
-      "incident_date": "2026-12-08",
-      "ai_hint": false
-    }
-  },
-  {
-    "key": "66a9665207e0ae3d",
-    "source_id": "nvd",
-    "origin": "seed_nvd",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110348",
-    "title": "CVE-2026-110348: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check.",
-    "published_at": "2026-12-08",
-    "publisher": "NVD",
-    "hint": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check. A successful exploit of this vulnerability might lead to code execution, escalation of privileges, data tampering, information disclosure, and denial of service. CVSS 7.5 HIGH. Published 2026-12-08.",
-    "cve_ids": [
-      "CVE-2026-110348"
-    ],
-    "discovered_at": "2026-12-09T00:16:10.029Z",
-    "extra": {
-      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
-      "cvss": 7.5,
-      "kev": false,
-      "matched_keyword": "NVIDIA NeMo",
-      "incident_date": "2026-12-08",
-      "ai_hint": false
-    }
-  },
-  {
-    "key": "f59a7d8c634dafb2",
-    "source_id": "nvd",
-    "origin": "seed_nvd",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110349",
-    "title": "CVE-2026-110349: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check.",
-    "published_at": "2026-12-08",
-    "publisher": "NVD",
-    "hint": "NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a download of code without integrity check. A successful exploit of this vulnerability might lead to code execution, escalation of privileges, data tampering, information disclosure, and denial of service. CVSS 7.5 HIGH. Published 2026-12-08.",
-    "cve_ids": [
-      "CVE-2026-110349"
-    ],
-    "discovered_at": "2026-12-09T00:16:10.029Z",
-    "extra": {
-      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
-      "cvss": 7.5,
-      "kev": false,
-      "matched_keyword": "NVIDIA NeMo",
-      "incident_date": "2026-12-08",
-      "ai_hint": false
-    }
-  },
-  {
-    "key": "ea1900706a323817",
-    "source_id": "nvd",
-    "origin": "seed_nvd",
-    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100966",
-    "title": "CVE-2026-100966: NVIDIA NemoClaw for Linux contains a vulnerability where a user may cause an improper isolation or compartmentalization issue .",
-    "published_at": "2026-12-08",
-    "publisher": "NVD",
-    "hint": "NVIDIA NemoClaw for Linux contains a vulnerability where a user may cause an improper isolation or compartmentalization issue . A successful exploit of this vulnerability may lead to code execution; escalation of privileges; information disclosure; and data tampering. CVSS 8.8 HIGH. Published 2026-12-08.",
-    "cve_ids": [
-      "CVE-2026-100966"
-    ],
-    "discovered_at": "2026-12-09T00:16:10.029Z",
-    "extra": {
-      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
-      "cvss": 8.8,
-      "kev": false,
-      "matched_keyword": "NVIDIA NeMo",
-      "incident_date": "2026-12-08",
-      "ai_hint": false
     }
   },
   {
@@ -795,6 +647,645 @@
       "matched_keyword": "NVIDIA NeMo",
       "incident_date": "2026-12-08",
       "ai_hint": false
+    }
+  },
+  {
+    "key": "5dcf8c004d452b11",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/cyberattacks-hit-several-munich-re-group-companies",
+    "title": "Cyberattacks Hit Several Munich Re Group Companies",
+    "published_at": "2026-12-09",
+    "publisher": "SecurityWeek",
+    "hint": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.069Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5cc839cd2a470b6a",
+    "source_id": "securityweek",
+    "origin": "news",
+    "url": "https://securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities",
+    "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+    "published_at": "2026-12-09",
+    "publisher": "SecurityWeek",
+    "hint": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.070Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "134cf6f58fbcfa18",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-09T11:30:49.165Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "31259a415776392d",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.165Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2e324e0132d8fdfa",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.165Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "6348a63569da729d",
+    "source_id": "thn",
+    "origin": "news",
+    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "published_at": "2026-12-09",
+    "publisher": "The Hacker News",
+    "hint": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.165Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "ebabdd158ee56601",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals.…",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "discovered_at": "2026-12-09T11:30:49.294Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "5e128787a7ab3834",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security",
+    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.294Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c6b946bbbe9c43b6",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway",
+    "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.294Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "33b3f78454cbb41e",
+    "source_id": "bleepingcomputer",
+    "origin": "news",
+    "url": "https://bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw",
+    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+    "published_at": "2026-12-09",
+    "publisher": "BleepingComputer",
+    "hint": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems.…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.294Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "dc7f0b81a611b7b6",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec",
+    "title": "Emerging ransomware gang uses custom tool to take out security software",
+    "published_at": "2026-12-09",
+    "publisher": "CyberScoop",
+    "hint": "Emperador employs SystemKiller, which relies on fewer steps than usual to do its job, according to Symantec.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.425Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "3902522a20df6ee3",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims",
+    "title": "Two hacking groups claim to have breached Nestlé, one demands $80 million",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "Nestlé, the Swiss food and beverage giant, is investigating a possible cyberattack as two hacking groups claim to have breached the company. The company posted a short statement on its website on December 7. “Nestlé is currently investigating indications of a cybersecurity incident,” it wrote. “We have engaged third-party cybersecurity experts to work along with our teams to assess its nature and scope.” Nestlé said it has found no impact on operations so far, adding … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.474Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "bb0c2ca0631f39e1",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/gh-secure-github-repository-security",
+    "title": "GitHub repository security gaps close in one pass with gh secure",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "GitHub Security Lab has announced gh secure, a free GitHub CLI extension that checks which of five core security settings a public repository has turned on. The five are branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and code scanning with CodeQL, GitHub’s engine for matching code against known bug patterns. GitHub ties each setting to a failure on record. In 2021, someone pushed a backdoor into PHP’s … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.474Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "fb9a7c04cef91eea",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents",
+    "title": "Anthropic tests giving Claude agents their own credentials",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Claude Tag and private beta for Claude Managed Agents. Source: Anthropic How agents get access When agents share an API key or service account, services can have trouble determining which agent made a request. A shared credential can give agents more permissions than their tasks require. … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.474Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "42b5eac3b7523e9b",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains",
+    "title": "Cargo thieves are bringing highway hijackings to the inbox",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "Criminal networks are making off with truckloads of steel, coffee and cheese in Europe by emailing cargo owners from addresses that copy those of established hauliers, with a small tweak to the domain, Europol warned. The lookalike emails are one part of a wider change. In a Spotlight report on cargo fraud, the EU’s law enforcement agency describes cargo crime as moving “from the asphalt to cyberspace.” Hijackings and thefts at motorway rest areas still … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.474Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "fbfb3b770b40fc9a",
+    "source_id": "helpnetsecurity",
+    "origin": "news",
+    "url": "https://helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security",
+    "title": "RawTrail: Open-source tool records what Claude Code does on a Mac",
+    "published_at": "2026-12-09",
+    "publisher": "Help Net Security",
+    "hint": "RawTrail, an open-source macOS tool, records what an AI coding agent sets in motion on a Mac: processes, file changes and network connections. It ties that activity to the Claude Code session that caused it and raises an alert when something in the session opens an SSH key or cloud credentials with a program other than that file’s own tool. In protect mode, it refuses the read. Claude Code keeps a log of the tool … More →",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:49.474Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9934eee1f49ff2d3",
+    "source_id": "msrc-sug",
+    "origin": "news",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141707",
+    "title": "Chromium CVE-2026-141707: Use after free in Blink AI.",
+    "published_at": "2026-12-08",
+    "publisher": "MSRC",
+    "hint": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "cve_ids": [
+      "CVE-2026-141707"
+    ],
+    "discovered_at": "2026-12-09T11:30:51.053Z",
+    "extra": {
+      "classifier_hint": "Microsoft Security Update Guide entry (vendor CVE advisory). If the product is an AI feature (Copilot, Azure AI, agents): infra_vuln or data_leak, severity 2 unless Microsoft states exploitation (then 3).",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "e4b6941c18275387",
+    "source_id": "msrc-sug",
+    "origin": "news",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132567",
+    "title": "CVE-2026-132567 GitHub Copilot Remote Code Execution Vulnerability",
+    "published_at": "2026-12-08",
+    "publisher": "MSRC",
+    "hint": "Uncontrolled search path element in Github Copilot allows an unauthorized attacker to execute code locally.",
+    "cve_ids": [
+      "CVE-2026-132567"
+    ],
+    "discovered_at": "2026-12-09T11:30:51.054Z",
+    "extra": {
+      "classifier_hint": "Microsoft Security Update Guide entry (vendor CVE advisory). If the product is an AI feature (Copilot, Azure AI, agents): infra_vuln or data_leak, severity 2 unless Microsoft states exploitation (then 3).",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "ad33f47c1035a175",
+    "source_id": "msrc-sug",
+    "origin": "news",
+    "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131669",
+    "title": "CVE-2026-131669 M365 Copilot Elevation of Privilege Vulnerability",
+    "published_at": "2026-12-08",
+    "publisher": "MSRC",
+    "hint": "Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges locally.",
+    "cve_ids": [
+      "CVE-2026-131669"
+    ],
+    "discovered_at": "2026-12-09T11:30:51.054Z",
+    "extra": {
+      "classifier_hint": "Microsoft Security Update Guide entry (vendor CVE advisory). If the product is an AI feature (Copilot, Azure AI, agents): infra_vuln or data_leak, severity 2 unless Microsoft states exploitation (then 3).",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "eb6044045550773b",
+    "source_id": "cert-eu",
+    "origin": "news",
+    "url": "https://cert.europa.eu/publications/security-advisories/2026-024",
+    "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+    "published_at": "2026-12-09",
+    "publisher": "CERT-EU",
+    "hint": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code execution vulnerability in ASP.NET on .NET Framework - CVE-2026-145705 (dubbed iis2bleed), a high severity information disclosure vulnerability in HTTP.sys that can leak \"web.config\" contents. When Microsoft published its advisory, CVE-2026-142748 was not known to be exploited. Searchlight Cyber, which discovered the vulnerability, has since reported that a…",
+    "cve_ids": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "discovered_at": "2026-12-09T11:30:51.690Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "9ef29149ae337638",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12181",
+    "title": "PIDSBench: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Provenance-based intrusion detection has become an active research area in response to Advanced Persistent Threats (APTs). However, current evaluation practices and datasets can lead to misleading assessments of detection performance. We systematically investigate these problems and develop a new evaluation methodology and benchmark to address them. On the evaluation side, ground-truth annotation has been opaque, inconsistent, and coarse-grained, and conventional detection metrics fail to capture how early attacks are detected and which TTPs are…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.337Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "e5cf7fae31f11a46",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12274",
+    "title": "Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of Things (IoT) devices. Prompt injection can manipulate these systems into proposing unauthorized or unintended operations. This paper presents a layered authorization architecture that separates natural-language interpretation from device execution. Identity and household-role information remain under application control, and an external policy gate checks each proposed action…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.337Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "27af4e6dfc9bd1f9",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12039",
+    "title": "Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Large language models (LLMs) are increasingly used in offensive security workflows, where they may need to decide which vulnerability to investigate or exploit first. Prior work has largely studied whether LLM-based systems can exploit vulnerabilities, but less is known about what drives this initial choice or whether defenders can influence it. We study vulnerability selection across seven LLMs with controlled experiments that prompt each model to choose one of four real CVEs. We vary the information the prompt presents about the candidates,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.337Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9842dfa35ee09c42",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12073",
+    "title": "Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "The increasing adoption of IEC 61850-based digital substations has improved interoperability, automation, and operational efficiency in modern power systems. However, the extensive integration of communication networks and intelligent electronic devices has also expanded the cyberattack surface of critical power infrastructure. Despite significant advances in intrusion detection and cyber-physical security research, the availability of realistic and publicly reproducible datasets remains limited, hindering the development and evaluation of…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.337Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "1d5f95ece02dabdf",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13458",
+    "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "While global industry and academia are racing to harness artificial intelligence to accelerate scientific discovery and productivity, AI Agents are quietly acquiring unprecedented operational privileges. When such immense power is granted to Agents by users lacking relevant expertise, the consequences can be dire: data leakage and HPC infrastructure paralysis. This paper investigates, based on real-world AI4Science failure data, the unintended behaviors of LLM Agents, intelligent entities characterized by high autonomy and behavioral uncertainty…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.338Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "046de948b4247efc",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12436",
+    "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost of a marked drop in task completion. We propose SRGuard, which derives the verdict on each tool call through guided step-by-step reasoning. Security rules prefilled by the server constrain the reasoning space, and fixed provenance questions guide the auditor in tracing the sources of the call…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.338Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "fa9e4c21428b1c71",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13651",
+    "title": "ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Large language model (LLM) agents are reshaping automated vulnerability discovery, as they can understand code semantics to audit like human experts. However, existing LLM-based approaches are less capable of flexibly applying their security knowledge and reasoning to target repositories, leaving many sophisticated vulnerabilities undetected. In this paper, we propose ARGOT, a new paradigm for agentic vulnerability discovery. Specifically, ARGOT introduces a natural-language intermediate representation (NLIR) that unifies known vulnerabilities…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.338Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "f64ed4577c205e71",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13035",
+    "title": "Agentic AI Red Teaming Framework in the Military Domain",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end, this research introduces an Agentic AI Red Teaming Framework for the military domain that is designed to capture the security and safety robustness together with the operational trustworthiness of AI systems. It does so by adopting a socio-technical and Systems of Systems (SoS) approach in conditions of uncertainty…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.338Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "9e9d859fce74fc46",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13381",
+    "title": "One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Long-term memory has become a core component of large language model (LLM) agents, allowing them to carry knowledge across sessions and act on it in later tasks. However, attackers can poison this memory through ordinary inputs such as emails or web pages, tampering with stored knowledge and persistently steering the agent's later answers and actions. While defenses against such attacks have emerged, interception-based methods cannot remove stored poison, leaving it active whenever it evades a check, and repair-based methods can miss poison or…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.338Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d44bf429a11892e9",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12784",
+    "title": "STAV: Validating Access-Control Vulnerabilities via Latent Policy Recovery and Witness-Guided State Exploration",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Smart contracts execute financial and administrative operations on blockchains, making authorization errors disastrous because they directly expose both digital assets and protocol control to attackers. Existing methods for detecting access-control vulnerabilities primarily rely on explicit authorization checks or predefined security properties. However, such methods fail in DeFi protocols, where the intended authorization policy is often latent across distributed contract behaviors. Moreover, authorization violations may only emerge through…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.338Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "c8840b7cd2775369",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13092",
+    "title": "Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Existing black-box parameter-extraction attacks on multilayer Transformers require 64-to-128-bit target arithmetic, and published multilayer residual-decoupling attacks evaluate only simplified, randomly initialized models. Lowering target inference to standard 32-bit (FP32) precision on a real pretrained language model introduces severe rounding noise, deep-stack ill-conditioning, and trained weight pathologies that break prior probing methods. Focusing on low-precision inference, real pretrained weights, and complete Transformer backbone…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.338Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "bc1943c125e43737",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.11767",
+    "title": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Testing the replies of tool-using LLM agents is not enough. An agent may say it refused a request yet still send the email, or report success while leaving a ledger only partly updated. We present the Agentic AI Test Checklist, an open (CC BY 4.0) catalogue of 110 test designs for agent actions, in seven classes (terminal state, dependency ordering, handover and authorisation, prompt injection from untrusted content, tool allowlists, state drift across turns, metamorphic consistency) and four pillars (evals, security, privacy, responsible…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.338Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "8298ce9072e5876d",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13187",
+    "title": "A dataset of phishing and legitimate emails with human classification judgments and psychometric profiles",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "This Data Descriptor documents a dataset that links simulated email messages, individual psychometric characteristics relevant to phishing susceptibility (i.e., personality traits, emotional intelligence traits, susceptibility to persuasion dimensions), and their phishing-recognition responses. In particular, this corpus contains 36 English-language emails, evenly split between phishing and legitimate messages, covering six communication topics, and three intended difficulty levels. The 143-column email matrix comprises eight experimental…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.338Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "84b7c19cb7c4b039",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13578",
+    "title": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "A web vulnerability scanner cannot find flaws in functionality it never visits. In today's web applications, much of the security-critical behavior sits behind multi-step, state-dependent interactions that automated tools fail to navigate reliably, as traditional crawling strategies frequently break down on them. Large language models can reason about what a particular application does and how it is meant to be used, but turning that ability into a working scanner means tying such reasoning together across three tasks: finding workflows,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.338Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "20fced6a7b9bcd0a",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12108",
+    "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Modern agent frameworks let the model maintain its own memory: on each write, an extractor LLM reconciles the new message against retrieved memories. We show that this write path is an access-control boundary that read-side isolation does not cover. We configure Mem0 2.2.1 as one shared pool with per-user read gating (our construction: we omit Mem0's native per-user id, as its documented shared-namespace mode does). A co-tenant who only writes and reads its own records can then recover other users' private values: a wrong guess about a victim…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.339Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "161e81be99280d8a",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13614",
+    "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 European languages, Heimdal leaves 7.9% of personal-data characters visible, against 12.9% for GLiNER2 and 16.0% for OpenAI privacy-filter, and it is the lowest of all six models we tested in every one of the 13 languages. On every benchmark we used, it leaks less than GLiNER2 and at most half as much as OpenAI privacy-filter,…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.339Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "d1a4e275216c3e2f",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12500",
+    "title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "LLM decompiler refiners rewrite noisy static-decompiler pseudocode into cleaner C, yet models trained with supervised cross-entropy or sparse unit tests often fail agreement on verifier-tested behaviour, hallucinate symbols, and silently erase memory-safety vulnerabilities (Crash Absence). We introduce Rosetta, a 3.4B-active rank-32 LoRA family on Inkling-2-Mini (Rosetta, zero-thinking Rosetta-Fast, and an optional blind repair loop Rosetta-Repair on the same weights) trained over free Ghidra 12.2 inputs via four-stage reinforcement learning…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.339Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "18641b6347ac54bc",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.13127",
+    "title": "The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "A language model that summarizes evidence for a decision-maker can mislead without fabricating evidence: it can retain true component facts while omitting the relationship that makes them actionable. We call this attack relational omission and measure it end to end in a fictional military watch-floor pipeline, where an analyst model condenses 12 incident reports into the only briefing a watch-officer model sees. Across 480 paired episodes covering three events, matched control twins, and four analyst conditions, honest and fatigue-degraded…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.339Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "4361114ff1ca56ee",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.12320",
+    "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+    "published_at": "2026-12-09",
+    "publisher": "arXiv",
+    "hint": "Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as making a purchase, issuing a refund, or making changes to a contract, may have monetary consequences in case of mistakes or manipulation. We introduce EconSecBench, a benchmark of 48 scenarios to test the ability of LLM-based agents to complete economically consequential business requests, both benign and adversarial. We conduct an extensive empirical study evaluating 10 different…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-09T11:30:53.339Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "cross",
+      "ai_hint": true
     }
   }
 ]
