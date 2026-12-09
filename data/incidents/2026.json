@@ -1,5 +1,968 @@
 [
   {
+    "id": "AIR-2026-2502",
+    "slug": "cve-2026-132567-uncontrolled-search-path-element-in-github-c",
+    "title": "CVE-2026-132567: Uncontrolled search path element in GitHub Copilot allows remote code execution",
+    "summary": "A CVE reports an uncontrolled search‑path element in GitHub Copilot that can lead to remote code execution. The vulnerability has a CVSS score of 7.8 but no exploitation has been observed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "Microsoft"
+    ],
+    "products": [
+      "GitHub Copilot"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132567",
+        "publisher": "NVD",
+        "title": "CVE-2026-132567: Uncontrolled search path element in Github Copilot allows an unauthorized attacker to execute code locally.",
+        "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132567",
+        "publisher": "MSRC",
+        "title": "CVE-2026-132567 GitHub Copilot Remote Code Execution Vulnerability",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 2,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132567",
+      "github-copilot",
+      "rce"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132567"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-132567: Uncontrolled search path element in Github Copilot allows an unauthorized attacker to execute code locally.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132567",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-132567 GitHub Copilot Remote Code Execution Vulnerability",
+        "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132567",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability without confirmed exploitation",
+    "cvss": 7.8
+  },
+  {
+    "id": "AIR-2026-2501",
+    "slug": "nycers-vendor-ransomware-attack-exposed-member-data",
+    "title": "NYCERS vendor ransomware attack exposed member data",
+    "summary": "A ransomware attack on a third‑party vendor of the New York City Employees’ Retirement System exposed member data. The breach affected personal information of thousands of retirees.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "NYCERS"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://expiredqueues.com/security-advisories/nycers-vendor-ransomware-breach-2026-12",
+        "publisher": "expiredqueues.com",
+        "title": "Nycers: NYC pension fund says vendor ransomware attack exposed member data",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ransomware",
+      "data-breach",
+      "nyc"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Nycers: NYC pension fund says vendor ransomware attack exposed member data",
+        "source_url": "https://expiredqueues.com/security-advisories/nycers-vendor-ransomware-breach-2026-12",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "Investigate the breach, notify affected members, and remediate the vendor's security posture",
+    "severity_note": "Confirmed data exposure affecting many individuals",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2500",
+    "slug": "extendthemes-supply-chain-attack-injects-malicious-javascrip",
+    "title": "ExtendThemes supply chain attack injects malicious JavaScript into WordPress plugins",
+    "summary": "Attackers compromised notification feeds across eight ExtendThemes WordPress plugins to inject malicious scripts into administrator dashboards. The rogue scripts automatically created persistent administrator accounts on affected sites.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "ExtendThemes plugins"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins",
+        "publisher": "BleepingComputer",
+        "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "wordpress",
+      "account-takeover",
+      "javascript-injection"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [],
+    "affected": [
+      "ExtendThemes plugins"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+        "source_url": "https://bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "Inspect WordPress administrative user lists for rogue accounts and disable compromised ExtendThemes plugins",
+    "severity_note": "Active supply chain compromise resulting in unauthorized admin creation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2499",
+    "slug": "nestle-investigates-cyberattack-claimed-by-extortion-groups",
+    "title": "Nestle investigates cyberattack claimed by extortion groups",
+    "summary": "Nestle launched an investigation into claims by two threat actor groups alleging network intrusion and corporate data theft. One of the groups has reportedly demanded an eighty million dollar ransom.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups",
+        "publisher": "BleepingComputer",
+        "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+        "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims",
+        "publisher": "Help Net Security",
+        "title": "Two hacking groups claim to have breached Nestlé, one demands $80 million",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 2,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-theft",
+      "extortion",
+      "ransomware"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+        "source_url": "https://bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Two hacking groups claim to have breached Nestlé, one demands $80 million",
+        "source_url": "https://helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Targeted enterprise under active investigation following claimed corporate data theft and extortion",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2498",
+    "slug": "lawfulrat-macos-malware-discovered-stealing-information-and",
+    "title": "LawfulRAT macOS malware discovered stealing information and controlling browsers",
+    "summary": "Researchers identified a new Rust‑based macOS malware named LawfulRAT that mimics system components to steal data and manipulate browsers. The sample is a proof‑of‑concept and has not been seen in widespread attacks yet.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "macOS"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display",
+        "publisher": "BleepingComputer",
+        "title": "New macOS malware hides remote access behind virtual display",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "macos",
+      "malware",
+      "lawfulrat"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "New macOS malware hides remote access behind virtual display",
+        "source_url": "https://bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "Analyze the malware samples and update detection signatures",
+    "severity_note": "proof‑of‑concept malware discovered",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2497",
+    "slug": "agco-cyberattack-disrupts-manufacturing-and-delays-customer",
+    "title": "AGCO cyberattack disrupts manufacturing and delays customer orders",
+    "summary": "AGCO Corporation reported a cyberattack on its precision agriculture business PTx that halted production lines and delayed orders. The intrusion was confirmed and is impacting operations.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "PTx"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders",
+        "publisher": "BleepingComputer",
+        "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.93,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agco",
+      "cyberattack",
+      "manufacturing"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+        "source_url": "https://bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "Conduct forensic analysis, contain the incident, and restore affected systems",
+    "severity_note": "confirmed exploitation with operational loss",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2496",
+    "slug": "cve-2026-141707-use-after-free-flaw-in-chromium-blink-ai",
+    "title": "CVE-2026-141707: Use-after-free flaw in Chromium Blink AI",
+    "summary": "Chromium contains a use-after-free vulnerability within its Blink AI implementation. The issue affects Chromium-based browsers including Microsoft Edge and could lead to memory corruption.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "Google"
+    ],
+    "products": [
+      "Chromium",
+      "Microsoft Edge"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141707",
+        "publisher": "MSRC",
+        "title": "Chromium CVE-2026-141707: Use after free in Blink AI.",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-141707",
+      "chromium",
+      "use-after-free"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-141707"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Chromium CVE-2026-141707: Use after free in Blink AI.",
+        "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141707",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "Update Microsoft Edge and Chromium browsers to the latest release.",
+    "severity_note": "Disclosed browser engine vulnerability without confirmed in-the-wild exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2495",
+    "slug": "cve-2026-24223-improper-file-permissions-in-nvidia-nemoclaw",
+    "title": "CVE-2026-24223: Improper file permissions in NVIDIA NeMoClaw",
+    "summary": "NVIDIA NeMoClaw for Linux exposes internal files or directories to external parties due to improper access controls. This issue allows unauthorized users to read protected data.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NVIDIA NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24223",
+        "publisher": "NVD",
+        "title": "CVE-2026-24223: NVIDIA NeMoClaw for Linux contains a vulnerability where a user may cause a files or directories accessible to external parties.",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-24223",
+      "nvidia",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-24223"
+    ],
+    "affected": [
+      "NeMoClaw for Linux"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-24223: NVIDIA NeMoClaw for Linux contains a vulnerability where a user may cause a files or directories accessible to external parties.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24223",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "Ensure appropriate file permissions and update NeMoClaw as updates are released.",
+    "severity_note": "Disclosed vulnerability rated CVSS 2.5 with no known exploitation",
+    "cvss": 2.5
+  },
+  {
+    "id": "AIR-2026-2494",
+    "slug": "cve-2026-24211-insecure-temporary-file-handling-in-nvidia-ne",
+    "title": "CVE-2026-24211: Insecure temporary file handling in NVIDIA NemoClaw",
+    "summary": "NVIDIA NemoClaw for Linux contains an insecure temporary file flaw. An attacker could exploit this vulnerability to disclose sensitive information or tamper with data.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NVIDIA NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24211",
+        "publisher": "NVD",
+        "title": "CVE-2026-24211: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an insecure temporary file issue.",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-24211",
+      "nvidia",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-24211"
+    ],
+    "affected": [
+      "NemoClaw for Linux"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-24211: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an insecure temporary file issue.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24211",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "Apply official updates from NVIDIA when available.",
+    "severity_note": "Disclosed vulnerability with CVSS 5.0 and no active exploitation reported",
+    "cvss": 5
+  },
+  {
+    "id": "AIR-2026-2493",
+    "slug": "cve-2026-24161-insecure-temporary-file-vulnerability-in-nvid",
+    "title": "CVE-2026-24161: Insecure temporary file vulnerability in NVIDIA NemoClaw",
+    "summary": "NVIDIA NemoClaw for Linux mishandles temporary file creation during operation. Exploiting this issue can allow attackers to execute arbitrary code or escalate privileges.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NVIDIA NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24161",
+        "publisher": "NVD",
+        "title": "CVE-2026-24161: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an insecure temporary file issue.",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-24161",
+      "nvidia",
+      "privilege-escalation"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-24161"
+    ],
+    "affected": [
+      "NemoClaw for Linux"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-24161: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an insecure temporary file issue.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24161",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "Update NVIDIA NemoClaw to the latest patched version.",
+    "severity_note": "Disclosed vulnerability with CVSS 6.7 and no reported active exploitation",
+    "cvss": 6.7
+  },
+  {
+    "id": "AIR-2026-2492",
+    "slug": "cve-2026-110347-resource-allocation-denial-of-service-in-nvi",
+    "title": "CVE-2026-110347: Resource allocation denial of service in NVIDIA NemoClaw",
+    "summary": "NVIDIA NemoClaw for Linux contains a vulnerability where untrusted input can cause uncontrolled resource allocation. The flaw allows an attacker to trigger a denial of service.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NVIDIA NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110347",
+        "publisher": "NVD",
+        "title": "CVE-2026-110347: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an allocation of resources without limits or…",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-110347",
+      "nvidia",
+      "dos"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-110347"
+    ],
+    "affected": [
+      "NemoClaw for Linux"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-110347: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an allocation of resources without limits or…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110347",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "Check NVIDIA security advisories and apply available updates for NemoClaw.",
+    "severity_note": "Disclosed vendor vulnerability with CVSS 7.5 and no known exploitation",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2491",
+    "slug": "cve-2026-110341-nvidia-nemoclaw-failure-handling-vulnerabili",
+    "title": "CVE-2026-110341: NVIDIA NemoClaw failure handling vulnerability",
+    "summary": "NVIDIA NemoClaw for Linux contains a not failing securely issue. Successful exploitation may lead to information disclosure, data tampering, and code execution.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110341",
+        "publisher": "NVD",
+        "title": "CVE-2026-110341: NVIDIA NemoClaw for Linux contains a vulnerability where a user may cause a not failing securely issue.",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-110341",
+      "insecure-failure"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-110341"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-110341: NVIDIA NemoClaw for Linux contains a vulnerability where a user may cause a not failing securely issue.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110341",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 8.4 and no reported exploitation.",
+    "cvss": 8.4
+  },
+  {
+    "id": "AIR-2026-2490",
+    "slug": "cve-2026-24203-nvidia-nemoclaw-sensitive-information-disclos",
+    "title": "CVE-2026-24203: NVIDIA NemoClaw sensitive information disclosure vulnerability",
+    "summary": "NVIDIA NemoClaw for Linux contains a process invocation issue using visible sensitive information. Successful exploitation might lead to information disclosure.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24203",
+        "publisher": "NVD",
+        "title": "CVE-2026-24203: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an invocation of process using visible sensitive…",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-24203",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-24203"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-24203: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause an invocation of process using visible sensitive…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24203",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 5.5 and no reported exploitation.",
+    "cvss": 5.5
+  },
+  {
+    "id": "AIR-2026-2489",
+    "slug": "cve-2026-100984-nvidia-nemoclaw-missing-authorization-vulner",
+    "title": "CVE-2026-100984: NVIDIA NemoClaw missing authorization vulnerability",
+    "summary": "NVIDIA NemoClaw for Linux contains a missing authorization issue. Successful exploitation may lead to code execution, information disclosure, and denial of service.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100984",
+        "publisher": "NVD",
+        "title": "CVE-2026-100984: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a missing authorization issue.",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-100984",
+      "missing-authorization"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-100984"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-100984: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a missing authorization issue.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100984",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 8.6 and no reported exploitation.",
+    "cvss": 8.6
+  },
+  {
+    "id": "AIR-2026-2488",
+    "slug": "cve-2026-110345-nvidia-nemoclaw-hardcoded-credentials-vulner",
+    "title": "CVE-2026-110345: NVIDIA NemoClaw hardcoded credentials vulnerability",
+    "summary": "NVIDIA NemoClaw for Linux contains a use of hardcoded credentials issue. Exploitation may lead to information disclosure, data tampering, and code execution.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110345",
+        "publisher": "NVD",
+        "title": "CVE-2026-110345: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a use of hardcoded credentials issue.",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-110345",
+      "hardcoded-credentials"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-110345"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-110345: NVIDIA NemoClaw for Linux contains a vulnerability where an attacker may cause a use of hardcoded credentials issue.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110345",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 8.1 and no reported exploitation.",
+    "cvss": 8.1
+  },
+  {
+    "id": "AIR-2026-2487",
+    "slug": "cve-2026-24202-nvidia-nemoclaw-resource-initialization-vulne",
+    "title": "CVE-2026-24202: NVIDIA NemoClaw resource initialization vulnerability",
+    "summary": "NVIDIA NemoClaw for Linux contains a resource initialization vulnerability with insecure defaults. Successful exploitation may result in information disclosure and data tampering.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NemoClaw"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24202",
+        "publisher": "NVD",
+        "title": "CVE-2026-24202: NVIDIA NemoClaw for Linux contains a vulnerability where a user may cause an initialization of a resource with insecure default…",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-24202",
+      "insecure-defaults"
+    ],
+    "created_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-09T15:39:12.493Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-24202"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-24202: NVIDIA NemoClaw for Linux contains a vulnerability where a user may cause an initialization of a resource with insecure default…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-24202",
+        "added_at": "2026-12-09T15:39:12.493Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 6.5 and no reported exploitation.",
+    "cvss": 6.5
+  },
+  {
     "id": "AIR-2026-2482",
     "slug": "cve-2026-100966-nvidia-nemoclaw-for-linux-isolation-vulnerab",
     "title": "CVE-2026-100966: NVIDIA NemoClaw for Linux isolation vulnerability",
