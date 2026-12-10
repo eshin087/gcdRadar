@@ -2135,9 +2135,21 @@
         "publisher": "SecurityWeek",
         "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
         "published_at": "2026-12-10"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed",
+        "publisher": "Help Net Security",
+        "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
+        "published_at": "2026-12-10"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577",
+        "publisher": "CISA",
+        "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 2,
+    "source_count": 4,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -2145,14 +2157,15 @@
       "cwe-287",
       "authentication-bypass",
       "active-exploitation",
-      "CVE-2026-147577"
+      "CVE-2026-147577",
+      "cisa-kev"
     ],
     "created_at": "2026-12-10T03:14:07.237Z",
-    "updated_at": "2026-12-10T11:36:41.597Z",
+    "updated_at": "2026-12-10T15:06:52.855Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
-    "patch_status": "unknown",
+    "patch_status": "partial",
     "cve_ids": [
       "CVE-2026-147577"
     ],
@@ -2173,6 +2186,18 @@
         "title": "Vulnerability assigned identifier CVE-2026-147577",
         "source_url": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability",
         "added_at": "2026-12-10T11:36:41.597Z"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577",
+        "added_at": "2026-12-10T15:06:52.855Z"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
+        "source_url": "https://helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed",
+        "added_at": "2026-12-10T15:06:52.855Z"
       }
     ],
     "action": "Check systems for indicators of compromise and apply vendor updates.",
@@ -11259,7 +11284,7 @@
     "categories": [
       "general"
     ],
-    "severity": 2,
+    "severity": 3,
     "targets": [
       "n/a"
     ],
@@ -11293,19 +11318,26 @@
         "publisher": "BleepingComputer",
         "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
         "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858",
+        "publisher": "CISA",
+        "title": "CVE-2026-136858: JetBrains TeamCity — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
     "tags": [
       "CVE-2026-136858",
       "teamcity",
-      "authentication-bypass"
+      "authentication-bypass",
+      "cisa-kev"
     ],
     "created_at": "2026-12-03T07:41:24.501Z",
-    "updated_at": "2026-12-04T19:21:54.346Z",
+    "updated_at": "2026-12-10T15:06:52.855Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -11335,6 +11367,12 @@
         "title": "Exploitation in the wild confirmed one day after disclosure",
         "source_url": "https://securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure",
         "added_at": "2026-12-04T11:21:34.204Z"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858",
+        "added_at": "2026-12-10T15:06:52.855Z"
       }
     ],
     "action": "Check JetBrains advisories and apply the provided updates for TeamCity.",
