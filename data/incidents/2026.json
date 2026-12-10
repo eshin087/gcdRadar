@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-2551",
+    "slug": "unpatched-critical-vulnerabilities-in-orjson-library",
+    "title": "Unpatched critical vulnerabilities in orjson library",
+    "summary": "Uncovered unpatched vulnerabilities in the orjson Python library allow arbitrary code execution and data tampering. Researchers from Trail of Bits and OpenAI independently demonstrated the flaw, which currently affects thousands of dependent packages.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "orjson"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson",
+        "publisher": "Trail of Bits",
+        "title": "Unpatched critical vulnerabilities in orjson",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "python",
+      "json",
+      "rce",
+      "deserialization",
+      "trail-of-bits"
+    ],
+    "created_at": "2026-12-10T12:22:03.876Z",
+    "updated_at": "2026-12-10T12:22:03.876Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [
+      "orjson"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "Unpatched critical vulnerabilities in orjson",
+        "source_url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson",
+        "added_at": "2026-12-10T12:22:03.876Z"
+      }
+    ],
+    "action": "Monitor the orjson repository for upstream patches and avoid parsing untrusted data until updated.",
+    "severity_note": "Research finding demonstrating arbitrary code execution with no patch currently available.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2550",
     "slug": "russia-linked-cyber-spies-target-defense-and-energy-organiza",
     "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
@@ -1100,9 +1161,15 @@
         "publisher": "The Hacker News",
         "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
         "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs",
+        "publisher": "SecurityWeek",
+        "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -1114,7 +1181,7 @@
       "rockwell"
     ],
     "created_at": "2026-12-10T03:36:47.334Z",
-    "updated_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T12:22:03.876Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -1128,6 +1195,12 @@
         "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
         "source_url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
         "added_at": "2026-12-10T03:36:47.334Z"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Campaign confirmed to affect over two thousand industrial controllers worldwide",
+        "source_url": "https://securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs",
+        "added_at": "2026-12-10T12:22:03.876Z"
       }
     ],
     "action": "",
