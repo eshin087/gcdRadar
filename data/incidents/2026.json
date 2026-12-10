@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2555",
+    "slug": "two-new-linux-tcp-ip-bugs-give-a-low-privilege-account-root",
+    "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+    "summary": "Two flaws in the Linux kernel network stack allow local low-privileged users to escalate privileges to root without a user namespace. Fixes have been merged into the main Linux branches.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Linux kernel"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+        "publisher": "The Hacker News",
+        "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "linux",
+      "privilege-escalation",
+      "tcp-ip",
+      "kernel"
+    ],
+    "created_at": "2026-12-10T17:21:58.393Z",
+    "updated_at": "2026-12-10T17:21:58.393Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+        "source_url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+        "added_at": "2026-12-10T17:21:58.393Z"
+      }
+    ],
+    "action": "Update the Linux kernel to the latest patched version.",
+    "severity_note": "Demonstrated by a researcher with no confirmed exploitation in the wild.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2554",
     "slug": "emperador-ransomware-attack-spills-from-one-company-to-anoth",
     "title": "Emperador Ransomware Attack Spills From One Company to Another",
@@ -2265,9 +2323,15 @@
         "publisher": "CISA",
         "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
         "published_at": "2026-12-10"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks",
+        "publisher": "BleepingComputer",
+        "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -2279,7 +2343,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-10T03:14:07.237Z",
-    "updated_at": "2026-12-10T15:06:52.855Z",
+    "updated_at": "2026-12-10T17:21:58.393Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
