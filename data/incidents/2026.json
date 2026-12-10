@@ -1,5 +1,188 @@
 [
   {
+    "id": "AIR-2026-2558",
+    "slug": "cve-2026-149682-localai-ssti-vulnerability-enables-remote-co",
+    "title": "CVE-2026-149682: LocalAI SSTI vulnerability enables remote code execution",
+    "summary": "LocalAI versions 4.2.0 to 5.2.0 contain a server‑side template injection in the tinygrad backend that renders model chat_template values with an unsandboxed Jinja2 environment. A malicious model can execute arbitrary code as the LocalAI user on any chat request.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LocalAI"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149682",
+        "publisher": "NVD",
+        "title": "CVE-2026-149682: LocalAI 4.2.0 through 5.2.0 contains a server-side template injection vulnerability in the tinygrad backend that renders model…",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-149682",
+      "localai",
+      "ssti"
+    ],
+    "created_at": "2026-12-10T17:57:27.284Z",
+    "updated_at": "2026-12-10T17:57:27.284Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-149682"
+    ],
+    "affected": [
+      "LocalAI >=4.2.0 <=5.2.0"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-149682: LocalAI 4.2.0 through 5.2.0 contains a server-side template injection vulnerability in the tinygrad backend that renders model…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149682",
+        "added_at": "2026-12-10T17:57:27.284Z"
+      }
+    ],
+    "action": "Avoid loading untrusted models and update to a patched version when released.",
+    "severity_note": "Disclosed vulnerability with CVSS 8.7, no confirmed exploitation",
+    "cvss": 8.7
+  },
+  {
+    "id": "AIR-2026-2557",
+    "slug": "cve-2026-149677-vllm-resource-limit-bypass-leads-to-gpu-memo",
+    "title": "CVE-2026-149677: vLLM resource limit bypass leads to GPU memory exhaustion",
+    "summary": "vLLM versions 0.25.0 through 0.35.0 undercount GPU IPC memory for decoded video frames, letting unauthenticated attackers submit crafted video requests that exhaust GPU memory and cause out‑of‑memory failures. This leads to denial of service for other users.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "vLLM"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149677",
+        "publisher": "NVD",
+        "title": "CVE-2026-149677: vLLM 0.25.0 before 0.35.0 contains a resource limit bypass in decode_frames_pynvvideocodec() that undercounts GPU IPC memory pool…",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-149677",
+      "vllm",
+      "gpu-memory"
+    ],
+    "created_at": "2026-12-10T17:57:27.284Z",
+    "updated_at": "2026-12-10T17:57:27.284Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-149677"
+    ],
+    "affected": [
+      "vLLM >=0.25.0 <0.35.0"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-149677: vLLM 0.25.0 before 0.35.0 contains a resource limit bypass in decode_frames_pynvvideocodec() that undercounts GPU IPC memory pool…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149677",
+        "added_at": "2026-12-10T17:57:27.284Z"
+      }
+    ],
+    "action": "Limit GPU memory allocations and apply patches when they become available.",
+    "severity_note": "Disclosed vulnerability with CVSS 6.9, no confirmed exploitation",
+    "cvss": 6.9
+  },
+  {
+    "id": "AIR-2026-2556",
+    "slug": "cve-2026-149693-sglang-vulnerability-allows-unauthenticated",
+    "title": "CVE-2026-149693: SGLang vulnerability allows unauthenticated denial‑of‑service",
+    "summary": "SGLang versions up to 1.0.0 allow unauthenticated attackers to crash the server by sending malformed embedding rows to the /generate endpoint. The flaw triggers an uncaught scheduler exception, causing denial of service.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149693",
+        "publisher": "NVD",
+        "title": "CVE-2026-149693: SGLang through 1.0.0 contains an improper input validation vulnerability that allows unauthenticated attackers to crash the…",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-149693",
+      "sglang",
+      "dos"
+    ],
+    "created_at": "2026-12-10T17:57:27.284Z",
+    "updated_at": "2026-12-10T17:57:27.284Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-149693"
+    ],
+    "affected": [
+      "SGLang <= 1.0.0"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-149693: SGLang through 1.0.0 contains an improper input validation vulnerability that allows unauthenticated attackers to crash the…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149693",
+        "added_at": "2026-12-10T17:57:27.284Z"
+      }
+    ],
+    "action": "Mitigate by disabling the --disable-radix-cache option and monitor for a security patch.",
+    "severity_note": "Disclosed vulnerability with CVSS 8.7, no confirmed exploitation",
+    "cvss": 8.7
+  },
+  {
     "id": "AIR-2026-2555",
     "slug": "two-new-linux-tcp-ip-bugs-give-a-low-privilege-account-root",
     "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
