@@ -1,5 +1,658 @@
 [
   {
+    "id": "AIR-2026-2571",
+    "slug": "cve-2026-131837-llama-cpp-server-context-impl-use-after-free",
+    "title": "CVE-2026-131837: llama.cpp server_context_impl Use-After-Free RCE Vulnerability",
+    "summary": "A use-after-free vulnerability exists in llama.cpp related to HTTP request handling during server sleep transitions. Remote attackers can exploit this flaw without authentication to execute arbitrary code.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131837",
+        "publisher": "NVD",
+        "title": "CVE-2026-131837: llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability.",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-131837",
+      "use-after-free",
+      "rce"
+    ],
+    "created_at": "2026-12-10T20:11:13.108Z",
+    "updated_at": "2026-12-10T20:11:13.108Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-131837"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-131837: llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131837",
+        "added_at": "2026-12-10T20:11:13.108Z"
+      }
+    ],
+    "action": "Check for vendor updates and patches for llama.cpp.",
+    "severity_note": "Disclosed vulnerability with no confirmed exploitation.",
+    "cvss": 8.1
+  },
+  {
+    "id": "AIR-2026-2570",
+    "slug": "cve-2026-131831-llama-cpp-multimodal-gguf-out-of-bounds-read",
+    "title": "CVE-2026-131831: llama.cpp Multimodal GGUF Out-Of-Bounds Read Denial-of-Service",
+    "summary": "An out-of-bounds read vulnerability exists in llama.cpp during multimodal projector GGUF file parsing due to lack of validation. An attacker can use a crafted file to cause a denial of service.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131831",
+        "publisher": "NVD",
+        "title": "CVE-2026-131831: llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability.",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-131831",
+      "out-of-bounds-read",
+      "denial-of-service"
+    ],
+    "created_at": "2026-12-10T20:11:13.108Z",
+    "updated_at": "2026-12-10T20:11:13.108Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-131831"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-131831: llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131831",
+        "added_at": "2026-12-10T20:11:13.108Z"
+      }
+    ],
+    "action": "Update llama.cpp to the latest version.",
+    "severity_note": "Disclosed vulnerability with no confirmation of real-world exploitation.",
+    "cvss": 5.5
+  },
+  {
+    "id": "AIR-2026-2569",
+    "slug": "cve-2026-67532-frontmcp-model-context-protocol-framework-aut",
+    "title": "CVE-2026-67532: FrontMCP Model Context Protocol Framework Authentication Flaw",
+    "summary": "FrontMCP fails to properly validate JWT claims and issuers in transparent mode prior to version 1.5.4. This allows tokens issued for other services using the same JWKS key to be accepted.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "FrontMCP"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67532",
+        "publisher": "NVD",
+        "title": "CVE-2026-67532: FrontMCP is a TypeScript-first framework for the Model Context Protocol.",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-67532",
+      "jwt",
+      "authentication"
+    ],
+    "created_at": "2026-12-10T20:11:13.108Z",
+    "updated_at": "2026-12-10T20:11:13.108Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-67532"
+    ],
+    "affected": [
+      "FrontMCP < 1.5.4"
+    ],
+    "fixed_in": [
+      "FrontMCP 1.5.4"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-67532: FrontMCP is a TypeScript-first framework for the Model Context Protocol.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67532",
+        "added_at": "2026-12-10T20:11:13.108Z"
+      }
+    ],
+    "action": "Update FrontMCP to version 1.5.4 or later.",
+    "severity_note": "Disclosed vulnerability with a fixed release available.",
+    "cvss": 8.1
+  },
+  {
+    "id": "AIR-2026-2568",
+    "slug": "cve-2026-131830-llama-cpp-gguf-file-parsing-denial-of-servic",
+    "title": "CVE-2026-131830: llama.cpp GGUF File Parsing Denial-of-Service Vulnerability",
+    "summary": "An integer overflow flaw occurs in llama.cpp during multimodal projector GGUF file processing due to insufficient input validation. An attacker can exploit this vulnerability to trigger a denial of service condition.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131830",
+        "publisher": "NVD",
+        "title": "CVE-2026-131830: llama.cpp  GGUF File Parsing Integer Overflow Denial-of-Service Vulnerability.",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-131830",
+      "denial-of-service",
+      "integer-overflow"
+    ],
+    "created_at": "2026-12-10T20:11:13.108Z",
+    "updated_at": "2026-12-10T20:11:13.108Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-131830"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-131830: llama.cpp  GGUF File Parsing Integer Overflow Denial-of-Service Vulnerability.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131830",
+        "added_at": "2026-12-10T20:11:13.108Z"
+      }
+    ],
+    "action": "Apply available updates or patches for llama.cpp.",
+    "severity_note": "Disclosed vulnerability with no active exploitation reported.",
+    "cvss": 5.5
+  },
+  {
+    "id": "AIR-2026-2567",
+    "slug": "cve-2026-131828-llama-cpp-gguf-file-parsing-integer-overflow",
+    "title": "CVE-2026-131828: llama.cpp GGUF File Parsing Integer Overflow Vulnerability",
+    "summary": "An integer overflow vulnerability exists in llama.cpp during the parsing of GGUF files, caused by a lack of proper data validation before buffer allocation. This flaw can be exploited by remote attackers to execute arbitrary code.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131828",
+        "publisher": "NVD",
+        "title": "CVE-2026-131828: llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability.",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-131828",
+      "integer-overflow",
+      "rce"
+    ],
+    "created_at": "2026-12-10T20:11:13.108Z",
+    "updated_at": "2026-12-10T20:11:13.108Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-131828"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-131828: llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131828",
+        "added_at": "2026-12-10T20:11:13.108Z"
+      }
+    ],
+    "action": "Update llama.cpp to the latest patched version when available.",
+    "severity_note": "Disclosed vulnerability with a CVE and no confirmed exploitation.",
+    "cvss": 7.8
+  },
+  {
+    "id": "AIR-2026-2566",
+    "slug": "cve-2026-133998-mlflow-llamaindex-load-model-remote-code-exe",
+    "title": "CVE-2026-133998: MLflow LlamaIndex load_model Remote Code Execution Vulnerability",
+    "summary": "A code injection vulnerability exists in MLflow within the LlamaIndex model loading functionality due to improper input validation. An attacker can leverage this flaw to execute arbitrary code via a malicious file or page.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "MLflow"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133998",
+        "publisher": "NVD",
+        "title": "CVE-2026-133998: MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability.",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-133998",
+      "rce",
+      "code-injection"
+    ],
+    "created_at": "2026-12-10T20:11:13.108Z",
+    "updated_at": "2026-12-10T20:11:13.108Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-133998"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-133998: MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133998",
+        "added_at": "2026-12-10T20:11:13.108Z"
+      }
+    ],
+    "action": "Check for vendor updates and apply patches for MLflow.",
+    "severity_note": "Disclosed vulnerability with no confirmed exploitation in the wild.",
+    "cvss": 7.8
+  },
+  {
+    "id": "AIR-2026-2565",
+    "slug": "cve-2026-131832-llama-cpp-gemma4a-gguf-heap-based-buffer-ove",
+    "title": "CVE-2026-131832: llama.cpp GEMMA4A GGUF Heap-based Buffer Overflow Vulnerability",
+    "summary": "A heap-based buffer overflow vulnerability exists in llama.cpp related to GEMMA4A audio projector model parsing. Attackers can execute arbitrary code if a user loads a malicious model file.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131832",
+        "publisher": "NVD",
+        "title": "CVE-2026-131832: llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability.",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-131832",
+      "rce",
+      "buffer-overflow"
+    ],
+    "created_at": "2026-12-10T20:11:13.108Z",
+    "updated_at": "2026-12-10T20:11:13.108Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-131832"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-131832: llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131832",
+        "added_at": "2026-12-10T20:11:13.108Z"
+      }
+    ],
+    "action": "Check for updates to llama.cpp and avoid loading untrusted model files.",
+    "severity_note": "Disclosed vulnerability with no confirmed exploitation in the wild.",
+    "cvss": 7.8
+  },
+  {
+    "id": "AIR-2026-2564",
+    "slug": "cve-2026-131836-llama-cpp-minicpm-v-gguf-heap-based-buffer-o",
+    "title": "CVE-2026-131836: llama.cpp MINICPM-V GGUF Heap-based Buffer Overflow Vulnerability",
+    "summary": "A heap-based buffer overflow vulnerability exists in llama.cpp during MiniCPM-V vision projector model handling. Loading a malicious model file allows remote attackers to execute arbitrary code.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131836",
+        "publisher": "NVD",
+        "title": "CVE-2026-131836: llama.cpp GGUF File Parsing MINICPM-V Heap-based Buffer Overflow Remote Code Execution Vulnerability.",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-131836",
+      "rce",
+      "buffer-overflow"
+    ],
+    "created_at": "2026-12-10T20:11:13.108Z",
+    "updated_at": "2026-12-10T20:11:13.108Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-131836"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-131836: llama.cpp GGUF File Parsing MINICPM-V Heap-based Buffer Overflow Remote Code Execution Vulnerability.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131836",
+        "added_at": "2026-12-10T20:11:13.108Z"
+      }
+    ],
+    "action": "Check for updates to llama.cpp and avoid loading untrusted models.",
+    "severity_note": "Disclosed vulnerability with no confirmed exploitation in the wild.",
+    "cvss": 7.8
+  },
+  {
+    "id": "AIR-2026-2563",
+    "slug": "cve-2026-131835-llama-cpp-hunyuanvl-gguf-heap-based-buffer-o",
+    "title": "CVE-2026-131835: llama.cpp HunyuanVL GGUF Heap-based Buffer Overflow Vulnerability",
+    "summary": "A heap-based buffer overflow vulnerability exists in llama.cpp regarding HunyuanVL vision projector model handling. Attackers can execute arbitrary code when a victim loads a malicious model file.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131835",
+        "publisher": "NVD",
+        "title": "CVE-2026-131835: llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability.",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-131835",
+      "rce",
+      "buffer-overflow"
+    ],
+    "created_at": "2026-12-10T20:11:13.108Z",
+    "updated_at": "2026-12-10T20:11:13.108Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-131835"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-131835: llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131835",
+        "added_at": "2026-12-10T20:11:13.108Z"
+      }
+    ],
+    "action": "Check for updates to llama.cpp and do not load untrusted model files.",
+    "severity_note": "Disclosed vulnerability with no confirmed exploitation in the wild.",
+    "cvss": 7.8
+  },
+  {
+    "id": "AIR-2026-2562",
+    "slug": "cve-2026-131834-llama-cpp-multimodal-gguf-out-of-bounds-writ",
+    "title": "CVE-2026-131834: llama.cpp Multimodal GGUF Out-Of-Bounds Write Vulnerability",
+    "summary": "An out-of-bounds write vulnerability exists in llama.cpp during multimodal projector GGUF file processing. An attacker can achieve remote code execution if a user opens a crafted file.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131834",
+        "publisher": "NVD",
+        "title": "CVE-2026-131834: llama.cpp Multimodal  GGUF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability.",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-131834",
+      "rce",
+      "out-of-bounds-write"
+    ],
+    "created_at": "2026-12-10T20:11:13.108Z",
+    "updated_at": "2026-12-10T20:11:13.108Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-131834"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-131834: llama.cpp Multimodal  GGUF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131834",
+        "added_at": "2026-12-10T20:11:13.108Z"
+      }
+    ],
+    "action": "Check for updates to llama.cpp and avoid opening untrusted multimodal GGUF files.",
+    "severity_note": "Disclosed vulnerability with no confirmed exploitation in the wild.",
+    "cvss": 7.8
+  },
+  {
+    "id": "AIR-2026-2561",
+    "slug": "cve-2026-131833-llama-cpp-set-swa-pattern-heap-based-buffer",
+    "title": "CVE-2026-131833: llama.cpp set_swa_pattern Heap-based Buffer Overflow Vulnerability",
+    "summary": "A heap-based buffer overflow vulnerability exists in llama.cpp during GGUF file parsing. Remote attackers can execute arbitrary code by tricking a user into opening a malicious file.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131833",
+        "publisher": "NVD",
+        "title": "CVE-2026-131833: llama.cpp GGUF File Parsing set_swa_pattern Heap-based Buffer Overflow Remote Code Execution Vulnerability.",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-131833",
+      "rce",
+      "buffer-overflow"
+    ],
+    "created_at": "2026-12-10T20:11:13.108Z",
+    "updated_at": "2026-12-10T20:11:13.108Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-131833"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-131833: llama.cpp GGUF File Parsing set_swa_pattern Heap-based Buffer Overflow Remote Code Execution Vulnerability.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131833",
+        "added_at": "2026-12-10T20:11:13.108Z"
+      }
+    ],
+    "action": "Check for updates to llama.cpp and avoid opening untrusted GGUF files.",
+    "severity_note": "Disclosed vulnerability with no confirmed exploitation in the wild.",
+    "cvss": 7.8
+  },
+  {
     "id": "AIR-2026-2560",
     "slug": "shinyhunters-breach-exposed-sensitive-data-of-at-least-100-0",
     "title": "ShinyHunters Breach Exposed Sensitive Data of at Least 100,000 People",
