@@ -1,5 +1,1101 @@
 [
   {
+    "id": "AIR-2026-2518",
+    "slug": "authentication-bypass-in-fortimanager-and-fortianalyzer-admi",
+    "title": "Authentication bypass in FortiManager and FortiAnalyzer administrative interface",
+    "summary": "An improper authentication vulnerability in FortiManager and FortiAnalyzer allows unauthenticated attackers to execute unauthorized code or commands. The flaw has been actively exploited in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "FortiManager",
+      "FortiAnalyzer"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+        "publisher": "Fortinet",
+        "title": "Authentication bypass in administrative interface",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.98,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "cwe-287",
+      "authentication-bypass",
+      "active-exploitation"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [
+      "FortiManager",
+      "FortiAnalyzer"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Authentication bypass in administrative interface",
+        "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "Check systems for indicators of compromise and apply vendor updates.",
+    "severity_note": "Confirmed exploitation in the wild with a CVSS score of 9.6.",
+    "cvss": 9.6
+  },
+  {
+    "id": "AIR-2026-2517",
+    "slug": "parameter-recovery-of-parallel-residual-transformers-under-f",
+    "title": "Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M",
+    "summary": "Researchers demonstrated a black-box parameter-extraction attack against multilayer Transformers under standard 32-bit precision. The work overcomes rounding noise and ill-conditioning to recover parameters from Pythia-14M.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Pythia-14M"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13092",
+        "publisher": "arXiv",
+        "title": "Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "model-extraction",
+      "transformers",
+      "pythia",
+      "black-box"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M",
+        "source_url": "https://arxiv.org/abs/2612.13092",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2516",
+    "slug": "the-ai-sedition-acts-sabotage-by-omission-in-llm-briefing-pi",
+    "title": "The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines",
+    "summary": "Researchers demonstrated that LLM summarization pipelines can mislead decision-makers by omitting critical relationships between true facts. The study measures this relational omission attack across simulated military watch-floor scenarios.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13127",
+        "publisher": "arXiv",
+        "title": "The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "llm",
+      "reasoning",
+      "omission",
+      "agent"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines",
+        "source_url": "https://arxiv.org/abs/2612.13127",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2515",
+    "slug": "a-write-path-reconciliation-leak-in-shared-agent-memory",
+    "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+    "summary": "Researchers demonstrated that the write-path reconciliation mechanism in agent frameworks like Mem0 can expose private user data across tenants. An attacker can recover other users' values by leveraging shared namespace configurations.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Mem0"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.12108",
+        "publisher": "arXiv",
+        "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "mem0",
+      "agent-memory",
+      "data-leak",
+      "access-control"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [
+      "Mem0 2.2.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+        "source_url": "https://arxiv.org/abs/2612.12108",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "Review namespace isolation and avoid relying solely on read-side gating for shared agent memory pools.",
+    "severity_note": "Demonstrated research finding with no known real-world exploitation reported.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2514",
+    "slug": "tracing-and-repairing-stealthily-poisoned-memory-in-llm-agen",
+    "title": "Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
+    "summary": "Researchers demonstrated that attackers can stealthily poison the long-term memory of LLM agents using ordinary inputs like web pages or emails, persistently steering future actions. The study explores methods to trace and repair compromised stored knowledge.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_poisoning",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13381",
+        "publisher": "arXiv",
+        "title": "One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "memory-poisoning",
+      "llm-agents",
+      "data-tampering"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
+        "source_url": "https://arxiv.org/abs/2612.13381",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating memory poisoning attack on LLM agents.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2513",
+    "slug": "empirical-study-of-unauthorized-llm-agent-deployment-and-pri",
+    "title": "Empirical Study of Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+    "summary": "Researchers investigated real-world failure data involving LLM agents in high-performance computing environments, identifying issues with data leakage and infrastructure paralysis caused by unauthorized agent privilege abuse. The study highlights security risks arising from autonomous agent deployments.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment",
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13458",
+        "publisher": "arXiv",
+        "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "llm-agents",
+      "privilege-abuse",
+      "hpc",
+      "data-leakage"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+        "source_url": "https://arxiv.org/abs/2612.13458",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating LLM agent privilege abuse without real-world exploitation tracking.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2512",
+    "slug": "cve-2026-131530-cisco-secure-email-gateway-improper-neutrali",
+    "title": "CVE-2026-131530: Cisco Secure Email Gateway Improper Neutralization Vulnerability",
+    "summary": "Cisco Secure Email Gateway contains an improper neutralization vulnerability in its email header parsing logic. CISA added the flaw to its KEV catalog following confirmation of active exploitation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Cisco Secure Email Gateway"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131530",
+        "publisher": "CISA",
+        "title": "CVE-2026-131530: Cisco Secure Email Gateway — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-131530",
+      "rce",
+      "cisa-kev"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-131530"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-131530: Cisco Secure Email Gateway — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131530",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild confirmed by CISA KEV",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2511",
+    "slug": "cve-2026-142748-microsoft-net-framework-code-injection-vulne",
+    "title": "CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability",
+    "summary": "Microsoft .NET Framework contains a code injection vulnerability allowing remote code execution via crafted HTTP requests. CISA confirmed active exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Microsoft .NET Framework"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748",
+        "publisher": "CISA",
+        "title": "CVE-2026-142748: Microsoft .NET Framework — Microsoft .NET Framework Code Injection Vulnerability",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://cert.europa.eu/publications/security-advisories/2026-024",
+        "publisher": "CERT-EU",
+        "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday",
+        "publisher": "Help Net Security",
+        "title": "Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748)",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+        "publisher": "The Hacker News",
+        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+        "publisher": "The Hacker News",
+        "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks",
+        "publisher": "BleepingComputer",
+        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce",
+        "publisher": "BleepingComputer",
+        "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+        "publisher": "Dark Reading",
+        "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+        "publisher": "Unit 42",
+        "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure",
+        "publisher": "SecurityWeek",
+        "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
+        "publisher": "Cisco Talos",
+        "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 11,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-142748",
+      "CVE-2026-145705",
+      "code-injection",
+      "cisa-kev"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-142748"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-142748: Microsoft .NET Framework — Microsoft .NET Framework Code Injection Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+        "source_url": "https://cert.europa.eu/publications/security-advisories/2026-024",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748)",
+        "source_url": "https://helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+        "source_url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+        "source_url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+        "source_url": "https://bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+        "source_url": "https://bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+        "source_url": "https://darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+        "source_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+        "source_url": "https://securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+        "source_url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "Apply mitigations and updates in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild confirmed by CISA KEV",
+    "cvss": 9.8
+  },
+  {
+    "id": "AIR-2026-2510",
+    "slug": "cve-2026-145717-f5-big-ip-apm-eval-injection-vulnerability",
+    "title": "CVE-2026-145717: F5 BIG-IP APM Eval Injection Vulnerability",
+    "summary": "F5 BIG-IP Access Policy Manager contains an eval injection vulnerability that allows unauthenticated remote attackers to execute code via crafted requests when VDI profile is configured. CISA confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "BIG-IP APM"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717",
+        "publisher": "CISA",
+        "title": "CVE-2026-145717: F5 BIG-IP APM — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-145717",
+      "eval-injection",
+      "remote-code-execution"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-145717"
+    ],
+    "affected": [
+      "F5 BIG-IP APM"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-145717: F5 BIG-IP APM — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": 9.8
+  },
+  {
+    "id": "AIR-2026-2509",
+    "slug": "cve-2026-144435-f5-ai-guardrails-and-red-team-server-side-re",
+    "title": "CVE-2026-144435: F5 AI Guardrails and Red Team Server-Side Request Forgery",
+    "summary": "F5 AI Guardrails and F5 AI Red Team contain a server-side request forgery vulnerability affecting instances with specific workflow configurations. CISA confirmed exploitation in the wild.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "F5 AI Guardrails",
+      "F5 AI Red Team"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144435",
+        "publisher": "CISA",
+        "title": "CVE-2026-144435: F5 AI Guardrails and Red Team — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-144435",
+      "ssrf",
+      "f5-ai-guardrails"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-144435"
+    ],
+    "affected": [
+      "F5 AI Guardrails",
+      "F5 AI Red Team"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-144435: F5 AI Guardrails and Red Team — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144435",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2508",
+    "slug": "cve-2026-147798-context-mode-pretooluse-os-command-injection",
+    "title": "CVE-2026-147798: context-mode PreToolUse OS Command Injection Vulnerability",
+    "summary": "An OS command injection vulnerability in the build tool redirect logic of the PreToolUse hook allows attackers to execute arbitrary commands. The vulnerability affects context-mode versions prior to 2.0.0.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "context-mode"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147798",
+        "publisher": "NVD",
+        "title": "CVE-2026-147798: context-mode 1.0.0 before 2.0.0 contains an OS command injection vulnerability in the build tool redirect logic of the PreToolUse…",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-147798",
+      "command-injection",
+      "pretooluse"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-09",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-147798"
+    ],
+    "affected": [
+      "context-mode >= 1.0.0, < 2.0.0"
+    ],
+    "fixed_in": [
+      "context-mode 2.0.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-147798: context-mode 1.0.0 before 2.0.0 contains an OS command injection vulnerability in the build tool redirect logic of the PreToolUse…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147798",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "Upgrade context-mode to version 2.0.0 or higher.",
+    "severity_note": "Disclosed vulnerability with a vendor fix available.",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2507",
+    "slug": "cve-2026-52910-linux-kernel-bpf-reuseport-race-condition-vul",
+    "title": "CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability",
+    "summary": "A race condition in the Linux Kernel BPF reuseport mechanism allows local privilege escalation and memory corruption via use-after-free. CISA confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Linux Kernel"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52910",
+        "publisher": "CISA",
+        "title": "CVE-2026-52910: Linux Kernel — Linux Kernel BPF Reuseport Race Condition Vulnerability",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-52910",
+      "use-after-free",
+      "privilege-escalation",
+      "bpf"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-52910"
+    ],
+    "affected": [
+      "Linux Kernel"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-52910: Linux Kernel — Linux Kernel BPF Reuseport Race Condition Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52910",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": 7.8
+  },
+  {
+    "id": "AIR-2026-2506",
+    "slug": "transnet-port-terminals-hit-by-cyberattack-disrupting-operat",
+    "title": "Transnet Port Terminals Hit by Cyberattack Disrupting Operations",
+    "summary": "South Africa's ports operator Transnet Port Terminals suffered a cyberattack forcing key container terminal operating systems offline. Response teams are racing to restore affected systems and operations.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Transnet Port Terminals operating system"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack",
+        "publisher": "SecurityWeek",
+        "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ransomware",
+      "operational-disruption",
+      "transnet"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [
+      "Transnet Port Terminals systems"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+        "source_url": "https://securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "Isolate affected systems and follow incident response procedures.",
+    "severity_note": "Confirmed real-world operational outage from a cyberattack",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2505",
+    "slug": "cve-2026-131669-m365-copilot-elevation-of-privilege-vulnerab",
+    "title": "CVE-2026-131669: M365 Copilot Elevation of Privilege Vulnerability",
+    "summary": "An improper authorization flaw exists in M365 Copilot allowing local elevation of privileges. Microsoft released an advisory to address the issue.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "Microsoft"
+    ],
+    "products": [
+      "M365 Copilot"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131669",
+        "publisher": "MSRC",
+        "title": "CVE-2026-131669 M365 Copilot Elevation of Privilege Vulnerability",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-131669",
+      "elevation-of-privilege"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-08",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-131669"
+    ],
+    "affected": [
+      "M365 Copilot"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CVE-2026-131669 M365 Copilot Elevation of Privilege Vulnerability",
+        "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131669",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "Apply the update provided by Microsoft.",
+    "severity_note": "Disclosed vulnerability with a patch available and no confirmed wild exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2504",
+    "slug": "cisa-orders-federal-agencies-to-mitigate-exploited-exchange",
+    "title": "CISA orders federal agencies to mitigate exploited Exchange server flaw",
+    "summary": "CISA directed federal agencies to urgently apply mitigations for an actively exploited Microsoft Exchange Server vulnerability. The directive responds to ongoing active attacks in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Exchange Server"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday",
+        "publisher": "BleepingComputer",
+        "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "cisa",
+      "exchange",
+      "active-exploitation"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [],
+    "affected": [
+      "Exchange Server"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+        "source_url": "https://bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "Apply the mitigations ordered by CISA immediately.",
+    "severity_note": "Confirmed active exploitation in the wild.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2503",
+    "slug": "australia-post-data-breach-exposes-employee-salary-and-perso",
+    "title": "Australia Post data breach exposes employee salary and personal records",
+    "summary": "A data breach at Australia Post impacted millions of individuals, exposing employee salaries, retirement details, and customer information. Attackers stole sensitive records belonging to both current and former staff.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Australia Post"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+        "publisher": "The Record",
+        "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+        "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers",
+        "publisher": "BleepingComputer",
+        "title": "Australia Post discloses data breach affecting 5 million customers",
+        "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://securityweek.com/australia-post-data-breach-impacts-5-3-million-people",
+        "publisher": "SecurityWeek",
+        "title": "Australia Post Data Breach Impacts 5.3 Million People",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 3,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "australia-post",
+      "exfiltration"
+    ],
+    "created_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+        "source_url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "Australia Post discloses data breach affecting 5 million customers",
+        "source_url": "https://bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Australia Post Data Breach Impacts 5.3 Million People",
+        "source_url": "https://securityweek.com/australia-post-data-breach-impacts-5-3-million-people",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed large-scale data breach impacting millions of people.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2502",
     "slug": "cve-2026-132567-uncontrolled-search-path-element-in-github-c",
     "title": "CVE-2026-132567: Uncontrolled search path element in GitHub Copilot allows remote code execution",
@@ -212,13 +1308,19 @@
         "published_at": "2026-12-08"
       },
       {
+        "url": "https://securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft",
+        "publisher": "SecurityWeek",
+        "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+        "published_at": "2026-12-08"
+      },
+      {
         "url": "https://helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims",
         "publisher": "Help Net Security",
         "title": "Two hacking groups claim to have breached Nestlé, one demands $80 million",
         "published_at": "2026-12-09"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -228,7 +1330,7 @@
       "ransomware"
     ],
     "created_at": "2026-12-09T15:39:12.493Z",
-    "updated_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -242,6 +1344,12 @@
         "title": "Nestlé investigates cyberattack claimed by two hacking groups",
         "source_url": "https://bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups",
         "added_at": "2026-12-09T15:39:12.493Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "Attackers claim the theft of more than 987,000 employee and partner records",
+        "source_url": "https://securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft",
+        "added_at": "2026-12-10T03:14:07.237Z"
       },
       {
         "date": "2026-12-09",
@@ -1339,9 +2447,15 @@
         "publisher": "The Hacker News",
         "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
         "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks",
+        "publisher": "BleepingComputer",
+        "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+        "published_at": "2026-12-09"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -1351,7 +2465,7 @@
       "credential-rotation"
     ],
     "created_at": "2026-12-09T00:16:48.416Z",
-    "updated_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -2641,9 +3755,15 @@
         "publisher": "NVD",
         "title": "CVE-2026-140117: Open WebUI is an extensible, feature-rich, and user-friendly self-hosted AI platform.",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://github.com/advisories/GHSA-vmv4-587g-282m",
+        "publisher": "GitHub Advisory Database",
+        "title": "CVE-2026-140117: Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -2653,7 +3773,7 @@
       "server-side-request-forgery"
     ],
     "created_at": "2026-12-07T19:10:56.947Z",
-    "updated_at": "2026-12-07T19:10:56.947Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "patch",
     "state": "closed",
     "closed_at": "2026-12-07",
@@ -2673,6 +3793,12 @@
         "title": "CVE-2026-140117: Open WebUI is an extensible, feature-rich, and user-friendly self-hosted AI platform.",
         "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140117",
         "added_at": "2026-12-07T19:10:56.947Z"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "GitHub advisory published",
+        "source_url": "https://github.com/advisories/GHSA-vmv4-587g-282m",
+        "added_at": "2026-12-10T03:14:07.237Z"
       }
     ],
     "action": "Update Open WebUI to version 0.12.0 or later.",
@@ -2729,9 +3855,15 @@
         "publisher": "rosesecurity.dev",
         "title": "Hiding in Plain Sight: A Supply Chain Attack on HashiCorp",
         "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
+        "publisher": "BleepingComputer",
+        "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+        "published_at": "2026-12-09"
       }
     ],
-    "source_count": 5,
+    "source_count": 6,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -2744,7 +3876,7 @@
       "terraform"
     ],
     "created_at": "2026-12-07T18:36:37.619Z",
-    "updated_at": "2026-12-09T00:16:48.416Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -2770,6 +3902,12 @@
         "title": "Vendor states no published releases were compromised despite the build system credential theft",
         "source_url": "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft",
         "added_at": "2026-12-09T00:16:48.416Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Vendor suspends HCP Terraform cloud services following unauthorized access",
+        "source_url": "https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
+        "added_at": "2026-12-10T03:14:07.237Z"
       }
     ],
     "action": "Revoke and rotate any compromised release-signing keys and review repository access logs.",
@@ -6418,9 +7556,21 @@
         "publisher": "BleepingComputer",
         "title": "Woolworths shuts down website, online shopping after new breach",
         "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping",
+        "publisher": "Help Net Security",
+        "title": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://legostormtroopr.substack.com/p/woolworths-and-the-four-billion-dollar",
+        "publisher": "legostormtroopr.substack.com",
+        "title": "Woolworths and the Four Billion Dollar Data Breach",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 3,
+    "source_count": 5,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -6430,7 +7580,7 @@
       "retail"
     ],
     "created_at": "2026-12-04T05:06:41.045Z",
-    "updated_at": "2026-12-08T13:22:47.199Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -6450,6 +7600,12 @@
         "title": "Woolworths shuts down website, online shopping after new breach",
         "source_url": "https://bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach",
         "added_at": "2026-12-08T13:22:47.199Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Stolen customer data from Woolworths offered on the dark web following a second cyberattack",
+        "source_url": "https://helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping",
+        "added_at": "2026-12-10T03:14:07.237Z"
       }
     ],
     "action": "",
@@ -6518,9 +7674,15 @@
         "publisher": "TechCrunch",
         "title": "DoorDash data breach leaks over 273M users' addresses",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach",
+        "publisher": "SecurityWeek",
+        "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+        "published_at": "2026-12-08"
       }
     ],
-    "source_count": 7,
+    "source_count": 8,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -6530,7 +7692,7 @@
       "ai-assisted-intrusion"
     ],
     "created_at": "2026-12-04T01:21:44.803Z",
-    "updated_at": "2026-12-07T18:36:37.619Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -6556,6 +7718,12 @@
         "title": "Breach confirmed to affect over 273 million user accounts",
         "source_url": "https://haveibeenpwned.com/Breach/DoorDash2026",
         "added_at": "2026-12-07T12:28:52.057Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "Threat actors publish a sample of stolen records from the DoorDash data breach",
+        "source_url": "https://securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach",
+        "added_at": "2026-12-10T03:14:07.237Z"
       }
     ],
     "action": "",
@@ -18643,10 +19811,10 @@
       "salary leakage"
     ],
     "created_at": "2026-11-25T14:36:39.548Z",
-    "updated_at": "2026-11-25T14:36:39.548Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18700,10 +19868,10 @@
       "research"
     ],
     "created_at": "2026-11-25T14:36:39.548Z",
-    "updated_at": "2026-11-25T14:36:39.548Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18759,10 +19927,10 @@
       "research"
     ],
     "created_at": "2026-11-25T14:36:39.548Z",
-    "updated_at": "2026-11-25T14:36:39.548Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18816,10 +19984,10 @@
       "research"
     ],
     "created_at": "2026-11-25T14:36:39.548Z",
-    "updated_at": "2026-11-25T14:36:39.548Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18875,10 +20043,10 @@
       "exploit"
     ],
     "created_at": "2026-11-25T14:21:49.820Z",
-    "updated_at": "2026-11-25T14:21:49.820Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18930,10 +20098,10 @@
       "llm"
     ],
     "created_at": "2026-11-25T14:21:49.820Z",
-    "updated_at": "2026-11-25T14:21:49.820Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -18988,10 +20156,10 @@
       "darkagent"
     ],
     "created_at": "2026-11-25T14:21:49.820Z",
-    "updated_at": "2026-11-25T14:21:49.820Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19044,10 +20212,10 @@
       "vlm"
     ],
     "created_at": "2026-11-25T14:21:49.820Z",
-    "updated_at": "2026-11-25T14:21:49.820Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19103,10 +20271,10 @@
       "privacy"
     ],
     "created_at": "2026-11-25T14:21:49.820Z",
-    "updated_at": "2026-11-25T14:21:49.820Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19160,10 +20328,10 @@
       "nn"
     ],
     "created_at": "2026-11-25T14:06:31.332Z",
-    "updated_at": "2026-11-25T14:06:31.332Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19217,10 +20385,10 @@
       "agent"
     ],
     "created_at": "2026-11-25T14:06:31.332Z",
-    "updated_at": "2026-11-25T14:06:31.332Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19274,10 +20442,10 @@
       "policy"
     ],
     "created_at": "2026-11-25T14:06:31.332Z",
-    "updated_at": "2026-11-25T14:06:31.332Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19330,10 +20498,10 @@
       "physical"
     ],
     "created_at": "2026-11-25T14:06:31.332Z",
-    "updated_at": "2026-11-25T14:06:31.332Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -19388,10 +20556,10 @@
       "extortion"
     ],
     "created_at": "2026-11-25T13:41:10.015Z",
-    "updated_at": "2026-11-25T13:41:10.015Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -19691,10 +20859,10 @@
       "palo alto networks"
     ],
     "created_at": "2026-11-25T08:21:42.926Z",
-    "updated_at": "2026-11-25T22:06:49.158Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "patched",
     "cve_ids": [],
     "affected": [],
@@ -19746,10 +20914,10 @@
       "cloud-compromise"
     ],
     "created_at": "2026-11-25T07:06:44.146Z",
-    "updated_at": "2026-11-25T07:06:44.146Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -19804,10 +20972,10 @@
       "backdoor"
     ],
     "created_at": "2026-11-25T06:36:46.291Z",
-    "updated_at": "2026-11-25T06:36:46.291Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "supply_chain",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -20531,10 +21699,10 @@
       "inception"
     ],
     "created_at": "2026-11-24T21:15:41.685Z",
-    "updated_at": "2026-11-25T14:36:39.548Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -21463,10 +22631,10 @@
       "campaign"
     ],
     "created_at": "2026-11-24T14:36:25.051Z",
-    "updated_at": "2026-11-25T07:06:44.146Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -24508,9 +25676,15 @@
         "publisher": "The Hacker News",
         "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
         "published_at": "2026-11-20"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871",
+        "publisher": "CISA",
+        "title": "CVE-2026-23871: Meta Platforms WhatsApp — Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+        "published_at": "2026-12-09"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -24518,13 +25692,14 @@
       "CVE-2026-23871",
       "whatsapp",
       "android",
-      "url-validation"
+      "url-validation",
+      "cisa-kev"
     ],
     "created_at": "2026-11-20T19:11:02.316Z",
-    "updated_at": "2026-12-05T00:06:41.179Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "patch",
-    "state": "closed",
-    "closed_at": "2026-12-04",
+    "state": "live",
+    "closed_at": null,
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-23871"
@@ -24542,6 +25717,12 @@
         "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
         "source_url": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
         "added_at": "2026-11-20T19:11:02.316Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871",
+        "added_at": "2026-12-10T03:14:07.237Z"
       }
     ],
     "action": "Update WhatsApp for Android and WhatsApp Business to version 2.26.17.4 or later.",
@@ -38682,9 +39863,15 @@
         "publisher": "Fortinet",
         "title": "Improper limitation of a pathname to a restricted directory",
         "published_at": "2026-11-10"
+      },
+      {
+        "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
+        "publisher": "Fortinet",
+        "title": "Improper limitation of a pathname to a restricted directory in clusterd",
+        "published_at": "2026-12-09"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -38695,10 +39882,10 @@
       "fortiguard"
     ],
     "created_at": "2026-11-10T20:42:12.887Z",
-    "updated_at": "2026-11-25T00:00:46.523Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "patch",
-    "state": "closed",
-    "closed_at": "2026-11-24",
+    "state": "live",
+    "closed_at": null,
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -38709,6 +39896,12 @@
         "title": "Improper limitation of a pathname to a restricted directory",
         "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-199",
         "added_at": "2026-11-10T20:42:12.887Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Vendor updates advisory to clarify affected products include FortiManager and FortiAnalyzer",
+        "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
+        "added_at": "2026-12-10T03:14:07.237Z"
       }
     ],
     "action": "",
@@ -43590,10 +44783,10 @@
       "credential_access"
     ],
     "created_at": "2026-11-06T08:21:33.691Z",
-    "updated_at": "2026-11-25T18:51:39.079Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-09",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -58891,9 +60084,15 @@
         "publisher": "Cisco",
         "title": "Cisco Secure Email Gateway SQL Injection Vulnerability",
         "published_at": "2026-11-03"
+      },
+      {
+        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DCisco+Secure+Email+Gateway+Code+Injection+Vulnerability%26vs_k%3D1",
+        "publisher": "Cisco",
+        "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+        "published_at": "2026-12-09"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -58902,10 +60101,10 @@
       "active-exploitation"
     ],
     "created_at": "2026-10-27T09:09:27.523Z",
-    "updated_at": "2026-11-18T00:14:59.837Z",
+    "updated_at": "2026-12-10T03:14:07.237Z",
     "lane": "patch",
-    "state": "closed",
-    "closed_at": "2026-11-17",
+    "state": "live",
+    "closed_at": null,
     "patch_status": "patched",
     "cve_ids": [],
     "affected": [
