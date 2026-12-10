@@ -1,5 +1,67 @@
 [
   {
+    "id": "AIR-2026-2553",
+    "slug": "cve-2026-0342-palo-alto-networks-pan-os-improper-verificatio",
+    "title": "CVE-2026-0342: Palo Alto Networks PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+    "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signatures in its SAML authentication, allowing unauthenticated attackers to cause denial‑of‑service or make unauthorized internal requests. Exploitation has been confirmed in the wild and CISA added the flaw to its Known Exploited Vulnerabilities catalog.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "PAN-OS"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342",
+        "publisher": "CISA",
+        "title": "CVE-2026-0342: Palo Alto Networks PAN-OS — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-0342",
+      "pan-os",
+      "dos",
+      "saml",
+      "cisa",
+      "kev"
+    ],
+    "created_at": "2026-12-10T15:21:38.599Z",
+    "updated_at": "2026-12-10T15:21:38.599Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-0342"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-0342: Palo Alto Networks PAN-OS — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342",
+        "added_at": "2026-12-10T15:21:38.599Z"
+      }
+    ],
+    "action": "Apply vendor mitigations and update PAN-OS as instructed",
+    "severity_note": "Exploitation confirmed in the wild",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2552",
     "slug": "nestle-confirms-hackers-accessed-employee-and-consumer-data",
     "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
