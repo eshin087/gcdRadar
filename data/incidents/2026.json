@@ -1,5 +1,60 @@
 [
   {
+    "id": "AIR-2026-2552",
+    "slug": "nestle-confirms-hackers-accessed-employee-and-consumer-data",
+    "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+    "summary": "Nestle confirmed unauthorized access to company systems resulting in the exposure of employee and consumer data. The company is currently notifying affected individuals and relevant authorities.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data",
+        "publisher": "SecurityWeek",
+        "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "nestle",
+      "unauthorized-access"
+    ],
+    "created_at": "2026-12-10T13:36:52.117Z",
+    "updated_at": "2026-12-10T13:36:52.117Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+        "source_url": "https://securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data",
+        "added_at": "2026-12-10T13:36:52.117Z"
+      }
+    ],
+    "action": "Monitor personal accounts and follow notifications from Nestle.",
+    "severity_note": "Confirmed real-world data breach with PII exposure.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2551",
     "slug": "unpatched-critical-vulnerabilities-in-orjson-library",
     "title": "Unpatched critical vulnerabilities in orjson library",
@@ -5985,9 +6040,15 @@
         "publisher": "BleepingComputer",
         "title": "HashiCorp confirms Terraform cloud breach, suspends services",
         "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended",
+        "publisher": "Help Net Security",
+        "title": "HCP Terraform breached, HashiCorp suspends service to contain intrusion",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 6,
+    "source_count": 7,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -6000,7 +6061,7 @@
       "terraform"
     ],
     "created_at": "2026-12-07T18:36:37.619Z",
-    "updated_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T13:36:52.117Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
