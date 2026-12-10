@@ -2659,9 +2659,15 @@
         "publisher": "Help Net Security",
         "title": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)",
         "published_at": "2026-12-10"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+        "publisher": "The Hacker News",
+        "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 14,
+    "source_count": 15,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -2672,7 +2678,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-10T03:14:07.237Z",
-    "updated_at": "2026-12-10T12:36:52.275Z",
+    "updated_at": "2026-12-10T14:51:52.992Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -2754,6 +2760,12 @@
         "title": "Attackers target machine keys and persistent secrets during exploitation of the vulnerability",
         "source_url": "https://helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation",
         "added_at": "2026-12-10T12:36:52.275Z"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Mass exploitation impacts over 2,200 hosts following public disclosure",
+        "source_url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+        "added_at": "2026-12-10T14:51:52.992Z"
       }
     ],
     "action": "Rotate machine keys and sensitive secrets after applying the security updates.",
