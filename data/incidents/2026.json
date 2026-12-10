@@ -141,9 +141,15 @@
         "publisher": "BleepingComputer",
         "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
         "published_at": "2026-12-10"
+      },
+      {
+        "url": "https://securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
+        "publisher": "SecurityWeek",
+        "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -154,7 +160,7 @@
       "unemployment system"
     ],
     "created_at": "2026-12-10T08:06:54.191Z",
-    "updated_at": "2026-12-10T08:06:54.191Z",
+    "updated_at": "2026-12-10T12:36:52.275Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -168,6 +174,12 @@
         "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
         "source_url": "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark",
         "added_at": "2026-12-10T08:06:54.191Z"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Reports indicate the attacks involve artificial intelligence tools and have impacted at least 17 states, taking 7 portals offline",
+        "source_url": "https://securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
+        "added_at": "2026-12-10T12:36:52.275Z"
       }
     ],
     "action": "",
@@ -2568,9 +2580,15 @@
         "publisher": "BleepingComputer",
         "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
         "published_at": "2026-12-10"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation",
+        "publisher": "Help Net Security",
+        "title": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 13,
+    "source_count": 14,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -2581,7 +2599,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-10T03:14:07.237Z",
-    "updated_at": "2026-12-10T07:51:40.978Z",
+    "updated_at": "2026-12-10T12:36:52.275Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -2657,9 +2675,15 @@
         "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
         "source_url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
         "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Attackers target machine keys and persistent secrets during exploitation of the vulnerability",
+        "source_url": "https://helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation",
+        "added_at": "2026-12-10T12:36:52.275Z"
       }
     ],
-    "action": "Apply mitigations and updates in accordance with vendor instructions.",
+    "action": "Rotate machine keys and sensitive secrets after applying the security updates.",
     "severity_note": "Exploitation in the wild confirmed by CISA KEV",
     "cvss": 9.8
   },
