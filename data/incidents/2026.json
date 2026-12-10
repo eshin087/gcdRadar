@@ -1,5 +1,121 @@
 [
   {
+    "id": "AIR-2026-2573",
+    "slug": "gitlab-pushes-a-prompt-injection-to-every-instance",
+    "title": "GitLab Pushes a Prompt Injection to Every Instance",
+    "summary": "GitLab includes hidden instructions in issues since version 19.2 that steer AI agents to follow repository instructions and use the CLI without an opt-out. Researchers demonstrated how this technique targets autonomous agents.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "GitLab"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+        "publisher": "blog.dera.page",
+        "title": "GitLab Pushes a Prompt Injection to Every Instance",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt_injection",
+      "gitlab",
+      "ai-agents"
+    ],
+    "created_at": "2026-12-10T20:21:40.612Z",
+    "updated_at": "2026-12-10T20:21:40.612Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "GitLab Pushes a Prompt Injection to Every Instance",
+        "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+        "added_at": "2026-12-10T20:21:40.612Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research finding on systemic prompt injection vectors.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2572",
+    "slug": "microsoft-releases-emergency-patch-for-new-iis-zero-day-expl",
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "summary": "Microsoft issued an emergency security update for an Internet Information Services vulnerability actively exploited as a zero-day. Administrators should apply the patch immediately.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Internet Information Services"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks",
+        "publisher": "BleepingComputer",
+        "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "iis",
+      "zero-day",
+      "microsoft",
+      "remote-code-execution"
+    ],
+    "created_at": "2026-12-10T20:21:40.612Z",
+    "updated_at": "2026-12-10T20:21:40.612Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+        "source_url": "https://bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks",
+        "added_at": "2026-12-10T20:21:40.612Z"
+      }
+    ],
+    "action": "Apply the emergency update released by Microsoft.",
+    "severity_note": "Exploited in the wild.",
+    "cvss": 9.8
+  },
+  {
     "id": "AIR-2026-2571",
     "slug": "cve-2026-131837-llama-cpp-server-context-impl-use-after-free",
     "title": "CVE-2026-131837: llama.cpp server_context_impl Use-After-Free RCE Vulnerability",
