@@ -1,5 +1,118 @@
 [
   {
+    "id": "AIR-2026-2560",
+    "slug": "shinyhunters-breach-exposed-sensitive-data-of-at-least-100-0",
+    "title": "ShinyHunters Breach Exposed Sensitive Data of at Least 100,000 People",
+    "summary": "The FBI confirmed that personal information for at least 100,000 individuals was compromised in a September cyberattack by ShinyHunters. Officials warned that the final count of affected people is expected to be substantially higher.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-09-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people",
+        "publisher": "BleepingComputer",
+        "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "shinyhunters",
+      "fbi",
+      "data_breach",
+      "extortion"
+    ],
+    "created_at": "2026-12-10T19:51:45.116Z",
+    "updated_at": "2026-12-10T19:51:45.116Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+        "source_url": "https://bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people",
+        "added_at": "2026-12-10T19:51:45.116Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed large-scale personal data breach affecting at least 100,000 individuals.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2559",
+    "slug": "plume-castle-deploys-flashhill-bootkit-and-coldstart-framewo",
+    "title": "PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Framework",
+    "summary": "Mandiant investigated months-long espionage intrusions by the PLUME CASTLE cluster utilizing zero-days, bootkits, and memory-only frameworks. The campaign demonstrated low-footprint tradecraft targeting edge appliances and Windows environments.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-07-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework",
+        "publisher": "Google Threat Intelligence",
+        "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "plume_castle",
+      "flashhill",
+      "coldstart",
+      "espionage",
+      "unc6851"
+    ],
+    "created_at": "2026-12-10T19:51:45.116Z",
+    "updated_at": "2026-12-10T19:51:45.116Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+        "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework",
+        "added_at": "2026-12-10T19:51:45.116Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world targeted intrusions with advanced malware and zero-days.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2558",
     "slug": "cve-2026-149682-localai-ssti-vulnerability-enables-remote-co",
     "title": "CVE-2026-149682: LocalAI SSTI vulnerability enables remote code execution",
