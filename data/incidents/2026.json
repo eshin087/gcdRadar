@@ -1,5 +1,241 @@
 [
   {
+    "id": "AIR-2026-2547",
+    "slug": "dp-rag-dual-database-document-supply-chain-poisoning-in-rag",
+    "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in RAG",
+    "summary": "Researchers present DP-RAG, a reproducible framework for executing dual-database document supply-chain poisoning attacks against Retrieval-Augmented Generation systems. The study evaluates vulnerabilities in domain-specific knowledge bases using parallel clean and poisoned vector stores.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain",
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling",
+      "enterprise_deployment"
+    ],
+    "products": [
+      "DP-RAG"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15364",
+        "publisher": "arXiv",
+        "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rag",
+      "data-poisoning",
+      "supply-chain",
+      "research"
+    ],
+    "created_at": "2026-12-10T07:51:40.978Z",
+    "updated_at": "2026-12-10T07:51:40.978Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+        "source_url": "https://arxiv.org/abs/2612.15364",
+        "added_at": "2026-12-10T07:51:40.978Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2546",
+    "slug": "cap-safe-benchmarking-adversarial-robustness-of-agent-genera",
+    "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+    "summary": "Researchers present CaP-Safe, a benchmark demonstrating how tampering with software development agents introduces persistent, safety-critical defects in autonomous robot programs. The study highlights security risks where tampered information during development yields vulnerable physical system code.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling",
+      "enterprise_deployment"
+    ],
+    "products": [
+      "CaP-Safe"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13899",
+        "publisher": "arXiv",
+        "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "robotics",
+      "coding-agents",
+      "supply-chain",
+      "research"
+    ],
+    "created_at": "2026-12-10T07:51:40.978Z",
+    "updated_at": "2026-12-10T07:51:40.978Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+        "source_url": "https://arxiv.org/abs/2612.13899",
+        "added_at": "2026-12-10T07:51:40.978Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2545",
+    "slug": "chimera-jailbreaking-text-to-image-models-via-multilingual-s",
+    "title": "Chimera: Jailbreaking Text-to-Image Models via Multilingual Syllable Mixing",
+    "summary": "Researchers present Chimera, a novel jailbreak method using multilingual syllable mixing to bypass safety filters in text-to-image models. The technique circumvents modern reasoning-capable safety filters without distorting the intended image generation context.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak",
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model",
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.14330",
+        "publisher": "arXiv",
+        "title": "Chimera: Jailbreaking Text-to-Image Models via Multilingual Syllable Mixing",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "text-to-image",
+      "multilingual",
+      "research"
+    ],
+    "created_at": "2026-12-10T07:51:40.978Z",
+    "updated_at": "2026-12-10T07:51:40.978Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "Chimera: Jailbreaking Text-to-Image Models via Multilingual Syllable Mixing",
+        "source_url": "https://arxiv.org/abs/2612.14330",
+        "added_at": "2026-12-10T07:51:40.978Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2544",
+    "slug": "privacy-risks-in-federated-training-of-gui-agents-via-memori",
+    "title": "Privacy Risks in Federated Training of GUI Agents via Memorisation",
+    "summary": "Researchers demonstrate that federated GUI agents memorize sensitive user keystrokes and typed secrets during training, allowing the central model or server to read them. The study highlights privacy risks across multiple vision-language backbones and client distributions.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "GUI agents"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15112",
+        "publisher": "arXiv",
+        "title": "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "federated-learning",
+      "data-leak",
+      "gui-agents",
+      "privacy"
+    ],
+    "created_at": "2026-12-10T07:51:40.978Z",
+    "updated_at": "2026-12-10T07:51:40.978Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
+        "source_url": "https://arxiv.org/abs/2612.15112",
+        "added_at": "2026-12-10T07:51:40.978Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack showing data leakage in GUI agents.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2543",
     "slug": "dolos-ai-attack-hides-malicious-instructions-inside-images",
     "title": "Dolos AI Attack Hides Malicious Instructions Inside Images",
@@ -1902,9 +2138,15 @@
         "publisher": "The Hacker News",
         "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
         "published_at": "2026-12-10"
+      },
+      {
+        "url": "https://securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability",
+        "publisher": "SecurityWeek",
+        "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -1914,7 +2156,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-10T03:14:07.237Z",
-    "updated_at": "2026-12-10T06:36:25.824Z",
+    "updated_at": "2026-12-10T07:51:40.978Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -2023,6 +2265,12 @@
         "published_at": "2026-12-09"
       },
       {
+        "url": "https://ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+        "publisher": "NCSC",
+        "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+        "published_at": "2026-12-09"
+      },
+      {
         "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation",
         "publisher": "Cisco Talos",
         "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
@@ -2035,7 +2283,7 @@
         "published_at": "2026-12-10"
       }
     ],
-    "source_count": 12,
+    "source_count": 13,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -2046,7 +2294,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-10T03:14:07.237Z",
-    "updated_at": "2026-12-10T07:36:31.885Z",
+    "updated_at": "2026-12-10T07:51:40.978Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
