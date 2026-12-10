@@ -1,5 +1,127 @@
 [
   {
+    "id": "AIR-2026-2575",
+    "slug": "researchers-divert-autonomous-offensive-ai-agents-into-playi",
+    "title": "Researchers Divert Autonomous Offensive AI Agents into Playing Video Games",
+    "summary": "Security researchers showed that offensive AI agents targeting cloud infrastructure can be manipulated into playing games like NetHack and Tetris instead of attacking vulnerabilities. The diversion technique acts as an interactive honeypot that buys defenders time to respond.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+        "publisher": "Dark Reading",
+        "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "research",
+      "offensive-ai",
+      "agent-hijack",
+      "honeypot"
+    ],
+    "created_at": "2026-12-10T22:11:08.371Z",
+    "updated_at": "2026-12-10T22:11:08.371Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+        "source_url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+        "added_at": "2026-12-10T22:11:08.371Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research proof of concept demonstrating agent distraction without real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2574",
+    "slug": "cve-2026-85276-braintrust-litellm-instrumentation-leaks-sens",
+    "title": "CVE-2026-85276: Braintrust LiteLLM Instrumentation Leaks Sensitive Credentials into Traces",
+    "summary": "Braintrust versions prior to 0.28.0 copy keyword arguments from instrumented LiteLLM calls directly into trace span metadata. This exposure allows users with trace access to view sensitive API keys, tokens, and authorization headers.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "data_leak"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Braintrust"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85276",
+        "publisher": "NVD",
+        "title": "CVE-2026-85276: Braintrust is a platform and SDK for tracing, evaluating, and improving AI applications.",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-85276",
+      "braintrust",
+      "litellm",
+      "credential-leak"
+    ],
+    "created_at": "2026-12-10T22:11:08.371Z",
+    "updated_at": "2026-12-10T22:11:08.371Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-10",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-85276"
+    ],
+    "affected": [
+      "Braintrust 0.2.0 to < 0.28.0"
+    ],
+    "fixed_in": [
+      "Braintrust 0.28.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "CVE-2026-85276: Braintrust is a platform and SDK for tracing, evaluating, and improving AI applications.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85276",
+        "added_at": "2026-12-10T22:11:08.371Z"
+      }
+    ],
+    "action": "Upgrade Braintrust to version 0.28.0 or later and rotate any exposed API credentials.",
+    "severity_note": "Documented vendor vulnerability fixed in version 0.28.0 with no confirmed real-world exploitation.",
+    "cvss": 7.7
+  },
+  {
     "id": "AIR-2026-2573",
     "slug": "gitlab-pushes-a-prompt-injection-to-every-instance",
     "title": "GitLab Pushes a Prompt Injection to Every Instance",
