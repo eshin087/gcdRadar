@@ -82,9 +82,15 @@
         "publisher": "BleepingComputer",
         "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
         "published_at": "2026-12-10"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519",
+        "publisher": "CISA",
+        "title": "CVE-2026-105519: Microsoft Windows — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -92,15 +98,19 @@
       "iis",
       "zero-day",
       "microsoft",
-      "remote-code-execution"
+      "remote-code-execution",
+      "CVE-2026-105519",
+      "cisa-kev"
     ],
     "created_at": "2026-12-10T20:21:40.612Z",
-    "updated_at": "2026-12-10T20:21:40.612Z",
+    "updated_at": "2026-12-10T20:36:41.969Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
     "patch_status": "patched",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-105519"
+    ],
     "affected": [],
     "fixed_in": [],
     "timeline": [
@@ -109,6 +119,12 @@
         "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
         "source_url": "https://bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks",
         "added_at": "2026-12-10T20:21:40.612Z"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519",
+        "added_at": "2026-12-10T20:36:41.969Z"
       }
     ],
     "action": "Apply the emergency update released by Microsoft.",
