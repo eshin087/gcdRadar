@@ -1,5 +1,1528 @@
 [
   {
+    "id": "AIR-2026-2543",
+    "slug": "dolos-ai-attack-hides-malicious-instructions-inside-images",
+    "title": "Dolos AI Attack Hides Malicious Instructions Inside Images",
+    "summary": "Researchers demonstrated the Dolos steganographic threat vector, which hides prompt injection instructions inside images to derail AI agents. This technique represents an obfuscated evolution of prompt injection attacks.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+        "publisher": "Dark Reading",
+        "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "dolos",
+      "steganography",
+      "prompt-injection",
+      "ai-agents"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+        "source_url": "https://darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research proof-of-concept demonstrating steganographic prompt injection.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2542",
+    "slug": "cyberattacks-hit-several-munich-re-group-companies",
+    "title": "Cyberattacks Hit Several Munich Re Group Companies",
+    "summary": "Munich Re Group took internet-facing systems offline worldwide following a cyberattack. The organization is currently investigating potential customer data compromise.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://securityweek.com/cyberattacks-hit-several-munich-re-group-companies",
+        "publisher": "SecurityWeek",
+        "title": "Cyberattacks Hit Several Munich Re Group Companies",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "munich-re",
+      "breach",
+      "ransomware"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Cyberattacks Hit Several Munich Re Group Companies",
+        "source_url": "https://securityweek.com/cyberattacks-hit-several-munich-re-group-companies",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed cyberattack forcing offline remediation at major organization.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2541",
+    "slug": "linux-bug-enables-sandbox-escape-in-claude-cowork",
+    "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+    "summary": "A Linux vulnerability allows a sandbox escape in Claude Cowork, potentially enabling unauthorized code execution. Details are disclosed in security research advisories.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "Anthropic",
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Claude Cowork"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+        "publisher": "Dark Reading",
+        "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "sandbox-escape",
+      "claude-cowork",
+      "linux"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+        "source_url": "https://darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with no confirmed wild exploitation stated.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2540",
+    "slug": "ivanti-patches-max-severity-itsm-remote-code-execution-flaw",
+    "title": "Ivanti patches max-severity ITSM remote code execution flaw targeted by hackers",
+    "summary": "Ivanti released patches for a maximum-severity remote code execution vulnerability affecting its IT Service Management platforms. Attackers began targeting the flaw shortly after details emerged.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "ITSM"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw",
+        "publisher": "BleepingComputer",
+        "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light",
+        "publisher": "SecurityWeek",
+        "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 2,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ivanti",
+      "rce",
+      "itsm"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+        "source_url": "https://bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+        "source_url": "https://securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Apply the security patch provided by Ivanti immediately.",
+    "severity_note": "Maximum-severity flaw with active exploitation reported.",
+    "cvss": 10
+  },
+  {
+    "id": "AIR-2026-2539",
+    "slug": "emperador-ransomware-deploys-systemkiller-tool-to-disable-se",
+    "title": "Emperador ransomware deploys SystemKiller tool to disable security software",
+    "summary": "The Emperador ransomware operation is using a custom, Microsoft-signed utility named SystemKiller to disable security products from numerous vendors prior to encryption. Investigators observed the campaign deploying the tool in recent attacks.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "SystemKiller"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security",
+        "publisher": "BleepingComputer",
+        "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+        "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec",
+        "publisher": "CyberScoop",
+        "title": "Emerging ransomware gang uses custom tool to take out security software",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 2,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ransomware",
+      "emperador",
+      "systemkiller"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+        "source_url": "https://bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Emerging ransomware gang uses custom tool to take out security software",
+        "source_url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world use of a custom tool in ransomware attacks.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2538",
+    "slug": "clickfix-campaign-abuses-opencode-ai-agent-to-steal-user-dat",
+    "title": "ClickFix campaign abuses OpenCode AI agent to steal user data",
+    "summary": "A ClickFix campaign targeting cryptocurrency users exploits the OpenCode application to inject malicious scripts into AI agents and steal victim data.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion",
+      "agent_hijack"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling",
+      "individual_victims"
+    ],
+    "products": [
+      "OpenCode"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data",
+        "publisher": "BleepingComputer",
+        "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "clickfix",
+      "crypto-theft",
+      "opencode"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+        "source_url": "https://bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed exploitation in the wild against cryptocurrency users.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2537",
+    "slug": "international-bank-of-commerce-reports-customer-data-theft-i",
+    "title": "International Bank of Commerce reports customer data theft in extortion incident",
+    "summary": "International Bank of Commerce disclosed that hackers stole customer Social Security numbers and account details during a cybersecurity incident in November.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-11",
+    "incident_date_precision": "month",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+        "publisher": "The Record",
+        "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "extortion",
+      "data-theft",
+      "banking"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+        "source_url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world data breach and extortion.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2536",
+    "slug": "fortinet-advisory-for-cwe-640-weak-password-recovery-mechani",
+    "title": "Fortinet advisory for CWE-640 weak password recovery mechanism",
+    "summary": "Fortinet disclosed a critical password recovery vulnerability rated CVSS 9.1 that allows unauthenticated attackers to gain unauthorized access to user accounts.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-296",
+        "publisher": "Fortinet",
+        "title": "Weak password recovery mechanism for forgotten password",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "cwe-640",
+      "authentication"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Weak password recovery mechanism for forgotten password",
+        "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-296",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Check the vendor advisory and apply available updates or mitigations.",
+    "severity_note": "Rated critical with CVSS 9.1.",
+    "cvss": 9.1
+  },
+  {
+    "id": "AIR-2026-2535",
+    "slug": "japanese-opposition-party-discloses-data-breach-affecting-hu",
+    "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+    "summary": "Japan’s Democratic Party for the People reported that hackers stole personal data of nearly 900 members after exploiting a flaw in its membership management system.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://therecord.media/japan-cyberattack-political-party",
+        "publisher": "The Record",
+        "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "membership-system"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+        "source_url": "https://therecord.media/japan-cyberattack-political-party",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world data breach with PII exposure.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2534",
+    "slug": "path-traversal-vulnerability-in-fortinet-gui",
+    "title": "Path Traversal Vulnerability in Fortinet GUI",
+    "summary": "An improper limitation of a pathname to a restricted directory in the GUI allows remote unauthenticated attackers to bypass authentication and execute requests as an administrator. The vulnerability carries a critical CVSS score of 9.8.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "FortiOS GUI"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+        "publisher": "Fortinet",
+        "title": "Path confusion vulnerability in GUI",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "path-traversal",
+      "cwe-22",
+      "fortinet",
+      "gui"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Path confusion vulnerability in GUI",
+        "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Check Fortinet advisory for available patches or workarounds.",
+    "severity_note": "Critical rating (CVSS 9.8) with no exploitation confirmed yet.",
+    "cvss": 9.8
+  },
+  {
+    "id": "AIR-2026-2533",
+    "slug": "cve-2026-147680-litellm-proxy-deployment-redirection-vulnera",
+    "title": "CVE-2026-147680: LiteLLM Proxy Deployment Redirection Vulnerability",
+    "summary": "LiteLLM proxy from version 1.63.2 before 1.103.0 allows authenticated attackers to add arbitrary deployments and redirect user traffic. This flaw enables attackers to capture prompts and API keys or force usage of controlled servers.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147680",
+        "publisher": "NVD",
+        "title": "CVE-2026-147680: LiteLLM proxy from 1.63.2 before 1.103.0 adds deployments built from client-supplied api_key, api_base, or base_url to the…",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-147680",
+      "litellm",
+      "proxy",
+      "traffic-redirection"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-09",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-147680"
+    ],
+    "affected": [
+      "LiteLLM 1.63.2 to 1.102.x"
+    ],
+    "fixed_in": [
+      "LiteLLM 1.103.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-147680: LiteLLM proxy from 1.63.2 before 1.103.0 adds deployments built from client-supplied api_key, api_base, or base_url to the…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147680",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Update LiteLLM proxy to version 1.103.0 or later.",
+    "severity_note": "High severity disclosed vulnerability with a vendor fix available.",
+    "cvss": 8.9
+  },
+  {
+    "id": "AIR-2026-2532",
+    "slug": "turntag-malware-targets-internet-exposed-rockwell-plcs",
+    "title": "TURNTAG Malware Targets Internet-Exposed Rockwell PLCs",
+    "summary": "Cybersecurity researchers disclosed details of TURNTAG, an ICS malware targeting internet-exposed Rockwell Automation programmable logic controllers at scale. The campaign impacts critical infrastructure facilities across water, wastewater, and energy sectors.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Rockwell Automation PLC"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+        "publisher": "The Hacker News",
+        "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "turntag",
+      "ics",
+      "malware",
+      "plc",
+      "rockwell"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+        "source_url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world targeting of critical industrial control systems.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2531",
+    "slug": "iis2bleed-researchers-turn-windows-flaw-into-unauthenticated",
+    "title": "IIS2Bleed: Researchers Turn Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "summary": "A vulnerability in HTTP.sys can leak memory from IIS servers, allowing researchers to extract cryptographic keys and achieve unauthenticated remote code execution. Microsoft has provided updates for the underlying issue.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "HTTP.sys",
+      "IIS"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+        "publisher": "The Hacker News",
+        "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "iis",
+      "http.sys",
+      "rce",
+      "iis2bleed"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [
+      "HTTP.sys",
+      "IIS"
+    ],
+    "fixed_in": [
+      "Microsoft updates"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+        "source_url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Apply the latest Windows updates addressing HTTP.sys vulnerabilities.",
+    "severity_note": "Demonstrated research attack with no wild exploitation reported.",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2530",
+    "slug": "cve-2026-136270-glibc-flaw-lets-local-attackers-escalate-pri",
+    "title": "CVE-2026-136270: glibc Flaw Lets Local Attackers Escalate Privileges",
+    "summary": "A long-standing flaw in the GNU C Library allows local attackers to gain elevated privileges through setuid programs. Fixed packages are available for Ubuntu and Debian.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "glibc"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+        "publisher": "The Hacker News",
+        "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-136270",
+      "glibc",
+      "privilege-escalation"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-136270"
+    ],
+    "affected": [
+      "glibc 2.2 through latest"
+    ],
+    "fixed_in": [
+      "patched packages"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+        "source_url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Update glibc packages on Ubuntu and Debian.",
+    "severity_note": "Disclosed vulnerability with a CVE and available patches.",
+    "cvss": 7.8
+  },
+  {
+    "id": "AIR-2026-2529",
+    "slug": "researchers-chain-four-gvisor-flaws-to-escape-container-sand",
+    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "summary": "Four vulnerabilities in gVisor allowed a malicious container image to break out and execute code as root on the host machine. Patches have been released by the maintainers.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "gVisor"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+        "publisher": "The Hacker News",
+        "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "gvisor",
+      "container-escape",
+      "sandbox"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [
+      "gVisor"
+    ],
+    "fixed_in": [
+      "latest"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+        "source_url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Update gVisor to the latest patched version.",
+    "severity_note": "Disclosed vulnerability with a fix and no confirmed wild exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2528",
+    "slug": "caspian-raven-espionage-campaign-targets-36-entities",
+    "title": "Caspian Raven Espionage Campaign Targets 36 Entities",
+    "summary": "A Russia-linked threat group tracked as Caspian Raven targeted 36 entities across Central Asia and the Caucasus. The campaign focused on energy, defense, government, and aviation organizations.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+        "publisher": "The Hacker News",
+        "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "espionage",
+      "caspian_raven",
+      "targeted_attacks"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+        "source_url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Review threat intelligence indicators associated with Caspian Raven operations.",
+    "severity_note": "Confirmed cyber espionage campaign targeting multiple organizations across targeted sectors.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2527",
+    "slug": "ivanti-sap-and-watchguard-patch-critical-cvss-10-0-vulnerabi",
+    "title": "Ivanti, SAP, and WatchGuard Patch Critical CVSS 10.0 Vulnerabilities",
+    "summary": "Ivanti, SAP, and WatchGuard released patches for multiple critical flaws including three CVSS 10.0 bugs requiring no authentication. The vulnerabilities allow remote code execution and unauthorized data access.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Ivanti IT Service Management",
+      "SAP Commerce Cloud"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+        "publisher": "The Hacker News",
+        "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rce",
+      "ivanti",
+      "sap",
+      "watchguard",
+      "cvss10"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [
+      "Ivanti IT Service Management",
+      "SAP Commerce Cloud"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+        "source_url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Apply the latest security patches provided by Ivanti, SAP, and WatchGuard immediately.",
+    "severity_note": "Critical CVSS 10.0 rated vulnerabilities with vendor fixes available.",
+    "cvss": 10
+  },
+  {
+    "id": "AIR-2026-2526",
+    "slug": "cve-2026-149106-sglang-denial-of-service-vulnerability",
+    "title": "CVE-2026-149106: SGLang denial of service vulnerability",
+    "summary": "SGLang contains a denial of service vulnerability allowing unauthenticated attackers to crash the server. Attackers can submit out-of-bounds token IDs to trigger a CUDA device-side assert that terminates service.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149106",
+        "publisher": "NVD",
+        "title": "CVE-2026-149106: SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated attackers to crash the server by…",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-149106",
+      "dos",
+      "cuda"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-09",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-149106"
+    ],
+    "affected": [
+      "SGLang through 1.0.0"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-149106: SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated attackers to crash the server by…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149106",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Check for vendor updates and restrict access to generation endpoints.",
+    "severity_note": "Disclosed vulnerability with CVSS 8.7 but no reported exploitation in the wild.",
+    "cvss": 8.7
+  },
+  {
+    "id": "AIR-2026-2525",
+    "slug": "cve-2026-147683-berriai-litellm-information-disclosure-vulne",
+    "title": "CVE-2026-147683: BerriAI LiteLLM information disclosure vulnerability",
+    "summary": "BerriAI LiteLLM contains an information disclosure flaw that allows unauthenticated attackers to enumerate registered MCP servers. The issue enables actors to map internal infrastructure through the public hub endpoint.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147683",
+        "publisher": "NVD",
+        "title": "CVE-2026-147683: BerriAI LiteLLM from 1.81.9 before 1.89.0 contains an information disclosure vulnerability that allows unauthenticated attackers…",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-147683",
+      "infoleak",
+      "mcp"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-09",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-147683"
+    ],
+    "affected": [
+      "BerriAI LiteLLM 1.81.9 to 1.89.0"
+    ],
+    "fixed_in": [
+      "BerriAI LiteLLM 1.89.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-147683: BerriAI LiteLLM from 1.81.9 before 1.89.0 contains an information disclosure vulnerability that allows unauthenticated attackers…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147683",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Update LiteLLM to version 1.89.0 or later.",
+    "severity_note": "Disclosed vulnerability with a medium CVSS score of 6.9 and no exploitation reported.",
+    "cvss": 6.9
+  },
+  {
+    "id": "AIR-2026-2524",
+    "slug": "cve-2026-147677-litellm-missing-authorization-vulnerability",
+    "title": "CVE-2026-147677: LiteLLM missing authorization vulnerability",
+    "summary": "A missing authorization flaw in LiteLLM allows internal users to view proxy-wide activity and cache hit endpoints. Attackers can enumerate virtual key aliases and view other users' metrics.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147677",
+        "publisher": "NVD",
+        "title": "CVE-2026-147677: LiteLLM from 1.83.6 before 1.108.0 contains a missing authorization vulnerability that allows authenticated internal_user or…",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-147677",
+      "litellm",
+      "missing-authorization"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-09",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-147677"
+    ],
+    "affected": [
+      "LiteLLM 1.83.6 to 1.107.x"
+    ],
+    "fixed_in": [
+      "LiteLLM 1.108.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-147677: LiteLLM from 1.83.6 before 1.108.0 contains a missing authorization vulnerability that allows authenticated internal_user or…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147677",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Update LiteLLM to version 1.108.0 or later.",
+    "severity_note": "Disclosed vulnerability rated medium with a fix and no exploitation.",
+    "cvss": 5.3
+  },
+  {
+    "id": "AIR-2026-2523",
+    "slug": "cve-2026-147678-berriai-litellm-authorization-bypass-vulnera",
+    "title": "CVE-2026-147678: BerriAI LiteLLM authorization bypass vulnerability",
+    "summary": "An authorization bypass in BerriAI LiteLLM allows low-privilege authenticated users to read proxy-wide spend data via specific tags endpoints. The flaw reveals tenant cost information.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147678",
+        "publisher": "NVD",
+        "title": "CVE-2026-147678: BerriAI LiteLLM from 1.40.4 before 1.108.0 contains an authorization bypass vulnerability that allows low-privilege authenticated…",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-147678",
+      "litellm",
+      "authorization-bypass"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-09",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-147678"
+    ],
+    "affected": [
+      "BerriAI LiteLLM 1.40.4 to 1.107.x"
+    ],
+    "fixed_in": [
+      "BerriAI LiteLLM 1.108.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-147678: BerriAI LiteLLM from 1.40.4 before 1.108.0 contains an authorization bypass vulnerability that allows low-privilege authenticated…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147678",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Update BerriAI LiteLLM to version 1.108.0 or later.",
+    "severity_note": "Disclosed vulnerability rated medium with no exploitation reported.",
+    "cvss": 5.3
+  },
+  {
+    "id": "AIR-2026-2522",
+    "slug": "cve-2026-147684-berriai-litellm-proxy-sensitive-information",
+    "title": "CVE-2026-147684: BerriAI LiteLLM Proxy sensitive information exposure",
+    "summary": "A sensitive information exposure in BerriAI LiteLLM Proxy stores raw request headers in spend logs when enabled. Users with database or export access can recover API keys and credentials.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "data_leak"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM Proxy"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147684",
+        "publisher": "NVD",
+        "title": "CVE-2026-147684: BerriAI LiteLLM Proxy before 1.84.0 contains a sensitive information exposure vulnerability that stores raw request headers in…",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-147684",
+      "litellm",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-09",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-147684"
+    ],
+    "affected": [
+      "BerriAI LiteLLM Proxy < 1.84.0"
+    ],
+    "fixed_in": [
+      "BerriAI LiteLLM Proxy 1.84.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-147684: BerriAI LiteLLM Proxy before 1.84.0 contains a sensitive information exposure vulnerability that stores raw request headers in…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147684",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Update BerriAI LiteLLM Proxy to version 1.84.0 or later.",
+    "severity_note": "Disclosed vulnerability rated medium with a fix and no exploitation.",
+    "cvss": 6.9
+  },
+  {
+    "id": "AIR-2026-2521",
+    "slug": "cve-2026-147681-berriai-litellm-authorization-bypass-vulnera",
+    "title": "CVE-2026-147681: BerriAI LiteLLM authorization bypass vulnerability",
+    "summary": "An authorization bypass in BerriAI LiteLLM allows team admins to use restricted models by configuring fallback targets. The vulnerability permits consuming unauthorized deployments or budgets.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147681",
+        "publisher": "NVD",
+        "title": "CVE-2026-147681: BerriAI LiteLLM from 1.80.15 before 1.108.0 contains an authorization bypass vulnerability that allows team admins to use…",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-147681",
+      "litellm",
+      "authorization-bypass"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-09",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-147681"
+    ],
+    "affected": [
+      "BerriAI LiteLLM 1.80.15 to 1.107.x"
+    ],
+    "fixed_in": [
+      "BerriAI LiteLLM 1.108.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-147681: BerriAI LiteLLM from 1.80.15 before 1.108.0 contains an authorization bypass vulnerability that allows team admins to use…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147681",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Update BerriAI LiteLLM to version 1.108.0 or later.",
+    "severity_note": "Disclosed vulnerability rated medium with no exploitation reported.",
+    "cvss": 5.3
+  },
+  {
+    "id": "AIR-2026-2520",
+    "slug": "cve-2026-147682-litellm-virtual-key-exposure-in-logs",
+    "title": "CVE-2026-147682: LiteLLM virtual key exposure in logs",
+    "summary": "LiteLLM stores full virtual keys in logs and failure callbacks during failed authorization checks due to skipped hashing for specific prefixes. Attackers with access to logs or databases can recover keys and make unauthorized requests.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147682",
+        "publisher": "NVD",
+        "title": "CVE-2026-147682: LiteLLM after 1.83.14 and before 1.84.4, 1.85.0 before 1.85.3, and 1.86.0 before 1.86.3 stores full virtual keys in…",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-147682",
+      "litellm",
+      "information_disclosure"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-09",
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-147682"
+    ],
+    "affected": [
+      "LiteLLM > 1.83.14 < 1.84.4",
+      "LiteLLM >= 1.85.0 < 1.85.3",
+      "LiteLLM >= 1.86.0 < 1.86.3"
+    ],
+    "fixed_in": [
+      "LiteLLM 1.84.4",
+      "LiteLLM 1.85.3",
+      "LiteLLM 1.86.3"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-147682: LiteLLM after 1.83.14 and before 1.84.4, 1.85.0 before 1.85.3, and 1.86.0 before 1.86.3 stores full virtual keys in…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147682",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Update LiteLLM to version 1.84.4, 1.85.3, 1.86.3 or later.",
+    "severity_note": "Disclosed medium vulnerability (CVSS 5.1) with a fix available.",
+    "cvss": 5.1
+  },
+  {
+    "id": "AIR-2026-2519",
+    "slug": "cve-2026-149140-sglang-denial-of-service-vulnerability",
+    "title": "CVE-2026-149140: SGLang denial of service vulnerability",
+    "summary": "SGLang through 1.0.0 contains a denial of service vulnerability allowing remote attackers to crash the server by supplying unvalidated delimiter indices. Uncaught exceptions terminate the scheduler and server process tree.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149140",
+        "publisher": "NVD",
+        "title": "CVE-2026-149140: SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the server…",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-149140",
+      "dos",
+      "sglang"
+    ],
+    "created_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-09",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-149140"
+    ],
+    "affected": [
+      "SGLang <= 1.0.0"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "CVE-2026-149140: SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the server…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149140",
+        "added_at": "2026-12-10T03:36:47.334Z"
+      }
+    ],
+    "action": "Check for vendor updates and apply patches or mitigations.",
+    "severity_note": "Disclosed high severity vulnerability (CVSS 8.7) with no confirmed exploitation.",
+    "cvss": 8.7
+  },
+  {
     "id": "AIR-2026-2518",
     "slug": "authentication-bypass-in-fortimanager-and-fortianalyzer-admi",
     "title": "Authentication bypass in FortiManager and FortiAnalyzer administrative interface",
@@ -1248,9 +2771,15 @@
         "publisher": "BleepingComputer",
         "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
         "published_at": "2026-12-08"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+        "published_at": "2026-12-09"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -1261,7 +2790,7 @@
       "javascript-injection"
     ],
     "created_at": "2026-12-09T15:39:12.493Z",
-    "updated_at": "2026-12-09T15:39:12.493Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
     "lane": "supply_chain",
     "state": "live",
     "closed_at": null,
@@ -13120,9 +14649,15 @@
         "publisher": "BleepingComputer",
         "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
         "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer",
+        "publisher": "Help Net Security",
+        "title": "Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware",
+        "published_at": "2026-12-09"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -13132,7 +14667,7 @@
       "supply-chain"
     ],
     "created_at": "2026-12-01T13:21:42.283Z",
-    "updated_at": "2026-12-08T02:10:06.808Z",
+    "updated_at": "2026-12-10T03:36:47.334Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -13158,6 +14693,12 @@
         "title": "Hackers flood GitHub with fake Windows application repositories distributing infostealer malware",
         "source_url": "https://bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks",
         "added_at": "2026-12-08T02:10:06.808Z"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Researchers attribute the campaign to dormant GitHub accounts stockpiled for months to distribute Mops Stealer",
+        "source_url": "https://helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer",
+        "added_at": "2026-12-10T03:36:47.334Z"
       }
     ],
     "action": "Increase monitoring of GitHub repositories for fake Windows applications and block malicious ones",
