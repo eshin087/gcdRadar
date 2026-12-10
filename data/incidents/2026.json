@@ -1965,24 +1965,33 @@
         "publisher": "Fortinet",
         "title": "Authentication bypass in administrative interface",
         "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability",
+        "publisher": "SecurityWeek",
+        "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+        "published_at": "2026-12-10"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
     "tags": [
       "cwe-287",
       "authentication-bypass",
-      "active-exploitation"
+      "active-exploitation",
+      "CVE-2026-147577"
     ],
     "created_at": "2026-12-10T03:14:07.237Z",
-    "updated_at": "2026-12-10T03:14:07.237Z",
+    "updated_at": "2026-12-10T11:36:41.597Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
     "patch_status": "unknown",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-147577"
+    ],
     "affected": [
       "FortiManager",
       "FortiAnalyzer"
@@ -1994,6 +2003,12 @@
         "title": "Authentication bypass in administrative interface",
         "source_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
         "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Vulnerability assigned identifier CVE-2026-147577",
+        "source_url": "https://securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability",
+        "added_at": "2026-12-10T11:36:41.597Z"
       }
     ],
     "action": "Check systems for indicators of compromise and apply vendor updates.",
