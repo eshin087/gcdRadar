@@ -1,5 +1,188 @@
 [
   {
+    "id": "AIR-2026-2579",
+    "slug": "critical-vulnerabilities-in-citrix-netscaler-products",
+    "title": "Critical Vulnerabilities in Citrix NetScaler Products",
+    "summary": "Citrix published a security bulletin for twelve vulnerabilities in NetScaler products, including four critical flaws. The vulnerabilities allow authentication bypass, privilege escalation, and remote code execution without current reports of wild exploitation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "NetScaler ADC",
+      "NetScaler Gateway",
+      "NetScaler SVM"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://cert.europa.eu/publications/security-advisories/2026-027",
+        "publisher": "CERT-EU",
+        "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "citrix",
+      "netscaler",
+      "authentication-bypass",
+      "rce"
+    ],
+    "created_at": "2026-12-11T04:06:30.908Z",
+    "updated_at": "2026-12-11T04:06:30.908Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [
+      "NetScaler ADC",
+      "NetScaler Gateway",
+      "NetScaler SVM"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+        "source_url": "https://cert.europa.eu/publications/security-advisories/2026-027",
+        "added_at": "2026-12-11T04:06:30.908Z"
+      }
+    ],
+    "action": "Upgrade affected appliances to the fixed releases as soon as possible.",
+    "severity_note": "Critical rating with vendor updates available.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2578",
+    "slug": "critical-code-injection-vulnerability-in-cisco-secure-email",
+    "title": "Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+    "summary": "Cisco addressed a critical code injection vulnerability in the Anti-Spam engine of AsyncOS for Cisco Secure Email Gateway. Attackers can execute arbitrary commands with root privileges via crafted emails, and active exploitation has been reported.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Cisco Secure Email Gateway"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://cert.europa.eu/publications/security-advisories/2026-026",
+        "publisher": "CERT-EU",
+        "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "code-injection",
+      "cisco",
+      "rce",
+      "exploitation-in-the-wild"
+    ],
+    "created_at": "2026-12-11T04:06:30.908Z",
+    "updated_at": "2026-12-11T04:06:30.908Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [
+      "Cisco AsyncOS Software"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+        "source_url": "https://cert.europa.eu/publications/security-advisories/2026-026",
+        "added_at": "2026-12-11T04:06:30.908Z"
+      }
+    ],
+    "action": "Review appliances for indicators of compromise, preserve logs, and update to fixed software versions.",
+    "severity_note": "Confirmed active exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2577",
+    "slug": "critical-vulnerability-in-f5-big-ip-access-policy-manager",
+    "title": "Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+    "summary": "F5 released an advisory for a critical code execution vulnerability affecting BIG-IP Access Policy Manager with a VDI profile configured. The vendor reports active exploitation in the wild against internet-facing instances.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "BIG-IP Access Policy Manager"
+    ],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://cert.europa.eu/publications/security-advisories/2026-025",
+        "publisher": "CERT-EU",
+        "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rce",
+      "f5",
+      "exploitation-in-the-wild"
+    ],
+    "created_at": "2026-12-11T04:06:30.908Z",
+    "updated_at": "2026-12-11T04:06:30.908Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [],
+    "affected": [
+      "BIG-IP APM"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+        "source_url": "https://cert.europa.eu/publications/security-advisories/2026-025",
+        "added_at": "2026-12-11T04:06:30.908Z"
+      }
+    ],
+    "action": "Apply the relevant F5 engineering hotfix immediately and check devices for indicators of compromise.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2576",
     "slug": "exposed-ransomware-server-reveals-238-compromised-fortigate",
     "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
