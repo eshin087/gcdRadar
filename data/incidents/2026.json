@@ -1,5 +1,127 @@
 [
   {
+    "id": "AIR-2026-2591",
+    "slug": "fl-studio-code-execution-flaw-in-project-files-fixed-via-sec",
+    "title": "FL Studio Code Execution Flaw in Project Files Fixed via Security Update",
+    "summary": "Image-Line released an important security update addressing a remote code execution vulnerability across multiple versions of FL Studio. Opening crafted project files can trigger arbitrary code execution.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "FL Studio"
+    ],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw",
+        "publisher": "BleepingComputer",
+        "title": "FL Studio tells users 'please update' to fix code execution flaw",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "fl-studio",
+      "code-execution",
+      "patch"
+    ],
+    "created_at": "2026-12-11T17:36:52.242Z",
+    "updated_at": "2026-12-11T17:36:52.242Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [
+      "FruityLoops 2.7 through 2026.1"
+    ],
+    "fixed_in": [
+      "2026.2"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "FL Studio tells users 'please update' to fix code execution flaw",
+        "source_url": "https://bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw",
+        "added_at": "2026-12-11T17:36:52.242Z"
+      }
+    ],
+    "action": "Update FL Studio to the latest available version.",
+    "severity_note": "Vendor advisory issued with a patch available for code execution.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2590",
+    "slug": "cve-2026-140097-vite-critical-improper-escaping-flaw-exploit",
+    "title": "CVE-2026-140097: Vite Critical Improper Escaping Flaw Exploited in the Wild",
+    "summary": "Threat actors are actively exploiting a critical improper escaping flaw in Vite to deliver shellcode loaders and deploy the Havoc framework. Users are urged to apply patches immediately.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Vite"
+    ],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-140097",
+      "vite",
+      "havoc",
+      "shellcode",
+      "exploitation"
+    ],
+    "created_at": "2026-12-11T17:36:52.242Z",
+    "updated_at": "2026-12-11T17:36:52.242Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-140097"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+        "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "added_at": "2026-12-11T17:36:52.242Z"
+      }
+    ],
+    "action": "Update Vite to the latest fixed version.",
+    "severity_note": "Confirmed exploitation in the wild with a critical CVSS score.",
+    "cvss": 9.1
+  },
+  {
     "id": "AIR-2026-2589",
     "slug": "immigration-systems-in-six-countries-compromised-by-research",
     "title": "Immigration systems in six countries compromised by researcher",
