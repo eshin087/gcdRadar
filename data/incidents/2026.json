@@ -12451,86 +12451,41 @@
     "cvss": null
   },
   {
-    "id": "AIR-2026-2384",
-    "slug": "doordash-discloses-data-breach-caused-by-ai-powered-cyberatt",
-    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-    "summary": "DoorDash disclosed a data breach after threat actors utilized automated AI tools to compromise company systems and steal customer data. The company is currently notifying affected users.",
+    "id": "AIR-2026-2596",
+    "slug": "ai-generated-id-used-in-fraud-scheme-targeting-spanish-resid",
+    "title": "AI-Generated ID Used in Fraud Scheme Targeting Spanish Resident",
+    "summary": "Spanish National Police linked an AI-generated national identity document to a fraud scheme that wrongly implicated a woman in Melilla. Authorities requested courts to close the proceedings against the victim after uncovering the synthetic ID use.",
     "type": "ai_enabled_attack",
     "categories": [
-      "ai_assisted_intrusion",
-      "other"
+      "deepfake_fraud"
     ],
-    "severity": 4,
+    "severity": 3,
     "targets": [
-      "enterprise_deployment"
+      "individual_victims"
     ],
-    "products": [
-      "DoorDash"
-    ],
-    "incident_date": "2026-12-04",
+    "products": [],
+    "incident_date": "2026-12-03",
     "incident_date_precision": "day",
-    "first_reported": "2026-12-04",
+    "first_reported": "2026-12-03",
     "sources": [
       {
-        "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
-        "publisher": "BleepingComputer",
-        "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-        "published_at": "2026-12-04"
-      },
-      {
-        "url": "https://cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk",
-        "publisher": "cnn.com",
-        "title": "DoorDash says customer data exposed in AI-assisted breach",
-        "published_at": "2026-12-04"
-      },
-      {
-        "url": "https://helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools",
-        "publisher": "Help Net Security",
-        "title": "DoorDash breached by attackers using AI, user data accessed",
-        "published_at": "2026-12-04"
-      },
-      {
-        "url": "https://securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack",
-        "publisher": "SecurityWeek",
-        "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-        "published_at": "2026-12-04"
-      },
-      {
-        "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
-        "publisher": "Have I Been Pwned",
-        "title": "DoorDash (2026) data breach exposes 273,905,108 accounts",
-        "published_at": "2026-12-07"
-      },
-      {
-        "url": "https://bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses",
-        "publisher": "BleepingComputer",
-        "title": "DoorDash hack allegedly exposed 274 million email addresses",
-        "published_at": "2026-12-07"
-      },
-      {
-        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses",
-        "publisher": "TechCrunch",
-        "title": "DoorDash data breach leaks over 273M users' addresses",
-        "published_at": "2026-12-07"
-      },
-      {
-        "url": "https://securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach",
-        "publisher": "SecurityWeek",
-        "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-        "published_at": "2026-12-08"
+        "url": "https://incidentdatabase.ai/cite/1880",
+        "publisher": "AI Incident Database",
+        "title": "Police Linked a Purportedly AI-Generated ID to a Fraud Scheme That Led to Three Court Summonses for a Woman in Melilla, Spain",
+        "published_at": "2026-12-03"
       }
     ],
-    "source_count": 8,
+    "source_count": 1,
     "confidence": 0.9,
     "status": "published",
-    "origin": "news",
+    "origin": "seed_aiid",
     "tags": [
-      "doordash",
-      "data-breach",
-      "ai-assisted-intrusion"
+      "synthetic-identity",
+      "fraud",
+      "identity-theft"
     ],
-    "created_at": "2026-12-04T01:21:44.803Z",
-    "updated_at": "2026-12-10T03:14:07.237Z",
+    "created_at": "2026-12-11T20:41:11.899Z",
+    "updated_at": "2026-12-11T20:41:11.899Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -12540,32 +12495,14 @@
     "fixed_in": [],
     "timeline": [
       {
-        "date": "2026-12-04",
-        "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-        "source_url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
-        "added_at": "2026-12-04T01:21:44.803Z"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "Attackers accessed names, email addresses, phone numbers, and delivery locations.",
-        "source_url": "https://securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack",
-        "added_at": "2026-12-04T12:06:41.432Z"
-      },
-      {
-        "date": "2026-12-07",
-        "title": "Breach confirmed to affect over 273 million user accounts",
-        "source_url": "https://haveibeenpwned.com/Breach/DoorDash2026",
-        "added_at": "2026-12-07T12:28:52.057Z"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "Threat actors publish a sample of stolen records from the DoorDash data breach",
-        "source_url": "https://securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach",
-        "added_at": "2026-12-10T03:14:07.237Z"
+        "date": "2026-12-03",
+        "title": "Police Linked a Purportedly AI-Generated ID to a Fraud Scheme That Led to Three Court Summonses for a Woman in Melilla, Spain",
+        "source_url": "https://incidentdatabase.ai/cite/1880",
+        "added_at": "2026-12-11T20:41:11.899Z"
       }
     ],
     "action": "",
-    "severity_note": "Confirmed real-world data breach with customer information stolen.",
+    "severity_note": "Confirmed real-world identity fraud using synthetic documents.",
     "cvss": null
   },
   {
@@ -15065,6 +15002,173 @@
     "action": "Review IBM advisories for patches and restrict access to the Langflow MCP interface.",
     "severity_note": "Disclosed vulnerability with no confirmed exploitation in the wild.",
     "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2595",
+    "slug": "ai-driven-phishing-campaign-compromised-georgetown-universit",
+    "title": "AI-Driven Phishing Campaign Compromised Georgetown University Accounts",
+    "summary": "Georgetown University reported a phishing campaign targeting its community with malicious emails that successfully compromised multiple accounts. The institution responded by tightening authentication requirements and enhancing email filtering.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_phishing_social_engineering"
+    ],
+    "severity": 3,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1861",
+        "publisher": "AI Incident Database",
+        "title": "Purportedly AI-Driven Phishing Campaign Reportedly Compromised Georgetown University Accounts in Washington, D.C.",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "phishing",
+      "credential-compromise",
+      "higher-education"
+    ],
+    "created_at": "2026-12-11T20:41:11.899Z",
+    "updated_at": "2026-12-11T20:41:11.899Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Purportedly AI-Driven Phishing Campaign Reportedly Compromised Georgetown University Accounts in Washington, D.C.",
+        "source_url": "https://incidentdatabase.ai/cite/1861",
+        "added_at": "2026-12-11T20:41:11.899Z"
+      }
+    ],
+    "action": "Tighten login requirements and enhance email filtering.",
+    "severity_note": "Confirmed account compromises via phishing.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2594",
+    "slug": "deepfake-video-impersonated-newspaper-director-in-investment",
+    "title": "Deepfake Video Impersonated Newspaper Director in Investment Scam",
+    "summary": "An AI-generated video impersonating a Dominican newspaper director circulated on social media to promote a fraudulent investment platform. The victim denied endorsement and requested its removal.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "deepfake_fraud",
+      "ai_phishing_social_engineering"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1869",
+        "publisher": "AI Incident Database",
+        "title": "Purportedly AI-Generated Video Reportedly Impersonated a Dominican Newspaper Director to Promote a Suspected Investment Scam",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "deepfake",
+      "fraud",
+      "social-engineering",
+      "impersonation"
+    ],
+    "created_at": "2026-12-11T20:41:11.899Z",
+    "updated_at": "2026-12-11T20:41:11.899Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Purportedly AI-Generated Video Reportedly Impersonated a Dominican Newspaper Director to Promote a Suspected Investment Scam",
+        "source_url": "https://incidentdatabase.ai/cite/1869",
+        "added_at": "2026-12-11T20:41:11.899Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world social engineering fraud campaign.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2593",
+    "slug": "deepfake-investment-video-fraud-cost-retiree-60-000-in-austr",
+    "title": "Deepfake Investment Video Fraud Cost Retiree €60,000 in Austria",
+    "summary": "An Austrian retiree transferred €60,000 in installments after viewing an investment scam video featuring a purported deepfake public figure endorsement. The victim reported the loss after losing contact with the operators.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "deepfake_fraud"
+    ],
+    "severity": 4,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-12-02",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1862",
+        "publisher": "AI Incident Database",
+        "title": "Purported Deepfake Investment Video Reportedly Cost a Retiree in Salzburg State, Austria, €60,000",
+        "published_at": "2026-12-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "deepfake",
+      "investment-scam",
+      "fraud"
+    ],
+    "created_at": "2026-12-11T20:41:11.899Z",
+    "updated_at": "2026-12-11T20:41:11.899Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Purported Deepfake Investment Video Reportedly Cost a Retiree in Salzburg State, Austria, €60,000",
+        "source_url": "https://incidentdatabase.ai/cite/1862",
+        "added_at": "2026-12-11T20:41:11.899Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed financial loss resulting from a deepfake fraud campaign.",
+    "cvss": null
   },
   {
     "id": "AIR-2026-2385",
@@ -21259,93 +21363,6 @@
     "cvss": 4.8
   },
   {
-    "id": "AIR-2026-2245",
-    "slug": "college-board-confirms-data-breach-after-unauthorized-passwo",
-    "title": "College Board confirms data breach after unauthorized password changes",
-    "summary": "College Board confirmed a data breach impacting account registration and financial aid systems following unauthorized password resets. Threat actors gained access to these platforms during the Thanksgiving holiday.",
-    "type": "not_ai",
-    "categories": [
-      "general"
-    ],
-    "severity": 3,
-    "targets": [
-      "n/a"
-    ],
-    "products": [
-      "College Board account registration"
-    ],
-    "incident_date": "2026-11-26",
-    "incident_date_precision": "day",
-    "first_reported": "2026-11-28",
-    "sources": [
-      {
-        "url": "https://bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes",
-        "publisher": "BleepingComputer",
-        "title": "College Board confirms data breach after unauthorized password changes",
-        "published_at": "2026-11-28"
-      },
-      {
-        "url": "https://therecord.media/cyberattack-college-board-ai",
-        "publisher": "The Record",
-        "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
-        "published_at": "2026-11-30"
-      },
-      {
-        "url": "https://securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack",
-        "publisher": "SecurityWeek",
-        "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-        "published_at": "2026-11-30"
-      },
-      {
-        "url": "https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-        "publisher": "The Verge",
-        "title": "The College Board says SAT test taker data was breached with help from AI",
-        "published_at": "2026-11-30"
-      }
-    ],
-    "source_count": 4,
-    "confidence": 0.95,
-    "status": "published",
-    "origin": "news",
-    "tags": [
-      "data-breach",
-      "account-takeover",
-      "college-board"
-    ],
-    "created_at": "2026-11-28T17:51:36.618Z",
-    "updated_at": "2026-11-30T20:51:40.668Z",
-    "lane": "breach",
-    "state": "live",
-    "closed_at": null,
-    "patch_status": "no_fix_needed",
-    "cve_ids": [],
-    "affected": [],
-    "fixed_in": [],
-    "timeline": [
-      {
-        "date": "2026-11-28",
-        "title": "College Board confirms data breach after unauthorized password changes",
-        "source_url": "https://bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes",
-        "added_at": "2026-11-28T17:51:36.618Z"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "Investigation reveals attackers used sophisticated AI tools to breach user accounts",
-        "source_url": "https://therecord.media/cyberattack-college-board-ai",
-        "added_at": "2026-11-30T16:51:20.974Z"
-      },
-      {
-        "date": "2026-11-30",
-        "title": "College Board paused new account creations following the breach",
-        "source_url": "https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-        "added_at": "2026-11-30T20:51:40.668Z"
-      }
-    ],
-    "action": "",
-    "severity_note": "Confirmed data breach affecting named organisation systems.",
-    "cvss": null
-  },
-  {
     "id": "AIR-2026-2477",
     "slug": "leftoverlocals-reconstructing-llm-responses-from-residual-gp",
     "title": "LeftoverLocals: Reconstructing LLM Responses from Residual GPU Memory",
@@ -22772,6 +22789,99 @@
     ],
     "action": "",
     "severity_note": "Confirmed real-world intrusion using AI tooling against critical infrastructure.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2245",
+    "slug": "college-board-confirms-data-breach-after-unauthorized-passwo",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "summary": "College Board confirmed a data breach impacting account registration and financial aid systems following unauthorized password resets. Threat actors gained access to these platforms during the Thanksgiving holiday.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "College Board account registration"
+    ],
+    "incident_date": "2026-11-26",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-26",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1868",
+        "publisher": "AI Incident Database",
+        "title": "Suspected AI-Assisted Hack of U.S. SAT Administrator College Board Reportedly Exposed Account Data and Disrupted Financial Aid Applications",
+        "published_at": "2026-11-26"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes",
+        "publisher": "BleepingComputer",
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "published_at": "2026-11-28"
+      },
+      {
+        "url": "https://therecord.media/cyberattack-college-board-ai",
+        "publisher": "The Record",
+        "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+        "published_at": "2026-11-30"
+      },
+      {
+        "url": "https://securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack",
+        "publisher": "SecurityWeek",
+        "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+        "published_at": "2026-11-30"
+      },
+      {
+        "url": "https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+        "publisher": "The Verge",
+        "title": "The College Board says SAT test taker data was breached with help from AI",
+        "published_at": "2026-11-30"
+      }
+    ],
+    "source_count": 5,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "account-takeover",
+      "college-board"
+    ],
+    "created_at": "2026-11-28T17:51:36.618Z",
+    "updated_at": "2026-12-11T20:41:11.899Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-28",
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "source_url": "https://bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes",
+        "added_at": "2026-11-28T17:51:36.618Z"
+      },
+      {
+        "date": "2026-11-30",
+        "title": "Investigation reveals attackers used sophisticated AI tools to breach user accounts",
+        "source_url": "https://therecord.media/cyberattack-college-board-ai",
+        "added_at": "2026-11-30T16:51:20.974Z"
+      },
+      {
+        "date": "2026-11-30",
+        "title": "College Board paused new account creations following the breach",
+        "source_url": "https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+        "added_at": "2026-11-30T20:51:40.668Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed data breach affecting named organisation systems.",
     "cvss": null
   },
   {
@@ -69517,6 +69627,130 @@
     ],
     "action": "",
     "severity_note": "Confirmed cyberattack against the European Commission.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2384",
+    "slug": "doordash-discloses-data-breach-caused-by-ai-powered-cyberatt",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "summary": "DoorDash disclosed a data breach after threat actors utilized automated AI tools to compromise company systems and steal customer data. The company is currently notifying affected users.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion",
+      "other"
+    ],
+    "severity": 4,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "DoorDash"
+    ],
+    "incident_date": "2026-12-04",
+    "incident_date_precision": "day",
+    "first_reported": "2026-10-22",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1871",
+        "publisher": "AI Incident Database",
+        "title": "Food Delivery Platform DoorDash Reported a Purportedly AI-Assisted Data Breach Affecting Users in Four Countries",
+        "published_at": "2026-10-22"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+        "publisher": "BleepingComputer",
+        "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+        "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk",
+        "publisher": "cnn.com",
+        "title": "DoorDash says customer data exposed in AI-assisted breach",
+        "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools",
+        "publisher": "Help Net Security",
+        "title": "DoorDash breached by attackers using AI, user data accessed",
+        "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack",
+        "publisher": "SecurityWeek",
+        "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+        "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+        "publisher": "Have I Been Pwned",
+        "title": "DoorDash (2026) data breach exposes 273,905,108 accounts",
+        "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses",
+        "publisher": "BleepingComputer",
+        "title": "DoorDash hack allegedly exposed 274 million email addresses",
+        "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses",
+        "publisher": "TechCrunch",
+        "title": "DoorDash data breach leaks over 273M users' addresses",
+        "published_at": "2026-12-07"
+      },
+      {
+        "url": "https://securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach",
+        "publisher": "SecurityWeek",
+        "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 9,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "doordash",
+      "data-breach",
+      "ai-assisted-intrusion"
+    ],
+    "created_at": "2026-12-04T01:21:44.803Z",
+    "updated_at": "2026-12-11T20:41:11.899Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+        "source_url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+        "added_at": "2026-12-04T01:21:44.803Z"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Attackers accessed names, email addresses, phone numbers, and delivery locations.",
+        "source_url": "https://securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack",
+        "added_at": "2026-12-04T12:06:41.432Z"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Breach confirmed to affect over 273 million user accounts",
+        "source_url": "https://haveibeenpwned.com/Breach/DoorDash2026",
+        "added_at": "2026-12-07T12:28:52.057Z"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "Threat actors publish a sample of stolen records from the DoorDash data breach",
+        "source_url": "https://securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach",
+        "added_at": "2026-12-10T03:14:07.237Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world data breach with customer information stolen.",
     "cvss": null
   },
   {
