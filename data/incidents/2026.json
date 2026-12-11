@@ -3524,9 +3524,15 @@
         "publisher": "The Hacker News",
         "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
         "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+        "published_at": "2026-12-11"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -3534,15 +3540,18 @@
       "iis",
       "http.sys",
       "rce",
-      "iis2bleed"
+      "iis2bleed",
+      "CVE-2026-145705"
     ],
     "created_at": "2026-12-10T03:36:47.334Z",
-    "updated_at": "2026-12-10T03:36:47.334Z",
+    "updated_at": "2026-12-11T14:07:05.729Z",
     "lane": "research",
     "state": "live",
     "closed_at": null,
     "patch_status": "unknown",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-145705"
+    ],
     "affected": [
       "HTTP.sys",
       "IIS"
@@ -3556,6 +3565,12 @@
         "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
         "source_url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
         "added_at": "2026-12-10T03:36:47.334Z"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Threat actors begin probing and attacking over 3,200 servers using the IIS2Bleed vulnerability",
+        "source_url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+        "added_at": "2026-12-11T14:07:05.729Z"
       }
     ],
     "action": "Apply the latest Windows updates addressing HTTP.sys vulnerabilities.",
