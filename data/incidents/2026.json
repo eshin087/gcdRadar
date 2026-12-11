@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2585",
+    "slug": "microsoft-sharepoint-server-zero-day-exploited-by-plume-cast",
+    "title": "Microsoft SharePoint Server Zero-Day Exploited by Plume Castle",
+    "summary": "Microsoft SharePoint Server was exploited as a zero-day by the Plume Castle threat group two months prior to patching. The intrusions were uncovered by Google Threat Intelligence Group and Mandiant.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "SharePoint Server"
+    ],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+        "publisher": "The Hacker News",
+        "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "sharepoint",
+      "zero-day",
+      "plume-castle",
+      "espionage"
+    ],
+    "created_at": "2026-12-11T10:21:40.401Z",
+    "updated_at": "2026-12-11T10:21:40.401Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+        "source_url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+        "added_at": "2026-12-11T10:21:40.401Z"
+      }
+    ],
+    "action": "Apply the latest security updates from Microsoft for SharePoint Server.",
+    "severity_note": "Exploited in the wild as a zero-day.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2584",
     "slug": "intel-s-etherscape-attack-turns-network-cards-into-a-vm-esca",
     "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
