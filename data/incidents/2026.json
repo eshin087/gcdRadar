@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2583",
+    "slug": "huntington-bank-investigates-enterprise-environment-data-bre",
+    "title": "Huntington Bank investigates enterprise environment data breach claim",
+    "summary": "A hacking group emailed bank executives claiming to have extracted the entire enterprise environment. Huntington Bank is currently investigating the incident.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Huntington Bank"
+    ],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://news5cleveland.com/news/local-news/investigations/news-5-exclusive-email-to-huntington-executives-claims-tier-1-data-breach-bank-says-it-is-investigating",
+        "publisher": "news5cleveland.com",
+        "title": "Email to Huntington Bank executives claims 'data breach'; bank investigating",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "extortion",
+      "huntington-bank"
+    ],
+    "created_at": "2026-12-11T08:21:46.493Z",
+    "updated_at": "2026-12-11T08:21:46.493Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "Email to Huntington Bank executives claims 'data breach'; bank investigating",
+        "source_url": "https://news5cleveland.com/news/local-news/investigations/news-5-exclusive-email-to-huntington-executives-claims-tier-1-data-breach-bank-says-it-is-investigating",
+        "added_at": "2026-12-11T08:21:46.493Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Unverified intrusion claim undergoing investigation by the target organisation",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2582",
     "slug": "hackers-use-malicious-chrome-extension-to-hijack-bank-transf",
     "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
@@ -1373,9 +1430,15 @@
         "publisher": "BleepingComputer",
         "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
         "published_at": "2026-12-10"
+      },
+      {
+        "url": "https://securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says",
+        "publisher": "SecurityWeek",
+        "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+        "published_at": "2026-12-11"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -1386,7 +1449,7 @@
       "extortion"
     ],
     "created_at": "2026-12-10T19:51:45.116Z",
-    "updated_at": "2026-12-10T19:51:45.116Z",
+    "updated_at": "2026-12-11T08:21:46.493Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -1400,6 +1463,12 @@
         "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
         "source_url": "https://bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people",
         "added_at": "2026-12-10T19:51:45.116Z"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Lawmakers reveal the breach of the FBI jobs portal compromised personal information of White House personnel, federal judges, and congressional staff.",
+        "source_url": "https://securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says",
+        "added_at": "2026-12-11T08:21:46.493Z"
       }
     ],
     "action": "",
