@@ -1,5 +1,121 @@
 [
   {
+    "id": "AIR-2026-2582",
+    "slug": "hackers-use-malicious-chrome-extension-to-hijack-bank-transf",
+    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+    "summary": "Threat actors are employing a malicious Chrome extension named WalletLink to intercept online banking sessions and silently alter transaction details. Cleafy discovered the campaign targeting Windows users to redirect funds during transfers.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "Chrome"
+    ],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "browser-extension",
+      "banking-trojan",
+      "fraud",
+      "walletlink"
+    ],
+    "created_at": "2026-12-11T07:51:51.654Z",
+    "updated_at": "2026-12-11T07:51:51.654Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+        "source_url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+        "added_at": "2026-12-11T07:51:51.654Z"
+      }
+    ],
+    "action": "Remove unauthorized extensions from browsers and monitor banking sessions for unexpected modifications.",
+    "severity_note": "Confirmed malicious extension actively used in real-world fraud.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2581",
+    "slug": "thai-opposition-leader-s-iphone-hacked-with-spyware-built-to",
+    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+    "summary": "The iPhone of a Thai opposition leader was compromised multiple times between February and June using persistent spyware developed by Paragon. Citizen Lab reported that the tooling was designed to survive reboots and iOS updates.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "iPhone"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+        "publisher": "The Hacker News",
+        "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "spyware",
+      "paragon",
+      "citizen-lab",
+      "ios"
+    ],
+    "created_at": "2026-12-11T07:51:51.654Z",
+    "updated_at": "2026-12-11T07:51:51.654Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+        "source_url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+        "added_at": "2026-12-11T07:51:51.654Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed targeted exploitation against a named individual victim.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2580",
     "slug": "us-cyber-command-breached-by-unknown-attackers-targeting-pen",
     "title": "US Cyber Command breached by unknown attackers targeting Pentagon",
@@ -84,9 +200,15 @@
         "publisher": "CERT-EU",
         "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
         "published_at": "2026-12-11"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+        "publisher": "The Hacker News",
+        "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+        "published_at": "2026-12-11"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -97,7 +219,7 @@
       "rce"
     ],
     "created_at": "2026-12-11T04:06:30.908Z",
-    "updated_at": "2026-12-11T04:06:30.908Z",
+    "updated_at": "2026-12-11T07:51:51.654Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
