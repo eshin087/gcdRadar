@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2584",
+    "slug": "intel-s-etherscape-attack-turns-network-cards-into-a-vm-esca",
+    "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+    "summary": "Intel’s INT31 team demonstrated that a malicious cloud tenant can escape a virtual machine and execute code in the host kernel by exploiting network card drivers. The proof‑of‑concept shows a new VM escape technique but no real‑world exploitation has been reported.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Intel network card drivers"
+    ],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route",
+        "publisher": "SecurityWeek",
+        "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "vm_escape",
+      "network_driver",
+      "cloud",
+      "intel"
+    ],
+    "created_at": "2026-12-11T09:46:28.745Z",
+    "updated_at": "2026-12-11T09:46:28.745Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+        "source_url": "https://securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route",
+        "added_at": "2026-12-11T09:46:28.745Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof‑of‑concept VM escape demonstrated, no known exploitation",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2583",
     "slug": "huntington-bank-investigates-enterprise-environment-data-bre",
     "title": "Huntington Bank investigates enterprise environment data breach claim",
