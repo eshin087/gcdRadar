@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-2608",
+    "slug": "ledger-bitcoin-app-and-crypto-app-signing-flaw-risks-private",
+    "title": "Ledger Bitcoin app and crypto app signing flaw risks private keys",
+    "summary": "A vulnerability in Ledger devices allows attackers to derive private keys after a sufficient number of transactions are signed. Ledger has released updates and urges affected users to update and move funds.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Ledger Bitcoin app"
+    ],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-12",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "publisher": "The Hacker News",
+        "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+        "published_at": "2026-12-12"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "cryptocurrency",
+      "hardware-wallet",
+      "cryptographic-flaw"
+    ],
+    "created_at": "2026-12-12T13:36:39.798Z",
+    "updated_at": "2026-12-12T13:36:39.798Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [
+      "Ledger Bitcoin app < 2.6.0"
+    ],
+    "fixed_in": [
+      "Ledger Bitcoin app 2.6.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-12",
+        "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+        "source_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+        "added_at": "2026-12-12T13:36:39.798Z"
+      }
+    ],
+    "action": "Install the available updates and move funds to new accounts.",
+    "severity_note": "Disclosed vulnerability with vendor advisory and patches available, no active exploitation confirmed.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2607",
     "slug": "hashicorp-confirms-hcp-terraform-breach-impacting-customers",
     "title": "HashiCorp Confirms HCP Terraform Breach Impacting Customers",
