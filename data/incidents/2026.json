@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-2611",
+    "slug": "cve-2026-150648-sglang-missing-authentication-vulnerability",
+    "title": "CVE-2026-150648: SGLang missing authentication vulnerability in Mori disaggregation backend",
+    "summary": "SGLang versions 0.5.9 through 1.0.0 contain a missing authentication flaw in the Mori disaggregation backend bootstrap worker. Attackers can exploit this to exhaust prefill memory or forge transfer entries.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-12-12",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-12",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150648",
+        "publisher": "NVD",
+        "title": "CVE-2026-150648: SGLang 0.5.9 through 1.0.0 with the Mori disaggregation backend contains a missing authentication vulnerability in…",
+        "published_at": "2026-12-12"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-150648",
+      "missing-authentication",
+      "sglang"
+    ],
+    "created_at": "2026-12-12T18:40:55.862Z",
+    "updated_at": "2026-12-12T18:40:55.862Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-12",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-150648"
+    ],
+    "affected": [
+      "SGLang 0.5.9 to 1.0.0"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-12",
+        "title": "CVE-2026-150648: SGLang 0.5.9 through 1.0.0 with the Mori disaggregation backend contains a missing authentication vulnerability in…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150648",
+        "added_at": "2026-12-12T18:40:55.862Z"
+      }
+    ],
+    "action": "Review the vendor advisory and apply patches or disable the affected feature.",
+    "severity_note": "Disclosed vulnerability with a high CVSS score and no confirmed exploitation reported.",
+    "cvss": 7.1
+  },
+  {
     "id": "AIR-2026-2610",
     "slug": "fnatic-data-breach-exposes-269-727-accounts",
     "title": "Fnatic data breach exposes 269,727 accounts",
