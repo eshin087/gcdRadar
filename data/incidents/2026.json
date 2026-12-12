@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2607",
+    "slug": "hashicorp-confirms-hcp-terraform-breach-impacting-customers",
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacting Customers",
+    "summary": "HashiCorp confirmed unauthorized access to HCP Terraform resulted in a service outage and impacted a small subset of customers. The hosted platform remains offline while the company investigates the breach.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "HCP Terraform"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-12",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "publisher": "The Hacker News",
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "published_at": "2026-12-12"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "hashicorp",
+      "hcp terraform",
+      "data breach",
+      "service outage"
+    ],
+    "created_at": "2026-12-12T11:36:47.572Z",
+    "updated_at": "2026-12-12T11:36:47.572Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-12",
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "source_url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "added_at": "2026-12-12T11:36:47.572Z"
+      }
+    ],
+    "action": "Monitor HashiCorp status updates and rotate any credentials or tokens managed through HCP Terraform if advised.",
+    "severity_note": "Confirmed unauthorized access and service outage.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2606",
     "slug": "turla-group-deploys-shadowwraith-windows-backdoor",
     "title": "Turla Group Deploys ShadowWraith Windows Backdoor",
