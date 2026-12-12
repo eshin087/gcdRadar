@@ -1,6 +1,11 @@
 export const data = await unpack();
 async function unpack() {
   const element = document.querySelector('#snapshot');
+  if(!element){
+    const res=await fetch('/data/daily.json',{cache:'no-cache'});
+    if(!res.ok)throw new Error('Could not load daily briefing');
+    return res.json();
+  }
   const bytes=Uint8Array.from(atob(element.textContent),c=>c.charCodeAt(0));
   element.remove();
   return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();

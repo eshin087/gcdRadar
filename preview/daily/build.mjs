@@ -6,7 +6,7 @@ import { data } from './snapshot.mjs';
 
 const file = path => readFileSync(path, 'utf8');
 const { outputFiles }=await build({
-  entryPoints:['preview/daily/app.jsx'],bundle:true,write:false,platform:'browser',outdir:'out/daily',
+  entryPoints:['preview/daily/standalone.jsx'],bundle:true,write:false,platform:'browser',outdir:'out/daily',
   format:'esm',jsx:'automatic',minify:true,legalComments:'inline',
   alias:{'next/link':'./preview/daily/anchor.jsx'},
   define:{'process.env.NODE_ENV':'"production"','process.env.NEXT_PUBLIC_INTERNET_API':'""'}

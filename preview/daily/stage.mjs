@@ -29,11 +29,12 @@ const layout=readFileSync('app/layout.tsx','utf8')
   ].join('\n'));
 put('app/layout.tsx',layout);
 // Go straight to the standalone homepage without fetching it as a Next route.
+put('app/Dashboard.tsx','export {};');
 const header='components/layout/SiteHeader.tsx';
 put(header,readFileSync(header,'utf8').replace('<Wordmark />','<Wordmark href="http://127.0.0.1:5248/" />'));
 // Fit the uncropped nine-digit account total in its own column on Trends.
 put('app/globals.css',readFileSync('app/globals.css','utf8')+'\n'+readFileSync('preview/daily/counters.css','utf8'));
-put('app/(site)/page.tsx','import { redirect } from "next/navigation";\nexport default function Home(){redirect("http://127.0.0.1:5248/");}\n');
+put('app/page.tsx','import { redirect } from "next/navigation";\nexport default function Home(){redirect("http://127.0.0.1:5248/");}\n');
 put('next.config.mjs','export default {devIndicators:false,images:{unoptimized:true},reactStrictMode:true};\n');
 const env={...process.env,NEXT_TELEMETRY_DISABLED:'1',NEXT_PUBLIC_SITE_URL:'http://127.0.0.1:5251'};
 execFileSync(process.execPath,['--import','tsx','scripts/prebuild.ts'],{cwd:base,env,stdio:'inherit'});

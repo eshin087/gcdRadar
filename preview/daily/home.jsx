@@ -1,4 +1,4 @@
-import {useRef,useState} from 'react';
+import {useMemo,useRef,useState} from 'react';
 import {BlockNumeral} from '../../components/hero/BlockNumeral';
 import {Globe} from '../../components/internet/Globe';
 import {countryName,plainName} from '../../components/internet/globe/geo';
@@ -10,13 +10,24 @@ import {Icon,Link,Panel} from './ui';
 import {site} from './links';
 import {cisaWeek,nvdWeek,lastDay,unpatched,critical,breaches,aiReports,studies} from './signals';
 
-const {news,globe}=data;
+import {useInternet} from '../../components/internet/useInternet';
+import {buildTour} from '../../components/internet/tour';
+import {onMap} from '../../components/internet/globe/geo';
+import {INTERNET_API} from '../../lib/site';
+const {news}=data;
 const week=cisaWeek.rows;
 const due=data.known.filter(r=>r.due&&r.due>=data.today)
   .sort((a,b)=>a.due.localeCompare(b.due)||(cves[b.id]?.score||0)-(cves[a.id]?.score||0));
 const product=r=>r.product.toLowerCase().startsWith(r.vendor.split(' ')[0].toLowerCase())?r.product:r.vendor+' '+r.product;
 const stories=news.top.map(slug=>news.rows.find(r=>r.slug===slug)).filter(Boolean);
-const sight=globe.tour.map(s=>{
+function World(){
+  const {data:live}=useInternet(data.globe?undefined:INTERNET_API);
+  const globe=useMemo(()=>live?{tour:buildTour(live),context:live.attacks.ddos.routes.filter(onMap),captured:live.generated_at}:data.globe,[live]);
+  if(!globe?.tour.length)return <section className="world"><small>Internet activity unavailable</small></section>;
+  return <WorldTour key={globe.captured} globe={globe}/>;
+}
+function WorldTour({globe}){
+  const sight=globe.tour.map(s=>{
   if(s.route)return {title:'DDoS flood · '+s.window,place:plainName(s.route.origin_name)+' → '+plainName(s.route.target_name),
     stat:s.route.share.toFixed(1)+'%',text:'of DDoS attacks blocked by Cloudflare'};
   if(s.kind==='hijack')return {title:'Route hijack · 24h',place:plainName(countryName(s.hijacker.country))+' → '+plainName(countryName(s.victim.country)),
@@ -24,7 +35,6 @@ const sight=globe.tour.map(s=>{
   if(s.kind==='outage')return {title:'Outage · 7 days',place:s.event.location,stat:date(s.event.since),text:s.event.cause?'Reported cause – '+s.event.cause:'Reported network disruption'};
   return {title:'Web traffic · '+s.window,place:plainName(s.origin.name),stat:s.origin.share.toFixed(1)+'%',text:'of requests blocked by Cloudflare’s web firewall'};
 });
-function World(){
   const api=useRef(null);
   const [i,focus]=useState(0);
   const item=sight[i];
@@ -35,7 +45,7 @@ function World(){
       <b>{item.place}</b><strong>{item.stat}</strong><p>{item.text}</p>
       <div className="dots">{sight.map((s,j)=><button aria-label={'Show '+s.title+', '+s.place} aria-pressed={i===j} key={j} onClick={()=>api.current?.focus(j)}><span/></button>)}<small>{i+1} / {sight.length}</small></div>
       <small className="credit"><a href="https://radar.cloudflare.com/" target="_blank" rel="noreferrer">Cloudflare Radar</a>
-        <br/>{globe.captured.slice(11,16)} UTC · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a></small>
+        <br/>{date(globe.captured)} {globe.captured.slice(11,16)} UTC · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a></small>
     </div>
   </section>;
 }
@@ -49,7 +59,7 @@ export function Overview({work,demo,picks,open,jump,days}){
   function all(){open(cisaWeek)}
   return <div className="overview">
     <section className="verdict">
-      <div className="stamp"><i/>11 Dec 2026 <span>· Snapshot</span></div>
+      <div className="stamp"><i/>{date(data.today)} {data.today.slice(0,4)} <span>· Snapshot</span></div>
       <h1>What’s being<br/> exploited now</h1>
       <div className="totals">
         <button onClick={()=>jump(-1)}><b>{fmt(pending.length)}</b><span>{!Object.keys(picks).length?'products selected':demo?'open in example stack':'open in my stack'}</span></button>
@@ -171,7 +181,7 @@ export function Week({children,open}){
         <button onClick={()=>open(nvdWeek)} title={nvdWeek.note}><b>{fmt(nvdWeek.rows.length)}</b>CVEs published<span>vs {fmt(nvdWeek.previous)} prior week</span></button>
         <button onClick={()=>open(critical)} title={critical.note}><b>{fmt(critical.rows.length)}</b>Critical CVEs<span>CVSS 9.0 or higher</span></button>
         <button onClick={()=>open(cisaWeek)} title={cisaWeek.note}><b>{week.length}</b>Added to KEV<span>vs {cisaWeek.previous} prior week</span></button>
-        <button onClick={()=>open(breaches)} title={fmt(accounts)+' accounts · '+breaches.note}><b>{breaches.rows.length}</b>HIBP listings in Dec<span>{compact.format(accounts)} accounts</span></button>
+        <button onClick={()=>open(breaches)} title={fmt(accounts)+' accounts · '+breaches.note}><b>{breaches.rows.length}</b>HIBP listings this month<span>{compact.format(accounts)} accounts</span></button>
         <a href={site('/briefing')}><b>{daysToPatch}</b>Days to Patch Tuesday<span>{date(patchDate)} {patchDate.slice(0,4)}</span></a>
       </div>
       {children}

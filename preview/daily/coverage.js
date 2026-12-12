@@ -99,7 +99,7 @@ function makeView(id,meta,short,filter){
   const withPrior=!!meta.interval;
   const visible=withPrior?points.slice(1):points;
   const metric=filter&&id==='uk'?'UK cyber reports':filter&&id==='hibp'?'Verified HIBP listings':meta.metric;
-  const range=short?visible[0].period+' – '+visible.at(-1).period:meta.range||'Jan–Nov each year';
+  const range=short?visible[0].period+' – '+visible.at(-1).period:meta.range||(visible.at(-1).period.includes(' ')?visible.at(-1).period.split(' ')[0]+' each year':'Full calendar years');
   return {...meta,id,field,short,filter,metric,visible,range,prior:withPrior?points[0]:null};
 }
 export const sources=Object.entries(catalogs).map(([id,meta])=>makeView(id,meta,false,0));
@@ -117,8 +117,9 @@ function firstHalf(s){
   if(s.id==='itrc')return midyear;
   if(s.id==='prc')return prc;
   if(s.id==='uk')return ukSeries(false,false,2).slice(-2);
-  return s.visible.slice(-2).map(({label,rows})=>({
-    label,count:rows.filter(r=>r[s.field]<label+'-07-01').length
+  const rows=s.id==='hibp'?history.rows:registries[s.id].rows;
+  return ['2025','2026'].map(label=>({
+    label,count:rows.filter(r=>r[s.field]>=label+'-01-01'&&r[s.field]<label+'-07-01').length
   }));
 }
 export const matchedPeriods=sources.map(s=>{
