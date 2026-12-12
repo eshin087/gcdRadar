@@ -56,7 +56,7 @@ export function queue(picks,days,reviewed){
       const ids=t.kind==='record'?[t.id]:t.cves;
       for(const id of ids){
         const prev=items.get(id);
-        if(prev){prev.keys.push(key);continue}
+        if(prev){prev.keys.push(key);continue;}
         items.set(id,{...t,id,keys:[key],entry:records[t.id]});
       }
     }
@@ -66,7 +66,7 @@ export function queue(picks,days,reviewed){
     const {id,kind,entry,keys}=item;
     const spec=specifics[id], k=known[id], cv=cves[id], critical=kind==='critical';
     const direct=spec&&keys.includes(spec.key), value=direct?picks[spec.key]:undefined;
-    if(direct && spec.skip[value] && keys.length===1){exclusions.push({key:spec.key,id,reason:spec.skip[value]});continue}
+    if(direct && spec.skip[value] && keys.length===1){exclusions.push({key:spec.key,id,reason:spec.skip[value]});continue;}
     const targeted=direct && !spec.skip[value];
     const firm=targeted && spec.match(value);
     const level=critical?2:firm?0:1;
@@ -90,10 +90,12 @@ const norm=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 export function lookup(q){
   const search=norm(q);
   const words=search.split(' ').filter(s=>!/^(\d{4}|\d{1,2})$/.test(s));
+  const parts=search.split(' ');
+  while(parts.length>1 && /^\d+$/.test(parts.at(-1)))parts.pop();
+  const base=parts.join(' ');
   return data.products.map(t=>{
     const label=norm(t.label), names=norm([t.label,name(t.key),t.key,t.vendor,t.terms].join(' '));
     const exact=[label,norm(t.key),norm(name(t.key))];
-    const base=search.replace(/ (?:\d+ ?)+$/,'');
     const rank=exact.includes(search)?0:exact.includes(base)?1:label.startsWith(search)?2:label.includes(search)?3:4;
     return {t,rank,match:!search||rank<4||(words.length>0 && words.every(w=>names.includes(w)))};
   }).filter(x=>x.match).sort((a,b)=>a.rank-b.rank).map(x=>x.t);

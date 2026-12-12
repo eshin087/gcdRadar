@@ -11,6 +11,8 @@ assert.equal(get({...example,teamcity:'cloud'}).length,2);
 assert.deepEqual(get({...example,'big-ip':'enabled','windows-server':'iis'}).map(r=>r.level),[0,0,0]);
 assert.equal(lookup('Windows Server 2022')[0].key,'windows-server');
 assert.equal(lookup('Chrome')[0].key,'chrome');
+assert.equal(lookup('Chrome 123.45.6')[0].key,'chrome');
+assert.doesNotThrow(()=>lookup('Chrome '+'9'.repeat(2048)+'x'));
 assert.equal(catalog.chrome.crits.length,101);
 assert.equal(data.cves.filter(c=>c.date==='2026-12-10').length,852);
 assert.equal(data.known.filter(r=>r.date>='2026-12-05').length,12);
