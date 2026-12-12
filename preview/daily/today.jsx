@@ -137,7 +137,7 @@ export function Today({picks,demo,days,range,work,edit,review,reviewed,open}){
     <div className={'layout'+(compact?' compact':'')}>
       <section className="queue" ref={queueRef}>
         <div className="queueheading"><h2>What changed for my stack?</h2>
-        <span>{days===1?'11 Dec':date(daysBack(days-1))+' – 11 Dec'}</span></div>
+        <span>{days===1?date(data.today):date(daysBack(days-1))+' – '+date(data.today)}</span></div>
         <div className="filters" aria-label="Filter matches">
           {['Open',...labels].map((label,i)=>{const t=i-1;return <button key={label} onClick={()=>switchTo(t)} aria-pressed={tab===t} className={'c'+t}>
             {t>=0&&t<3&&<i className="dot"/>}{label}<span>{filter(t).length}</span>

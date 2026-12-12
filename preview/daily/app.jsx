@@ -1,4 +1,3 @@
-import {createRoot} from 'react-dom/client';
 import {useEffect,useState} from 'react';
 import {Wordmark} from '../../components/layout/Wordmark';
 import {NAV,SITE} from '../../lib/site';
@@ -12,9 +11,14 @@ import {data,example,queue} from './model';
 const key='gcdRadar.local.daily.v1';
 const defaults={picks:example,demo:true,days:3,reviewed:{},settings:{sync:false,digest:true,urgent:false,time:'07:00'}};
 function load(){
-  try{return JSON.parse(localStorage.getItem(key))||defaults}catch{return defaults}
+  try{
+    const saved=JSON.parse(localStorage.getItem(key));
+    if(!saved?.picks)return defaults;
+    const picks=Object.fromEntries(Object.entries(saved.picks).filter(([id])=>data.products.some(p=>p.key===id)));
+    return {...defaults,...saved,picks};
+  }catch{return defaults}
 }
-function App(){
+export default function App(){
   const [drawer,show]=useState(null);
   const [state,set]=useState(load);
   const [editing,edit]=useState(false);
@@ -47,14 +51,14 @@ function App(){
     <header className="head"><div className="wrap top">
       <Wordmark href="#today" className="brand"/>
       <nav aria-label="Main">{NAV.map(({href,label})=><a key={href} href={site(href)}>{label}</a>)}</nav>
-      <div className="righttop"><span>Local · {data.iso.slice(11,16)} UTC</span>
+      <div className="righttop"><span>Updated · {data.iso.slice(11,16)} UTC</span>
         <button onClick={()=>show('alerts')}><Icon id="bell" size={15}/>Alerts</button>
       </div>
     </div></header>
     <main className="wrap">
       {offline&&<p className="note">Storage is disabled. Your choices will last until you refresh this page.</p>}
       <Today key={JSON.stringify(picks)} {...{days,work,demo,picks,review,reviewed}} range={days=>update({days})} edit={()=>edit(true)} open={records}/>
-      {drawer==='alerts'?<Panel title="Alerts and briefings" sub="Local preview · Nothing will be sent" close={()=>show(null)}>
+      {drawer==='alerts'?<Panel title="Alerts and briefings" sub="Preview only · Nothing will be sent" close={()=>show(null)}>
         <Alerts {...{settings,days,demo}} list={work.list} update={settings=>update({settings})} go={()=>show(null)}/>
       </Panel>:drawer==='ai'?<Panel title="AI and data breaches" sub="Industry studies and reported incidents" close={()=>show(null)}
         footer={<><button className="plain" onClick={()=>show(null)}>Back to Today</button><a href={site('/trends#ai-security')}>Full AI dashboard →</a></>}>
@@ -63,15 +67,14 @@ function App(){
     </main>
     <footer className="wrap">
       <div className="footline">
-        <div><a href={SITE.github} target="_blank" rel="noreferrer">Code on GitHub</a>
+        <div><a href={site('/classic')}>Classic dashboard</a><a href={SITE.github} target="_blank" rel="noreferrer">Code on GitHub</a>
         {['Methodology','Sources','About'].map(t=><a key={t} href={site('/'+t.toLowerCase())} target="_blank" rel="noreferrer">{t}</a>)}</div>
         <div>FAMILY {SITE.family.map(f=><a key={f.name} href={f.url} target="_blank" rel="noreferrer">{f.name}</a>)}</div>
       </div>
-      <div>Snapshot · 11 Dec 2026 · {data.iso.slice(11,16)} UTC &nbsp; / &nbsp; CISA KEV {data.dates.kev.slice(11,16)} · NVD {data.dates.nvd.slice(11,16)} UTC &nbsp; / &nbsp; Local settings · No devices scanned</div>
+      <div>Snapshot · {data.today} · {data.iso.slice(11,16)} UTC &nbsp; / &nbsp; CISA KEV {data.dates.kev.slice(11,16)} · NVD {data.dates.nvd.slice(11,16)} UTC &nbsp; / &nbsp; Local settings · No devices scanned</div>
       <div>This product uses the NVD API but is not endorsed or certified by the NVD.</div>
     </footer>
     {editing&&<Editor picks={picks} save={v=>{update({picks:v,demo:JSON.stringify(v)===JSON.stringify(example)});edit(false)}} close={()=>edit(false)}/>}
     {notice&&<div role="status" className="toast"><Icon id="done"/>{notice.id} {notice.reviewed?'reopened':'reviewed'}<button onClick={()=>{update({reviewed:{...reviewed,[notice.token]:notice.reviewed}});message(null)}}>Undo</button></div>}
   </>;
 }
-createRoot(document.getElementById('root')).render(<App/>);

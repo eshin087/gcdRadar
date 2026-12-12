@@ -10,7 +10,9 @@
   },
   "scripts": {
     "dev": "next dev",
-    "prebuild": "tsx scripts/prebuild.ts",
+    "prebuild": "tsx scripts/prebuild.ts && npm run daily",
+    "predev": "npm run daily",
+    "daily": "tsx preview/daily/snapshot.mjs --publish-daily",
     "build": "next build",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",

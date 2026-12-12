@@ -9,9 +9,10 @@ import {readPayload} from '../../components/internet/useInternet.ts';
 import {buildTour} from '../../components/internet/tour.ts';
 import {onMap} from '../../components/internet/globe/geo.ts';
 import {summarize} from './summary.mjs';
-const where = 'out/preview-snapshot';
+const production=process.argv.includes('--publish-daily');
+const where = production?'data':'out/preview-snapshot';
 const read = (file) => JSON.parse(fs.readFileSync(where+'/'+file+'.json','utf8'));
-const iso=read('sweep').at(-1).finished_at, today=iso.slice(0,10);
+const iso=read(production?'runs':'sweep').at(-1).finished_at, today=iso.slice(0,10);
 const all=fs.readdirSync(where+'/incidents').filter(f=>f.endsWith('.json')).flatMap(f=>read('incidents/'+f.slice(0,-5))).filter(i=>i.status==='published').map(i=>withLifecycle(i,today));
 const kev=read('stats/kev'), recent=read('stats/cves-recent'), fixes=read('stats/fixes');
 const affected=affectedByCve(fixes);
@@ -67,12 +68,17 @@ const known=kev.entries.filter(x=>x.added>new Date(Date.parse(today)-90*86400000
 const incidents=all.filter(r=>r!==duplicate);
 const news=buildNews(incidents,stack,iso);
 const summary=summarize({iso,incidents,known,recent,hibp:read('stats/hibp')});
-const registries=read('registries');
-if(registries.asOf!==today)throw new Error('Refresh the registry snapshot for '+today);
+const registries=production?JSON.parse(fs.readFileSync('preview/daily/registries.json','utf8')):read('registries');
+if(!production&&registries.asOf!==today)throw new Error('Refresh the registry snapshot for '+today);
 summary.registries=registries;
-const internet=readPayload(read('internet'));
-const globe={
+const internet=production?null:readPayload(read('internet'));
+const globe=production?null:{
   tour:buildTour(internet), context:internet.attacks.ddos.routes.filter(onMap),
   updated:internet.radar_updated, captured:internet.generated_at
 };
 export const data={iso,today,products,records,cves,known,news,globe,summary,dates:{nvd:recent.fetched_at,kev:kev.fetched_at}};
+if(production){
+  fs.mkdirSync('public/data',{recursive:true});
+  fs.writeFileSync('public/data/daily.json',JSON.stringify(data));
+  console.log('Daily homepage:',today,products.length,'products',records.length,'reports');
+}
