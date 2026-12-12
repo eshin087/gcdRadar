@@ -1,5 +1,454 @@
 [
   {
+    "id": "AIR-2026-2604",
+    "slug": "when-logits-lie-attacking-and-defending-federated-llm-distil",
+    "title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
+    "summary": "Researchers demonstrated an attack on federated language model distillation where malicious clients manipulate submitted logits to alter transferred knowledge. The technique allows attackers to target token predictions while remaining statistically similar to benign updates.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_poisoning",
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15974",
+        "publisher": "arXiv",
+        "title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "federated-learning",
+      "distillation",
+      "data-poisoning",
+      "llm"
+    ],
+    "created_at": "2026-12-12T00:06:47.120Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
+        "source_url": "https://arxiv.org/abs/2612.15974",
+        "added_at": "2026-12-12T00:06:47.120Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel attack vector against federated distillation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2603",
+    "slug": "showing-its-hand-gradient-inversion-attacks-against-vision-l",
+    "title": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+    "summary": "Researchers demonstrate gradient inversion attacks against vision-language-action models used in robotics and federated fine-tuning. The technique allows recovering sensitive demonstration data from shared model gradients.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15873",
+        "publisher": "arXiv",
+        "title": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "gradient-inversion",
+      "vision-language-action",
+      "robotics",
+      "federated-learning"
+    ],
+    "created_at": "2026-12-12T00:06:47.120Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+        "source_url": "https://arxiv.org/abs/2612.15873",
+        "added_at": "2026-12-12T00:06:47.120Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2602",
+    "slug": "spot-feature-presence-guided-gradient-inversion-attacks-on-h",
+    "title": "SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data",
+    "summary": "Researchers present a feature presence guided gradient inversion attack named SPOT to reconstruct private clinical records from shared gradients in federated learning. The method addresses high-dimensional, sparse, and discrete healthcare data.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.16802",
+        "publisher": "arXiv",
+        "title": "SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "gradient-inversion",
+      "federated-learning",
+      "data-privacy",
+      "healthcare"
+    ],
+    "created_at": "2026-12-12T00:06:47.120Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data",
+        "source_url": "https://arxiv.org/abs/2612.16802",
+        "added_at": "2026-12-12T00:06:47.120Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2601",
+    "slug": "snapclaw-enforcing-stepwise-least-privilege-for-tool-using-l",
+    "title": "SnapClaw: Enforcing Stepwise Least Privilege for Tool-Using LLM Agents",
+    "summary": "Researchers present SnapClaw, a security framework designed to prevent indirect prompt injection from chaining cross-step privileges and causing data leaks in tool-using LLM agents.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SnapClaw"
+    ],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.16134",
+        "publisher": "arXiv",
+        "title": "SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "llm-agents",
+      "indirect-prompt-injection",
+      "least-privilege"
+    ],
+    "created_at": "2026-12-12T00:06:47.120Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents",
+        "source_url": "https://arxiv.org/abs/2612.16134",
+        "added_at": "2026-12-12T00:06:47.120Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating agent privilege risks",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2600",
+    "slug": "hijacking-unlearning-in-multimodal-llms-with-adversarial-ima",
+    "title": "Hijacking Unlearning in Multimodal LLMs with Adversarial Images",
+    "summary": "A new research paper shows that attackers can use crafted image perturbations to hijack machine unlearning processes in multimodal large language models. This allows private or copyrighted content targeted for removal to remain accessible.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15812",
+        "publisher": "arXiv",
+        "title": "Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "multimodal-llm",
+      "machine-unlearning",
+      "adversarial-perturbation"
+    ],
+    "created_at": "2026-12-12T00:06:47.120Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images",
+        "source_url": "https://arxiv.org/abs/2612.15812",
+        "added_at": "2026-12-12T00:06:47.120Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a proof-of-concept attack on AI unlearning mechanisms.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2599",
+    "slug": "agentic-fault-analysis-autonomous-key-recovery-on-cryptograp",
+    "title": "Agentic Fault Analysis: Autonomous Key Recovery on Cryptographic Devices",
+    "summary": "Researchers demonstrated an AI agent capable of autonomously deriving and executing fault-injection attacks on cryptographic hardware. The study highlights the potential for LLM agents to perform complex physical security attacks.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.16737",
+        "publisher": "arXiv",
+        "title": "Agentic Fault Analysis: Autonomous Key Recovery on Cryptographic Devices",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "fault-injection",
+      "llm-agent",
+      "cryptographic-attack"
+    ],
+    "created_at": "2026-12-12T00:06:47.120Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "Agentic Fault Analysis: Autonomous Key Recovery on Cryptographic Devices",
+        "source_url": "https://arxiv.org/abs/2612.16737",
+        "added_at": "2026-12-12T00:06:47.120Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a proof-of-concept AI-driven attack.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2598",
+    "slug": "cheap-to-adapt-easy-to-attack-shared-adversarial-vulnerabili",
+    "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities",
+    "summary": "Researchers demonstrate that typed decision models adapted from shared public checkpoints are vulnerable to sibling-crafted adversarial perturbations. These perturbations successfully flip decisions across multiple held-out targets.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.16507",
+        "publisher": "arXiv",
+        "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "adversarial-perturbation",
+      "transfer-attack",
+      "decision-models"
+    ],
+    "created_at": "2026-12-12T00:06:47.120Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+        "source_url": "https://arxiv.org/abs/2612.16507",
+        "added_at": "2026-12-12T00:06:47.120Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating shared adversarial vulnerabilities.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2597",
+    "slug": "badroute-content-agnostic-backdoor-attacks-on-vision-languag",
+    "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language RAG",
+    "summary": "Researchers introduce BadRoute, a backdoor attack on vision-language retrieval-augmented generation pipelines. The attack uses visual triggers to manipulate embedding proximity between queries and knowledge base documents.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "BadRoute"
+    ],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.16247",
+        "publisher": "arXiv",
+        "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
+        "published_at": "2026-12-11"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "backdoor",
+      "rag",
+      "vision-language-models"
+    ],
+    "created_at": "2026-12-12T00:06:47.120Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
+        "source_url": "https://arxiv.org/abs/2612.16247",
+        "added_at": "2026-12-12T00:06:47.120Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel backdoor attack vector.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2592",
     "slug": "ryanair-discloses-third-party-data-breach-affecting-500k-cus",
     "title": "Ryanair discloses third-party data breach affecting 500k customers",
@@ -21437,10 +21886,10 @@
       "llm"
     ],
     "created_at": "2026-12-09T11:35:25.759Z",
-    "updated_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "unknown",
     "cve_ids": [
       "CVE-2023-4969"
@@ -21518,10 +21967,10 @@
       "response-leak"
     ],
     "created_at": "2026-12-09T11:35:25.759Z",
-    "updated_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -21594,10 +22043,10 @@
       "backdoor"
     ],
     "created_at": "2026-12-09T11:35:25.759Z",
-    "updated_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -21665,10 +22114,10 @@
       "safetycore"
     ],
     "created_at": "2026-12-09T11:35:25.759Z",
-    "updated_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -21736,10 +22185,10 @@
       "intrusion"
     ],
     "created_at": "2026-12-09T11:35:25.759Z",
-    "updated_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -21812,10 +22261,10 @@
       "model-weight-corruption"
     ],
     "created_at": "2026-12-09T11:35:25.759Z",
-    "updated_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [],
@@ -22204,10 +22653,10 @@
       "japan"
     ],
     "created_at": "2026-11-27T14:21:21.500Z",
-    "updated_at": "2026-11-27T14:21:21.500Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -22263,10 +22712,10 @@
       "trojan"
     ],
     "created_at": "2026-11-27T13:36:35.788Z",
-    "updated_at": "2026-11-27T13:36:35.788Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "supply_chain",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [
@@ -22322,10 +22771,10 @@
       "data-exfiltration"
     ],
     "created_at": "2026-11-27T13:36:35.788Z",
-    "updated_at": "2026-11-27T13:36:35.788Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -22532,10 +22981,10 @@
       "passport-leak"
     ],
     "created_at": "2026-11-27T09:36:50.169Z",
-    "updated_at": "2026-11-27T09:36:50.169Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -22590,10 +23039,10 @@
       "privilege-escalation"
     ],
     "created_at": "2026-11-27T08:21:35.646Z",
-    "updated_at": "2026-11-27T08:21:35.646Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "unknown",
     "cve_ids": [
       "CVE-2026-99362"
@@ -22732,10 +23181,10 @@
       "unauthenticated"
     ],
     "created_at": "2026-11-27T06:21:50.161Z",
-    "updated_at": "2026-11-30T18:51:30.221Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "research",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "unknown",
     "cve_ids": [],
     "affected": [
@@ -22796,10 +23245,10 @@
       "breach"
     ],
     "created_at": "2026-11-27T06:21:50.161Z",
-    "updated_at": "2026-11-27T06:21:50.161Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -25644,10 +26093,10 @@
       "cisa-kev"
     ],
     "created_at": "2026-11-25T13:41:10.015Z",
-    "updated_at": "2026-11-27T18:06:39.573Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-129243",
@@ -25799,10 +26248,10 @@
       "erlang"
     ],
     "created_at": "2026-11-25T09:51:51.045Z",
-    "updated_at": "2026-11-27T07:51:46.967Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "patch",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "patched",
     "cve_ids": [],
     "affected": [],
@@ -26778,10 +27227,10 @@
       "mycolorado"
     ],
     "created_at": "2026-11-24T21:15:41.685Z",
-    "updated_at": "2026-11-27T09:36:50.169Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -82666,10 +83115,10 @@
       "ai-assisted-intrusion"
     ],
     "created_at": "2026-10-30T13:27:13.057Z",
-    "updated_at": "2026-12-09T11:35:25.759Z",
+    "updated_at": "2026-12-12T00:06:47.120Z",
     "lane": "breach",
-    "state": "live",
-    "closed_at": null,
+    "state": "closed",
+    "closed_at": "2026-12-11",
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
