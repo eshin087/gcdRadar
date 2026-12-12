@@ -1,0 +1,31 @@
+/* Preserve the six original Trends counters and their full, clickable values. */
+section[aria-label="Today's numbers"] > [data-counter] {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  container-type: inline-size;
+}
+[data-counter="breached_accounts_month"] > .num:first-child {
+  font-size: min(34px, 13cqi);
+  min-height: 34px;
+  display: flex;
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  section[aria-label="Today's numbers"] {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.48fr) minmax(0, 1fr);
+  }
+}
+@media (max-width: 639px) {
+  /* Let long case titles wrap inside the AI breakdown at phone widths. */
+  #ai-security [data-flow] { grid-template-columns: minmax(0, 1fr); }
+  #ai-security [data-node] .truncate { white-space: normal; overflow-wrap: anywhere; }
+  section[aria-label="Today's numbers"] > [data-counter]:nth-child(odd) {
+    padding-left: 0;
+    border-left: none;
+  }
+  [data-counter="breached_accounts_month"] > .num:first-child {
+    min-height: 30px;
+    font-size: min(30px, 13cqi);
+  }
+}
