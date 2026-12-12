@@ -1,0 +1,161 @@
+/* Only loaded by the local homepage. Site pages use their normal stylesheet. */
+.top nav{gap:clamp(16px,1.65vw,23px)}
+.top nav a{font:500 12px/1.5 var(--mono);text-transform:uppercase;color:var(--sub);letter-spacing:.09em;min-height:42px}
+.top nav a:hover{color:var(--text);text-decoration:none}
+.top .righttop{display:flex;align-items:center;gap:14px}
+.righttop button{font-size:13px;font-weight:480;color:var(--soft);height:auto;min-height:40px}
+.righttop span{display:flex;padding-right:14px;font:500 12px var(--mono)}
+.top .brand{gap:8px}
+.verdict h1{margin:12px 0 14px}
+.totals button{min-height:31px}
+.totals b{font-size:24px}
+.dots small{white-space:nowrap}
+.summarylinks .jump,.frame a{font:500 12px/1.45 var(--mono)}
+.frame a{color:var(--soft);min-height:30px}
+.frame a:hover{color:var(--gold)}
+.trendline{margin-top:4px;font:500 12px/1.55 var(--mono);color:var(--sub)}
+.trendline b{font-weight:500;color:var(--soft)}
+.weekcount .matrix{margin-top:14px}
+.quick h3{overflow-wrap:anywhere}
+.week .weekbody{grid-template-columns:minmax(0,1.29fr) minmax(0,1fr) minmax(0,.94fr);gap:36px}
+.factslist b{font-size:15px;min-width:50px}
+.factslist button,.factslist>a{display:grid;width:100%;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;text-align:left;border-bottom:1px solid var(--hair);min-height:43px;color:var(--text);font-size:14px}
+.factslist button:hover,.factslist>a:hover{color:var(--gold);text-decoration:none}
+.chartnote,.scopebox p{font:500 11.5px/1.55 var(--mono);color:var(--sub)}
+.scopebox p{text-align:center}
+.scopebox em{font-style:normal;color:var(--red)}
+.activity .chart{margin-bottom:6px}
+.aibrief{margin-top:30px}
+.aigrid{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:14px}
+.aigrid .micro{margin-bottom:9px;font-size:12px}
+.aigrid button{width:100%;display:grid;grid-template-columns:28px 1fr 18px;align-items:center;text-align:left;min-height:46px;gap:12px;border-bottom:1px solid var(--hair);font-size:15px}
+.aigrid .studies button,.aigrid .studies .micro{display:grid;grid-template-columns:1fr 52px 52px 18px;gap:12px}
+.studies .micro span+span,.studies b{text-align:right}
+.aigrid button b{font:500 18px/1.2 var(--mono);color:var(--gold)}
+.aigrid button:nth-child(3) b{color:#7fdcff}
+.aigrid button svg{color:var(--dim)}
+.aigrid button:hover,.aigrid button:hover svg{color:var(--gold)}
+.aigrid small{margin-top:12px}
+.panelbody .pair{grid-template-columns:minmax(0,1fr);gap:18px}
+.panelbody .boardtabs{margin-top:12px}
+.panelbody .record summary b{font-size:14px}
+.panelbody .record summary small{font-size:11.5px}
+.panelbody .benchmark h2{font-size:19px}
+.panelbody .boardcount{font:500 13px var(--mono);color:var(--gold)}
+.panelbody .barrow{margin:14px 0}
+.panelbody .benchmark p{margin-top:14px}
+.panelbody .pair.alerts{margin-top:0}
+.panelbody .pair.alerts .rail:first-child{padding-top:0;border:none}
+.panelfoot a{font-size:13px}
+@media(max-width:1060px){
+ .top nav a{font-size:11px;letter-spacing:.065em}
+ .week .weekbody{grid-template-columns:1.4fr 1.1fr .88fr;gap:24px}
+ .factslist button,.factslist>a{font-size:13px;gap:8px}
+ .factslist span{font-size:11px}
+}
+@media(max-width:950px){
+ .righttop span{display:none}
+ .week .weekbody{grid-template-columns:1fr 1fr}
+ .week .scopebox{grid-column:1/-1}
+ .aigrid{gap:30px}
+}
+@media(max-width:790px){
+ .top nav{gap:8px}
+ .top .righttop span{display:flex;font-size:11px}
+ .weekcount .trendline{font-size:11px}
+ .weekcount .micro{font-size:11px}
+ .aigrid .studies button,.aigrid .studies .micro{grid-template-columns:1fr 41px 41px 16px;gap:8px}
+ .aigrid button{font-size:14px}
+ .aigrid button b{font-size:16px}
+}
+@media(max-width:710px){
+ .week .weekbody,.aigrid{grid-template-columns:minmax(0,1fr)}
+ .totals{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+ .totals button{padding-left:10px}
+ .totals b{font-size:22px}
+ .weekcount .matrix{margin:0;grid-row:2/6}
+ .weekcount .trendline{margin:0}
+ .weekcount p{font-size:14px}
+ .weekcount .jump{margin:0}
+ .weekcount .micro{font-size:12px}
+ .aigrid .micro{font-size:11px}
+}
+@media(max-width:490px){
+ .top nav a{font-size:10.5px;letter-spacing:.02em}
+ .totals{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px}
+ .totals button{display:grid;grid-template-columns:auto 1fr;gap:9px;align-items:center;min-height:40px}
+ .totals button:nth-child(odd){border-left:0;padding-left:0}
+ .totals b{font-size:21px}
+ .dots button{width:17px}
+ .weekcount .trendline{font-size:11px}
+ .weekcount .hp-digit{grid-template-columns:repeat(5,9px)}
+ .weekcount .hp-digit i{height:9px}
+ .weekcount .hp-numeral{gap:9px}
+ .aibrief .frame h2{font-size:11px}
+ .aibrief .frame a,.headlines .frame a,.week .frame a{font-size:11px}
+ .aibrief .frame:before,.aibrief .frame:after{display:none}
+ .panelbody .boardtabs button{font-size:11px}
+ .panelbody .boardtabs{gap:12px}
+ .panelbody .barrow{font-size:13px}
+}
+@media(max-width:365px){
+ .top .righttop span{display:none}
+ .top nav{overflow-x:auto;gap:12px;scrollbar-width:none}
+ .top nav a{font-size:10px;flex:none}
+ .factslist b{min-width:40px}
+ .factslist button,.factslist>a{font-size:12px}
+ .factslist span{font-size:10px}
+ .aigrid button,.aigrid>div+div button{font-size:13px;gap:6px}
+ .week .frame,.aibrief .frame{gap:6px}
+ .aigrid .studies button,.aigrid .studies .micro{grid-template-columns:1fr 36px 36px 14px;gap:6px}
+ .aigrid button b{font-size:15px}
+ .aibrief .frame a,.week .frame a{font-size:10px}
+ .panelbody .boardtabs{gap:9px}
+ .panelbody .boardtabs button{font-size:10px}
+}
+/* Let a short review list share the left column with the breach chart. */
+.layout{row-gap:28px}
+@media(min-width:916px){
+ .layout{grid-template-areas:"queue rail" "breach breach"}
+ .layout.compact{grid-template-areas:"queue rail" "breach rail";grid-template-rows:min-content 1fr}
+ .layout .queue{grid-area:queue}
+ .layout aside{grid-area:rail;grid-template-columns:minmax(0,1fr)}
+ .layout .breachtrend{grid-area:breach}
+}
+.weekcount .jump{margin-top:16px}
+.weekcount .matrix{margin-bottom:14px}
+.queue .empty{display:grid;grid-template-columns:auto minmax(0,1fr) auto;text-align:left;align-items:center;gap:4px 16px;padding:18px 0;border:none;border-block:1px solid var(--line);background:transparent;border-radius:0}
+.queue .empty>svg{grid-row:1/3;width:22px;margin-left:4px}
+.queue .empty h3{margin:0;justify-content:start;font-size:15px}
+.queue .empty p{grid-column:2;font-size:13px;color:var(--sub)}
+.queue .empty button{grid-area:1/3/3/4;margin:0;min-height:36px;font-size:13px}
+.queue .explain{margin-top:10px}
+.queue .explain summary{font-size:12px}
+.deadlines .duehead{margin:10px 0 4px}
+.duehead b{font-size:21px}
+.duehead span:last-child{margin-left:auto}
+.deadlines .frame button,.headlines .jump{font:500 12px/1.4 var(--mono);color:var(--soft);text-transform:none;letter-spacing:0}
+.deadline{display:flex;min-height:41px;width:100%;border-bottom:1px solid var(--hair);justify-content:flex-start;text-align:left}
+.deadline span:first-child{color:var(--text);font-size:14px;font-weight:480;line-height:1.45}
+.deadline small{color:var(--gold);font-size:11px;white-space:nowrap}
+.deadline [data-score],.deadline .noscore{margin-left:auto}
+.noscore{color:var(--dim)}
+.headlines .jump{margin-top:7px}
+.headline{display:block;text-align:left;width:100%;padding:13px 0;border-bottom:1px solid var(--hair)}
+.headline b{font-weight:540;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.42}
+.headline small{font-size:12px;color:var(--sub);margin-top:5px;font-weight:400}
+.headline small span{margin:0 4px}
+.headline:hover b,.deadline:hover span:first-child,.headlines .jump:hover{color:var(--gold)}
+.headlines .hint{margin-top:12px}
+.record summary .timeleft{display:flex;align-items:center;gap:10px}
+.record summary .linkrole{color:var(--gold);margin:6px 0 0}
+@media(max-width:710px){
+ .weekcount .jump,.weekcount .matrix{margin:0}
+ .breachtrend{order:3;margin:28px 0 10px}
+}
+@media(max-width:530px){
+ .queue .empty{grid-template-columns:minmax(0,1fr);gap:7px}
+ .queue .empty p,.queue .empty button{grid-column:1;grid-row:auto}
+ .queue .empty>svg{display:none}
+ .queue .empty button{justify-self:start;margin-top:4px}
+}
