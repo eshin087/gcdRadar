@@ -1,5 +1,121 @@
 [
   {
+    "id": "AIR-2026-2606",
+    "slug": "turla-group-deploys-shadowwraith-windows-backdoor",
+    "title": "Turla Group Deploys ShadowWraith Windows Backdoor",
+    "summary": "The Turla espionage group is deploying the ShadowWraith Windows backdoor to compile and execute C# code in memory on compromised hosts. The modular backdoor allows operators to dynamically define behavior post-infection.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "Microsoft"
+    ],
+    "products": [
+      "ShadowWraith"
+    ],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-12",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+        "publisher": "The Hacker News",
+        "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+        "published_at": "2026-12-12"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "shadowwraith",
+      "turla",
+      "backdoor",
+      "espionage"
+    ],
+    "created_at": "2026-12-12T10:40:51.766Z",
+    "updated_at": "2026-12-12T10:40:51.766Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-12",
+        "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+        "source_url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+        "added_at": "2026-12-12T10:40:51.766Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed use of a new backdoor by a known threat group",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2605",
+    "slug": "nemesiis-hackers-use-artex-ai-to-hunt-for-asp-net-keys",
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys",
+    "summary": "Attackers leveraged the ARTEX AI framework to search for sensitive credentials and keys on compromised servers following the NemesIIS flaw. The automated searching ran for twenty-one minutes after code compilation.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 3,
+    "targets": [
+      "Microsoft"
+    ],
+    "products": [
+      "ARTEX AI"
+    ],
+    "incident_date": "2026-12-12",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-12",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+        "publisher": "The Hacker News",
+        "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+        "published_at": "2026-12-12"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "artex",
+      "nemesiis",
+      "asp.net",
+      "credentials"
+    ],
+    "created_at": "2026-12-12T10:40:51.766Z",
+    "updated_at": "2026-12-12T10:40:51.766Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-12",
+        "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+        "source_url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+        "added_at": "2026-12-12T10:40:51.766Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world use of AI tools in an intrusion campaign",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2604",
     "slug": "when-logits-lie-attacking-and-defending-federated-llm-distil",
     "title": "When Logits Lie: Attacking and Defending Federated LLM Distillation",
