@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2609",
+    "slug": "eve-online-data-breach-exposes-players-real-world-identities",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "summary": "Developer Fenris Creations suffered a data breach that exposed data linking EVE Online players' characters to their real-world identities. The compromised information creates serious privacy and doxxing risks for affected players.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "EVE Online"
+    ],
+    "incident_date": "2026-12-12",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-12",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
+        "publisher": "BleepingComputer",
+        "title": "EVE Online data breach exposes players' real-world identities",
+        "published_at": "2026-12-12"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "gaming",
+      "pii"
+    ],
+    "created_at": "2026-12-12T18:02:57.121Z",
+    "updated_at": "2026-12-12T18:02:57.121Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-12",
+        "title": "EVE Online data breach exposes players' real-world identities",
+        "source_url": "https://bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
+        "added_at": "2026-12-12T18:02:57.121Z"
+      }
+    ],
+    "action": "Remain vigilant against potential phishing, extortion, or harassment attempts using linked identity information.",
+    "severity_note": "Confirmed data breach involving sensitive PII and player identity linkages",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2608",
     "slug": "ledger-bitcoin-app-and-crypto-app-signing-flaw-risks-private",
     "title": "Ledger Bitcoin app and crypto app signing flaw risks private keys",
@@ -732,9 +789,15 @@
         "publisher": "BBC News",
         "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
         "published_at": "2026-12-12"
+      },
+      {
+        "url": "https://apnews.com/article/ryanair-jet2-wizz-air-data-breach-f55b74dd4ef656c81f7b755b0c1205fd",
+        "publisher": "apnews.com",
+        "title": "Airlines say data from over half a million customers has been compromised",
+        "published_at": "2026-12-12"
       }
     ],
-    "source_count": 5,
+    "source_count": 6,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -744,7 +807,7 @@
       "third-party"
     ],
     "created_at": "2026-12-11T19:06:44.827Z",
-    "updated_at": "2026-12-12T10:06:40.986Z",
+    "updated_at": "2026-12-12T18:02:57.121Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
