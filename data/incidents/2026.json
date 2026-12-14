@@ -1,5 +1,239 @@
 [
   {
+    "id": "AIR-2026-2624",
+    "slug": "zoltraak-sc-adversarial-robustness-of-ml-based-detection-of",
+    "title": "ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts",
+    "summary": "Researchers present ZOLTRAAK-SC, an adversarial evaluation framework that tests the robustness of machine learning detectors for malicious smart contracts. The work demonstrates how adversarial evasion techniques can bypass ML-based security scanners.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "ZOLTRAAK-SC"
+    ],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.18628",
+        "publisher": "arXiv",
+        "title": "ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "smart-contracts",
+      "evasion",
+      "machine-learning",
+      "robustness"
+    ],
+    "created_at": "2026-12-14T12:58:41.099Z",
+    "updated_at": "2026-12-14T12:58:41.099Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [
+      "ML-based smart contract detectors"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts",
+        "source_url": "https://arxiv.org/abs/2612.18628",
+        "added_at": "2026-12-14T12:58:41.099Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating adversarial evasion against ML security classifiers.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2623",
+    "slug": "action-in-transit-attacks-on-chunked-remote-vision-language",
+    "title": "Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
+    "summary": "Researchers evaluate five action-in-transit attacks, including delay and modification, on SmolVLA and pi_0 models. The study demonstrates how interference during inference transmission can compromise robotic control loops.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "SmolVLA",
+      "pi_0"
+    ],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.17963",
+        "publisher": "arXiv",
+        "title": "Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "vla",
+      "robotics",
+      "inference",
+      "adversarial-attack"
+    ],
+    "created_at": "2026-12-14T12:58:41.099Z",
+    "updated_at": "2026-12-14T12:58:41.099Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [
+      "SmolVLA",
+      "pi_0"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
+        "source_url": "https://arxiv.org/abs/2612.17963",
+        "added_at": "2026-12-14T12:58:41.099Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research demonstration of action-in-transit interference against VLA models.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2622",
+    "slug": "text-preprocessing-for-red-teaming-of-large-language-models",
+    "title": "Text Preprocessing for Red Teaming of Large Language Models",
+    "summary": "Researchers explore how simple text preprocessing operations can be used as jailbreak attacks to bypass LLM safety controls. The paper demonstrates that obfuscating adversary queries retrieves unsafe model responses.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.18946",
+        "publisher": "arXiv",
+        "title": "Text Preprocessing for Red Teaming of Large Language Models",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "red-teaming",
+      "llm"
+    ],
+    "created_at": "2026-12-14T12:58:41.099Z",
+    "updated_at": "2026-12-14T12:58:41.099Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "Text Preprocessing for Red Teaming of Large Language Models",
+        "source_url": "https://arxiv.org/abs/2612.18946",
+        "added_at": "2026-12-14T12:58:41.099Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2621",
+    "slug": "automated-semantic-prompt-injection-via-text-free-images-in",
+    "title": "Automated Semantic Prompt Injection via Text-Free Images in MLLMs",
+    "summary": "Researchers demonstrate a black-box attack using procedural diagrams of icons and arrows to inject prompts into multimodal large language models without text. The technique successfully bypassed guardrails on several commercial MLLMs during testing.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model",
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.18611",
+        "publisher": "arXiv",
+        "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt_injection",
+      "multimodal",
+      "harmbench"
+    ],
+    "created_at": "2026-12-14T12:58:41.099Z",
+    "updated_at": "2026-12-14T12:58:41.099Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+        "source_url": "https://arxiv.org/abs/2612.18611",
+        "added_at": "2026-12-14T12:58:41.099Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel attack vector with no real-world exploitation reported.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2620",
     "slug": "medcom-solutions-data-breach-affects-500-000-people",
     "title": "MedCom Solutions Data Breach Affects 500,000 People",
