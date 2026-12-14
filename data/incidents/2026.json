@@ -1,5 +1,183 @@
 [
   {
+    "id": "AIR-2026-2627",
+    "slug": "microsoft-365-email-authentication-flaw-enables-spoofing-of",
+    "title": "Microsoft 365 email authentication flaw enables spoofing of 100+ brands in phishing campaign",
+    "summary": "Attackers exploited a flaw in Microsoft 365, dubbed SoftSeal, to bypass email authentication checks and send over 10 million phishing messages impersonating more than 100 well‑known brands. The vulnerability allowed the spoofed emails to appear legitimate to recipients.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "enterprise_deployment",
+      "individual_victims"
+    ],
+    "products": [
+      "Microsoft 365"
+    ],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails",
+        "publisher": "BleepingComputer",
+        "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "phishing",
+      "email-spoofing",
+      "microsoft-365",
+      "softseal",
+      "authentication"
+    ],
+    "created_at": "2026-12-14T14:06:59.677Z",
+    "updated_at": "2026-12-14T14:06:59.677Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+        "source_url": "https://bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails",
+        "added_at": "2026-12-14T14:06:59.677Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Exploited to send millions of phishing emails, bypassing authentication",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2626",
+    "slug": "zotero-mcp-server-python-package-hijacked-to-deliver-windows",
+    "title": "Zotero‑MCP‑Server Python package hijacked to deliver Windows and macOS malware",
+    "summary": "Threat actors compromised the zotero-mcp-server Python package, which enables AI assistants to interact with Zotero, and inserted a malware loader targeting Windows and macOS systems. The malicious version was distributed via the official release channel, exposing users who installed the package.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "zotero-mcp-server",
+      "Zotero"
+    ],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+        "publisher": "The Hacker News",
+        "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "malware",
+      "zotero",
+      "python",
+      "ai-assistants"
+    ],
+    "created_at": "2026-12-14T14:06:59.677Z",
+    "updated_at": "2026-12-14T14:06:59.677Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+        "source_url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+        "added_at": "2026-12-14T14:06:59.677Z"
+      }
+    ],
+    "action": "Remove the compromised package and install the clean version from the official repository",
+    "severity_note": "Malicious code was delivered through the official package, affecting users who installed it",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2625",
+    "slug": "kryptos-logic-supplied-zero-day-exploits-used-in-intellexa-p",
+    "title": "Kryptos Logic supplied zero‑day exploits used in Intellexa Predator spyware attacks",
+    "summary": "Researchers reported that Kryptos Logic provided zero‑day vulnerabilities to Intellexa, which were used by the Predator spyware to compromise phones between 2021 and 2024. The company said it stopped the collaboration after U.S. Treasury sanctions on Intellexa.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "Predator spyware"
+    ],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+        "publisher": "The Hacker News",
+        "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "zero-day",
+      "supply-chain",
+      "spyware",
+      "intellexa"
+    ],
+    "created_at": "2026-12-14T14:06:59.677Z",
+    "updated_at": "2026-12-14T14:06:59.677Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+        "source_url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+        "added_at": "2026-12-14T14:06:59.677Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Exploits were used in real attacks against phones",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2624",
     "slug": "zoltraak-sc-adversarial-robustness-of-ml-based-detection-of",
     "title": "ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts",
