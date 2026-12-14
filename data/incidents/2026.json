@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2615",
+    "slug": "mitel-issues-hardening-script-for-actively-exploited-micolla",
+    "title": "Mitel Issues Hardening Script for Actively Exploited MiCollab Flaws",
+    "summary": "Mitel released an updated hardening script for MiCollab and MiVoice Business Solution Virtual Instance. The action follows active exploitation of security flaws in those systems.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "MiCollab",
+      "MiVoice Business Solution Virtual Instance"
+    ],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+        "publisher": "The Hacker News",
+        "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "micollab",
+      "mitel",
+      "active-exploitation"
+    ],
+    "created_at": "2026-12-14T08:56:01.193Z",
+    "updated_at": "2026-12-14T08:56:01.193Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+        "source_url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+        "added_at": "2026-12-14T08:56:01.193Z"
+      }
+    ],
+    "action": "Apply the updated hardening script and restrict access from untrusted networks.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2614",
     "slug": "researchers-demonstrate-digital-identity-bribery-attacks-usi",
     "title": "Researchers demonstrate digital identity bribery attacks using EU Wallet credentials",
@@ -1215,9 +1273,15 @@
         "publisher": "CISA",
         "title": "CVE-2026-140097: Vite Vite — Vite Improper Encoding or Escaping of Output Vulnerability",
         "published_at": "2026-12-11"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+        "publisher": "The Hacker News",
+        "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+        "published_at": "2026-12-14"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -1230,7 +1294,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-11T17:36:52.242Z",
-    "updated_at": "2026-12-11T21:06:37.503Z",
+    "updated_at": "2026-12-14T08:56:01.193Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -1252,6 +1316,12 @@
         "title": "Added to the CISA KEV catalog (exploitation confirmed)",
         "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097",
         "added_at": "2026-12-11T21:06:37.503Z"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "Attackers weaponize the vulnerability to deliver implants targeting AI coding tools",
+        "source_url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+        "added_at": "2026-12-14T08:56:01.193Z"
       }
     ],
     "action": "Update Vite to the latest fixed version.",
