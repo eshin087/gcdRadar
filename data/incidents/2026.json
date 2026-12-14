@@ -1,5 +1,119 @@
 [
   {
+    "id": "AIR-2026-2641",
+    "slug": "customer-data-breach-exposed-at-trezor-shipping-partner-skla",
+    "title": "Customer data breach exposed at Trezor shipping partner Skladon",
+    "summary": "A data breach occurred at delivery partner Skladon, exposing customer order data related to Trezor. The incident compromised personal details of customers handled by the shipping service.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Skladon"
+    ],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://trezor.io/blog/news/data-breach-at-trezor-shipping-partner-skladon",
+        "publisher": "trezor.io",
+        "title": "Data breach at Trezor shipping partner",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "third-party",
+      "trezor"
+    ],
+    "created_at": "2026-12-14T22:06:45.902Z",
+    "updated_at": "2026-12-14T22:06:45.902Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "Data breach at Trezor shipping partner",
+        "source_url": "https://trezor.io/blog/news/data-breach-at-trezor-shipping-partner-skladon",
+        "added_at": "2026-12-14T22:06:45.902Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed third-party data breach exposing customer information.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2640",
+    "slug": "popup-maker-wordpress-plugin-feed-poisoned-in-supply-chain-a",
+    "title": "Popup Maker WordPress plugin feed poisoned in supply-chain attack",
+    "summary": "Threat actors compromised the official notification feed of the Popup Maker WordPress plugin to deliver malicious JavaScript. The supply-chain attack affected multiple websites using the plugin.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Popup Maker"
+    ],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites",
+        "publisher": "BleepingComputer",
+        "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "wordpress",
+      "supply-chain",
+      "malicious-javascript"
+    ],
+    "created_at": "2026-12-14T22:06:45.902Z",
+    "updated_at": "2026-12-14T22:06:45.902Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+        "source_url": "https://bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites",
+        "added_at": "2026-12-14T22:06:45.902Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed malicious distribution through compromised plugin feed.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2639",
     "slug": "cve-2026-151245-integer-overflow-in-vllm-project-vllm-cpu-in",
     "title": "CVE-2026-151245: Integer overflow in vllm-project vLLM CPU int8 MoE kernel",
