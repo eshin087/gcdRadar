@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2619",
+    "slug": "mailbird-windows-installers-and-updates-compromised-with-mal",
+    "title": "Mailbird Windows Installers and Updates Compromised with Malware",
+    "summary": "Official Windows installers and in-app updates for the Mailbird Next email client were modified to distribute malware. The developer acknowledged the compromise, though exploitation impact remains unconfirmed.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Mailbird Next"
+    ],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+        "publisher": "The Hacker News",
+        "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "malware",
+      "mailbird"
+    ],
+    "created_at": "2026-12-14T11:41:06.506Z",
+    "updated_at": "2026-12-14T11:41:06.506Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [],
+    "affected": [
+      "Mailbird Next 4.38.2"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+        "source_url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+        "added_at": "2026-12-14T11:41:06.506Z"
+      }
+    ],
+    "action": "Check installations of Mailbird Next version 4.38.2 and verify integrity.",
+    "severity_note": "Compromised official installers distributed malware to users.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2618",
     "slug": "us-government-servers-compromised-via-nemesiis-in-ai-driven",
     "title": "US Government Servers Compromised via NemesIIS in AI-Driven Attacks",
