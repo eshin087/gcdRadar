@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2618",
+    "slug": "us-government-servers-compromised-via-nemesiis-in-ai-driven",
+    "title": "US Government Servers Compromised via NemesIIS in AI-Driven Attacks",
+    "summary": "Threat actors exploited a flaw in NemesIIS during AI-driven attacks to plant webshells on US government servers. Ransomware groups have also begun leveraging the vulnerability.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "NemesIIS"
+    ],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
+        "publisher": "SecurityWeek",
+        "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "nemesiis",
+      "webshell",
+      "ransomware",
+      "ai-driven-attacks"
+    ],
+    "created_at": "2026-12-14T11:21:26.559Z",
+    "updated_at": "2026-12-14T11:21:26.559Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+        "source_url": "https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
+        "added_at": "2026-12-14T11:21:26.559Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2617",
     "slug": "deloitte-data-breach-exposes-employee-payroll-and-personal-i",
     "title": "Deloitte data breach exposes employee payroll and personal information",
