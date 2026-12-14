@@ -1,5 +1,122 @@
 [
   {
+    "id": "AIR-2026-2638",
+    "slug": "canadian-flair-airlines-suffers-data-breach-exposing-passeng",
+    "title": "Canadian Flair Airlines suffers data breach exposing passenger records",
+    "summary": "An unauthorized party accessed passenger reservation records of Flair Airlines through a vulnerability in a third-party booking system. The carrier confirmed the intrusion occurred late last month.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "Flair Airlines booking system"
+    ],
+    "incident_date": "2026-11-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://globalnews.ca/news/12191493/flair-airlines-data-breach",
+        "publisher": "globalnews.ca",
+        "title": "Canadian Flair Airlines Breached",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "third-party",
+      "airline",
+      "unauthorized-access"
+    ],
+    "created_at": "2026-12-14T19:51:33.137Z",
+    "updated_at": "2026-12-14T19:51:33.137Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "Canadian Flair Airlines Breached",
+        "source_url": "https://globalnews.ca/news/12191493/flair-airlines-data-breach",
+        "added_at": "2026-12-14T19:51:33.137Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world data breach involving passenger records.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2637",
+    "slug": "agentic-offensive-framework-used-in-software-supply-chain-at",
+    "title": "Agentic offensive framework used in software supply chain attack",
+    "summary": "Attackers deployed a credential stealing malware via a trusted diagnostic software updater using agentic offensive patterns. Microsoft Defender issued guidance to detect, contain, and recover from the campaign.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion",
+      "supply_chain"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "Stealer"
+    ],
+    "incident_date": "2026-12-14",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds",
+        "publisher": "Microsoft Security",
+        "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+        "published_at": "2026-12-14"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "credential-stealer",
+      "ai-assisted",
+      "malware"
+    ],
+    "created_at": "2026-12-14T19:51:33.137Z",
+    "updated_at": "2026-12-14T19:51:33.137Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+        "source_url": "https://microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds",
+        "added_at": "2026-12-14T19:51:33.137Z"
+      }
+    ],
+    "action": "Use Microsoft Defender to detect, contain, and recover from the Stealer campaign.",
+    "severity_note": "Confirmed real-world attack campaign affecting hundreds of targets.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2636",
     "slug": "critical-python-fastcore-flaw-unpatched-5-months-after-discl",
     "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
