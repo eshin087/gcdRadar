@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2655",
+    "slug": "bex-supply-chain-attack-dumps-production-secrets-into-public",
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "summary": "Researchers uncovered a supply‑chain compromise of the bex‑co/bex repository where attackers added credential‑harvesting hooks to CI scripts and disabled log redaction, allowing secrets to be leaked in public GitHub Actions logs. The breach exposed production credentials and required immediate remediation of the repository and credential rotation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "bex-co/bex"
+    ],
+    "incident_date": "2026-12-15",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+        "publisher": "The Hacker News",
+        "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+        "published_at": "2026-12-15"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "github-actions",
+      "credential-harvesting"
+    ],
+    "created_at": "2026-12-15T17:36:42.345Z",
+    "updated_at": "2026-12-15T17:36:42.345Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+        "source_url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+        "added_at": "2026-12-15T17:36:42.345Z"
+      }
+    ],
+    "action": "Remove the malicious commits, restore the log redactor, and rotate any credentials that were exposed",
+    "severity_note": "Confirmed exploitation of CI pipeline to steal secrets",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2654",
     "slug": "cve-2026-152623-audiomuse-ai-server-side-request-forgery-vul",
     "title": "CVE-2026-152623: AudioMuse-AI Server-Side Request Forgery Vulnerability",
