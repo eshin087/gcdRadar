@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2649",
+    "slug": "cve-2026-147768-nvidia-nemo-automodel-insecure-deserializati",
+    "title": "CVE-2026-147768: NVIDIA NeMo Automodel insecure deserialization vulnerability",
+    "summary": "NVIDIA NeMo Automodel contains an insecure deserialization vulnerability that could allow code execution, information disclosure, and data tampering. A CVE advisory has been published with a CVSS score of 7.8.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NeMo Automodel"
+    ],
+    "incident_date": "2026-12-15",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147768",
+        "publisher": "NVD",
+        "title": "CVE-2026-147768: NVIDIA NeMo Automodel contains a vulnerability where an attacker could cause deserialization of untrusted data.",
+        "published_at": "2026-12-15"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-147768",
+      "deserialization",
+      "rce"
+    ],
+    "created_at": "2026-12-15T15:26:02.947Z",
+    "updated_at": "2026-12-15T15:26:02.947Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-15",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-147768"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "title": "CVE-2026-147768: NVIDIA NeMo Automodel contains a vulnerability where an attacker could cause deserialization of untrusted data.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147768",
+        "added_at": "2026-12-15T15:26:02.947Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a high CVSS rating and no confirmed exploitation.",
+    "cvss": 7.8
+  },
+  {
     "id": "AIR-2026-2648",
     "slug": "blockchain-powered-malware-how-16-open-vsx-extensions-turned",
     "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
