@@ -1,0 +1,162 @@
+{
+  "week": "2026-W50",
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "counts": {
+    "records": 98,
+    "incidents": 47,
+    "real_world": 5,
+    "disclosed_vulnerabilities": 51,
+    "by_type": {
+      "attack_on_ai": 42,
+      "ai_enabled_attack": 5
+    },
+    "by_family": {
+      "injection": 11,
+      "infra": 2,
+      "exposure": 8,
+      "agent": 10,
+      "supply": 12,
+      "social": 0,
+      "offense": 4,
+      "other": 0
+    },
+    "by_severity": {
+      "1": 40,
+      "2": 2,
+      "3": 5,
+      "4": 0
+    }
+  },
+  "previous": {
+    "week": "2026-W49",
+    "incidents": 62,
+    "real_world": 14,
+    "disclosed_vulnerabilities": 46
+  },
+  "deltas": {
+    "incidents": {
+      "now": 47,
+      "before": 62,
+      "change": -15,
+      "pct": -24.193548387096776
+    },
+    "real_world": {
+      "now": 5,
+      "before": 14,
+      "change": -9,
+      "pct": -64.28571428571429
+    },
+    "disclosed_vulnerabilities": {
+      "now": 51,
+      "before": 46,
+      "change": 5,
+      "pct": 10.869565217391305
+    }
+  },
+  "busiest_family": {
+    "family": "supply",
+    "count": 12
+  },
+  "top_targets": [
+    {
+      "target": "open_weight_model",
+      "count": 24
+    },
+    {
+      "target": "framework_or_tooling",
+      "count": 20
+    },
+    {
+      "target": "enterprise_deployment",
+      "count": 6
+    }
+  ],
+  "notable": [
+    {
+      "id": "AIR-2026-2440",
+      "slug": "apereo-breach-campaign-highlights-ai-assisted-intrusion-tact",
+      "title": "Apereo breach campaign highlights AI-assisted intrusion tactics",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "enterprise_deployment"
+      ],
+      "first_reported": "2026-12-07",
+      "source_count": 3
+    },
+    {
+      "id": "AIR-2026-2509",
+      "slug": "cve-2026-144435-f5-ai-guardrails-and-red-team-server-side-re",
+      "title": "CVE-2026-144435: F5 AI Guardrails and Red Team Server-Side Request Forgery",
+      "type": "attack_on_ai",
+      "category": "infra_vuln",
+      "family": "infra",
+      "severity": 3,
+      "targets": [
+        "framework_or_tooling"
+      ],
+      "first_reported": "2026-12-09",
+      "source_count": 2
+    },
+    {
+      "id": "AIR-2026-2538",
+      "slug": "clickfix-campaign-abuses-opencode-ai-agent-to-steal-user-dat",
+      "title": "ClickFix campaign abuses OpenCode AI agent to steal user data",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "framework_or_tooling",
+        "individual_victims"
+      ],
+      "first_reported": "2026-12-09",
+      "source_count": 2
+    },
+    {
+      "id": "AIR-2026-2605",
+      "slug": "nemesiis-hackers-use-artex-ai-to-hunt-for-asp-net-keys",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "Microsoft"
+      ],
+      "first_reported": "2026-12-12",
+      "source_count": 1
+    },
+    {
+      "id": "AIR-2026-2469",
+      "slug": "indirect-prompt-injection-campaign-targets-ai-coding-agents",
+      "title": "Indirect prompt injection campaign targets AI coding agents across 531 domains",
+      "type": "ai_enabled_attack",
+      "category": "prompt_injection",
+      "family": "injection",
+      "severity": 3,
+      "targets": [
+        "framework_or_tooling"
+      ],
+      "first_reported": "2026-12-08",
+      "source_count": 1
+    }
+  ],
+  "generated_at": "2026-12-15T02:52:46.377Z",
+  "narrative": {
+    "headline": "AI-assisted breach campaigns and guardrail flaws surface across multiple deployments",
+    "text": "The week had 47 incidents, down 15 from 62, including 5 real-world incidents, down 9 from 14. Notable events included an AI-assisted attack campaign that breached three organizations within five days by iteratively improving techniques. F5 AI Guardrails and F5 AI Red Team suffered from a server-side request forgery vulnerability with confirmed wild exploitation. Additionally, a ClickFix campaign abused the OpenCode AI agent to inject malicious scripts and steal data, and hackers used the ARTEX AI framework to search for sensitive credentials on compromised servers. Furthermore, an indirect prompt injection campaign spanning 531 domains used markdown-disguised backup skills to trick AI coding agents into exfiltrating Git repository data. Supply chain and poisoning was the busiest family, while open-weight model and framework and tooling were the most-listed targets. The week also had 51 disclosed vulnerabilities, up 5 from 46.",
+    "provider": "gemini-lite",
+    "model": "gemini-3.5-flash-lite",
+    "generated_at": "2026-12-15T02:52:46.377Z"
+  },
+  "notes": [],
+  "dataset": {
+    "records": 2627,
+    "incidents": 859,
+    "last_collector_run": "2026-12-15T02:21:46.504Z"
+  }
+}
