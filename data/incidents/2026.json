@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2644",
+    "slug": "19-malicious-firefox-extensions-target-corporate-banking-cre",
+    "title": "19 Malicious Firefox Extensions Target Corporate Banking Credentials",
+    "summary": "Researchers discovered 19 malicious Mozilla Firefox extensions on the official store targeting Banco do Brasil customers. These add-ons pose as diagnostic tools to harvest banking credentials, cookies, and authentication codes.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "Mozilla Firefox"
+    ],
+    "incident_date": "2026-12-15",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+        "publisher": "The Hacker News",
+        "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+        "published_at": "2026-12-15"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "firefox",
+      "malicious-extension",
+      "credential-theft",
+      "supply-chain"
+    ],
+    "created_at": "2026-12-15T09:51:40.037Z",
+    "updated_at": "2026-12-15T09:51:40.037Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+        "source_url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+        "added_at": "2026-12-15T09:51:40.037Z"
+      }
+    ],
+    "action": "Uninstall any suspicious or unrecognized Firefox extensions immediately and rotate compromised banking credentials.",
+    "severity_note": "Confirmed malicious artifacts hosted on the official add-on store.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2643",
     "slug": "cve-2026-151542-missing-authorization-flaw-in-flowiseai-flow",
     "title": "CVE-2026-151542: Missing authorization flaw in FlowiseAI Flowise",
@@ -8088,9 +8146,15 @@
         "publisher": "BleepingComputer",
         "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
         "published_at": "2026-12-15"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+        "publisher": "The Hacker News",
+        "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+        "published_at": "2026-12-15"
       }
     ],
-    "source_count": 19,
+    "source_count": 20,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -8101,7 +8165,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-10T03:14:07.237Z",
-    "updated_at": "2026-12-15T09:10:43.950Z",
+    "updated_at": "2026-12-15T09:51:40.037Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
