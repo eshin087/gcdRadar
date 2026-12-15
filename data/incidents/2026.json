@@ -1,5 +1,70 @@
 [
   {
+    "id": "AIR-2026-2660",
+    "slug": "cve-2026-135413-okta-mcp-server-vulnerable-to-indirect-promp",
+    "title": "CVE-2026-135413: Okta MCP Server vulnerable to indirect prompt injection via log fields",
+    "summary": "An improper handling issue in the Okta Model Context Protocol Server allows log fields containing user input to be processed by connected large language models without boundaries. This can trick the LLM into executing unauthorized state-modifying actions within the server's OAuth scope.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "okta-mcp-server"
+    ],
+    "incident_date": "2026-12-15",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135413",
+        "publisher": "NVD",
+        "title": "CVE-2026-135413: An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log…",
+        "published_at": "2026-12-15"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-135413",
+      "prompt-injection",
+      "mcp",
+      "okta"
+    ],
+    "created_at": "2026-12-15T23:26:10.463Z",
+    "updated_at": "2026-12-15T23:26:10.463Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-15",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-135413"
+    ],
+    "affected": [
+      "okta-mcp-server < 1.1.9"
+    ],
+    "fixed_in": [
+      "okta-mcp-server 1.1.9"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "title": "CVE-2026-135413: An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135413",
+        "added_at": "2026-12-15T23:26:10.463Z"
+      }
+    ],
+    "action": "Update okta-mcp-server to version 1.1.9 or later.",
+    "severity_note": "Disclosed vulnerability with a vendor fix and no confirmed wild exploitation.",
+    "cvss": 5.9
+  },
+  {
     "id": "AIR-2026-2659",
     "slug": "cve-2026-150479-ssrf-vulnerability-in-litellm-proxy-connecti",
     "title": "CVE-2026-150479: SSRF vulnerability in LiteLLM proxy connection handling in Loom for AWS",
