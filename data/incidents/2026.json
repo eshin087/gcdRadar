@@ -1,5 +1,65 @@
 [
   {
+    "id": "AIR-2026-2643",
+    "slug": "cve-2026-151542-missing-authorization-flaw-in-flowiseai-flow",
+    "title": "CVE-2026-151542: Missing authorization flaw in FlowiseAI Flowise",
+    "summary": "A missing authorization flaw affects the Enterprise Organization API in FlowiseAI Flowise up to version 3.1.4. Remote exploitation is possible, though the component is no longer supported by the maintainer.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Flowise"
+    ],
+    "incident_date": "2026-12-15",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151542",
+        "publisher": "NVD",
+        "title": "CVE-2026-151542: A security flaw has been discovered in FlowiseAI Flowise up to 3.1.4.",
+        "published_at": "2026-12-15"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-151542",
+      "missing-authorization"
+    ],
+    "created_at": "2026-12-15T07:11:01.184Z",
+    "updated_at": "2026-12-15T07:11:01.184Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-15",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-151542"
+    ],
+    "affected": [
+      "Flowise <= 3.1.4"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "title": "CVE-2026-151542: A security flaw has been discovered in FlowiseAI Flowise up to 3.1.4.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151542",
+        "added_at": "2026-12-15T07:11:01.184Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with low severity score and no fix available.",
+    "cvss": 2.1
+  },
+  {
     "id": "AIR-2026-2642",
     "slug": "barnes-and-noble-alerts-customers-of-data-breach-involving-t",
     "title": "Barnes and Noble alerts customers of data breach involving third-party provider",
