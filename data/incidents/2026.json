@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2653",
+    "slug": "hostile-harbor-phishing-kit-compromises-2800-microsoft-365-a",
+    "title": "Hostile Harbor phishing kit compromises 2800 Microsoft 365 accounts",
+    "summary": "A phishing kit named Hostile Harbor compromised over 2800 Microsoft 365 accounts across 265 organizations. The automated attacks established persistent unauthorized access within seconds.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Microsoft 365"
+    ],
+    "incident_date": "2026-12-15",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds",
+        "publisher": "BleepingComputer",
+        "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+        "published_at": "2026-12-15"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "phishing",
+      "account_takeover",
+      "microsoft_365",
+      "hostile_harbor"
+    ],
+    "created_at": "2026-12-15T16:25:46.136Z",
+    "updated_at": "2026-12-15T16:25:46.136Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+        "source_url": "https://bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds",
+        "added_at": "2026-12-15T16:25:46.136Z"
+      }
+    ],
+    "action": "Review Microsoft 365 tenant audit logs for unauthorized access and revoke compromised sessions.",
+    "severity_note": "Confirmed real-world account takeovers affecting thousands of accounts.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2652",
     "slug": "ios-zero-day-vulnerability-disclosed-by-researcher",
     "title": "iOS zero‑day vulnerability disclosed by researcher",
