@@ -1,5 +1,176 @@
 [
   {
+    "id": "AIR-2026-2652",
+    "slug": "ios-zero-day-vulnerability-disclosed-by-researcher",
+    "title": "iOS zero‑day vulnerability disclosed by researcher",
+    "summary": "A security researcher released a previously unknown iOS zero‑day after receiving no response from Apple. The flaw allows remote code execution on affected iOS devices, but no public exploitation has been reported.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "iOS"
+    ],
+    "incident_date": "2026-12-15",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://github.com/lostfnm/hotd0g",
+        "publisher": "GitHub",
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "published_at": "2026-12-15"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.8,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ios",
+      "zero-day",
+      "research"
+    ],
+    "created_at": "2026-12-15T16:06:47.409Z",
+    "updated_at": "2026-12-15T16:06:47.409Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "source_url": "https://github.com/lostfnm/hotd0g",
+        "added_at": "2026-12-15T16:06:47.409Z"
+      }
+    ],
+    "action": "Monitor Apple security updates and avoid using vulnerable iOS versions until patched.",
+    "severity_note": "Proof‑of‑concept vulnerability without confirmed exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2651",
+    "slug": "sainsbury-s-data-breach-on-food-to-order-website",
+    "title": "Sainsbury's data breach on Food to Order website",
+    "summary": "Criminals accessed Sainsbury's Food to Order website and extracted names, phone numbers, email addresses and home addresses of customers. The incident constitutes a data breach affecting personal information of shoppers.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Food to Order website"
+    ],
+    "incident_date": "2026-12-15",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://bbc.co.uk/news/articles/c6wy94d84533o",
+        "publisher": "BBC News",
+        "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+        "published_at": "2026-12-15"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "sainsbury",
+      "food-to-order"
+    ],
+    "created_at": "2026-12-15T16:06:47.409Z",
+    "updated_at": "2026-12-15T16:06:47.409Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+        "source_url": "https://bbc.co.uk/news/articles/c6wy94d84533o",
+        "added_at": "2026-12-15T16:06:47.409Z"
+      }
+    ],
+    "action": "Notify affected customers, reset passwords, and improve website security.",
+    "severity_note": "Confirmed theft of personal data, representing real‑world loss",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2650",
+    "slug": "trend-micro-data-breach-after-nemesiis-attacks",
+    "title": "Trend Micro data breach after NemesIIS attacks",
+    "summary": "Trend Micro disclosed that threat actors exploited the Microsoft IIS NemesIIS vulnerability to access its internal systems and steal customer and partner portal credentials. The breach exposed personal data of customers and partners.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Microsoft IIS"
+    ],
+    "incident_date": "2026-12-15",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks",
+        "publisher": "BleepingComputer",
+        "title": "Trend Micro discloses data breach after NemesIIS attacks",
+        "published_at": "2026-12-15"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "nemesiis",
+      "trend-micro"
+    ],
+    "created_at": "2026-12-15T16:06:47.409Z",
+    "updated_at": "2026-12-15T16:06:47.409Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "title": "Trend Micro discloses data breach after NemesIIS attacks",
+        "source_url": "https://bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks",
+        "added_at": "2026-12-15T16:06:47.409Z"
+      }
+    ],
+    "action": "Investigate the breach, reset compromised credentials, and enhance monitoring of access logs.",
+    "severity_note": "Confirmed data theft affecting customers, qualifies as real‑world loss",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2649",
     "slug": "cve-2026-147768-nvidia-nemo-automodel-insecure-deserializati",
     "title": "CVE-2026-147768: NVIDIA NeMo Automodel insecure deserialization vulnerability",
