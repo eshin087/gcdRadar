@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2645",
+    "slug": "supply-chain-attack-on-serdia-update-hosting-service",
+    "title": "Supply Chain Attack on SerDia Update Hosting Service",
+    "summary": "Threat actors compromised the hosting service for SerDia software updates using an agentic offensive framework. The incident impacted hundreds of organizations relying on the manufacturer's updates.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion",
+      "supply_chain"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "SerDia"
+    ],
+    "incident_date": "2026-12-15",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
+        "publisher": "SecurityWeek",
+        "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+        "published_at": "2026-12-15"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "serdia",
+      "agentic-framework",
+      "compromise"
+    ],
+    "created_at": "2026-12-15T12:59:24.801Z",
+    "updated_at": "2026-12-15T12:59:24.801Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+        "source_url": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
+        "added_at": "2026-12-15T12:59:24.801Z"
+      }
+    ],
+    "action": "Verify SerDia update integrity and inspect systems for unauthorized access.",
+    "severity_note": "Confirmed real-world supply chain impact across hundreds of organizations.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2644",
     "slug": "19-malicious-firefox-extensions-target-corporate-banking-cre",
     "title": "19 Malicious Firefox Extensions Target Corporate Banking Credentials",
