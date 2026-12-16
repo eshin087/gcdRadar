@@ -327,9 +327,15 @@
         "publisher": "The Hacker News",
         "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
         "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability",
+        "publisher": "Help Net Security",
+        "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+        "published_at": "2026-12-16"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -340,7 +346,7 @@
       "authentication-bypass"
     ],
     "created_at": "2026-12-16T11:26:45.299Z",
-    "updated_at": "2026-12-16T11:37:02.607Z",
+    "updated_at": "2026-12-16T15:25:59.543Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -362,6 +368,12 @@
         "title": "Vendor provides a patch for the critical missing authentication flaw in SAP NetWeaver",
         "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
         "added_at": "2026-12-16T11:37:02.607Z"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Researchers reveal the vulnerability is a SAML 2.0 authentication bypass allowing attackers to forge responses and gain super user access",
+        "source_url": "https://helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability",
+        "added_at": "2026-12-16T15:25:59.543Z"
       }
     ],
     "action": "Check vendor advisories and apply available patches or mitigations for SAP NetWeaver.",
