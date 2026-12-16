@@ -1,5 +1,1208 @@
 [
   {
+    "id": "AIR-2026-2691",
+    "slug": "oracle-database-pre-authentication-remote-code-execution-vul",
+    "title": "Oracle Database pre-authentication remote code execution vulnerability",
+    "summary": "A critical pre-authentication remote code execution vulnerability existed in Oracle Database's default configuration for 24 years. The flaw permits remote attackers to execute commands carrying system privileges.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Oracle Database"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands",
+        "publisher": "BleepingComputer",
+        "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rce",
+      "pre-auth",
+      "oracle"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+        "source_url": "https://bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Critical rating disclosed by researchers.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2690",
+    "slug": "cve-2025-29927-vercel-next-js-improper-authorization-vulnera",
+    "title": "CVE-2025-29927: Vercel Next.js improper authorization vulnerability",
+    "summary": "Vercel Next.js contains an improper authorization vulnerability that allows attackers to bypass middleware checks for protected resources. CISA added the flaw to its KEV catalog after confirming active exploitation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Next.js"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-29927",
+        "publisher": "CISA",
+        "title": "CVE-2025-29927: Vercel Next.js — Vercel Next.js Improper Authorization Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2025-29927",
+      "authorization-bypass"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2025-29927"
+    ],
+    "affected": [
+      "next >= 13.0.0, < 13.5.9",
+      "next >= 14.0.0, < 14.2.25",
+      "next >= 15.0.0, < 15.2.3",
+      "next >= 12.0.0, < 12.3.5"
+    ],
+    "fixed_in": [
+      "next 13.5.9",
+      "next 14.2.25",
+      "next 15.2.3",
+      "next 12.3.5"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2025-29927: Vercel Next.js — Vercel Next.js Improper Authorization Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-29927",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations per vendor instructions.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": 9.1
+  },
+  {
+    "id": "AIR-2026-2689",
+    "slug": "cve-2025-46337-adodb-sql-injection-vulnerability",
+    "title": "CVE-2025-46337: ADOdb SQL injection vulnerability",
+    "summary": "ADOdb contains an SQL injection vulnerability allowing attackers to execute arbitrary SQL statements when interacting with PostgreSQL databases. CISA added the flaw to its KEV catalog following confirmation of active exploitation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "ADOdb"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-46337",
+        "publisher": "CISA",
+        "title": "CVE-2025-46337: ADOdb ADOdb — ADOdb SQL Injection Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2025-46337",
+      "sql-injection"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2025-46337"
+    ],
+    "affected": [
+      "adodb/adodb-php <= 5.22.8"
+    ],
+    "fixed_in": [
+      "adodb/adodb-php 5.22.9"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2025-46337: ADOdb ADOdb — ADOdb SQL Injection Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-46337",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": 10
+  },
+  {
+    "id": "AIR-2026-2688",
+    "slug": "cve-2024-3157-google-chromium-out-of-bounds-write-vulnerabil",
+    "title": "CVE-2024-3157: Google Chromium out-of-bounds write vulnerability",
+    "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component allowing sandbox escapes via specific UI gestures. CISA added the flaw to its Known Exploited Vulnerabilities catalog after confirming active exploitation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Chromium",
+      "Google Chrome",
+      "Microsoft Edge",
+      "Opera"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-3157",
+        "publisher": "CISA",
+        "title": "CVE-2024-3157: Google Chromium — Google Chromium Out-of-Bounds Write Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2024-3157",
+      "sandbox-escape",
+      "out-of-bounds-write"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2024-3157"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2024-3157: Google Chromium — Google Chromium Out-of-Bounds Write Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-3157",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": 8.1
+  },
+  {
+    "id": "AIR-2026-2687",
+    "slug": "cve-2025-4388-liferay-portal-and-dxp-cross-site-scripting-vu",
+    "title": "CVE-2025-4388: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "summary": "Liferay Portal and DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component allowing remote code execution or script injection. CISA added the flaw to its KEV catalog following confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Liferay Portal",
+      "Liferay DXP"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4388",
+        "publisher": "CISA",
+        "title": "CVE-2025-4388: Liferay Portal and DXP — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2025-4388",
+      "xss"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2025-4388"
+    ],
+    "affected": [
+      "com.liferay:com.liferay.marketplace.app.manager.web < 5.0.50"
+    ],
+    "fixed_in": [
+      "com.liferay:com.liferay.marketplace.app.manager.web 5.0.50"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2025-4388: Liferay Portal and DXP — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4388",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2686",
+    "slug": "cve-2022-26771-apple-multiple-products-out-of-bounds-write-v",
+    "title": "CVE-2022-26771: Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "summary": "Apple operating systems contain a memory corruption vulnerability in the IOSurfaceAccelerator component allowing arbitrary code execution with kernel privileges. CISA added the flaw to its KEV catalog following confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "Apple"
+    ],
+    "products": [
+      "iOS",
+      "iPadOS",
+      "watchOS",
+      "tvOS",
+      "IOSurfaceAccelerator"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26771",
+        "publisher": "CISA",
+        "title": "CVE-2022-26771: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2022-26771",
+      "memory-corruption"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2022-26771"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2022-26771: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26771",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 7.8
+  },
+  {
+    "id": "AIR-2026-2685",
+    "slug": "cve-2025-4123-grafana-cross-site-scripting-and-open-redirect",
+    "title": "CVE-2025-4123: Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+    "summary": "Grafana contains cross-site scripting and open redirect vulnerabilities that could lead to arbitrary JavaScript execution or server-side request forgery. CISA added the flaw to its KEV catalog following confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Grafana"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4123",
+        "publisher": "CISA",
+        "title": "CVE-2025-4123: Grafana Grafana — Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2025-4123",
+      "xss",
+      "open-redirect"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2025-4123"
+    ],
+    "affected": [
+      "github.com/grafana/grafana < 0.0.0-20250521183405-c7a690348df7"
+    ],
+    "fixed_in": [
+      "github.com/grafana/grafana 0.0.0-20250521183405-c7a690348df7"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2025-4123: Grafana Grafana — Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4123",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 7.6
+  },
+  {
+    "id": "AIR-2026-2684",
+    "slug": "cve-2023-45648-apache-tomcat-improper-input-validation-vulne",
+    "title": "CVE-2023-45648: Apache Tomcat Improper Input Validation Vulnerability",
+    "summary": "Apache Tomcat contains an improper input validation vulnerability in HTTP trailer header parsing enabling HTTP request smuggling. CISA added the flaw to its KEV catalog following confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Apache Tomcat"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-45648",
+        "publisher": "CISA",
+        "title": "CVE-2023-45648: Apache Tomcat — Apache Tomcat Improper Input Validation Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2023-45648",
+      "request-smuggling"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2023-45648"
+    ],
+    "affected": [
+      "org.apache.tomcat:tomcat >= 11.0.0-M1, < 11.0.0-M12",
+      "org.apache.tomcat:tomcat >= 10.1.0-M1, < 10.1.14",
+      "org.apache.tomcat:tomcat >= 9.0.0-M1, < 9.0.81",
+      "org.apache.tomcat:tomcat >= 8.5.0, < 8.5.94",
+      "org.apache.tomcat.embed:tomcat-embed-core >= 11.0.0-M1, < 11.0.0-M12",
+      "org.apache.tomcat.embed:tomcat-embed-core >= 10.1.0-M1, < 10.1.14",
+      "org.apache.tomcat.embed:tomcat-embed-core >= 9.0.0-M1, < 9.0.81",
+      "org.apache.tomcat.embed:tomcat-embed-core >= 8.5.0, < 8.5.94",
+      "org.apache.tomcat:tomcat-coyote >= 11.0.0-M1, < 11.0.0-M12",
+      "org.apache.tomcat:tomcat-coyote >= 10.1.0-M1, < 10.1.14",
+      "org.apache.tomcat:tomcat-coyote >= 9.0.0-M1, < 9.0.81",
+      "org.apache.tomcat:tomcat-coyote >= 8.5.0, < 8.5.94"
+    ],
+    "fixed_in": [
+      "org.apache.tomcat:tomcat 11.0.0-M12",
+      "org.apache.tomcat:tomcat 10.1.14",
+      "org.apache.tomcat:tomcat 9.0.81",
+      "org.apache.tomcat:tomcat 8.5.94",
+      "org.apache.tomcat.embed:tomcat-embed-core 11.0.0-M12",
+      "org.apache.tomcat.embed:tomcat-embed-core 10.1.14",
+      "org.apache.tomcat.embed:tomcat-embed-core 9.0.81",
+      "org.apache.tomcat.embed:tomcat-embed-core 8.5.94",
+      "org.apache.tomcat:tomcat-coyote 11.0.0-M12",
+      "org.apache.tomcat:tomcat-coyote 10.1.14",
+      "org.apache.tomcat:tomcat-coyote 9.0.81",
+      "org.apache.tomcat:tomcat-coyote 8.5.94"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2023-45648: Apache Tomcat — Apache Tomcat Improper Input Validation Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-45648",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 5.3
+  },
+  {
+    "id": "AIR-2026-2683",
+    "slug": "cve-2026-86934-claris-filemaker-server-authorization-bypass",
+    "title": "CVE-2026-86934: Claris FileMaker Server Authorization Bypass Vulnerability",
+    "summary": "Claris FileMaker Server contains an authorization bypass vulnerability allowing requests to bypass disabled Custom Web Publishing settings. CISA added the flaw to its KEV catalog following confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Claris FileMaker Server"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-86934",
+        "publisher": "CISA",
+        "title": "CVE-2026-86934: Claris FileMaker Server — Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-86934",
+      "authorization-bypass"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-86934"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2026-86934: Claris FileMaker Server — Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-86934",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 9.1
+  },
+  {
+    "id": "AIR-2026-2682",
+    "slug": "cve-2026-41225-f5-big-ip-incorrect-use-of-privileged-apis-vu",
+    "title": "CVE-2026-41225: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+    "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST allowing arbitrary command execution. CISA added this issue to its KEV catalog following confirmed real-world exploitation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "F5 BIG-IP"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41225",
+        "publisher": "CISA",
+        "title": "CVE-2026-41225: F5 BIG-IP — F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-41225",
+      "api-abuse",
+      "cisa-kev"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-41225"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2026-41225: F5 BIG-IP — F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41225",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 9.1
+  },
+  {
+    "id": "AIR-2026-2681",
+    "slug": "cve-2025-54249-adobe-experience-manager-server-side-request",
+    "title": "CVE-2025-54249: Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+    "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability enabling unauthorized read access. CISA added this flaw to its KEV catalog due to confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Adobe Experience Manager"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-54249",
+        "publisher": "CISA",
+        "title": "CVE-2025-54249: Adobe Experience Manager — Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2025-54249",
+      "ssrf",
+      "cisa-kev"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2025-54249"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2025-54249: Adobe Experience Manager — Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-54249",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2680",
+    "slug": "cve-2024-37152-argo-cd-improper-authentication-vulnerability",
+    "title": "CVE-2024-37152: Argo CD Improper Authentication Vulnerability",
+    "summary": "Argo CD contains an improper authentication vulnerability exposing sensitive settings via the API endpoint. CISA added this issue to its KEV catalog following confirmed active exploitation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Argo CD"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-37152",
+        "publisher": "CISA",
+        "title": "CVE-2024-37152: Argo Project Argo CD — Argo Project Argo CD Improper Authentication Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2024-37152",
+      "authentication",
+      "cisa-kev"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2024-37152"
+    ],
+    "affected": [
+      "github.com/argoproj/argo-cd/v2/server >= 2.9.3, < 2.9.17",
+      "github.com/argoproj/argo-cd/v2/server >= 2.10.0, < 2.10.12",
+      "github.com/argoproj/argo-cd/v2/server >= 2.11.0, < 2.11.3"
+    ],
+    "fixed_in": [
+      "github.com/argoproj/argo-cd/v2/server 2.9.17",
+      "github.com/argoproj/argo-cd/v2/server 2.10.12",
+      "github.com/argoproj/argo-cd/v2/server 2.11.3"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2024-37152: Argo Project Argo CD — Argo Project Argo CD Improper Authentication Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-37152",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 5.3
+  },
+  {
+    "id": "AIR-2026-2679",
+    "slug": "cve-2026-131524-cisco-secure-firewall-asa-and-ftd-heap-based",
+    "title": "CVE-2026-131524: Cisco Secure Firewall ASA and FTD Heap-based Buffer Overflow",
+    "summary": "Cisco Secure Firewall ASA and FTD software contain a heap-based buffer overflow vulnerability allowing unauthenticated remote code execution. CISA added this vulnerability to its KEV catalog after confirming exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Cisco Secure Firewall ASA Software",
+      "Cisco Secure Firewall Threat Defense Software"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131524",
+        "publisher": "CISA",
+        "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software — Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-131524",
+      "buffer-overflow",
+      "cisa-kev"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-131524"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software — Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD)…",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131524",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2678",
+    "slug": "cve-2025-4576-liferay-portal-and-dxp-cross-site-scripting-vu",
+    "title": "CVE-2025-4576: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "summary": "Liferay Portal and DXP contain a reflected cross-site scripting vulnerability in the blogs component allowing unauthenticated script injection. CISA added this flaw to its KEV catalog following confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Liferay Portal",
+      "Liferay DXP"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4576",
+        "publisher": "CISA",
+        "title": "CVE-2025-4576: Liferay Portal and DXP — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2025-4576",
+      "xss",
+      "cisa-kev"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2025-4576"
+    ],
+    "affected": [
+      "com.liferay:com.liferay.blogs.web < 6.0.139"
+    ],
+    "fixed_in": [
+      "com.liferay:com.liferay.blogs.web 6.0.139"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2025-4576: Liferay Portal and DXP — Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4576",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2677",
+    "slug": "cve-2026-58073-veeam-service-provider-console-authentication",
+    "title": "CVE-2026-58073: Veeam Service Provider Console Authentication Bypass",
+    "summary": "Veeam Service Provider Console contains an authentication bypass vulnerability allowing unauthenticated attackers to impersonate managed agents and obtain credentials. CISA added the flaw to its KEV catalog following confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Veeam Service Provider Console"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58073",
+        "publisher": "CISA",
+        "title": "CVE-2026-58073: Veeam Service Provider Console — Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-58073",
+      "authentication-bypass",
+      "kev"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-58073"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2026-58073: Veeam Service Provider Console — Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58073",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply updates or mitigations in accordance with vendor instructions and CISA guidance.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2676",
+    "slug": "cve-2022-0342-zyxel-multiple-firewalls-improper-authenticati",
+    "title": "CVE-2022-0342: Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+    "summary": "Zyxel multiple firewall series contain an improper authentication vulnerability in the CGI program allowing unauthenticated remote attackers to obtain administrative access. CISA added the flaw to its KEV catalog following confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Zyxel USG",
+      "ZyWALL",
+      "USG FLEX",
+      "ATP",
+      "VPN",
+      "NSG"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-0342",
+        "publisher": "CISA",
+        "title": "CVE-2022-0342: Zyxel Multiple Firewalls — Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2022-0342",
+      "authentication-bypass",
+      "kev"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2022-0342"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2022-0342: Zyxel Multiple Firewalls — Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-0342",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply updates or mitigations in accordance with vendor instructions and CISA guidance.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 9.8
+  },
+  {
+    "id": "AIR-2026-2675",
+    "slug": "cve-2024-38474-apache-http-server-improper-encoding-or-escap",
+    "title": "CVE-2024-38474: Apache HTTP Server Improper Encoding or Escaping of Output",
+    "summary": "Apache HTTP Server contains an improper encoding or escaping vulnerability in mod_rewrite allowing unauthorized script execution or source code disclosure. CISA added the flaw to its KEV catalog following confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Apache HTTP Server"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-38474",
+        "publisher": "CISA",
+        "title": "CVE-2024-38474: Apache HTTP Server — Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2024-38474",
+      "mod-rewrite",
+      "kev"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2024-38474"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2024-38474: Apache HTTP Server — Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-38474",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply updates or mitigations in accordance with vendor instructions and CISA guidance.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 9.8
+  },
+  {
+    "id": "AIR-2026-2674",
+    "slug": "cve-2022-32793-apple-multiple-products-out-of-bounds-write-v",
+    "title": "CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "summary": "Apple multiple products contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow kernel memory disclosure. CISA added the flaw to its KEV catalog following confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "iOS",
+      "iPadOS",
+      "macOS",
+      "tvOS",
+      "watchOS"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-32793",
+        "publisher": "CISA",
+        "title": "CVE-2022-32793: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2022-32793",
+      "out-of-bounds-write",
+      "kev"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2022-32793"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2022-32793: Apple Multiple Products — Apple Multiple Products Out-of-Bounds Write Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-32793",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply updates or mitigations in accordance with vendor instructions and CISA guidance.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2673",
+    "slug": "cve-2024-25608-liferay-portal-and-dxp-open-redirect-vulnerab",
+    "title": "CVE-2024-25608: Liferay Portal and DXP Open Redirect Vulnerability",
+    "summary": "Liferay Portal and DXP contain an open redirect vulnerability allowing attackers to bypass validation and redirect users to arbitrary external URLs. CISA added the flaw to its KEV catalog following confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Liferay Portal",
+      "Liferay DXP"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-25608",
+        "publisher": "CISA",
+        "title": "CVE-2024-25608: Liferay Portal and DXP — Liferay Portal and DXP Open Redirect Vulnerability",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2024-25608",
+      "open-redirect",
+      "kev"
+    ],
+    "created_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2024-25608"
+    ],
+    "affected": [
+      "com.liferay.portal:release.portal.bom >= 7.2.0, < 7.4.3.19-ga19",
+      "com.liferay.portal:release.dxp.bom < 7.2.10.fp19",
+      "com.liferay.portal:release.dxp.bom >= 7.3.0, < 7.3.10.u4",
+      "com.liferay.portal:release.dxp.bom >= 7.4.0, < 7.4.13.u19"
+    ],
+    "fixed_in": [
+      "com.liferay.portal:release.portal.bom 7.4.3.19-ga19",
+      "com.liferay.portal:release.dxp.bom 7.2.10.fp19",
+      "com.liferay.portal:release.dxp.bom 7.3.10.u4",
+      "com.liferay.portal:release.dxp.bom 7.4.13.u19"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2024-25608: Liferay Portal and DXP — Liferay Portal and DXP Open Redirect Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-25608",
+        "added_at": "2026-12-16T18:21:34.178Z"
+      }
+    ],
+    "action": "Apply updates or mitigations in accordance with vendor instructions and CISA guidance.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 6.1
+  },
+  {
     "id": "AIR-2026-2672",
     "slug": "coop-data-breach-affects-200-000-customers-in-sweden",
     "title": "Coop Data Breach Affects 200,000 Customers in Sweden",
@@ -317,19 +1520,26 @@
         "publisher": "Help Net Security",
         "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
         "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383",
+        "publisher": "CISA",
+        "title": "CVE-2026-142383: Fortinet FortiWeb — Fortinet FortiWeb Path Traversal Vulnerability",
+        "published_at": "2026-12-16"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
     "tags": [
       "CVE-2026-142383",
       "fortiweb",
-      "exploitation-in-the-wild"
+      "exploitation-in-the-wild",
+      "cisa-kev"
     ],
     "created_at": "2026-12-16T14:36:54.128Z",
-    "updated_at": "2026-12-16T16:52:03.944Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -345,6 +1555,12 @@
         "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
         "source_url": "https://securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack",
         "added_at": "2026-12-16T14:36:54.128Z"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383",
+        "added_at": "2026-12-16T18:21:34.178Z"
       }
     ],
     "action": "Apply the vendor patch and audit administrative accounts and TLS keys.",
@@ -626,9 +1842,15 @@
         "publisher": "Help Net Security",
         "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
         "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017",
+        "publisher": "CISA",
+        "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform — SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+        "published_at": "2026-12-16"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -636,10 +1858,11 @@
       "CVE-2026-120017",
       "sap",
       "netweaver",
-      "authentication-bypass"
+      "authentication-bypass",
+      "cisa-kev"
     ],
     "created_at": "2026-12-16T11:26:45.299Z",
-    "updated_at": "2026-12-16T15:25:59.543Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -667,6 +1890,12 @@
         "title": "Researchers reveal the vulnerability is a SAML 2.0 authentication bypass allowing attackers to forge responses and gain super user access",
         "source_url": "https://helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability",
         "added_at": "2026-12-16T15:25:59.543Z"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017",
+        "added_at": "2026-12-16T18:21:34.178Z"
       }
     ],
     "action": "Check vendor advisories and apply available patches or mitigations for SAP NetWeaver.",
@@ -16938,9 +18167,15 @@
         "publisher": "The Hacker News",
         "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
         "published_at": "2026-12-05"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58072",
+        "publisher": "CISA",
+        "title": "CVE-2026-58072: Veeam Service Provider Console — Veeam Service Provider Console Path Traversal Vulnerability",
+        "published_at": "2026-12-16"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.96,
     "status": "published",
     "origin": "news",
@@ -16949,10 +18184,11 @@
       "cve",
       "exploitation",
       "critical",
-      "CVE-2026-58072"
+      "CVE-2026-58072",
+      "cisa-kev"
     ],
     "created_at": "2026-12-04T10:52:04.626Z",
-    "updated_at": "2026-12-05T11:50:24.484Z",
+    "updated_at": "2026-12-16T18:21:34.178Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -16970,6 +18206,12 @@
         "title": "Hackers now exploiting critical Veeam flaws patched in August",
         "source_url": "https://bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august",
         "added_at": "2026-12-04T10:52:04.626Z"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58072",
+        "added_at": "2026-12-16T18:21:34.178Z"
       }
     ],
     "action": "Apply the August security patches for Veeam and ensure all installations are updated.",
