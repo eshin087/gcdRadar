@@ -1,5 +1,131 @@
 [
   {
+    "id": "AIR-2026-2693",
+    "slug": "cve-2026-59718-vllm-tokenizer-resource-consumption-flaw",
+    "title": "CVE-2026-59718: vllm tokenizer resource consumption flaw",
+    "summary": "An explicit prompt truncation issue in the vLLM frontend causes excessive tokenizer work. This consumes CPU and memory resources, potentially delaying other requests.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "vllm"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+        "publisher": "GitHub Advisory Database",
+        "title": "CVE-2026-59718: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_ghsa",
+    "tags": [
+      "CVE-2026-59718",
+      "denial-of-service",
+      "resource-exhaustion"
+    ],
+    "created_at": "2026-12-16T18:36:27.982Z",
+    "updated_at": "2026-12-16T18:36:27.982Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-16",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-59718"
+    ],
+    "affected": [
+      "vllm >= 0.22.0, < 0.25.0"
+    ],
+    "fixed_in": [
+      "0.25.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2026-59718: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+        "source_url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+        "added_at": "2026-12-16T18:36:27.982Z"
+      }
+    ],
+    "action": "Update vllm to version 0.25.0 or later.",
+    "severity_note": "Disclosed vulnerability with a patch and no confirmed exploitation.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2692",
+    "slug": "cve-2026-59719-vllm-oversized-images-can-exhaust-server-memo",
+    "title": "CVE-2026-59719: vllm: Oversized images can exhaust server memory",
+    "summary": "An image decoding vulnerability in vLLM allows users to supply oversized images that exhaust server memory. This causes denial of service by terminating the API worker.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "vllm"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+        "publisher": "GitHub Advisory Database",
+        "title": "CVE-2026-59719: vllm: Oversized images can exhaust server memory and disrupt service",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_ghsa",
+    "tags": [
+      "CVE-2026-59719",
+      "denial-of-service",
+      "memory-exhaustion"
+    ],
+    "created_at": "2026-12-16T18:36:27.982Z",
+    "updated_at": "2026-12-16T18:36:27.982Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-16",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-59719"
+    ],
+    "affected": [
+      "vllm < 0.25.0"
+    ],
+    "fixed_in": [
+      "0.25.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "CVE-2026-59719: vllm: Oversized images can exhaust server memory and disrupt service",
+        "source_url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+        "added_at": "2026-12-16T18:36:27.982Z"
+      }
+    ],
+    "action": "Update vllm to version 0.25.0 or later.",
+    "severity_note": "Disclosed vulnerability with a patch and no confirmed exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2691",
     "slug": "oracle-database-pre-authentication-remote-code-execution-vul",
     "title": "Oracle Database pre-authentication remote code execution vulnerability",
