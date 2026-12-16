@@ -1,5 +1,71 @@
 [
   {
+    "id": "AIR-2026-2663",
+    "slug": "cve-2026-151084-critical-exiftool-code-execution-flaw-patche",
+    "title": "CVE-2026-151084: Critical ExifTool Code Execution Flaw Patched in GitLab",
+    "summary": "GitLab released security updates to patch a critical code execution vulnerability within the bundled Image::ExifTool library. The flaw allows attackers to execute arbitrary Perl code using crafted images.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "GitLab Community Edition",
+      "GitLab Enterprise Edition",
+      "ExifTool"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+        "publisher": "The Hacker News",
+        "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-151084",
+      "rce",
+      "gitlab",
+      "exiftool"
+    ],
+    "created_at": "2026-12-16T11:37:02.607Z",
+    "updated_at": "2026-12-16T11:37:02.607Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-151084"
+    ],
+    "affected": [
+      "Image::ExifTool 13.20 to < 13.68"
+    ],
+    "fixed_in": [
+      "Image::ExifTool 13.68"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+        "source_url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+        "added_at": "2026-12-16T11:37:02.607Z"
+      }
+    ],
+    "action": "Upgrade GitLab Community Edition and Enterprise Edition to the latest patched release.",
+    "severity_note": "Critical vendor-patched vulnerability with no confirmed in-the-wild exploitation reported.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2662",
     "slug": "cve-2026-120017-sap-netweaver-vulnerability-exploited-in-att",
     "title": "CVE-2026-120017: SAP NetWeaver Vulnerability Exploited in Attacks",
@@ -24,9 +90,15 @@
         "publisher": "SecurityWeek",
         "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
         "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+        "published_at": "2026-12-16"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -37,11 +109,11 @@
       "authentication-bypass"
     ],
     "created_at": "2026-12-16T11:26:45.299Z",
-    "updated_at": "2026-12-16T11:26:45.299Z",
+    "updated_at": "2026-12-16T11:37:02.607Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
-    "patch_status": "unknown",
+    "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-120017"
     ],
@@ -53,6 +125,12 @@
         "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
         "source_url": "https://securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks",
         "added_at": "2026-12-16T11:26:45.299Z"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Vendor provides a patch for the critical missing authentication flaw in SAP NetWeaver",
+        "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "added_at": "2026-12-16T11:37:02.607Z"
       }
     ],
     "action": "Check vendor advisories and apply available patches or mitigations for SAP NetWeaver.",
@@ -342,9 +420,15 @@
         "publisher": "BleepingComputer",
         "title": "Insurance giant MetLife discloses breach of groups benefits portals",
         "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward",
+        "publisher": "SecurityWeek",
+        "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+        "published_at": "2026-12-16"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -354,7 +438,7 @@
       "metlife"
     ],
     "created_at": "2026-12-15T18:36:46.970Z",
-    "updated_at": "2026-12-16T07:26:04.758Z",
+    "updated_at": "2026-12-16T11:37:02.607Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
