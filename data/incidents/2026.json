@@ -1,5 +1,178 @@
 [
   {
+    "id": "AIR-2026-2672",
+    "slug": "coop-data-breach-affects-200-000-customers-in-sweden",
+    "title": "Coop Data Breach Affects 200,000 Customers in Sweden",
+    "summary": "A data breach at Coop in Sweden has impacted approximately 200,000 customers, potentially exposing personal data. Authorities and the company are responding to the incident.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Coop"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://svt.se/nyheter/inrikes/200-000-coopkunder-drabbade-av-dataintrang",
+        "publisher": "svt.se",
+        "title": "200k Coop customers affected by data breach (Swedish)",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "pii",
+      "sweden"
+    ],
+    "created_at": "2026-12-16T17:37:21.720Z",
+    "updated_at": "2026-12-16T17:37:21.720Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "200k Coop customers affected by data breach (Swedish)",
+        "source_url": "https://svt.se/nyheter/inrikes/200-000-coopkunder-drabbade-av-dataintrang",
+        "added_at": "2026-12-16T17:37:21.720Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed personal data breach affecting 200k individuals",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2671",
+    "slug": "germany-bsi-uses-keenadu-backdoor-to-send-security-alerts-to",
+    "title": "Germany BSI Uses Keenadu Backdoor to Send Security Alerts to Infected Android Devices",
+    "summary": "Germany's BSI is using the Keenadu backdoor found in low-cost Android tablets to display warning messages directly on infected screens. The agency rerouted connections to its own servers to deliver the alerts.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Keenadu"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+        "publisher": "The Hacker News",
+        "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "backdoor",
+      "android",
+      "malware",
+      "supply-chain"
+    ],
+    "created_at": "2026-12-16T17:37:21.720Z",
+    "updated_at": "2026-12-16T17:37:21.720Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+        "source_url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+        "added_at": "2026-12-16T17:37:21.720Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed widespread preinstalled backdoor on low-cost devices",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2670",
+    "slug": "julia-programming-language-ci-systems-breached-aws-keys-and",
+    "title": "Julia Programming Language CI Systems Breached, AWS Keys and PyPI Tokens Stolen",
+    "summary": "Attackers breached the continuous integration systems of the Julia programming language, stealing AWS access keys and PyPI tokens. Maintainers mitigated the issue and confirmed no tampered artifacts were distributed.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Julia CI"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ci/cd",
+      "credential-theft",
+      "aws",
+      "pypi"
+    ],
+    "created_at": "2026-12-16T17:37:21.720Z",
+    "updated_at": "2026-12-16T17:37:21.720Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+        "source_url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+        "added_at": "2026-12-16T17:37:21.720Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed intrusion and credential theft at a named project",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2669",
     "slug": "pendlock-rust-backdoor-deployed-against-uk-and-italian-organ",
     "title": "Pendlock Rust Backdoor Deployed Against UK and Italian Organisations",
