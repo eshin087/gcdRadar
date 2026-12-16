@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2664",
+    "slug": "acronis-backup-plugin-flaws-exploited-in-targeted-attacks-ag",
+    "title": "Acronis Backup plugin flaws exploited in targeted attacks against cPanel servers",
+    "summary": "Attackers are actively exploiting two security vulnerabilities in the Acronis Backup plugin for cPanel and WHM. The flaws allow unauthorized actions on affected Linux hosting servers.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Acronis Backup plugin for cPanel & WHM"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited",
+        "publisher": "Help Net Security",
+        "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "acronis",
+      "cpanel",
+      "active-exploitation",
+      "vulnerability"
+    ],
+    "created_at": "2026-12-16T11:52:27.992Z",
+    "updated_at": "2026-12-16T11:52:27.992Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
+        "source_url": "https://helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited",
+        "added_at": "2026-12-16T11:52:27.992Z"
+      }
+    ],
+    "action": "Update the Acronis Backup plugin for cPanel & WHM to the latest secure version immediately.",
+    "severity_note": "Severity 3 confirmed due to active targeted exploitation in the wild.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2663",
     "slug": "cve-2026-151084-critical-exiftool-code-execution-flaw-patche",
     "title": "CVE-2026-151084: Critical ExifTool Code Execution Flaw Patched in GitLab",
