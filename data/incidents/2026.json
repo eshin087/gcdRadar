@@ -1,5 +1,65 @@
 [
   {
+    "id": "AIR-2026-2694",
+    "slug": "cisco-asa-and-ftd-firewalls-vulnerable-to-actively-exploited",
+    "title": "Cisco ASA and FTD firewalls vulnerable to actively exploited max‑severity remote code execution flaw",
+    "summary": "Cisco warned that a maximum‑severity remote code execution vulnerability in its ASA and FTD firewalls is being actively exploited, allowing attackers to gain full control of the devices. No patch has been released yet, and Cisco advises customers to monitor for updates.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Cisco ASA",
+      "Cisco FTD"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+        "publisher": "BleepingComputer",
+        "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "cisco",
+      "asa",
+      "ftd",
+      "remote_code_execution",
+      "critical"
+    ],
+    "created_at": "2026-12-16T19:06:52.830Z",
+    "updated_at": "2026-12-16T19:06:52.830Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+        "source_url": "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+        "added_at": "2026-12-16T19:06:52.830Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Exploitation confirmed in the wild against Cisco ASA/FTD firewalls",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2693",
     "slug": "cve-2026-59718-vllm-tokenizer-resource-consumption-flaw",
     "title": "CVE-2026-59718: vllm tokenizer resource consumption flaw",
