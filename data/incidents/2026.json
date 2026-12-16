@@ -1,5 +1,65 @@
 [
   {
+    "id": "AIR-2026-2661",
+    "slug": "randreaper-uefi-wiper-used-by-iran-aligned-group-to-destroy",
+    "title": "RandReaper UEFI Wiper Used by Iran-Aligned Group to Destroy Data at Israeli Defense-Linked Firm",
+    "summary": "A Rust-based UEFI wiper named RandReaper was deployed by an Iran-aligned threat group to destroy disk data on systems of an Israeli construction and device manufacturing company with defense ties. The attack renders the affected machines inoperable, causing confirmed data loss.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "RandReaper"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+        "publisher": "The Hacker News",
+        "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "uefi",
+      "wiper",
+      "randreaper",
+      "iran",
+      "defense",
+      "destruction"
+    ],
+    "created_at": "2026-12-16T08:36:46.339Z",
+    "updated_at": "2026-12-16T08:36:46.339Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+        "source_url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+        "added_at": "2026-12-16T08:36:46.339Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed destructive UEFI wiper caused real-world data loss",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2660",
     "slug": "cve-2026-135413-okta-mcp-server-vulnerable-to-indirect-promp",
     "title": "CVE-2026-135413: Okta MCP Server vulnerable to indirect prompt injection via log fields",
@@ -31610,9 +31670,21 @@
         "publisher": "The Hacker News",
         "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
         "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack",
+        "publisher": "SecurityWeek",
+        "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+        "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks",
+        "publisher": "BleepingComputer",
+        "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+        "published_at": "2026-12-16"
       }
     ],
-    "source_count": 3,
+    "source_count": 5,
     "confidence": 0.96,
     "status": "published",
     "origin": "news",
@@ -31624,7 +31696,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-11-24T13:51:51.477Z",
-    "updated_at": "2026-12-16T07:26:04.758Z",
+    "updated_at": "2026-12-16T08:36:46.339Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
