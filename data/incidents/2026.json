@@ -5255,9 +5255,15 @@
         "publisher": "Microsoft Security",
         "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft Defender guidance",
         "published_at": "2026-12-11"
+      },
+      {
+        "url": "https://therecord.media/nemesiis-autohunt",
+        "publisher": "The Record",
+        "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+        "published_at": "2026-12-16"
       }
     ],
-    "source_count": 10,
+    "source_count": 11,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -5270,7 +5276,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-10T20:21:40.612Z",
-    "updated_at": "2026-12-11T22:21:53.268Z",
+    "updated_at": "2026-12-16T11:07:00.345Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -5298,6 +5304,12 @@
         "title": "Alert updated to include an additional related vulnerability CVE-2026-105519",
         "source_url": "https://cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
         "added_at": "2026-12-11T18:21:43.649Z"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "Microsoft confirms the vulnerability is being exploited by a self-spreading computer worm.",
+        "source_url": "https://therecord.media/nemesiis-autohunt",
+        "added_at": "2026-12-16T11:07:00.345Z"
       }
     ],
     "action": "Apply the emergency update released by Microsoft.",
