@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2666",
+    "slug": "redis-engineers-github-accounts-hijacked-malicious-workflows",
+    "title": "Redis engineers' GitHub accounts hijacked, malicious workflows target package signing key",
+    "summary": "Two Redis engineers' GitHub accounts were compromised and used to push secret‑dumping workflows to nine Redis repositories. The workflows attempted to access the build system component that holds the Linux package‑signing key, though it is unclear if any secrets were exfiltrated.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Redis"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "publisher": "The Hacker News",
+        "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "github",
+      "account-compromise",
+      "redis",
+      "code-signing"
+    ],
+    "created_at": "2026-12-16T14:06:36.064Z",
+    "updated_at": "2026-12-16T14:06:36.064Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+        "source_url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "added_at": "2026-12-16T14:06:36.064Z"
+      }
+    ],
+    "action": "Revoke compromised keys, rotate the package‑signing key, and secure the affected GitHub accounts",
+    "severity_note": "Exploitation of engineer accounts confirmed with malicious workflows pushed to repositories",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2665",
     "slug": "scottish-health-board-fined-over-2024-ransomware-data-breach",
     "title": "Scottish health board fined over 2024 ransomware data breach",
