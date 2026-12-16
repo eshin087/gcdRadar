@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-2695",
+    "slug": "cve-2026-145930-linux-kernel-ktls-dirty-wrap-local-privilege",
+    "title": "CVE-2026-145930: Linux Kernel kTLS 'Dirty Wrap' Local Privilege Escalation Flaw",
+    "summary": "A vulnerability in the Linux kernel kTLS implementation allows unprivileged local users to gain root privileges. A researcher also demonstrated that the flaw can enable container escapes under specific conditions.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Linux kernel"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+        "publisher": "The Hacker News",
+        "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-145930",
+      "linux",
+      "privilege-escalation",
+      "container-escape",
+      "ktls"
+    ],
+    "created_at": "2026-12-16T19:52:46.779Z",
+    "updated_at": "2026-12-16T19:52:46.779Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-145930"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+        "source_url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+        "added_at": "2026-12-16T19:52:46.779Z"
+      }
+    ],
+    "action": "Check for Linux kernel updates addressing CVE-2026-145930.",
+    "severity_note": "Disclosed vulnerability with researcher finding",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2694",
     "slug": "cisco-asa-and-ftd-firewalls-vulnerable-to-actively-exploited",
     "title": "Cisco ASA and FTD firewalls vulnerable to actively exploited max‑severity remote code execution flaw",
@@ -975,9 +1036,15 @@
         "publisher": "CISA",
         "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software — Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
         "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "publisher": "The Hacker News",
+        "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+        "published_at": "2026-12-16"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -987,7 +1054,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-16T18:21:34.178Z",
-    "updated_at": "2026-12-16T18:21:34.178Z",
+    "updated_at": "2026-12-16T19:52:46.779Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
