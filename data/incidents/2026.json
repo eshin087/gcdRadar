@@ -1,5 +1,61 @@
 [
   {
+    "id": "AIR-2026-2668",
+    "slug": "operation-fake-badge-campaign-targets-israelis-for-remote-sy",
+    "title": "'Operation Fake Badge' Campaign Targets Israelis for Remote System Takeover",
+    "summary": "Attackers are conducting a targeted phishing campaign against Israeli individuals using fake police lures. The operation deploys legitimate remote monitoring and management tools to take over victim systems.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+        "publisher": "Dark Reading",
+        "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "phishing",
+      "social-engineering",
+      "rmm",
+      "operation-fake-badge"
+    ],
+    "created_at": "2026-12-16T16:06:34.208Z",
+    "updated_at": "2026-12-16T16:06:34.208Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+        "source_url": "https://darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+        "added_at": "2026-12-16T16:06:34.208Z"
+      }
+    ],
+    "action": "Block unauthorized RMM utilities and educate personnel on suspicious law enforcement lures.",
+    "severity_note": "Active attack campaign confirmed operating against real targets in the wild",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2667",
     "slug": "cve-2026-142383-fortiweb-vulnerability-under-active-exploita",
     "title": "CVE-2026-142383: FortiWeb Vulnerability Under Active Exploitation",
