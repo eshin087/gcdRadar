@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2710",
+    "slug": "microsoft-windows-iis2bleed-flaw-now-exploited-in-attacks",
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "summary": "Attackers are actively exploiting a high-severity vulnerability within the Windows HTTP.sys kernel driver. Microsoft issued a warning and advises administrators to ensure affected systems are updated.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Windows HTTP.sys"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited",
+        "publisher": "BleepingComputer",
+        "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "windows",
+      "http.sys",
+      "exploitation-in-the-wild"
+    ],
+    "created_at": "2026-12-17T11:21:32.040Z",
+    "updated_at": "2026-12-17T11:21:32.040Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+        "source_url": "https://bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited",
+        "added_at": "2026-12-17T11:21:32.040Z"
+      }
+    ],
+    "action": "Apply the latest security updates provided by Microsoft to patch the HTTP.sys vulnerability.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2709",
     "slug": "abbott-data-breach-impacts-14-5-million-people",
     "title": "Abbott Data Breach Impacts 14.5 Million People",
