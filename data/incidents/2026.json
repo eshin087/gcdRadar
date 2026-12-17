@@ -1,5 +1,305 @@
 [
   {
+    "id": "AIR-2026-2767",
+    "slug": "cve-2026-140345-ibm-langflow-oss-improper-access-control-vul",
+    "title": "CVE-2026-140345: IBM Langflow OSS Improper Access Control Vulnerability",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.3 suffer from an improper access control vulnerability allowing unauthorized information access. The vendor has not reported any active exploitation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140345",
+        "publisher": "NVD",
+        "title": "CVE-2026-140345: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-140345",
+      "infra_vuln"
+    ],
+    "created_at": "2026-12-17T20:52:05.288Z",
+    "updated_at": "2026-12-17T20:52:05.288Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-140345"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 through 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-140345: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140345",
+        "added_at": "2026-12-17T20:52:05.288Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a high CVSS score and no exploitation confirmed",
+    "cvss": 8.2
+  },
+  {
+    "id": "AIR-2026-2766",
+    "slug": "cve-2026-136646-ibm-langflow-oss-improper-access-control-vul",
+    "title": "CVE-2026-136646: IBM Langflow OSS Improper Access Control Vulnerability",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.3 contain an improper access control vulnerability allowing remote information disclosure. No exploitation has been confirmed in the wild.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136646",
+        "publisher": "NVD",
+        "title": "CVE-2026-136646: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-136646",
+      "infra_vuln"
+    ],
+    "created_at": "2026-12-17T20:52:05.288Z",
+    "updated_at": "2026-12-17T20:52:05.288Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-136646"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 through 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-136646: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136646",
+        "added_at": "2026-12-17T20:52:05.288Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a high CVSS score and no exploitation confirmed",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2765",
+    "slug": "cve-2026-135900-ibm-langflow-oss-improper-authentication-vul",
+    "title": "CVE-2026-135900: IBM Langflow OSS Improper Authentication Vulnerability",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.3 contain an improper authentication flaw allowing remote attackers to bypass security restrictions. No exploitation in the wild is reported.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135900",
+        "publisher": "NVD",
+        "title": "CVE-2026-135900: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to bypass security restrictions due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-135900",
+      "infra_vuln"
+    ],
+    "created_at": "2026-12-17T20:52:05.288Z",
+    "updated_at": "2026-12-17T20:52:05.288Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-135900"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 through 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-135900: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to bypass security restrictions due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135900",
+        "added_at": "2026-12-17T20:52:05.288Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a high CVSS score and no exploitation confirmed",
+    "cvss": 7.4
+  },
+  {
+    "id": "AIR-2026-2764",
+    "slug": "cve-2026-127059-ibm-langflow-oss-improper-access-control-vul",
+    "title": "CVE-2026-127059: IBM Langflow OSS Improper Access Control Vulnerability",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.1 suffer from an improper access control flaw allowing remote attackers to obtain sensitive information. No exploitation in the wild has been confirmed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127059",
+        "publisher": "NVD",
+        "title": "CVE-2026-127059: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to improper access…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-127059",
+      "infra_vuln"
+    ],
+    "created_at": "2026-12-17T20:52:05.288Z",
+    "updated_at": "2026-12-17T20:52:05.288Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-127059"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-127059: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to improper access…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127059",
+        "added_at": "2026-12-17T20:52:05.288Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a high CVSS score and no exploitation confirmed",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2763",
+    "slug": "critical-node-js-json-parse-flaw-allows-remote-code-executio",
+    "title": "Critical Node.js JSON.parse Flaw Allows Remote Code Execution",
+    "summary": "A critical vulnerability in the JSON.parse function of Node.js 26 allows unauthenticated remote attackers to crash applications or execute arbitrary server code. The Node.js project released version 26.15.1 to address the issue and urges immediate upgrading.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Node.js"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+        "publisher": "The Hacker News",
+        "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rce",
+      "json-parse"
+    ],
+    "created_at": "2026-12-17T20:52:05.288Z",
+    "updated_at": "2026-12-17T20:52:05.288Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [
+      "Node.js 26"
+    ],
+    "fixed_in": [
+      "Node.js 26.15.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+        "source_url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+        "added_at": "2026-12-17T20:52:05.288Z"
+      }
+    ],
+    "action": "Upgrade to Node.js version 26.15.1 and restart applications.",
+    "severity_note": "Critical vendor advisory with a patched release.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2761",
     "slug": "cve-2026-132173-ibm-langflow-oss-improper-authorization-data",
     "title": "CVE-2026-132173: IBM Langflow OSS improper authorization data modification flaw",
@@ -12910,76 +13210,6 @@
     "cvss": null
   },
   {
-    "id": "AIR-2026-2549",
-    "slug": "texas-and-maryland-confirm-cyber-incidents-and-portal-outage",
-    "title": "Texas and Maryland Confirm Cyber Incidents and Portal Outages",
-    "summary": "State unemployment portals in Texas and Maryland suffered outages due to confirmed cyber incidents and hijacked claimant accounts. The U.S. Labor Department launched a criminal probe as similar attacks hit at least 17 states.",
-    "type": "not_ai",
-    "categories": [
-      "general"
-    ],
-    "severity": 4,
-    "targets": [
-      "n/a"
-    ],
-    "products": [
-      "Texas Workforce Commission portal"
-    ],
-    "incident_date": "2026-12-10",
-    "incident_date_precision": "day",
-    "first_reported": "2026-12-10",
-    "sources": [
-      {
-        "url": "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark",
-        "publisher": "BleepingComputer",
-        "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-        "published_at": "2026-12-10"
-      },
-      {
-        "url": "https://securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
-        "publisher": "SecurityWeek",
-        "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-        "published_at": "2026-12-10"
-      }
-    ],
-    "source_count": 2,
-    "confidence": 0.95,
-    "status": "published",
-    "origin": "news",
-    "tags": [
-      "texas workforce commission",
-      "account takeover",
-      "ransomware",
-      "unemployment system"
-    ],
-    "created_at": "2026-12-10T08:06:54.191Z",
-    "updated_at": "2026-12-10T12:36:52.275Z",
-    "lane": "breach",
-    "state": "live",
-    "closed_at": null,
-    "patch_status": "no_fix_needed",
-    "cve_ids": [],
-    "affected": [],
-    "fixed_in": [],
-    "timeline": [
-      {
-        "date": "2026-12-10",
-        "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-        "source_url": "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark",
-        "added_at": "2026-12-10T08:06:54.191Z"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Reports indicate the attacks involve artificial intelligence tools and have impacted at least 17 states, taking 7 portals offline",
-        "source_url": "https://securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
-        "added_at": "2026-12-10T12:36:52.275Z"
-      }
-    ],
-    "action": "",
-    "severity_note": "Confirmed real-world impact with portal outages and account takeovers.",
-    "cvss": null
-  },
-  {
     "id": "AIR-2026-2548",
     "slug": "apache-patches-critical-http-2-flaw-that-could-allow-rce",
     "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE",
@@ -18544,63 +18774,6 @@
     "cvss": null
   },
   {
-    "id": "AIR-2026-2453",
-    "slug": "interac-reports-data-breach-affecting-users",
-    "title": "Interac reports data breach affecting users",
-    "summary": "Interac announced a data breach affecting its systems and customers. The organisation is investigating the incident and notifying impacted individuals.",
-    "type": "not_ai",
-    "categories": [
-      "general"
-    ],
-    "severity": 4,
-    "targets": [
-      "n/a"
-    ],
-    "products": [
-      "Interac"
-    ],
-    "incident_date": "2026-12-08",
-    "incident_date_precision": "day",
-    "first_reported": "2026-12-08",
-    "sources": [
-      {
-        "url": "https://cbc.ca/player/play/video/9.7451235",
-        "publisher": "cbc.ca",
-        "title": "Interac reports AI-assisted data breach",
-        "published_at": "2026-12-08"
-      }
-    ],
-    "source_count": 1,
-    "confidence": 0.9,
-    "status": "published",
-    "origin": "news",
-    "tags": [
-      "interac",
-      "data-breach",
-      "financial"
-    ],
-    "created_at": "2026-12-08T02:10:06.808Z",
-    "updated_at": "2026-12-08T02:10:06.808Z",
-    "lane": "breach",
-    "state": "live",
-    "closed_at": null,
-    "patch_status": "no_fix_needed",
-    "cve_ids": [],
-    "affected": [],
-    "fixed_in": [],
-    "timeline": [
-      {
-        "date": "2026-12-08",
-        "title": "Interac reports AI-assisted data breach",
-        "source_url": "https://cbc.ca/player/play/video/9.7451235",
-        "added_at": "2026-12-08T02:10:06.808Z"
-      }
-    ],
-    "action": "Check for official notifications from Interac and monitor accounts for suspicious activity.",
-    "severity_note": "Confirmed data breach at a named financial service.",
-    "cvss": null
-  },
-  {
     "id": "AIR-2026-2452",
     "slug": "hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor",
     "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
@@ -21137,6 +21310,82 @@
     ],
     "action": "",
     "severity_note": "Confirmed unauthorized or unexpected remote access connections established by the vendor during breach response.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2549",
+    "slug": "texas-and-maryland-confirm-cyber-incidents-and-portal-outage",
+    "title": "Texas and Maryland Confirm Cyber Incidents and Portal Outages",
+    "summary": "State unemployment portals in Texas and Maryland suffered outages due to confirmed cyber incidents and hijacked claimant accounts. The U.S. Labor Department launched a criminal probe as similar attacks hit at least 17 states.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Texas Workforce Commission portal"
+    ],
+    "incident_date": "2026-12-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1888",
+        "publisher": "AI Incident Database",
+        "title": "Reportedly AI-Assisted Cyberattacks Disrupted U.S. State Unemployment Insurance Portals",
+        "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark",
+        "publisher": "BleepingComputer",
+        "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+        "published_at": "2026-12-10"
+      },
+      {
+        "url": "https://securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
+        "publisher": "SecurityWeek",
+        "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+        "published_at": "2026-12-10"
+      }
+    ],
+    "source_count": 3,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "texas workforce commission",
+      "account takeover",
+      "ransomware",
+      "unemployment system"
+    ],
+    "created_at": "2026-12-10T08:06:54.191Z",
+    "updated_at": "2026-12-17T20:52:05.288Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+        "source_url": "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark",
+        "added_at": "2026-12-10T08:06:54.191Z"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Reports indicate the attacks involve artificial intelligence tools and have impacted at least 17 states, taking 7 portals offline",
+        "source_url": "https://securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
+        "added_at": "2026-12-10T12:36:52.275Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world impact with portal outages and account takeovers.",
     "cvss": null
   },
   {
@@ -38298,6 +38547,69 @@
     "action": "Review the advisory and update AutoGPT once a patch is made available.",
     "severity_note": "Disclosed vulnerability in an AI framework without confirmed wild exploitation.",
     "cvss": 7.1
+  },
+  {
+    "id": "AIR-2026-2453",
+    "slug": "interac-reports-data-breach-affecting-users",
+    "title": "Interac reports data breach affecting users",
+    "summary": "Interac announced a data breach affecting its systems and customers. The organisation is investigating the incident and notifying impacted individuals.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Interac"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-23",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1892",
+        "publisher": "AI Incident Database",
+        "title": "Canadian Payments Network Interac Reported AI-Assisted Intrusion That Exposed Customer and Employee Data",
+        "published_at": "2026-11-23"
+      },
+      {
+        "url": "https://cbc.ca/player/play/video/9.7451235",
+        "publisher": "cbc.ca",
+        "title": "Interac reports AI-assisted data breach",
+        "published_at": "2026-12-08"
+      }
+    ],
+    "source_count": 2,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "interac",
+      "data-breach",
+      "financial"
+    ],
+    "created_at": "2026-12-08T02:10:06.808Z",
+    "updated_at": "2026-12-17T20:52:05.288Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "title": "Interac reports AI-assisted data breach",
+        "source_url": "https://cbc.ca/player/play/video/9.7451235",
+        "added_at": "2026-12-08T02:10:06.808Z"
+      }
+    ],
+    "action": "Check for official notifications from Interac and monitor accounts for suspicious activity.",
+    "severity_note": "Confirmed data breach at a named financial service.",
+    "cvss": null
   },
   {
     "id": "AIR-2026-2147",
@@ -63087,63 +63399,6 @@
     "cvss": null
   },
   {
-    "id": "AIR-2026-1745",
-    "slug": "chainstack-discloses-production-systems-breach-exposing-cust",
-    "title": "Chainstack Discloses Production Systems Breach Exposing Customer Data",
-    "summary": "Blockchain infrastructure provider Chainstack disclosed that an unauthorized party accessed parts of its infrastructure. The breach exposed customer data and password hashes.",
-    "type": "not_ai",
-    "categories": [
-      "general"
-    ],
-    "severity": 4,
-    "targets": [
-      "n/a"
-    ],
-    "products": [
-      "Chainstack infrastructure"
-    ],
-    "incident_date": "2026-11-03",
-    "incident_date_precision": "day",
-    "first_reported": "2026-11-03",
-    "sources": [
-      {
-        "url": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
-        "publisher": "The Hacker News",
-        "title": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
-        "published_at": "2026-11-03"
-      }
-    ],
-    "source_count": 1,
-    "confidence": 0.9,
-    "status": "published",
-    "origin": "news",
-    "tags": [
-      "breach",
-      "data-exfiltration",
-      "chainstack"
-    ],
-    "created_at": "2026-11-04T00:07:17.182Z",
-    "updated_at": "2026-11-18T00:14:59.837Z",
-    "lane": "breach",
-    "state": "closed",
-    "closed_at": "2026-11-17",
-    "patch_status": "no_fix_needed",
-    "cve_ids": [],
-    "affected": [],
-    "fixed_in": [],
-    "timeline": [
-      {
-        "date": "2026-11-03",
-        "title": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
-        "source_url": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
-        "added_at": "2026-11-04T00:07:17.182Z"
-      }
-    ],
-    "action": "",
-    "severity_note": "Confirmed real-world data breach with customer data exposure.",
-    "cvss": null
-  },
-  {
     "id": "AIR-2026-1744",
     "slug": "cpguard-update-channel-hijacked-to-deploy-backdoors-and-stea",
     "title": "cPGuard update channel hijacked to deploy backdoors and steal password hashes",
@@ -75668,6 +75923,75 @@
     "cvss": null
   },
   {
+    "id": "AIR-2026-1745",
+    "slug": "chainstack-discloses-production-systems-breach-exposing-cust",
+    "title": "Chainstack Discloses Production Systems Breach Exposing Customer Data",
+    "summary": "Blockchain infrastructure provider Chainstack disclosed that an unauthorized party accessed parts of its infrastructure. The breach exposed customer data and password hashes.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Chainstack infrastructure"
+    ],
+    "incident_date": "2026-11-03",
+    "incident_date_precision": "day",
+    "first_reported": "2026-10-26",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1882",
+        "publisher": "AI Incident Database",
+        "title": "Blockchain Infrastructure Provider Chainstack Reported an AI-Assisted Intrusion That Reached Customer Account Data",
+        "published_at": "2026-10-26"
+      },
+      {
+        "url": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
+        "publisher": "The Hacker News",
+        "title": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
+        "published_at": "2026-11-03"
+      }
+    ],
+    "source_count": 2,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "breach",
+      "data-exfiltration",
+      "chainstack"
+    ],
+    "created_at": "2026-11-04T00:07:17.182Z",
+    "updated_at": "2026-12-17T20:52:05.288Z",
+    "lane": "breach",
+    "state": "closed",
+    "closed_at": "2026-11-17",
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-10-26",
+        "title": "Investigation reveals the intruder used ARTEX, a framework coordinating AI agents, to access the database",
+        "source_url": "https://incidentdatabase.ai/cite/1882",
+        "added_at": "2026-12-17T20:52:05.288Z"
+      },
+      {
+        "date": "2026-11-03",
+        "title": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
+        "source_url": "https://thehackernews.com/2026/11/chainstack-reports-production-systems.html",
+        "added_at": "2026-11-04T00:07:17.182Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world data breach with customer data exposure.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-1554",
     "slug": "university-of-copenhagen-data-breach-exposes-525-000-records",
     "title": "University of Copenhagen data breach exposes 525,000 records",
@@ -80812,6 +81136,64 @@
     ],
     "action": "",
     "severity_note": "",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2762",
+    "slug": "invoice-fraud-campaign-used-unicode-to-target-ai-email-assis",
+    "title": "Invoice Fraud Campaign Used Unicode to Target AI Email Assistants",
+    "summary": "An invoice fraud campaign targeted corporate financial controllers using hidden Unicode characters designed to instruct AI email assistants to forward fake invoices. Ocean Security's AI tool flagged the malicious messages, though actual processing impact remains unconfirmed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Ocean Security AI tool"
+    ],
+    "incident_date": "2026-10-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-10-21",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1883",
+        "publisher": "AI Incident Database",
+        "title": "Alleged Invoice Fraud Campaign Reportedly Used Invisible Unicode to Target AI Email Assistants",
+        "published_at": "2026-10-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "indirect-prompt-injection",
+      "invoice-fraud",
+      "unicode"
+    ],
+    "created_at": "2026-12-17T20:52:05.288Z",
+    "updated_at": "2026-12-17T20:52:05.288Z",
+    "lane": "breach",
+    "state": "closed",
+    "closed_at": "2026-11-04",
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-10-21",
+        "title": "Alleged Invoice Fraud Campaign Reportedly Used Invisible Unicode to Target AI Email Assistants",
+        "source_url": "https://incidentdatabase.ai/cite/1883",
+        "added_at": "2026-12-17T20:52:05.288Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Targeted attack campaign against AI email assistants.",
     "cvss": null
   },
   {
