@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2708",
+    "slug": "barracuda-esg-exploited-zero-day-log-injection-to-root-cvss",
+    "title": "Barracuda ESG exploited zero-day: log injection to root, CVSS 9.2",
+    "summary": "A zero‑day vulnerability in Barracuda ESG allows attackers to inject log entries that lead to root privilege escalation. The flaw carries a CVSS base score of 9.2 and is reported as being actively exploited.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Barracuda ESG"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://trust.barracuda.com/security/cve-2026-151754",
+        "publisher": "trust.barracuda.com",
+        "title": "Barracuda ESG exploited zero-day: log injection to root, CVSS 9.2",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "zero-day",
+      "log-injection",
+      "privilege-escalation",
+      "barracuda",
+      "cve"
+    ],
+    "created_at": "2026-12-17T10:51:27.533Z",
+    "updated_at": "2026-12-17T10:51:27.533Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Barracuda ESG exploited zero-day: log injection to root, CVSS 9.2",
+        "source_url": "https://trust.barracuda.com/security/cve-2026-151754",
+        "added_at": "2026-12-17T10:51:27.533Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Exploitation confirmed in the wild",
+    "cvss": 9.2
+  },
+  {
     "id": "AIR-2026-2707",
     "slug": "ghostbroker-android-malware-uses-multiple-exploits-to-root-d",
     "title": "GhostBroker Android malware uses multiple exploits to root devices",
@@ -1730,9 +1789,15 @@
         "publisher": "The Hacker News",
         "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
         "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks",
+        "publisher": "SecurityWeek",
+        "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+        "published_at": "2026-12-17"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -1742,7 +1807,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-16T18:21:34.178Z",
-    "updated_at": "2026-12-16T19:52:46.779Z",
+    "updated_at": "2026-12-17T10:51:27.533Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -29739,9 +29804,15 @@
         "publisher": "The Hacker News",
         "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
         "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+        "publisher": "The Record",
+        "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+        "published_at": "2026-12-17"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -29752,10 +29823,10 @@
       "breach"
     ],
     "created_at": "2026-11-27T06:21:50.161Z",
-    "updated_at": "2026-12-12T00:06:47.120Z",
+    "updated_at": "2026-12-17T10:51:27.533Z",
     "lane": "breach",
-    "state": "closed",
-    "closed_at": "2026-12-11",
+    "state": "live",
+    "closed_at": null,
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -29766,6 +29837,12 @@
         "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
         "source_url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
         "added_at": "2026-11-27T06:21:50.161Z"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Government reports a surge in cyberattacks on critical infrastructure linked to AI agents in December",
+        "source_url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+        "added_at": "2026-12-17T10:51:27.533Z"
       }
     ],
     "action": "",
