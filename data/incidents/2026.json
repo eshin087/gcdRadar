@@ -1,5 +1,291 @@
 [
   {
+    "id": "AIR-2026-2703",
+    "slug": "cve-2026-154420-authorization-flaw-discovered-in-dify-worksp",
+    "title": "CVE-2026-154420: Authorization Flaw Discovered in Dify Workspace Invitation",
+    "summary": "An authorization vulnerability was discovered in langgenius dify up to version 1.21.0 within the workspace member invitation component. Remote attackers can exploit incorrect authorization via manipulation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "dify"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154420",
+        "publisher": "NVD",
+        "title": "CVE-2026-154420: A vulnerability was detected in langgenius dify up to 1.21.0.",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154420",
+      "authorization",
+      "dify"
+    ],
+    "created_at": "2026-12-17T01:41:03.675Z",
+    "updated_at": "2026-12-17T01:41:03.675Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-154420"
+    ],
+    "affected": [
+      "langgenius dify <= 1.21.0"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-154420: A vulnerability was detected in langgenius dify up to 1.21.0.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154420",
+        "added_at": "2026-12-17T01:41:03.675Z"
+      }
+    ],
+    "action": "Review workspace invitation permissions until a fix is released.",
+    "severity_note": "Medium severity vulnerability with no exploitation reported.",
+    "cvss": 5.1
+  },
+  {
+    "id": "AIR-2026-2702",
+    "slug": "spillscan-black-box-detection-of-backdoor-triggers-in-llms",
+    "title": "SpillScan: Black-Box Detection of Backdoor Triggers in LLMs",
+    "summary": "Researchers introduce SpillScan, a black-box detection method for identifying natural-language backdoor triggers in LLMs without model internals. The approach exploits semantic spillover to reconstruct attack triggers effectively.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23082",
+        "publisher": "arXiv",
+        "title": "SpillScan: Black-Box Detection and Functional Reconstruction of Natural-Language Backdoor Triggers in LLMs",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "backdoor",
+      "llm",
+      "black-box"
+    ],
+    "created_at": "2026-12-17T01:41:03.675Z",
+    "updated_at": "2026-12-17T01:41:03.675Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "SpillScan: Black-Box Detection and Functional Reconstruction of Natural-Language Backdoor Triggers in LLMs",
+        "source_url": "https://arxiv.org/abs/2612.23082",
+        "added_at": "2026-12-17T01:41:03.675Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating model backdoors.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2701",
+    "slug": "taint-guided-study-of-external-input-surfaces-and-vulnerabil",
+    "title": "Taint-Guided Study of External Input Surfaces and Vulnerabilities in OpenClaw",
+    "summary": "Researchers studied external input surfaces and taint propagation in agentic systems using OpenClaw. The work demonstrates how indirect inputs can lead to unauthorized tool misuse and privilege escalation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "OpenClaw"
+    ],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.23098",
+        "publisher": "arXiv",
+        "title": "Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agentic-systems",
+      "taint-analysis",
+      "indirect-prompt-injection",
+      "research"
+    ],
+    "created_at": "2026-12-17T01:41:03.675Z",
+    "updated_at": "2026-12-17T01:41:03.675Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw",
+        "source_url": "https://arxiv.org/abs/2612.23098",
+        "added_at": "2026-12-17T01:41:03.675Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating an attack vector with no real-world exploitation reported.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2700",
+    "slug": "pairlens-uncloaking-secret-representations-of-linearly-obfus",
+    "title": "PairLens: Uncloaking Secret Representations of Linearly Obfuscated LLMs",
+    "summary": "Researchers present PairLens, an attack that exploits structural vulnerabilities in linearly obfuscated LLM inference defenses to reconstruct hidden states. The work demonstrates how joint model-embedding obfuscation can be bypassed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.24450",
+        "publisher": "arXiv",
+        "title": "PairLens: Uncloaking the Secret Representation Space of Linearly Obfuscated LLMs",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "inference-privacy",
+      "hidden-states",
+      "model-inversion"
+    ],
+    "created_at": "2026-12-17T01:41:03.675Z",
+    "updated_at": "2026-12-17T01:41:03.675Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "PairLens: Uncloaking the Secret Representation Space of Linearly Obfuscated LLMs",
+        "source_url": "https://arxiv.org/abs/2612.24450",
+        "added_at": "2026-12-17T01:41:03.675Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating an attack on model inference privacy.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2699",
+    "slug": "akvan-an-ai-worm-with-no-off-switch-and-no-clear-way-to-find",
+    "title": "Akvan: An AI Worm with no Off Switch and No Clear Way to Find One",
+    "summary": "Researchers explore autonomous LLM-powered worms and investigate the structural dependencies and lack of kill switches in uncontrolled agent threats. The study demonstrates attack scenarios involving self-replicating LLM-powered capabilities.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_generated_malware",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.24445",
+        "publisher": "arXiv",
+        "title": "Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One",
+        "published_at": "2026-12-16"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ai-worm",
+      "autonomous-agents",
+      "sandbox-escape"
+    ],
+    "created_at": "2026-12-17T01:41:03.675Z",
+    "updated_at": "2026-12-17T01:41:03.675Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-16",
+        "title": "Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One",
+        "source_url": "https://arxiv.org/abs/2612.24445",
+        "added_at": "2026-12-17T01:41:03.675Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating an autonomous AI worm concept.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2698",
     "slug": "omega-discloses-data-breach-impacting-customer-personal-info",
     "title": "OMEGA discloses data breach impacting customer personal information",
@@ -4966,9 +5252,15 @@
         "publisher": "Dark Reading",
         "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
         "published_at": "2026-12-14"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
+        "publisher": "BleepingComputer",
+        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+        "published_at": "2026-12-17"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.85,
     "status": "published",
     "origin": "news",
@@ -4979,7 +5271,7 @@
       "ai-driven-attacks"
     ],
     "created_at": "2026-12-14T11:21:26.559Z",
-    "updated_at": "2026-12-14T23:21:29.805Z",
+    "updated_at": "2026-12-17T01:41:03.675Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -4993,6 +5285,12 @@
         "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
         "source_url": "https://securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
         "added_at": "2026-12-14T11:21:26.559Z"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "US Justice Department confirms breach of its emergency communications system via the NemesIIS vulnerability",
+        "source_url": "https://bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
+        "added_at": "2026-12-17T01:41:03.675Z"
       }
     ],
     "action": "",
