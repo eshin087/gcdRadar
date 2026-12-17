@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2711",
+    "slug": "threat-actors-abuse-jsdelivr-and-lowe-s-cdns-to-distribute-w",
+    "title": "Threat actors abuse jsDelivr and Lowe's CDNs to distribute WebRTC payment skimmers",
+    "summary": "Attackers hosted malicious JavaScript disguised as popular libraries on jsDelivr to target e-commerce sites. The skimmer uses WebRTC data channels to exfiltrate stolen credit card information.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "jsDelivr"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "skimmer",
+      "magecart",
+      "jsdelivr",
+      "webrtc"
+    ],
+    "created_at": "2026-12-17T13:41:14.166Z",
+    "updated_at": "2026-12-17T13:41:14.166Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+        "source_url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+        "added_at": "2026-12-17T13:41:14.166Z"
+      }
+    ],
+    "action": "Audit third-party scripts loaded by websites and enforce strict Content Security Policies.",
+    "severity_note": "Active in-the-wild payment skimming campaign affecting multiple websites.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2710",
     "slug": "microsoft-windows-iis2bleed-flaw-now-exploited-in-attacks",
     "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
