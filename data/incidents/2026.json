@@ -2239,9 +2239,15 @@
         "publisher": "BleepingComputer",
         "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
         "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+        "published_at": "2026-12-17"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -2252,7 +2258,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-16T14:36:54.128Z",
-    "updated_at": "2026-12-16T20:52:00.463Z",
+    "updated_at": "2026-12-17T06:21:25.517Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -2274,9 +2280,15 @@
         "title": "Added to the CISA KEV catalog (exploitation confirmed)",
         "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383",
         "added_at": "2026-12-16T18:21:34.178Z"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Exploitation leads to persistent administrator backdoors that survive standard patching",
+        "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+        "added_at": "2026-12-17T06:21:25.517Z"
       }
     ],
-    "action": "Apply the vendor patch and audit administrative accounts and TLS keys.",
+    "action": "Inspect environments for unauthorized administrative backdoors that may persist despite applied patches.",
     "severity_note": "Confirmed exploitation in the wild.",
     "cvss": 9.8
   },
