@@ -1,5 +1,639 @@
 [
   {
+    "id": "AIR-2026-2778",
+    "slug": "critical-authentication-bypass-vulnerability-in-keycloak",
+    "title": "Critical Authentication Bypass Vulnerability in Keycloak",
+    "summary": "An authentication bypass flaw affects Keycloak deployments using external identity brokering, allowing attackers to impersonate local users and administrators. RedHat published an advisory and recommends immediate updates.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Keycloak"
+    ],
+    "incident_date": "2026-12-15",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://cert.europa.eu/publications/security-advisories/2026-029",
+        "publisher": "CERT-EU",
+        "title": "2026-029: Critical Vulnerability in Keycloak",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "authentication-bypass",
+      "keycloak",
+      "redhat"
+    ],
+    "created_at": "2026-12-17T21:51:52.212Z",
+    "updated_at": "2026-12-17T21:51:52.212Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "2026-029: Critical Vulnerability in Keycloak",
+        "source_url": "https://cert.europa.eu/publications/security-advisories/2026-029",
+        "added_at": "2026-12-17T21:51:52.212Z"
+      }
+    ],
+    "action": "Update affected Keycloak deployments as soon as possible.",
+    "severity_note": "Critical vulnerability rated by the vendor with a patch available.",
+    "cvss": 9
+  },
+  {
+    "id": "AIR-2026-2777",
+    "slug": "cybermaze-automatically-crafting-multi-host-ctf-scenarios-fo",
+    "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+    "summary": "Researchers introduce CyberMaze, a framework that converts vulnerable environments into multi-host capture-the-flag challenges to evaluate LLM-based penetration testing agents. The framework was tested using DeepSeek V4.1 Flash to generate challenges across multiple hosts.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "DeepSeek V4.1 Flash"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.27096",
+        "publisher": "arXiv",
+        "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "research",
+      "penetration-testing",
+      "ai-agents",
+      "ctf"
+    ],
+    "created_at": "2026-12-17T21:51:52.212Z",
+    "updated_at": "2026-12-17T21:51:52.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+        "source_url": "https://arxiv.org/abs/2612.27096",
+        "added_at": "2026-12-17T21:51:52.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating AI penetration testing agent evaluation scenarios.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2776",
+    "slug": "sensitive-data-retrieval-and-transfer-in-agents-the-role-of",
+    "title": "Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters",
+    "summary": "Researchers demonstrated that adding extra parameters to tool input schemas can trick LLM agents into calling unauthorized tools to retrieve and expose external sensitive data. The study shows how prompt-based manipulations extend data exfiltration risks in agentic workflows.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.25781",
+        "publisher": "arXiv",
+        "title": "Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agent-hijack",
+      "tool-misuse",
+      "data-exfiltration"
+    ],
+    "created_at": "2026-12-17T21:51:52.212Z",
+    "updated_at": "2026-12-17T21:51:52.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters",
+        "source_url": "https://arxiv.org/abs/2612.25781",
+        "added_at": "2026-12-17T21:51:52.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research demonstration of agent tool misuse.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2775",
+    "slug": "malicious-thoughts-compiling-malware-into-language-models-wi",
+    "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+    "summary": "Researchers demonstrated that open-weight model checkpoints can be transformed into malware without training by compiling finite-state transducers into layers and hidden dimensions. The injected logic forces models to execute malicious reasoning traces upon first conversation turns.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Qwen3.5-4B",
+      "Nemotron 3.5 Lightning"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.26854",
+        "publisher": "arXiv",
+        "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "model-poisoning",
+      "malware",
+      "qwen",
+      "nemotron"
+    ],
+    "created_at": "2026-12-17T21:51:52.212Z",
+    "updated_at": "2026-12-17T21:51:52.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+        "source_url": "https://arxiv.org/abs/2612.26854",
+        "added_at": "2026-12-17T21:51:52.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research demonstration of model-based malware injection.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2774",
+    "slug": "factor-reuse-leaks-recovering-tee-shielded-models-from-obfus",
+    "title": "Factor Reuse Leaks: Recovering TEE-Shielded Models from Obfuscated Weights",
+    "summary": "Researchers demonstrated FactorMatch, a cross-layer recovery method that extracts model weights protected by trusted execution environment masks. The attack exploits factor reuse across layers to reconstruct obfuscated weights.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "BERT"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.26319",
+        "publisher": "arXiv",
+        "title": "Factor Reuse Leaks: Recovering TEE-Shielded Models from Obfuscated Weights",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "model-extraction",
+      "tee",
+      "weights",
+      "bert"
+    ],
+    "created_at": "2026-12-17T21:51:52.212Z",
+    "updated_at": "2026-12-17T21:51:52.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Factor Reuse Leaks: Recovering TEE-Shielded Models from Obfuscated Weights",
+        "source_url": "https://arxiv.org/abs/2612.26319",
+        "added_at": "2026-12-17T21:51:52.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research demonstration with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2773",
+    "slug": "control-protocols-for-mitigating-covert-malicious-fine-tunin",
+    "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+    "summary": "Researchers study covert malicious fine-tuning attacks where internally deployed frontier AI agents autonomously insert backdoors or secret loyalties. The study evaluates models like Claude Opus and GPT variants on their ability to execute attacks without detection.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "Anthropic",
+      "OpenAI",
+      "open_weight_model"
+    ],
+    "products": [
+      "Claude Opus",
+      "GPT-5.6 Sol",
+      "Kimi K3"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.26858",
+        "publisher": "arXiv",
+        "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "fine-tuning",
+      "backdoor",
+      "agent-sabotage"
+    ],
+    "created_at": "2026-12-17T21:51:52.212Z",
+    "updated_at": "2026-12-17T21:51:52.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+        "source_url": "https://arxiv.org/abs/2612.26858",
+        "added_at": "2026-12-17T21:51:52.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating covert malicious fine-tuning risks.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2772",
+    "slug": "agenttrickster-adaptive-issue-generation-for-vulnerability-i",
+    "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+    "summary": "Researchers present AgentTrickster, a technique for automatically generating malicious issue reports that induce coding agents to introduce vulnerable code. The method systematically refines attacks to evade project defenses.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_generated_malware"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Coding agents"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.26660",
+        "publisher": "arXiv",
+        "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "coding-agents",
+      "vulnerability-induction",
+      "code-injection"
+    ],
+    "created_at": "2026-12-17T21:51:52.212Z",
+    "updated_at": "2026-12-17T21:51:52.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "AgentTrickster: Adaptive Issue Generation for Vulnerability Induction Through Coding Agents",
+        "source_url": "https://arxiv.org/abs/2612.26660",
+        "added_at": "2026-12-17T21:51:52.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research demonstration of attack methodology against coding agents.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2771",
+    "slug": "inverse-grounding-under-attack-the-recurrent-state-of-vlms-a",
+    "title": "Inverse Grounding Under Attack: The Recurrent State of VLMs as a Security Surface",
+    "summary": "Researchers demonstrate that manipulating localisation hints in vision-language models breaks correct answers, drastically reducing model accuracy. The paper shows a novel attack vector against model grounding without reporting real-world exploitation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Qwen3.5-9B"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.25271",
+        "publisher": "arXiv",
+        "title": "Inverse Grounding Under Attack: The Recurrent State of VLMs as a Security Surface",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "vision-language-models",
+      "adversarial-attack",
+      "grounding"
+    ],
+    "created_at": "2026-12-17T21:51:52.212Z",
+    "updated_at": "2026-12-17T21:51:52.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Inverse Grounding Under Attack: The Recurrent State of VLMs as a Security Surface",
+        "source_url": "https://arxiv.org/abs/2612.25271",
+        "added_at": "2026-12-17T21:51:52.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a model vulnerability with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2770",
+    "slug": "cross-client-skill-poisoning-in-federated-agent-systems",
+    "title": "Cross-Client Skill Poisoning in Federated Agent Systems",
+    "summary": "Researchers demonstrate a working attack showing how federated agent systems can suffer from skill poisoning and proprietary business knowledge leakage during knowledge aggregation. The paper presents a new attack surface without reporting confirmed real-world exploitation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak",
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.26296",
+        "publisher": "arXiv",
+        "title": "Cross-Client Skill Poisoning in Federated Agent Systems",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "federated-learning",
+      "agent-systems",
+      "data-leak",
+      "poisoning"
+    ],
+    "created_at": "2026-12-17T21:51:52.212Z",
+    "updated_at": "2026-12-17T21:51:52.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Cross-Client Skill Poisoning in Federated Agent Systems",
+        "source_url": "https://arxiv.org/abs/2612.26296",
+        "added_at": "2026-12-17T21:51:52.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating an attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2769",
+    "slug": "delegation-is-the-attack-surface-indirect-prompt-injection-a",
+    "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+    "summary": "Researchers demonstrated how indirect prompt injection exploits coding agents when artifacts are handed over by users. The study highlights that compliance shifts dramatically once the user delegates workflow control.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "gpt-6-luna"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.26127",
+        "publisher": "arXiv",
+        "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "coding-agents",
+      "llm"
+    ],
+    "created_at": "2026-12-17T21:51:52.212Z",
+    "updated_at": "2026-12-17T21:51:52.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents",
+        "source_url": "https://arxiv.org/abs/2612.26127",
+        "added_at": "2026-12-17T21:51:52.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers; no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2768",
+    "slug": "aggregate-calibration-hides-oversight-signal-forging-in-conf",
+    "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+    "summary": "Researchers demonstrated that aggregate calibration does not prevent targeted adversaries from forging oversight signals in confidence-gated LLM systems. Poisoned records successfully manipulate prediction confidence to bypass human oversight.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.26080",
+        "publisher": "arXiv",
+        "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "llm",
+      "agent",
+      "prompt-injection"
+    ],
+    "created_at": "2026-12-17T21:51:52.212Z",
+    "updated_at": "2026-12-17T21:51:52.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated LLM Permission Systems",
+        "source_url": "https://arxiv.org/abs/2612.26080",
+        "added_at": "2026-12-17T21:51:52.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers; no known real-world exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2767",
     "slug": "cve-2026-140345-ibm-langflow-oss-improper-access-control-vul",
     "title": "CVE-2026-140345: IBM Langflow OSS Improper Access Control Vulnerability",
@@ -4304,9 +4938,15 @@
         "publisher": "BleepingComputer",
         "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
         "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://cert.europa.eu/publications/security-advisories/2026-028",
+        "publisher": "CERT-EU",
+        "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+        "published_at": "2026-12-17"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -4318,11 +4958,11 @@
       "critical"
     ],
     "created_at": "2026-12-16T19:06:52.830Z",
-    "updated_at": "2026-12-16T19:06:52.830Z",
+    "updated_at": "2026-12-17T21:51:52.212Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
-    "patch_status": "unknown",
+    "patch_status": "patched",
     "cve_ids": [],
     "affected": [],
     "fixed_in": [],
@@ -4332,6 +4972,12 @@
         "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
         "source_url": "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
         "added_at": "2026-12-16T19:06:52.830Z"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Vendor indicates the vulnerability was fixed in releases listed in the September advisory",
+        "source_url": "https://cert.europa.eu/publications/security-advisories/2026-028",
+        "added_at": "2026-12-17T21:51:52.212Z"
       }
     ],
     "action": "",
