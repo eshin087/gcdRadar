@@ -8518,9 +8518,15 @@
         "publisher": "The Record",
         "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
         "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware",
+        "publisher": "BleepingComputer",
+        "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+        "published_at": "2026-12-17"
       }
     ],
-    "source_count": 11,
+    "source_count": 12,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -8533,7 +8539,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-10T20:21:40.612Z",
-    "updated_at": "2026-12-16T11:07:00.345Z",
+    "updated_at": "2026-12-17T15:06:46.578Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -8567,9 +8573,15 @@
         "title": "Microsoft confirms the vulnerability is being exploited by a self-spreading computer worm.",
         "source_url": "https://therecord.media/nemesiis-autohunt",
         "added_at": "2026-12-16T11:07:00.345Z"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Attacks escalate from reconnaissance to ransomware deployment as compromised IIS servers return to service.",
+        "source_url": "https://bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware",
+        "added_at": "2026-12-17T15:06:46.578Z"
       }
     ],
-    "action": "Apply the emergency update released by Microsoft.",
+    "action": "Investigate potential compromises, verify patch installation, and limit the impact of exploitation on affected servers.",
     "severity_note": "Exploited in the wild.",
     "cvss": 9.8
   },
