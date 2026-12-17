@@ -1,5 +1,2436 @@
 [
   {
+    "id": "AIR-2026-2761",
+    "slug": "cve-2026-132173-ibm-langflow-oss-improper-authorization-data",
+    "title": "CVE-2026-132173: IBM Langflow OSS improper authorization data modification flaw",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.1 contain an improper authorization flaw that allows remote authenticated attackers to modify stored data. The vulnerability is rated with a CVSS score of 3.1.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132173",
+        "publisher": "NVD",
+        "title": "CVE-2026-132173: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to modify stored data due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132173",
+      "authorization"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-132173"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 to 1.13.1"
+    ],
+    "fixed_in": [
+      "Langflow OSS 1.13.2"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132173: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to modify stored data due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132173",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Update Langflow OSS to a patched version.",
+    "severity_note": "Disclosed vulnerability with CVSS 3.1 and no exploitation reported.",
+    "cvss": 3.1
+  },
+  {
+    "id": "AIR-2026-2760",
+    "slug": "cve-2026-141292-ibm-langflow-oss-denial-of-service-vulnerabi",
+    "title": "CVE-2026-141292: IBM Langflow OSS denial of service vulnerability",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.4 have an uncontrolled resource consumption issue allowing remote attackers to cause a denial of service. The vulnerability carries a CVSS score of 7.5.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141292",
+        "publisher": "NVD",
+        "title": "CVE-2026-141292: IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote attacker to cause a denial of service due to uncontrolled resource…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-141292",
+      "dos"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-141292"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 to 1.13.4"
+    ],
+    "fixed_in": [
+      "Langflow OSS 1.13.5"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-141292: IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote attacker to cause a denial of service due to uncontrolled resource…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141292",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Update Langflow OSS to the latest secure release.",
+    "severity_note": "Disclosed vulnerability with CVSS 7.5 and no exploitation reported.",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2759",
+    "slug": "cve-2026-134532-ibm-langflow-oss-authorization-flaw-enabling",
+    "title": "CVE-2026-134532: IBM Langflow OSS authorization flaw enabling arbitrary code execution",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.2 contain an improper authorization flaw permitting remote authenticated attackers to execute arbitrary code. There are no reports of active exploitation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134532",
+        "publisher": "NVD",
+        "title": "CVE-2026-134532: IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-134532",
+      "rce"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-134532"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 to 1.13.2"
+    ],
+    "fixed_in": [
+      "Langflow OSS 1.13.3"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-134532: IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134532",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Update Langflow OSS to a patched version.",
+    "severity_note": "Disclosed vulnerability with CVSS 8.8 and no exploitation reported.",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2758",
+    "slug": "cve-2026-136662-ibm-langflow-oss-remote-code-execution-vulne",
+    "title": "CVE-2026-136662: IBM Langflow OSS remote code execution vulnerability",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.3 suffer from improper access control allowing remote authenticated attackers to execute arbitrary code. The issue has been disclosed with a CVSS score of 8.8.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136662",
+        "publisher": "NVD",
+        "title": "CVE-2026-136662: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-136662",
+      "rce"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-136662"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 to 1.13.3"
+    ],
+    "fixed_in": [
+      "Langflow OSS 1.13.4"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-136662: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136662",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Update Langflow OSS to a patched release.",
+    "severity_note": "Disclosed vulnerability with CVSS 8.8 and no exploitation reported.",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2757",
+    "slug": "cve-2026-132159-ibm-langflow-oss-information-disclosure-vuln",
+    "title": "CVE-2026-132159: IBM Langflow OSS information disclosure vulnerability",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.1 contain an insufficient session expiration flaw allowing remote attackers to obtain sensitive information. No real-world exploitation has been confirmed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132159",
+        "publisher": "NVD",
+        "title": "CVE-2026-132159: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to insufficient session…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132159",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-132159"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 to 1.13.1"
+    ],
+    "fixed_in": [
+      "Langflow OSS 1.13.2"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132159: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to insufficient session…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132159",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Update Langflow OSS to the latest fixed version.",
+    "severity_note": "Disclosed vulnerability with CVSS 6.5 and no exploitation reported.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2756",
+    "slug": "cve-2026-136659-ibm-langflow-oss-authorization-bypass-vulner",
+    "title": "CVE-2026-136659: IBM Langflow OSS authorization bypass vulnerability",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.2 contain an authorization bypass vulnerability. An authenticated attacker can bypass security restrictions via improper authorization.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136659",
+        "publisher": "NVD",
+        "title": "CVE-2026-136659: IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to bypass security restrictions due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-136659",
+      "authorization",
+      "langflow"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-136659"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.2"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-136659: IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to bypass security restrictions due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136659",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a low CVSS score and no confirmed exploitation.",
+    "cvss": 3.1
+  },
+  {
+    "id": "AIR-2026-2755",
+    "slug": "cve-2026-127062-ibm-langflow-oss-denial-of-service-vulnerabi",
+    "title": "CVE-2026-127062: IBM Langflow OSS denial of service vulnerability",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.1 allow remote authenticated attackers to trigger a denial of service. The vulnerability is caused by improper access control.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127062",
+        "publisher": "NVD",
+        "title": "CVE-2026-127062: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to cause a denial of service due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-127062",
+      "dos",
+      "langflow"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-127062"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-127062: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to cause a denial of service due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127062",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a medium CVSS score and no confirmed exploitation.",
+    "cvss": 6.3
+  },
+  {
+    "id": "AIR-2026-2754",
+    "slug": "cve-2026-136239-ibm-langflow-oss-security-restriction-bypass",
+    "title": "CVE-2026-136239: IBM Langflow OSS security restriction bypass vulnerability",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.3 are susceptible to security restriction bypass due to improper access control. An authenticated remote attacker could exploit this vulnerability to bypass restrictions.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136239",
+        "publisher": "NVD",
+        "title": "CVE-2026-136239: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to bypass security restrictions due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-136239",
+      "bypass",
+      "langflow"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-136239"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-136239: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to bypass security restrictions due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136239",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a high CVSS score, but unpatched or exploitation unconfirmed.",
+    "cvss": 8.3
+  },
+  {
+    "id": "AIR-2026-2753",
+    "slug": "cve-2026-141284-ibm-langflow-oss-remote-code-execution-vulne",
+    "title": "CVE-2026-141284: IBM Langflow OSS remote code execution vulnerability",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.4 contain a flaw allowing remote authenticated attackers to execute arbitrary code. The issue stems from improper control of code generation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141284",
+        "publisher": "NVD",
+        "title": "CVE-2026-141284: IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-141284",
+      "rce",
+      "langflow"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-141284"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.4"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-141284: IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141284",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a high CVSS score, but unpatched or exploitation unconfirmed.",
+    "cvss": 7.1
+  },
+  {
+    "id": "AIR-2026-2752",
+    "slug": "cve-2026-136664-ibm-langflow-oss-remote-code-execution-vulne",
+    "title": "CVE-2026-136664: IBM Langflow OSS remote code execution vulnerability",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.3 are vulnerable to remote code execution due to improper control of code generation. An authenticated attacker could leverage this flaw to execute arbitrary code.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136664",
+        "publisher": "NVD",
+        "title": "CVE-2026-136664: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-136664",
+      "rce",
+      "langflow"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-136664"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-136664: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136664",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a high CVSS score, but unpatched or exploitation unconfirmed.",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2751",
+    "slug": "cve-2026-136205-remote-code-execution-flaw-in-ibm-langflow-o",
+    "title": "CVE-2026-136205: Remote Code Execution Flaw in IBM Langflow OSS via Code Generation Control",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.3 are affected by an improper code generation control flaw. An authenticated remote attacker can exploit the vulnerability to execute arbitrary code.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136205",
+        "publisher": "NVD",
+        "title": "CVE-2026-136205: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-136205",
+      "rce",
+      "langflow"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-136205"
+    ],
+    "affected": [
+      "Langflow 1.0.0 to 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-136205: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136205",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Update Langflow to a release following 1.13.3.",
+    "severity_note": "Disclosed vulnerability with CVSS 8.8 and no reported active exploitation",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2750",
+    "slug": "cve-2026-132163-remote-code-execution-via-improper-code-gene",
+    "title": "CVE-2026-132163: Remote Code Execution via Improper Code Generation in IBM Langflow OSS",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.1 contain an improper control of code generation vulnerability. Authenticated remote attackers can exploit this flaw to run arbitrary code.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132163",
+        "publisher": "NVD",
+        "title": "CVE-2026-132163: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132163",
+      "rce",
+      "langflow"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132163"
+    ],
+    "affected": [
+      "Langflow 1.0.0 to 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132163: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132163",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Upgrade Langflow to a patched version beyond 1.13.1.",
+    "severity_note": "Disclosed vulnerability with CVSS 8.5 and no reported active exploitation",
+    "cvss": 8.5
+  },
+  {
+    "id": "AIR-2026-2749",
+    "slug": "cve-2026-128863-improper-code-generation-in-ibm-langflow-oss",
+    "title": "CVE-2026-128863: Improper Code Generation in IBM Langflow OSS Allows Arbitrary Code Execution",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.1 suffer from improper control of code generation. A remote authenticated attacker can exploit the vulnerability to execute arbitrary code.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
+        "publisher": "NVD",
+        "title": "CVE-2026-128863: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-128863",
+      "rce",
+      "langflow"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-128863"
+    ],
+    "affected": [
+      "Langflow 1.0.0 to 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-128863: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128863",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Update Langflow to a patched release newer than 1.13.1.",
+    "severity_note": "Disclosed vulnerability with CVSS 8.8 and no reported active exploitation",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2748",
+    "slug": "cve-2026-136176-insufficient-credential-protection-in-ibm-la",
+    "title": "CVE-2026-136176: Insufficient Credential Protection in IBM Langflow OSS Exposes Sensitive Data",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.3 fail to properly protect credentials. An authenticated remote attacker can exploit the flaw to retrieve sensitive information.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136176",
+        "publisher": "NVD",
+        "title": "CVE-2026-136176: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-136176",
+      "credential-leak",
+      "langflow"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-136176"
+    ],
+    "affected": [
+      "Langflow 1.0.0 to 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-136176: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136176",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Upgrade Langflow past version 1.13.3 and secure stored credentials.",
+    "severity_note": "Disclosed vulnerability with CVSS 7.1 and no reported active exploitation",
+    "cvss": 7.1
+  },
+  {
+    "id": "AIR-2026-2747",
+    "slug": "cve-2026-132164-ssrf-vulnerability-in-ibm-langflow-oss-expos",
+    "title": "CVE-2026-132164: SSRF Vulnerability in IBM Langflow OSS Exposes Sensitive Information",
+    "summary": "IBM Langflow OSS contains a server-side request forgery flaw in versions 1.0.0 through 1.13.1. A remote attacker can leverage this weakness to access sensitive information.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132164",
+        "publisher": "NVD",
+        "title": "CVE-2026-132164: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to a server-side request…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132164",
+      "ssrf",
+      "langflow"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132164"
+    ],
+    "affected": [
+      "Langflow 1.0.0 to 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132164: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to a server-side request…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132164",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Upgrade Langflow to a version newer than 1.13.1 or restrict network access to sensitive internal endpoints.",
+    "severity_note": "Disclosed vulnerability with CVSS 8.6 and no reported real-world exploitation",
+    "cvss": 8.6
+  },
+  {
+    "id": "AIR-2026-2746",
+    "slug": "booking-com-warns-of-third-party-breach-exposing-id-data",
+    "title": "Booking.com warns of third-party breach exposing ID data",
+    "summary": "Booking.com issued warnings regarding a data breach at a third-party identity verification service provider. The incident exposed sensitive personal information, including identification document data.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Booking.com"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data",
+        "publisher": "BleepingComputer",
+        "title": "Booking.com warns of third-party breach exposing ID verification data",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "third-party"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Booking.com warns of third-party breach exposing ID verification data",
+        "source_url": "https://bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world data breach exposing personal identification information.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2745",
+    "slug": "cve-2026-141272-ibm-langflow-oss-denial-of-service-flaw",
+    "title": "CVE-2026-141272: IBM Langflow OSS Denial of Service Flaw",
+    "summary": "IBM Langflow OSS 1.0.0 through 1.13.4 allows remote authenticated attackers to cause a denial of service via improperly handled compressed data. No exploitation in the wild has been reported.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141272",
+        "publisher": "NVD",
+        "title": "CVE-2026-141272: IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to cause a denial of service due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-141272",
+      "dos"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-141272"
+    ],
+    "affected": [
+      "1.0.0 through 1.13.4"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-141272: IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to cause a denial of service due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141272",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a vendor advisory, CVSS 6.5, no exploitation confirmed.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2744",
+    "slug": "cve-2026-133425-ibm-langflow-oss-session-invalidation-flaw",
+    "title": "CVE-2026-133425: IBM Langflow OSS Session Invalidation Flaw",
+    "summary": "IBM Langflow OSS 1.0.0 through 1.13.2 fails to invalidate sessions after logout, potentially allowing authenticated users to impersonate others. No exploitation in the wild has been reported.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133425",
+        "publisher": "NVD",
+        "title": "CVE-2026-133425: IBM Langflow OSS 1.0.0 through 1.13.2 does not invalidate a session after a logout which could allow an authenticated user to…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-133425",
+      "session-management"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-133425"
+    ],
+    "affected": [
+      "1.0.0 through 1.13.2"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-133425: IBM Langflow OSS 1.0.0 through 1.13.2 does not invalidate a session after a logout which could allow an authenticated user to…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133425",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a vendor advisory, CVSS 4.8, no exploitation confirmed.",
+    "cvss": 4.8
+  },
+  {
+    "id": "AIR-2026-2743",
+    "slug": "cve-2026-132178-ibm-langflow-oss-arbitrary-code-execution",
+    "title": "CVE-2026-132178: IBM Langflow OSS Arbitrary Code Execution",
+    "summary": "IBM Langflow OSS 1.0.0 through 1.13.1 allows remote authenticated attackers to execute arbitrary code due to improper neutralization of special elements. No exploitation in the wild has been reported.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132178",
+        "publisher": "NVD",
+        "title": "CVE-2026-132178: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132178",
+      "rce"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132178"
+    ],
+    "affected": [
+      "1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132178: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132178",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a vendor advisory, CVSS 7.5, no exploitation confirmed.",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2742",
+    "slug": "cve-2026-128873-ibm-langflow-oss-server-side-request-forgery",
+    "title": "CVE-2026-128873: IBM Langflow OSS Server-Side Request Forgery",
+    "summary": "IBM Langflow OSS 1.0.0 through 1.13.1 contains a server-side request forgery vulnerability that permits remote authenticated attackers to obtain sensitive information. No exploitation in the wild has been reported.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128873",
+        "publisher": "NVD",
+        "title": "CVE-2026-128873: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to a…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-128873",
+      "ssrf"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-128873"
+    ],
+    "affected": [
+      "1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-128873: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to a…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128873",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a vendor advisory, CVSS 8.3, no exploitation confirmed.",
+    "cvss": 8.3
+  },
+  {
+    "id": "AIR-2026-2741",
+    "slug": "cve-2026-137605-ibm-langflow-oss-server-side-request-forgery",
+    "title": "CVE-2026-137605: IBM Langflow OSS Server-Side Request Forgery",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.3 contain a server-side request forgery (SSRF) vulnerability. No exploitation in the wild has been confirmed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137605",
+        "publisher": "NVD",
+        "title": "CVE-2026-137605: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to a…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-137605",
+      "ssrf"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-137605"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-137605: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to a…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137605",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a medium CVSS rating and no exploitation reported.",
+    "cvss": 4.3
+  },
+  {
+    "id": "AIR-2026-2740",
+    "slug": "cve-2026-132170-ibm-langflow-oss-information-disclosure",
+    "title": "CVE-2026-132170: IBM Langflow OSS Information Disclosure",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.1 allow a remote authenticated attacker to obtain sensitive information due to X-Forwarded-Prefix validation issues. No exploitation in the wild has been confirmed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132170",
+        "publisher": "NVD",
+        "title": "CVE-2026-132170: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132170",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132170"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132170: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132170",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a high CVSS rating and no exploitation reported.",
+    "cvss": 8.1
+  },
+  {
+    "id": "AIR-2026-2739",
+    "slug": "cve-2026-132158-ibm-langflow-oss-arbitrary-code-execution",
+    "title": "CVE-2026-132158: IBM Langflow OSS Arbitrary Code Execution",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.1 allow a remote authenticated attacker to execute arbitrary code via improper OS command neutralization. No exploitation in the wild has been confirmed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132158",
+        "publisher": "NVD",
+        "title": "CVE-2026-132158: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132158",
+      "rce"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132158"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132158: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132158",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a high CVSS rating and no exploitation reported.",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2738",
+    "slug": "cve-2026-141278-ibm-langflow-oss-information-disclosure",
+    "title": "CVE-2026-141278: IBM Langflow OSS Information Disclosure",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.4 allow a remote authenticated attacker to obtain sensitive information due to an exposure flaw. No exploitation in the wild has been confirmed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141278",
+        "publisher": "NVD",
+        "title": "CVE-2026-141278: IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to obtain sensitive information due to an…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-141278",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-141278"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.4"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-141278: IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to obtain sensitive information due to an…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141278",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a high CVSS rating and no exploitation reported.",
+    "cvss": 7.1
+  },
+  {
+    "id": "AIR-2026-2737",
+    "slug": "cve-2026-136203-ibm-langflow-oss-sensitive-information-discl",
+    "title": "CVE-2026-136203: IBM Langflow OSS Sensitive Information Disclosure",
+    "summary": "IBM Langflow OSS versions 1.0.0 through 1.13.3 allow a remote authenticated attacker to obtain sensitive information due to an exposure flaw. No exploitation in the wild has been confirmed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136203",
+        "publisher": "NVD",
+        "title": "CVE-2026-136203: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to an…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-136203",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-136203"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-136203: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to an…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136203",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a medium CVSS rating and no exploitation reported.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2736",
+    "slug": "cve-2026-132195-langflow-oss-paused-workflow-authorization-b",
+    "title": "CVE-2026-132195: Langflow OSS Paused Workflow Authorization Bypass",
+    "summary": "Improper authorization checks in IBM Langflow OSS permit remote authenticated attackers to bypass security restrictions when resuming paused workflows. The issue affects versions 1.0.0 through 1.13.1.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132195",
+        "publisher": "NVD",
+        "title": "CVE-2026-132195: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to bypass security restrictions due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132195",
+      "auth-bypass",
+      "langflow"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132195"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132195: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to bypass security restrictions due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132195",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Upgrade Langflow OSS beyond 1.13.1 and restrict access to workflow execution endpoints.",
+    "severity_note": "Disclosed vulnerability with no confirmed active exploitation",
+    "cvss": 2.6
+  },
+  {
+    "id": "AIR-2026-2735",
+    "slug": "cve-2026-136661-langflow-oss-credential-exposure-vulnerabili",
+    "title": "CVE-2026-136661: Langflow OSS Credential Exposure Vulnerability",
+    "summary": "IBM Langflow OSS fails to properly protect credentials from transmission to unintended destinations, allowing authenticated remote attackers to steal sensitive data. The vulnerability impacts versions 1.0.0 through 1.13.3.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "data_leak"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136661",
+        "publisher": "NVD",
+        "title": "CVE-2026-136661: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-136661",
+      "credential-leak",
+      "langflow",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-136661"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 through 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-136661: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136661",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Upgrade Langflow OSS past version 1.13.3 and inspect credential destinations in active pipelines.",
+    "severity_note": "Disclosed vulnerability with no confirmed active exploitation",
+    "cvss": 7.7
+  },
+  {
+    "id": "AIR-2026-2734",
+    "slug": "cve-2026-132171-langflow-oss-ast-sandbox-bypass-code-injecti",
+    "title": "CVE-2026-132171: Langflow OSS AST Sandbox Bypass Code Injection Flaw",
+    "summary": "An AST sandbox bypass in IBM Langflow OSS enables authenticated remote attackers to execute arbitrary code via crafted input. Versions 1.0.0 through 1.13.1 are vulnerable.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132171",
+        "publisher": "NVD",
+        "title": "CVE-2026-132171: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132171",
+      "rce",
+      "langflow",
+      "sandbox-escape"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132171"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132171: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132171",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Upgrade Langflow OSS past version 1.13.1 once patched releases are verified.",
+    "severity_note": "Disclosed vulnerability with no confirmed active exploitation",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2733",
+    "slug": "cve-2026-136634-langflow-oss-kafka-client-configuration-arbi",
+    "title": "CVE-2026-136634: Langflow OSS Kafka Client Configuration Arbitrary Code Execution",
+    "summary": "Improper control of code generation during native library loading in the Kafka client configuration allows authenticated remote attackers to execute code in IBM Langflow OSS. Versions 1.0.0 through 1.13.3 are affected.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136634",
+        "publisher": "NVD",
+        "title": "CVE-2026-136634: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-136634",
+      "rce",
+      "langflow",
+      "code-injection"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-136634"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 through 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-136634: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136634",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Update Langflow OSS beyond version 1.13.3 or apply vendor-recommended configuration safeguards.",
+    "severity_note": "Disclosed vulnerability with no confirmed active exploitation",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2732",
+    "slug": "cve-2026-136636-langflow-oss-scanner-blocklist-incomplete-co",
+    "title": "CVE-2026-136636: Langflow OSS Scanner Blocklist Incomplete Code Injection Flaw",
+    "summary": "An incomplete blocklist in the code security scanner of IBM Langflow OSS enables authenticated remote attackers to execute arbitrary code. The vulnerability impacts releases 1.0.0 through 1.13.3 with a high CVSS rating.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Langflow"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136636",
+        "publisher": "NVD",
+        "title": "CVE-2026-136636: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-136636",
+      "rce",
+      "langflow",
+      "code-injection"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-136636"
+    ],
+    "affected": [
+      "Langflow OSS 1.0.0 through 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-136636: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136636",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Update Langflow OSS past version 1.13.3 or apply vendor mitigations once released.",
+    "severity_note": "Disclosed vulnerability with no confirmed active exploitation",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2731",
+    "slug": "cve-2026-132174-ibm-langflow-oss-environment-api-key-exposur",
+    "title": "CVE-2026-132174: IBM Langflow OSS environment API key exposure",
+    "summary": "An information disclosure vulnerability in IBM Langflow OSS allows authenticated remote attackers to expose server environment API keys. The issue occurs when users configure a custom base URL and enable a model without a personal API key.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132174",
+        "publisher": "NVD",
+        "title": "CVE-2026-132174: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to exposure…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132174",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132174"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132174: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to exposure…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132174",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 7.1 and no exploitation confirmed.",
+    "cvss": 7.1
+  },
+  {
+    "id": "AIR-2026-2730",
+    "slug": "cve-2026-137608-ibm-langflow-oss-code-injection-vulnerabilit",
+    "title": "CVE-2026-137608: IBM Langflow OSS code injection vulnerability",
+    "summary": "Improper neutralization of code in IBM Langflow OSS allows remote authenticated attackers to execute arbitrary code. The vulnerability relates to standard library functions resolving names to live modules.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137608",
+        "publisher": "NVD",
+        "title": "CVE-2026-137608: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-137608",
+      "code-injection"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-137608"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.3"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-137608: IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137608",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 8.8 and no exploitation confirmed.",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2729",
+    "slug": "cve-2026-132162-ibm-langflow-oss-code-execution-vulnerabilit",
+    "title": "CVE-2026-132162: IBM Langflow OSS code execution vulnerability",
+    "summary": "Improper neutralization of special elements in IBM Langflow OSS assistant process content enables remote attackers to execute arbitrary code. The flaw can be triggered when victims process hostile instructions placed in the content.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132162",
+        "publisher": "NVD",
+        "title": "CVE-2026-132162: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to place hostile instructions in the Assistant process…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132162",
+      "code-injection"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132162"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132162: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to place hostile instructions in the Assistant process…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132162",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 8.8 and no exploitation confirmed.",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2728",
+    "slug": "cve-2026-132168-ibm-langflow-oss-arbitrary-code-execution-vu",
+    "title": "CVE-2026-132168: IBM Langflow OSS arbitrary code execution vulnerability",
+    "summary": "Improper privilege management in custom component endpoints of IBM Langflow OSS allows authenticated users to execute arbitrary Python code. Attackers with a valid user account can submit malicious code executed by the server process.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132168",
+        "publisher": "NVD",
+        "title": "CVE-2026-132168: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to execute arbitrary code due to improper privilege…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132168",
+      "code-execution"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132168"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132168: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to execute arbitrary code due to improper privilege…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132168",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 8.8 and no exploitation confirmed.",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2727",
+    "slug": "cve-2026-132167-ibm-langflow-oss-authentication-bypass-vulne",
+    "title": "CVE-2026-132167: IBM Langflow OSS authentication bypass vulnerability",
+    "summary": "An improper authentication flaw in IBM Langflow OSS allows authenticated attackers to bypass authentication and gain administrative access. The vulnerability allows obtaining administrator session tokens without providing valid credentials.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132167",
+        "publisher": "NVD",
+        "title": "CVE-2026-132167: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to bypass authentication and gain administrative…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132167",
+      "authentication-bypass"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132167"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132167: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to bypass authentication and gain administrative…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132167",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 8.8 and no exploitation confirmed.",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2726",
+    "slug": "cve-2026-132193-ibm-langflow-oss-missing-authentication-work",
+    "title": "CVE-2026-132193: IBM Langflow OSS Missing Authentication Workflow Execution Vulnerability",
+    "summary": "IBM Langflow OSS features missing authentication on webhook endpoints, allowing unauthenticated remote attackers to trigger unauthorized workflow actions. Attackers can leverage the privileges and stored credentials of the flow owner.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132193",
+        "publisher": "NVD",
+        "title": "CVE-2026-132193: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized workflow actions…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132193",
+      "langflow",
+      "missing-auth"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132193"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132193: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized workflow actions…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132193",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 8.1 and no exploitation reported.",
+    "cvss": 8.1
+  },
+  {
+    "id": "AIR-2026-2725",
+    "slug": "cve-2026-132160-ibm-langflow-oss-arbitrary-code-execution-vu",
+    "title": "CVE-2026-132160: IBM Langflow OSS Arbitrary Code Execution Vulnerability",
+    "summary": "IBM Langflow OSS improperly enforces security restrictions in webhook endpoints, letting attackers execute arbitrary code via malicious custom components. Successful exploitation allows access to sensitive information and modification of flow configurations.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132160",
+        "publisher": "NVD",
+        "title": "CVE-2026-132160: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker to execute arbitrary code due to improper enforcement of security…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-132160",
+      "langflow",
+      "rce"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-132160"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-132160: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker to execute arbitrary code due to improper enforcement of security…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132160",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 8.8 and no exploitation reported.",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2724",
+    "slug": "cve-2026-129791-ibm-langflow-oss-authentication-bypass-vulne",
+    "title": "CVE-2026-129791: IBM Langflow OSS Authentication Bypass Vulnerability",
+    "summary": "IBM Langflow OSS allows low-privileged attackers to bypass authentication and impersonate valid users due to improper validation of trusted identity tokens. This results in unauthorized data access and potential administrative compromise.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129791",
+        "publisher": "NVD",
+        "title": "CVE-2026-129791: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a low privileged attacker to bypass authentication due to improper validation…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-129791",
+      "langflow",
+      "auth-bypass"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-129791"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-129791: IBM Langflow OSS 1.0.0 through 1.13.1 could allow a low privileged attacker to bypass authentication due to improper validation…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129791",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 8.1 and no exploitation reported.",
+    "cvss": 8.1
+  },
+  {
+    "id": "AIR-2026-2723",
+    "slug": "cve-2026-131649-ibm-langflow-oss-parser-differential-command",
+    "title": "CVE-2026-131649: IBM Langflow OSS Parser Differential Command Execution Vulnerability",
+    "summary": "IBM Langflow OSS allows an attacker with file upload and server configuration access to bypass command execution restrictions via parser differentials. Successful exploitation permits arbitrary operating system command execution.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "IBM Langflow OSS"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131649",
+        "publisher": "NVD",
+        "title": "CVE-2026-131649: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker with access to file upload and server configuration endpoints to…",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-131649",
+      "langflow",
+      "rce"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-131649"
+    ],
+    "affected": [
+      "IBM Langflow OSS 1.0.0 through 1.13.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-131649: IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker with access to file upload and server configuration endpoints to…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131649",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with CVSS 6.3 and no exploitation reported.",
+    "cvss": 6.3
+  },
+  {
+    "id": "AIR-2026-2722",
+    "slug": "cve-2026-133146-ping-identity-pingam-incomplete-list-of-disa",
+    "title": "CVE-2026-133146: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+    "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability allowing attackers to register a reserved username and gain unintended elevated access. Exploitation in the wild is confirmed by CISA KEV.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Ping Identity PingAM"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133146",
+        "publisher": "CISA",
+        "title": "CVE-2026-133146: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-133146",
+      "pingam",
+      "cisa-kev"
+    ],
+    "created_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-17T20:26:25.249Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-133146"
+    ],
+    "affected": [
+      "Ping Identity PingAM default deployments"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-133146: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133146",
+        "added_at": "2026-12-17T20:26:25.249Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploited in the wild per CISA KEV.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2721",
     "slug": "iranian-espionage-campaign-targets-academics-and-former-offi",
     "title": "Iranian espionage campaign targets academics and former officials with lookalike sites",
