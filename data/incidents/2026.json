@@ -1,5 +1,60 @@
 [
   {
+    "id": "AIR-2026-2718",
+    "slug": "canada-s-alberta-province-government-struck-by-cyberattack-e",
+    "title": "Canada’s Alberta Province Government Struck by Cyberattack Exposing Citizen Data",
+    "summary": "A cyberattack on the government of Canada’s Alberta province exposed personal information belonging to over five million residents. Officials warned affected citizens following the confirmed breach.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-16",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://therecord.media/canada-alberta-cyberattack-data",
+        "publisher": "The Record",
+        "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 1,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "ransomware",
+      "alberta"
+    ],
+    "created_at": "2026-12-17T18:13:37.264Z",
+    "updated_at": "2026-12-17T18:13:37.264Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+        "source_url": "https://therecord.media/canada-alberta-cyberattack-data",
+        "added_at": "2026-12-17T18:13:37.264Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world PII breach affecting millions of citizens.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2717",
     "slug": "cve-2026-154864-missing-authorization-vulnerability-in-berri",
     "title": "CVE-2026-154864: Missing authorization vulnerability in BerriAI LiteLLM",
@@ -551,9 +606,15 @@
         "publisher": "trust.barracuda.com",
         "title": "Barracuda ESG exploited zero-day: log injection to root, CVSS 9.2",
         "published_at": "2026-12-17"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-151754",
+        "publisher": "CISA",
+        "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
+        "published_at": "2026-12-17"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -562,15 +623,19 @@
       "log-injection",
       "privilege-escalation",
       "barracuda",
-      "cve"
+      "cve",
+      "CVE-2026-151754",
+      "cisa-kev"
     ],
     "created_at": "2026-12-17T10:51:27.533Z",
-    "updated_at": "2026-12-17T10:51:27.533Z",
+    "updated_at": "2026-12-17T18:13:37.264Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
-    "patch_status": "unknown",
-    "cve_ids": [],
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-151754"
+    ],
     "affected": [],
     "fixed_in": [],
     "timeline": [
@@ -579,6 +644,12 @@
         "title": "Barracuda ESG exploited zero-day: log injection to root, CVSS 9.2",
         "source_url": "https://trust.barracuda.com/security/cve-2026-151754",
         "added_at": "2026-12-17T10:51:27.533Z"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-151754",
+        "added_at": "2026-12-17T18:13:37.264Z"
       }
     ],
     "action": "",
@@ -783,24 +854,34 @@
         "publisher": "The Hacker News",
         "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
         "published_at": "2026-12-17"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-154269",
+        "publisher": "CISA",
+        "title": "CVE-2026-154269: Drupal Core — Drupal Core Missing Authorization Vulnerability",
+        "published_at": "2026-12-17"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
     "tags": [
       "drupal",
       "json:api",
-      "active-exploitation"
+      "active-exploitation",
+      "CVE-2026-154269",
+      "cisa-kev"
     ],
     "created_at": "2026-12-17T07:21:44.409Z",
-    "updated_at": "2026-12-17T07:21:44.409Z",
+    "updated_at": "2026-12-17T18:13:37.264Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
     "patch_status": "patched",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-154269"
+    ],
     "affected": [
       "Drupal core"
     ],
@@ -813,6 +894,12 @@
         "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
         "source_url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
         "added_at": "2026-12-17T07:21:44.409Z"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-154269",
+        "added_at": "2026-12-17T18:13:37.264Z"
       }
     ],
     "action": "Update Drupal to the latest patched version immediately.",
