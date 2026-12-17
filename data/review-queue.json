@@ -1,5 +1,65 @@
 [
   {
+    "id": "AIR-2026-2719",
+    "slug": "research-details-prompt-injection-embedded-in-mcp-servers-an",
+    "title": "Research details prompt injection embedded in MCP servers and repository comments",
+    "summary": "Researchers analyzed thousands of GitHub comments and MCP servers to identify prompt injection techniques used to deliver shell installers and deceptive instructions. The report highlights how untrusted content in agent tool pipelines can compromise developer workflows.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack",
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Model Context Protocol"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://kosem.ai/blog/prompt-injection-as-a-distribution-channel",
+        "publisher": "kosem.ai",
+        "title": "Prompt Injection as a Distribution Channel",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.7,
+    "status": "review",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "mcp",
+      "agent-hijack",
+      "supply-chain"
+    ],
+    "created_at": "2026-12-17T18:21:40.851Z",
+    "updated_at": "2026-12-17T18:21:40.851Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Prompt Injection as a Distribution Channel",
+        "source_url": "https://kosem.ai/blog/prompt-injection-as-a-distribution-channel",
+        "added_at": "2026-12-17T18:21:40.851Z"
+      }
+    ],
+    "action": "Sanitize and validate third-party MCP server responses and repository inputs before passing them to AI coding agents.",
+    "severity_note": "Demonstrated attack technique and ecosystem study without specific vendor vulnerability disclosure or confirmed real-world loss",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2629",
     "slug": "medical-imaging-giant-radnet-discloses-multiple-cybersecurit",
     "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
