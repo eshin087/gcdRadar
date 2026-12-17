@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2720",
+    "slug": "userway-accessibility-widget-javascript-modified-with-malici",
+    "title": "UserWay Accessibility Widget JavaScript Modified with Malicious Dependency",
+    "summary": "On December 17, 2026 a malicious change was found in the main JavaScript file of the UserWay accessibility widget served from its CDN. The alteration adds an attacker‑controlled dependency that could affect any site loading the widget.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "UserWay Accessibility Widget"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised",
+        "publisher": "blog.report-uri.com",
+        "title": "Magecart Supply Chain Attack: UserWay Accessibility Widget Compromised",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "magecart",
+      "supply-chain",
+      "javascript",
+      "userway",
+      "malicious-modification"
+    ],
+    "created_at": "2026-12-17T19:06:34.703Z",
+    "updated_at": "2026-12-17T19:06:34.703Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Magecart Supply Chain Attack: UserWay Accessibility Widget Compromised",
+        "source_url": "https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised",
+        "added_at": "2026-12-17T19:06:34.703Z"
+      }
+    ],
+    "action": "Remove or replace the compromised UserWay widget and audit sites for malicious code",
+    "severity_note": "No confirmed exploitation; malicious modification discovered, classified as research-level",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2718",
     "slug": "canada-s-alberta-province-government-struck-by-cyberattack-e",
     "title": "Canada’s Alberta Province Government Struck by Cyberattack Exposing Citizen Data",
