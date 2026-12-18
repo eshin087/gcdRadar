@@ -1,5 +1,121 @@
 [
   {
+    "id": "AIR-2026-2794",
+    "slug": "polish-energy-firms-orlen-and-tauron-report-disruptive-cyber",
+    "title": "Polish energy firms Orlen and Tauron report disruptive cyberattacks and possible data breach",
+    "summary": "Polish energy companies Orlen and Tauron reported cyberattacks, with Orlen experiencing widespread service disruptions and Tauron investigating a possible data breach. Both firms warned of potential operational impacts.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+        "publisher": "The Record",
+        "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "orlen",
+      "tauron",
+      "cyberattack",
+      "service-disruption"
+    ],
+    "created_at": "2026-12-18T15:37:07.153Z",
+    "updated_at": "2026-12-18T15:37:07.153Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+        "source_url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+        "added_at": "2026-12-18T15:37:07.153Z"
+      }
+    ],
+    "action": "Investigate the attack vectors and remediate affected systems",
+    "severity_note": "Disruptive attack caused service outages at Orlen",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2793",
+    "slug": "british-tax-agency-hmrc-data-breach-affecting-8-5-million-af",
+    "title": "British tax agency HMRC data breach affecting 8.5 million after unpatched WebLogic CVE-2017-10271",
+    "summary": "HMRC suffered a data breach affecting 8.5 million individuals after failing to patch the Oracle WebLogic CVE‑2017‑10271 vulnerability. The UK Information Commissioner's Office reprimanded the agency for the lapse.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Oracle WebLogic Server"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+        "publisher": "The Record",
+        "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2017-10271",
+      "weblogic",
+      "hmrc",
+      "data-breach"
+    ],
+    "created_at": "2026-12-18T15:37:07.153Z",
+    "updated_at": "2026-12-18T15:37:07.153Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [
+      "CVE-2017-10271"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+        "source_url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+        "added_at": "2026-12-18T15:37:07.153Z"
+      }
+    ],
+    "action": "Notify affected individuals and regulators, and apply patches to the vulnerable WebLogic server",
+    "severity_note": "Data of 8.5 million individuals stolen",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2792",
     "slug": "fbi-warns-of-fake-cita-lab-front-used-in-north-korean-malwar",
     "title": "FBI warns of fake CITA Lab front used in North Korean malware attacks",
