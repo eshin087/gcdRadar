@@ -1,5 +1,67 @@
 [
   {
+    "id": "AIR-2026-2787",
+    "slug": "apache-traffic-server-patches-multiple-vulnerabilities-inclu",
+    "title": "Apache Traffic Server Patches Multiple Vulnerabilities Including Critical Request Smuggling Flaws",
+    "summary": "The Apache Software Foundation addressed 39 security vulnerabilities in Apache Traffic Server, including two request smuggling flaws rated with a maximum CVSS score. Updates have been released in versions 9.2.17 and 10.2.2 to mitigate the issues.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Apache Traffic Server"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+        "publisher": "The Hacker News",
+        "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "request-smuggling",
+      "apache-traffic-server",
+      "cve"
+    ],
+    "created_at": "2026-12-18T11:21:35.094Z",
+    "updated_at": "2026-12-18T11:21:35.094Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [
+      "Apache Traffic Server 10.2.x"
+    ],
+    "fixed_in": [
+      "Apache Traffic Server 9.2.17",
+      "Apache Traffic Server 10.2.2"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+        "source_url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+        "added_at": "2026-12-18T11:21:35.094Z"
+      }
+    ],
+    "action": "Update to Apache Traffic Server version 9.2.17 or 10.2.2.",
+    "severity_note": "Critical rating with official vendor patch released.",
+    "cvss": 10
+  },
+  {
     "id": "AIR-2026-2786",
     "slug": "phishing-kit-targeting-customers-of-40-us-and-uk-banks-spott",
     "title": "Phishing kit targeting customers of 40 US and UK banks spotted in live vishing campaign",
@@ -4882,9 +4944,15 @@
         "publisher": "CISA",
         "title": "CVE-2026-154269: Drupal Core — Drupal Core Missing Authorization Vulnerability",
         "published_at": "2026-12-17"
+      },
+      {
+        "url": "https://securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack",
+        "publisher": "SecurityWeek",
+        "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -4896,7 +4964,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-17T07:21:44.409Z",
-    "updated_at": "2026-12-17T18:13:37.264Z",
+    "updated_at": "2026-12-18T11:21:35.094Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
