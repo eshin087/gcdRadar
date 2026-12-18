@@ -1,5 +1,198 @@
 [
   {
+    "id": "AIR-2026-2784",
+    "slug": "cve-2026-149556-four-critical-vmware-flaws-could-enable-vm-e",
+    "title": "CVE-2026-149556: Four Critical VMware Flaws Could Enable VM Escape",
+    "summary": "Broadcom released updates addressing 13 security vulnerabilities across multiple VMware products, featuring four critical issues. One key flaw involves a heap out-of-bounds memory access in the SVGA device.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "VMware ESX",
+      "vCenter",
+      "Workstation",
+      "Fusion",
+      "Remote Console"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+        "publisher": "The Hacker News",
+        "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-149556",
+      "vmware",
+      "vm-escape",
+      "rce"
+    ],
+    "created_at": "2026-12-18T05:36:58.432Z",
+    "updated_at": "2026-12-18T05:36:58.432Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-149556"
+    ],
+    "affected": [
+      "VMware ESX",
+      "vCenter",
+      "Workstation",
+      "Fusion",
+      "Remote Console"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+        "source_url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+        "added_at": "2026-12-18T05:36:58.432Z"
+      }
+    ],
+    "action": "Update affected VMware products to the latest available patched versions.",
+    "severity_note": "Critical vulnerability with a vendor fix available.",
+    "cvss": 9.3
+  },
+  {
+    "id": "AIR-2026-2783",
+    "slug": "cve-2026-138442-critical-servicenow-ai-platform-bug-exploite",
+    "title": "CVE-2026-138442: Critical ServiceNow AI Platform Bug Exploited in Attacks",
+    "summary": "ServiceNow released patches for three flaws in its AI Platform, including a critical sandbox escape vulnerability allowing unauthenticated code execution. The vulnerability has been targeted in real-world attacks.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 3,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "ServiceNow AI Platform"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+        "publisher": "The Hacker News",
+        "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.98,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-138442",
+      "sandbox-escape",
+      "rce",
+      "servicenow"
+    ],
+    "created_at": "2026-12-18T05:36:58.432Z",
+    "updated_at": "2026-12-18T05:36:58.432Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-138442"
+    ],
+    "affected": [
+      "ServiceNow AI Platform"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+        "source_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+        "added_at": "2026-12-18T05:36:58.432Z"
+      }
+    ],
+    "action": "Update ServiceNow AI Platform instances to the latest patched version.",
+    "severity_note": "Critical vulnerability with exploitation in the wild.",
+    "cvss": 9.3
+  },
+  {
+    "id": "AIR-2026-2782",
+    "slug": "cve-2026-152654-sonicwall-warns-of-exploitation-in-sma-1000",
+    "title": "CVE-2026-152654: SonicWall Warns of Exploitation in SMA 1000 Series",
+    "summary": "SonicWall released fixes for a critical authentication bypass vulnerability in the management API of SMA 1000 Series appliances. The flaw is suspected to have been targeted in exploitation attempts.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "SonicWall SMA 1000 Series"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+        "publisher": "The Hacker News",
+        "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.98,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-152654",
+      "authentication-bypass",
+      "sonicwall"
+    ],
+    "created_at": "2026-12-18T05:36:58.432Z",
+    "updated_at": "2026-12-18T05:36:58.432Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-152654"
+    ],
+    "affected": [
+      "SonicWall SMA 1000 Series"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+        "source_url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+        "added_at": "2026-12-18T05:36:58.432Z"
+      }
+    ],
+    "action": "Apply the security updates provided by SonicWall immediately.",
+    "severity_note": "Critical vulnerability with suspected exploitation in the wild.",
+    "cvss": 9.8
+  },
+  {
     "id": "AIR-2026-2781",
     "slug": "cve-2026-116716-azure-ai-foundry-missing-authorization-flaw",
     "title": "CVE-2026-116716: Azure AI Foundry missing authorization flaw",
