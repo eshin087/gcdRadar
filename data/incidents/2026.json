@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2790",
+    "slug": "suspected-iranian-hackers-use-fake-news-sites-to-deliver-bac",
+    "title": "Suspected Iranian Hackers Use Fake News Sites to Deliver Backdoors",
+    "summary": "A suspected Iranian cyber espionage campaign targeted think-tank fellows and former officials using fake news and policy organisation websites. The malicious infrastructure delivered backdoors for both Windows and macOS.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-07-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+        "publisher": "The Hacker News",
+        "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "espionage",
+      "backdoor",
+      "watering-hole",
+      "macos",
+      "windows"
+    ],
+    "created_at": "2026-12-18T12:51:48.414Z",
+    "updated_at": "2026-12-18T12:51:48.414Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+        "source_url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+        "added_at": "2026-12-18T12:51:48.414Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world espionage campaign targeting specific individuals.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2789",
     "slug": "critical-ping-identity-vulnerability-exploited-in-attacks",
     "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
@@ -4251,9 +4308,15 @@
         "publisher": "NVD",
         "title": "CVE-2026-154864: A security vulnerability has been detected in BerriAI LiteLLM up to 1.114.0.",
         "published_at": "2026-12-17"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+        "publisher": "The Hacker News",
+        "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "seed_nvd",
@@ -4262,7 +4325,7 @@
       "missing-authorization"
     ],
     "created_at": "2026-12-17T15:58:38.621Z",
-    "updated_at": "2026-12-17T15:58:38.621Z",
+    "updated_at": "2026-12-18T12:51:48.414Z",
     "lane": "patch",
     "state": "closed",
     "closed_at": "2026-12-17",
@@ -4280,6 +4343,12 @@
         "title": "CVE-2026-154864: A security vulnerability has been detected in BerriAI LiteLLM up to 1.114.0.",
         "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154864",
         "added_at": "2026-12-17T15:58:38.621Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Project maintainers disclosed five security advisories covering proxy flaws enabling admin takeover and API key theft",
+        "source_url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+        "added_at": "2026-12-18T12:51:48.414Z"
       }
     ],
     "action": "",
