@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2789",
+    "slug": "critical-ping-identity-vulnerability-exploited-in-attacks",
+    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+    "summary": "An improper validation flaw in default self-hosted PingAM installations allowed attackers to gain elevated access. Exploitation has been confirmed in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "PingAM"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks",
+        "publisher": "SecurityWeek",
+        "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "pingam",
+      "authentication",
+      "exploitation"
+    ],
+    "created_at": "2026-12-18T11:51:33.122Z",
+    "updated_at": "2026-12-18T11:51:33.122Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+        "source_url": "https://securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks",
+        "added_at": "2026-12-18T11:51:33.122Z"
+      }
+    ],
+    "action": "Check vendor advisories and apply available patches or configuration hardening.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2788",
     "slug": "barracuda-esg-vulnerability-exploited-in-zero-day-attacks",
     "title": "Barracuda ESG vulnerability exploited in zero-day attacks",
