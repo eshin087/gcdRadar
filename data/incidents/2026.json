@@ -215,9 +215,21 @@
         "publisher": "The Hacker News",
         "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
         "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks",
+        "publisher": "SecurityWeek",
+        "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+        "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks",
+        "publisher": "BleepingComputer",
+        "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 1,
+    "source_count": 3,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -227,7 +239,7 @@
       "sonicwall"
     ],
     "created_at": "2026-12-18T05:36:58.432Z",
-    "updated_at": "2026-12-18T05:36:58.432Z",
+    "updated_at": "2026-12-18T09:22:01.785Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -3761,9 +3773,15 @@
         "publisher": "CISA",
         "title": "CVE-2026-133146: Ping Identity PingAM — Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
         "published_at": "2026-12-17"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+        "publisher": "The Hacker News",
+        "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -3773,7 +3791,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-17T20:26:25.249Z",
-    "updated_at": "2026-12-17T20:26:25.249Z",
+    "updated_at": "2026-12-18T09:22:01.785Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -4542,9 +4560,15 @@
         "publisher": "CISA",
         "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — Barracuda Email Security Gateway OS Command Injection Vulnerability",
         "published_at": "2026-12-17"
+      },
+      {
+        "url": "https://securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november",
+        "publisher": "SecurityWeek",
+        "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -4558,7 +4582,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-17T10:51:27.533Z",
-    "updated_at": "2026-12-17T18:13:37.264Z",
+    "updated_at": "2026-12-18T09:22:01.785Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -4580,6 +4604,12 @@
         "title": "Added to the CISA KEV catalog (exploitation confirmed)",
         "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-151754",
         "added_at": "2026-12-17T18:13:37.264Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Attackers exploited CVE-2026-151754 to delete logs and plant persistent files on appliances",
+        "source_url": "https://securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november",
+        "added_at": "2026-12-18T09:22:01.785Z"
       }
     ],
     "action": "",
