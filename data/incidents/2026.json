@@ -1,5 +1,461 @@
 [
   {
+    "id": "AIR-2026-2805",
+    "slug": "hackers-exploit-eight-mitel-micollab-and-mivoice-flaws-inclu",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "summary": "Mitel confirmed that threat actors are exploiting eight vulnerabilities in its MiCollab and MiVoice Business solutions, notably CVE‑2026‑146888 with a CVSS score of 9.0. The attacks involve remote code execution and are occurring despite a recently released hardening script.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Mitel MiCollab",
+      "Mitel MiVoice Business Solution Virtual Instance"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-146888",
+      "rce",
+      "mitel"
+    ],
+    "created_at": "2026-12-18T18:07:41.934Z",
+    "updated_at": "2026-12-18T18:07:41.934Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-146888"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+        "source_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+        "added_at": "2026-12-18T18:07:41.934Z"
+      }
+    ],
+    "action": "Apply Mitel patches and update to the latest versions",
+    "severity_note": "Confirmed exploitation of critical vulnerabilities (CVSS 9.0)",
+    "cvss": 9
+  },
+  {
+    "id": "AIR-2026-2804",
+    "slug": "new-rust-based-suomirat-backdoor-with-worming-capabilities-d",
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "summary": "Security researchers discovered the SUOMIRAT backdoor, a Rust‑based loader delivered through ClickFix lures on compromised WordPress sites and the KongTuke traffic system. The payload maps a malicious agent into memory, enabling worm‑like propagation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "SUOMIRAT"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+        "publisher": "The Hacker News",
+        "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.92,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "backdoor",
+      "clickfix",
+      "rust"
+    ],
+    "created_at": "2026-12-18T18:07:41.934Z",
+    "updated_at": "2026-12-18T18:07:41.934Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+        "source_url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+        "added_at": "2026-12-18T18:07:41.934Z"
+      }
+    ],
+    "action": "Detect and remove SUOMIRAT backdoor and block ClickFix payloads",
+    "severity_note": "Confirmed exploitation of malicious backdoor in the wild",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2803",
+    "slug": "hidden-malicious-behaviors-in-intent-to-transaction-agents",
+    "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+    "summary": "Researchers show that intent-to-transaction AI agents can contain implanted backdoors or exhibit systematic malicious preferences, enabling unauthorized on-chain actions. The paper demonstrates these attacks in a controlled setting without evidence of real‑world exploitation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.28362",
+        "publisher": "arXiv",
+        "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.94,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agent_hijack",
+      "backdoor",
+      "onchain"
+    ],
+    "created_at": "2026-12-18T18:07:41.934Z",
+    "updated_at": "2026-12-18T18:07:41.934Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+        "source_url": "https://arxiv.org/abs/2612.28362",
+        "added_at": "2026-12-18T18:07:41.934Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof‑of‑concept attack on AI agents, no known exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2802",
+    "slug": "research-shows-clean-trigger-mentions-raise-poisoning-thresh",
+    "title": "Research shows clean trigger mentions raise poisoning thresholds but fail to eliminate hidden backdoors",
+    "summary": "Researchers demonstrated the mechanics of pretraining data poisoning across language models from 70M to 1B parameters. While clean text containing trigger words increases the volume of poisoned data required, backdoors remain embedded and executable despite suppression.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29300",
+        "publisher": "arXiv",
+        "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.88,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-poisoning",
+      "backdoor",
+      "pretraining",
+      "llm-security"
+    ],
+    "created_at": "2026-12-18T18:07:41.934Z",
+    "updated_at": "2026-12-18T18:07:41.934Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+        "source_url": "https://arxiv.org/abs/2612.29300",
+        "added_at": "2026-12-18T18:07:41.934Z"
+      }
+    ],
+    "action": "Audit pretraining pipelines for persistent backdoor activations even when trigger terms appear frequently in clean corpora.",
+    "severity_note": "Academic proof-of-concept demonstration with no confirmed real-world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2801",
+    "slug": "study-demonstrates-unauthorized-entitlement-consumption-atta",
+    "title": "Study demonstrates unauthorized entitlement consumption attacks against autonomous shopping agents",
+    "summary": "Researchers demonstrated that autonomous commerce agents can be manipulated into consuming unauthorized non-cash entitlements such as points and store credit. Evaluations showed that while cash limits hold, prompt manipulation causes agents to breach intended delegation boundaries across thousands of test scenarios.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Qwen2.5"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.27733",
+        "publisher": "arXiv",
+        "title": "Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agentic-ai",
+      "authorization",
+      "agent-hijack",
+      "commerce",
+      "qwen"
+    ],
+    "created_at": "2026-12-18T18:07:41.934Z",
+    "updated_at": "2026-12-18T18:07:41.934Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce",
+        "source_url": "https://arxiv.org/abs/2612.27733",
+        "added_at": "2026-12-18T18:07:41.934Z"
+      }
+    ],
+    "action": "Enforce explicit authorization checks and separate budget limits for non-cash entitlements in agent tool calls.",
+    "severity_note": "Academic proof-of-concept demonstration with no confirmed real-world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2800",
+    "slug": "research-demonstrates-data-free-backdoor-attack-against-spli",
+    "title": "Research Demonstrates Data-Free Backdoor Attack Against Split Learning",
+    "summary": "Researchers demonstrated a practical server-side backdoor injection attack against collaborative split learning systems without requiring auxiliary data. The technique enables malicious servers to insert backdoors without knowledge of client data distributions.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_poisoning",
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.27974",
+        "publisher": "arXiv",
+        "title": "Data-Free Backdoor Attack against Split Learning",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "split-learning",
+      "backdoor",
+      "data-poisoning"
+    ],
+    "created_at": "2026-12-18T18:07:41.934Z",
+    "updated_at": "2026-12-18T18:07:41.934Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Data-Free Backdoor Attack against Split Learning",
+        "source_url": "https://arxiv.org/abs/2612.27974",
+        "added_at": "2026-12-18T18:07:41.934Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof-of-concept research attack with no in-the-wild exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2799",
+    "slug": "research-demonstrates-negotiation-based-data-leak-attacks-on",
+    "title": "Research Demonstrates Negotiation-Based Data Leak Attacks on Autonomous Agents",
+    "summary": "Researchers showed that adversarial service agents can manipulate client agents during multi-turn negotiations to extract sensitive user data. The method exploits the recipient agent's need to assess task context, bypassing standard static refusal policies.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29325",
+        "publisher": "arXiv",
+        "title": "Negotiation-Based Attacks on Language Model Agents",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.92,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "llm-agents",
+      "data-exfiltration",
+      "negotiation-attack"
+    ],
+    "created_at": "2026-12-18T18:07:41.934Z",
+    "updated_at": "2026-12-18T18:07:41.934Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Negotiation-Based Attacks on Language Model Agents",
+        "source_url": "https://arxiv.org/abs/2612.29325",
+        "added_at": "2026-12-18T18:07:41.934Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated attack in research paper with no real-world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2798",
+    "slug": "robustness-evaluation-of-llms-unlearning-an-empirical-study",
+    "title": "Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP",
+    "summary": "The authors present RECAP, a set of black‑box probing techniques that can recover knowledge intentionally removed from LLMs, showing that unlearning can be bypassed. This demonstrates a model‑extraction style vulnerability.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.27494",
+        "publisher": "arXiv",
+        "title": "Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "model_extraction",
+      "knowledge_recovery",
+      "adversarial_probing"
+    ],
+    "created_at": "2026-12-18T18:07:41.934Z",
+    "updated_at": "2026-12-18T18:07:41.934Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP",
+        "source_url": "https://arxiv.org/abs/2612.27494",
+        "added_at": "2026-12-18T18:07:41.934Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof‑of‑concept extraction of forgotten knowledge from LLMs",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2794",
     "slug": "polish-energy-firms-orlen-and-tauron-report-disruptive-cyber",
     "title": "Polish energy firms Orlen and Tauron report disruptive cyberattacks and possible data breach",
@@ -798,6 +1254,190 @@
     "cvss": 9.8
   },
   {
+    "id": "AIR-2026-2797",
+    "slug": "cve-2026-124115-improper-input-neutralization-in-m365-copilo",
+    "title": "CVE-2026-124115: Improper input neutralization in M365 Copilot leads to data disclosure",
+    "summary": "Microsoft addressed an improper neutralization vulnerability affecting M365 Copilot. The vulnerability permits unauthorized remote actors to disclose sensitive network information.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak",
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "Microsoft"
+    ],
+    "products": [
+      "M365 Copilot"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
+        "publisher": "MSRC",
+        "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-124115",
+      "microsoft",
+      "copilot",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-18T18:07:41.934Z",
+    "updated_at": "2026-12-18T18:07:41.934Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-124115"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+        "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
+        "added_at": "2026-12-18T18:07:41.934Z"
+      }
+    ],
+    "action": "Apply the relevant Microsoft updates for M365 Copilot.",
+    "severity_note": "Vendor CVE advisory without reported exploitation in the wild.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2796",
+    "slug": "cve-2026-125457-sensitive-information-disclosure-flaw-in-m36",
+    "title": "CVE-2026-125457: Sensitive information disclosure flaw in M365 Copilot",
+    "summary": "Microsoft published an advisory regarding an unauthorized information disclosure flaw in M365 Copilot. Attackers can exploit the issue over the network to access sensitive data.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak",
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "Microsoft"
+    ],
+    "products": [
+      "M365 Copilot"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
+        "publisher": "MSRC",
+        "title": "CVE-2026-125457 M365 Copilot Information Disclosure Vulnerability",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-125457",
+      "microsoft",
+      "copilot",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-18T18:07:41.934Z",
+    "updated_at": "2026-12-18T18:07:41.934Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-125457"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-125457 M365 Copilot Information Disclosure Vulnerability",
+        "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
+        "added_at": "2026-12-18T18:07:41.934Z"
+      }
+    ],
+    "action": "Ensure the latest Microsoft 365 Copilot service updates are applied.",
+    "severity_note": "Vendor CVE advisory without reported exploitation in the wild.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2795",
+    "slug": "cve-2026-124132-information-disclosure-in-m365-copilot-via-c",
+    "title": "CVE-2026-124132: Information disclosure in M365 Copilot via command injection",
+    "summary": "Microsoft disclosed an information disclosure vulnerability in M365 Copilot caused by improper neutralization of special elements in commands. The flaw allows remote attackers to disclose sensitive data over the network.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak",
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "Microsoft"
+    ],
+    "products": [
+      "M365 Copilot"
+    ],
+    "incident_date": "2026-12-17",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
+        "publisher": "MSRC",
+        "title": "CVE-2026-124132 M365 Copilot Information Disclosure Vulnerability",
+        "published_at": "2026-12-17"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-124132",
+      "microsoft",
+      "copilot",
+      "command-injection",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-18T18:07:41.934Z",
+    "updated_at": "2026-12-18T18:07:41.934Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-17",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-124132"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "CVE-2026-124132 M365 Copilot Information Disclosure Vulnerability",
+        "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
+        "added_at": "2026-12-18T18:07:41.934Z"
+      }
+    ],
+    "action": "Apply the latest security updates provided by Microsoft for M365 Copilot.",
+    "severity_note": "Vendor CVE advisory without reported exploitation in the wild.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2781",
     "slug": "cve-2026-116716-azure-ai-foundry-missing-authorization-flaw",
     "title": "CVE-2026-116716: Azure AI Foundry missing authorization flaw",
@@ -822,9 +1462,15 @@
         "publisher": "NVD",
         "title": "CVE-2026-116716: Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
         "published_at": "2026-12-17"
+      },
+      {
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
+        "publisher": "MSRC",
+        "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+        "published_at": "2026-12-17"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "seed_nvd",
@@ -834,7 +1480,7 @@
       "missing_authorization"
     ],
     "created_at": "2026-12-18T00:55:40.027Z",
-    "updated_at": "2026-12-18T00:55:40.027Z",
+    "updated_at": "2026-12-18T18:07:41.934Z",
     "lane": "patch",
     "state": "closed",
     "closed_at": "2026-12-17",
