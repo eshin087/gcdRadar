@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2806",
+    "slug": "1password-browser-extension-side-channel-vulnerability-leaks",
+    "title": "1Password browser extension side-channel vulnerability leaks vault data",
+    "summary": "A side-channel vulnerability in the 1Password browser extension allows any visited website to access sensitive user data while the vault is unlocked. The issue affects default configurations and exposes details such as email addresses and credit card information.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "1Password browser extension"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site",
+        "publisher": "BleepingComputer",
+        "title": "Side-channel attack could leak 1Password vault data to any site",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "side-channel",
+      "browser-extension",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-18T20:22:02.223Z",
+    "updated_at": "2026-12-18T20:22:02.223Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Side-channel attack could leak 1Password vault data to any site",
+        "source_url": "https://bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site",
+        "added_at": "2026-12-18T20:22:02.223Z"
+      }
+    ],
+    "action": "Check for updates to the 1Password browser extension.",
+    "severity_note": "Disclosed vulnerability with no confirmed exploitation in the wild stated.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2805",
     "slug": "hackers-exploit-eight-mitel-micollab-and-mivoice-flaws-inclu",
     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
@@ -478,9 +535,15 @@
         "publisher": "The Record",
         "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
         "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales",
+        "publisher": "BleepingComputer",
+        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.85,
     "status": "published",
     "origin": "news",
@@ -491,7 +554,7 @@
       "service-disruption"
     ],
     "created_at": "2026-12-18T15:37:07.153Z",
-    "updated_at": "2026-12-18T15:37:07.153Z",
+    "updated_at": "2026-12-18T20:22:02.223Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
