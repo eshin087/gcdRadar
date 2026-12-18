@@ -12325,7 +12325,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-11T17:36:52.242Z",
-    "updated_at": "2026-12-15T13:21:44.282Z",
+    "updated_at": "2026-12-18T17:51:59.477Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -12333,8 +12333,22 @@
     "cve_ids": [
       "CVE-2026-140097"
     ],
-    "affected": [],
-    "fixed_in": [],
+    "affected": [
+      "vite >= 8.3.0, < 8.3.7",
+      "vite >= 8.2.0, < 8.2.5",
+      "vite >= 8.0.0, < 8.1.7",
+      "vite >= 7.0.0, < 7.3.8",
+      "vite >= 4.0.0, < 6.4.6",
+      "vite-plus < 1.5.1"
+    ],
+    "fixed_in": [
+      "vite 8.3.7",
+      "vite 8.2.5",
+      "vite 8.1.7",
+      "vite 7.3.8",
+      "vite 6.4.6",
+      "vite-plus 1.5.1"
+    ],
     "timeline": [
       {
         "date": "2026-12-11",
