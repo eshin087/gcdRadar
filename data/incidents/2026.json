@@ -1,5 +1,61 @@
 [
   {
+    "id": "AIR-2026-2792",
+    "slug": "fbi-warns-of-fake-cita-lab-front-used-in-north-korean-malwar",
+    "title": "FBI warns of fake CITA Lab front used in North Korean malware attacks",
+    "summary": "The FBI warned that North Korean hackers have operated a fake company named CITA Lab to lure targets into fraudulent interviews. These interviews installed malware via malicious code review tests.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+        "publisher": "The Record",
+        "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "tradertraitor",
+      "northkorea",
+      "malware",
+      "fbi"
+    ],
+    "created_at": "2026-12-18T14:36:54.139Z",
+    "updated_at": "2026-12-18T14:36:54.139Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+        "source_url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+        "added_at": "2026-12-18T14:36:54.139Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed targeted malware distribution campaign.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2791",
     "slug": "microsoft-security-scan-triggered-major-azure-outage",
     "title": "Microsoft Security Scan Triggered Major Azure Outage",
@@ -374,9 +430,15 @@
         "publisher": "BleepingComputer",
         "title": "1password links November security breach to fake job interview",
         "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://securityweek.com/fake-job-interview-led-to-1password-data-breach",
+        "publisher": "SecurityWeek",
+        "title": "Fake Job Interview Led to 1Password Data Breach",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -388,7 +450,7 @@
       "supply-chain"
     ],
     "created_at": "2026-12-18T08:21:32.982Z",
-    "updated_at": "2026-12-18T08:21:32.982Z",
+    "updated_at": "2026-12-18T14:36:54.139Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -402,6 +464,12 @@
         "title": "1password links November security breach to fake job interview",
         "source_url": "https://bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview",
         "added_at": "2026-12-18T08:21:32.982Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Investigation reveals attackers stole a developer GitHub CLI OAuth token to access data and push malicious code",
+        "source_url": "https://securityweek.com/fake-job-interview-led-to-1password-data-breach",
+        "added_at": "2026-12-18T14:36:54.139Z"
       }
     ],
     "action": "",
