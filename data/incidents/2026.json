@@ -150211,9 +150211,15 @@
         "publisher": "NVD",
         "title": "CVE-2026-5530: A flaw has been found in Ollama up to 0.18.1.",
         "published_at": "2026-04-05"
+      },
+      {
+        "url": "https://github.com/advisories/GHSA-r4wp-gg33-whwg",
+        "publisher": "GitHub Advisory Database",
+        "title": "CVE-2026-5530: Ollama Model Pull API server-side request forgery",
+        "published_at": "2026-04-05"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -150222,15 +150228,17 @@
       "ssrf"
     ],
     "created_at": "2026-10-18T10:04:21.885Z",
-    "updated_at": "2026-10-18T10:04:21.885Z",
+    "updated_at": "2026-12-18T17:36:49.686Z",
     "lane": "patch",
     "state": "closed",
     "closed_at": "2026-04-05",
-    "patch_status": "unknown",
+    "patch_status": "unpatched",
     "cve_ids": [
       "CVE-2026-5530"
     ],
-    "affected": [],
+    "affected": [
+      "github.com/ollama/ollama >= 0.18.0, <= 0.18.1"
+    ],
     "fixed_in": [],
     "timeline": [
       {
@@ -150238,6 +150246,12 @@
         "title": "CVE-2026-5530: A flaw has been found in Ollama up to 0.18.1.",
         "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5530",
         "added_at": "2026-10-18T10:04:21.885Z"
+      },
+      {
+        "date": "2026-04-05",
+        "title": "GitHub advisory published",
+        "source_url": "https://github.com/advisories/GHSA-r4wp-gg33-whwg",
+        "added_at": "2026-12-18T17:36:49.686Z"
       }
     ],
     "action": "",
