@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-2788",
+    "slug": "barracuda-esg-vulnerability-exploited-in-zero-day-attacks",
+    "title": "Barracuda ESG vulnerability exploited in zero-day attacks",
+    "summary": "Barracuda Networks patched an Email Security Gateway vulnerability actively exploited in command injection zero-day attacks. Users should apply the available updates immediately.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Barracuda Email Security Gateway"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks",
+        "publisher": "BleepingComputer",
+        "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "zero-day",
+      "command-injection",
+      "barracuda"
+    ],
+    "created_at": "2026-12-18T11:36:59.329Z",
+    "updated_at": "2026-12-18T11:36:59.329Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [
+      "Barracuda Email Security Gateway"
+    ],
+    "fixed_in": [
+      "Latest firmware"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+        "source_url": "https://bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks",
+        "added_at": "2026-12-18T11:36:59.329Z"
+      }
+    ],
+    "action": "Update the Barracuda Email Security Gateway to the latest patched version.",
+    "severity_note": "Exploited in the wild in zero-day attacks.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2787",
     "slug": "apache-traffic-server-patches-multiple-vulnerabilities-inclu",
     "title": "Apache Traffic Server Patches Multiple Vulnerabilities Including Critical Request Smuggling Flaws",
