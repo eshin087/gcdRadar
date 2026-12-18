@@ -1,5 +1,124 @@
 [
   {
+    "id": "AIR-2026-2808",
+    "slug": "cve-2026-146879-mitel-micollab-hard-coded-credentials-vulner",
+    "title": "CVE-2026-146879: Mitel MiCollab Hard-coded Credentials Vulnerability",
+    "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability allowing unauthenticated remote access to conferencing functionality. Exploitation in the wild has been confirmed by CISA.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Mitel MiCollab"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879",
+        "publisher": "CISA",
+        "title": "CVE-2026-146879: Mitel MiCollab — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-146879",
+      "hard-coded-credentials",
+      "kev"
+    ],
+    "created_at": "2026-12-18T20:37:00.990Z",
+    "updated_at": "2026-12-18T20:37:00.990Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-146879"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "CVE-2026-146879: Mitel MiCollab — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879",
+        "added_at": "2026-12-18T20:37:00.990Z"
+      }
+    ],
+    "action": "Apply the mitigations or updates provided by Mitel.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2807",
+    "slug": "cve-2026-146859-mitel-micollab-os-command-injection-vulnerab",
+    "title": "CVE-2026-146859: Mitel MiCollab OS Command Injection Vulnerability",
+    "summary": "Mitel MiCollab contains an OS command injection vulnerability in the AWV component allowing authenticated administrative remote code execution. Exploitation in the wild has been confirmed by CISA.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Mitel MiCollab"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146859",
+        "publisher": "CISA",
+        "title": "CVE-2026-146859: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-146859",
+      "command-injection",
+      "rce",
+      "kev"
+    ],
+    "created_at": "2026-12-18T20:37:00.990Z",
+    "updated_at": "2026-12-18T20:37:00.990Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-146859"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "CVE-2026-146859: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146859",
+        "added_at": "2026-12-18T20:37:00.990Z"
+      }
+    ],
+    "action": "Apply the mitigations or updates provided by Mitel.",
+    "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
+    "cvss": 7.2
+  },
+  {
     "id": "AIR-2026-2806",
     "slug": "1password-browser-extension-side-channel-vulnerability-leaks",
     "title": "1Password browser extension side-channel vulnerability leaks vault data",
@@ -82,19 +201,26 @@
         "publisher": "The Hacker News",
         "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
         "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146888",
+        "publisher": "CISA",
+        "title": "CVE-2026-146888: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
     "tags": [
       "CVE-2026-146888",
       "rce",
-      "mitel"
+      "mitel",
+      "cisa-kev"
     ],
     "created_at": "2026-12-18T18:07:41.934Z",
-    "updated_at": "2026-12-18T18:07:41.934Z",
+    "updated_at": "2026-12-18T20:37:00.990Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -110,6 +236,12 @@
         "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
         "source_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
         "added_at": "2026-12-18T18:07:41.934Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146888",
+        "added_at": "2026-12-18T20:37:00.990Z"
       }
     ],
     "action": "Apply Mitel patches and update to the latest versions",
@@ -8643,9 +8775,21 @@
         "publisher": "The Hacker News",
         "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
         "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152070",
+        "publisher": "CISA",
+        "title": "CVE-2026-152070: Acronis Acronis Backup — Acronis Backup Improper Authorization Vulnerability",
+        "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079",
+        "publisher": "CISA",
+        "title": "CVE-2026-152079: Acronis Acronis Backup — Acronis Backup OS Command Injection Vulnerability",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 2,
+    "source_count": 4,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -8653,15 +8797,19 @@
       "acronis",
       "cpanel",
       "active-exploitation",
-      "vulnerability"
+      "vulnerability",
+      "CVE-2026-152070",
+      "cisa-kev"
     ],
     "created_at": "2026-12-16T11:52:27.992Z",
-    "updated_at": "2026-12-18T07:07:45.729Z",
+    "updated_at": "2026-12-18T20:37:00.990Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
     "patch_status": "patched",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-152070"
+    ],
     "affected": [],
     "fixed_in": [
       "1.9.3.1039"
@@ -8678,6 +8826,18 @@
         "title": "Vendor releases build 1.9.3.1039 to fix two high-severity privilege escalation flaws in the cPanel plugin",
         "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
         "added_at": "2026-12-18T07:07:45.729Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152070",
+        "added_at": "2026-12-18T20:37:00.990Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079",
+        "added_at": "2026-12-18T20:37:00.990Z"
       }
     ],
     "action": "Update the Acronis Backup plugin for cPanel to version 1.9.3.1039 immediately.",
@@ -11741,24 +11901,58 @@
         "publisher": "The Hacker News",
         "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
         "published_at": "2026-12-14"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155112",
+        "publisher": "CISA",
+        "title": "CVE-2026-155112: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+        "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146857",
+        "publisher": "CISA",
+        "title": "CVE-2026-146857: Mitel MiCollab — Mitel MiCollab SQL Injection Vulnerability",
+        "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146868",
+        "publisher": "CISA",
+        "title": "CVE-2026-146868: Mitel MiCollab and MiVoice — Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+        "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155117",
+        "publisher": "CISA",
+        "title": "CVE-2026-155117: Mitel MiCollab — Mitel MiCollab Untrusted Search Path Vulnerability",
+        "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155111",
+        "publisher": "CISA",
+        "title": "CVE-2026-155111: Mitel MiCollab — Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 1,
+    "source_count": 6,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
     "tags": [
       "micollab",
       "mitel",
-      "active-exploitation"
+      "active-exploitation",
+      "CVE-2026-155112",
+      "cisa-kev"
     ],
     "created_at": "2026-12-14T08:56:01.193Z",
-    "updated_at": "2026-12-14T08:56:01.193Z",
+    "updated_at": "2026-12-18T20:37:00.990Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
-    "patch_status": "unpatched",
-    "cve_ids": [],
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-155112"
+    ],
     "affected": [],
     "fixed_in": [],
     "timeline": [
@@ -11767,11 +11961,41 @@
         "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
         "source_url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
         "added_at": "2026-12-14T08:56:01.193Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155112",
+        "added_at": "2026-12-18T20:37:00.990Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146857",
+        "added_at": "2026-12-18T20:37:00.990Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146868",
+        "added_at": "2026-12-18T20:37:00.990Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155117",
+        "added_at": "2026-12-18T20:37:00.990Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155111",
+        "added_at": "2026-12-18T20:37:00.990Z"
       }
     ],
     "action": "Apply the updated hardening script and restrict access from untrusted networks.",
     "severity_note": "Confirmed exploitation in the wild.",
-    "cvss": null
+    "cvss": 8.8
   },
   {
     "id": "AIR-2026-2614",
