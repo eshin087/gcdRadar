@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2791",
+    "slug": "microsoft-security-scan-triggered-major-azure-outage",
+    "title": "Microsoft Security Scan Triggered Major Azure Outage",
+    "summary": "An internal security scan triggered a dormant bug in the Azure Host Agent, taking Azure Storage servers offline across multiple regions. Microsoft restored service after identifying the root cause.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Azure Storage"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://securityweek.com/microsoft-security-scan-triggered-major-azure-outage",
+        "publisher": "SecurityWeek",
+        "title": "Microsoft Security Scan Triggered Major Azure Outage",
+        "published_at": "2026-12-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "azure",
+      "outage",
+      "cloud"
+    ],
+    "created_at": "2026-12-18T13:11:21.415Z",
+    "updated_at": "2026-12-18T13:11:21.415Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "title": "Microsoft Security Scan Triggered Major Azure Outage",
+        "source_url": "https://securityweek.com/microsoft-security-scan-triggered-major-azure-outage",
+        "added_at": "2026-12-18T13:11:21.415Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world service disruption across multiple regions.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2790",
     "slug": "suspected-iranian-hackers-use-fake-news-sites-to-deliver-bac",
     "title": "Suspected Iranian Hackers Use Fake News Sites to Deliver Backdoors",
@@ -4877,9 +4934,15 @@
         "publisher": "SecurityWeek",
         "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
         "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754",
+        "publisher": "Help Net Security",
+        "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -4893,7 +4956,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-17T10:51:27.533Z",
-    "updated_at": "2026-12-18T09:22:01.785Z",
+    "updated_at": "2026-12-18T13:11:21.415Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
