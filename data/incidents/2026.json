@@ -7269,9 +7269,15 @@
         "publisher": "Help Net Security",
         "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
         "published_at": "2026-12-16"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -7282,23 +7288,31 @@
       "vulnerability"
     ],
     "created_at": "2026-12-16T11:52:27.992Z",
-    "updated_at": "2026-12-16T11:52:27.992Z",
+    "updated_at": "2026-12-18T07:07:45.729Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
-    "patch_status": "unknown",
+    "patch_status": "patched",
     "cve_ids": [],
     "affected": [],
-    "fixed_in": [],
+    "fixed_in": [
+      "1.9.3.1039"
+    ],
     "timeline": [
       {
         "date": "2026-12-16",
         "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
         "source_url": "https://helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited",
         "added_at": "2026-12-16T11:52:27.992Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Vendor releases build 1.9.3.1039 to fix two high-severity privilege escalation flaws in the cPanel plugin",
+        "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+        "added_at": "2026-12-18T07:07:45.729Z"
       }
     ],
-    "action": "Update the Acronis Backup plugin for cPanel & WHM to the latest secure version immediately.",
+    "action": "Update the Acronis Backup plugin for cPanel to version 1.9.3.1039 immediately.",
     "severity_note": "Severity 3 confirmed due to active targeted exploitation in the wild.",
     "cvss": null
   },
@@ -35670,9 +35684,15 @@
         "publisher": "Dark Reading",
         "title": "What We Missed: 1Password Breached Via GitHub Account",
         "published_at": "2026-12-03"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+        "publisher": "The Hacker News",
+        "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+        "published_at": "2026-12-18"
       }
     ],
-    "source_count": 6,
+    "source_count": 7,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -35682,10 +35702,10 @@
       "credential-compromise"
     ],
     "created_at": "2026-11-25T21:40:57.975Z",
-    "updated_at": "2026-12-18T00:02:02.835Z",
+    "updated_at": "2026-12-18T07:07:45.729Z",
     "lane": "breach",
-    "state": "closed",
-    "closed_at": "2026-12-17",
+    "state": "live",
+    "closed_at": null,
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -35708,6 +35728,12 @@
         "title": "Company confirms attacker copied customer names and emails and private repository source code.",
         "source_url": "https://helpnetsecurity.com/2026/11/26/1password-breach-github-customer-records",
         "added_at": "2026-11-26T08:51:35.682Z"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "Investigation reveals the attack started via a fake job interview resulting in a stolen developer token used to push unreviewed code",
+        "source_url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+        "added_at": "2026-12-18T07:07:45.729Z"
       }
     ],
     "action": "",
