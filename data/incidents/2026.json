@@ -1,5 +1,123 @@
 [
   {
+    "id": "AIR-2026-2814",
+    "slug": "konami-discloses-breach-impacting-up-to-2-24-million-account",
+    "title": "Konami discloses breach impacting up to 2.24 million accounts",
+    "summary": "Konami revealed that unauthorized parties accessed systems storing account data at its online store, Konami Style. The incident potentially affects up to 2.24 million records dating back to 2003.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Konami Style"
+    ],
+    "incident_date": "2026-12-19",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-19",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
+        "publisher": "BleepingComputer",
+        "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+        "published_at": "2026-12-19"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "konami"
+    ],
+    "created_at": "2026-12-19T15:41:27.325Z",
+    "updated_at": "2026-12-19T15:41:27.325Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+        "source_url": "https://bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003",
+        "added_at": "2026-12-19T15:41:27.325Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed large-scale data breach impacting user accounts.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2813",
+    "slug": "threat-actors-distribute-malware-via-fake-bug-fixes-in-ai-re",
+    "title": "Threat actors distribute malware via fake bug fixes in AI repositories",
+    "summary": "Attackers are replying to GitHub issues in prominent developer projects with tailored malicious PowerShell commands. The campaign targets repositories such as OpenAI Codex and Anthropic Claude Code to compromise users.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_phishing_social_engineering",
+      "supply_chain"
+    ],
+    "severity": 3,
+    "targets": [
+      "OpenAI",
+      "Anthropic",
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Codex",
+      "Claude Code"
+    ],
+    "incident_date": "2026-12-19",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-19",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware",
+        "publisher": "BleepingComputer",
+        "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+        "published_at": "2026-12-19"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "github",
+      "malware",
+      "powershell",
+      "social-engineering"
+    ],
+    "created_at": "2026-12-19T15:41:27.325Z",
+    "updated_at": "2026-12-19T15:41:27.325Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+        "source_url": "https://bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware",
+        "added_at": "2026-12-19T15:41:27.325Z"
+      }
+    ],
+    "action": "Avoid running untrusted commands or scripts provided in public GitHub issue comments.",
+    "severity_note": "Confirmed active malware distribution campaign via social engineering.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2812",
     "slug": "yotpo-suffers-data-breach-impacting-major-brands-like-patago",
     "title": "Yotpo suffers data breach impacting major brands like Patagonia and Kmart",
