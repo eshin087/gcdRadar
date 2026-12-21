@@ -1,5 +1,343 @@
 [
   {
+    "id": "AIR-2026-2825",
+    "slug": "dormant-agent-cross-agent-manipulation-in-multi-agent-system",
+    "title": "Dormant Agent: Cross-Agent Manipulation in Multi-Agent Systems via Emotion Steering",
+    "summary": "Researchers demonstrated an attack technique targeting vision-language multi-agent workflows using cross-agent emotion steering. The method manipulates unmodified downstream agents through inter-agent communication channels to trigger unauthorized target behaviors.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.30602",
+        "publisher": "arXiv",
+        "title": "Dormant Agent: Stealthy Cross-Agent Attacks in VLM-Based Multi-Agent Systems via Emotion Steering",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.88,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "multi-agent",
+      "vlm",
+      "agent-hijack",
+      "adversarial"
+    ],
+    "created_at": "2026-12-21T06:52:03.212Z",
+    "updated_at": "2026-12-21T06:52:03.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "Dormant Agent: Stealthy Cross-Agent Attacks in VLM-Based Multi-Agent Systems via Emotion Steering",
+        "source_url": "https://arxiv.org/abs/2612.30602",
+        "added_at": "2026-12-21T06:52:03.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated proof-of-concept attack in an academic setting with no real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2824",
+    "slug": "one-calibration-many-requests-amortized-black-box-multimodal",
+    "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking",
+    "summary": "Researchers propose UniCal, an amortized black-box multimodal jailbreaking method that uses cross-model refusal coordinates. The technique enables transferring calibration from an open model to execute jailbreak attacks on closed targets without fresh target queries.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.30987",
+        "publisher": "arXiv",
+        "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "multimodal",
+      "black-box-attack"
+    ],
+    "created_at": "2026-12-21T06:52:03.212Z",
+    "updated_at": "2026-12-21T06:52:03.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+        "source_url": "https://arxiv.org/abs/2612.30987",
+        "added_at": "2026-12-21T06:52:03.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel multimodal jailbreaking attack.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2823",
+    "slug": "full-parameter-extraction-attack-on-multilayer-transformers",
+    "title": "Full Parameter Extraction Attack on Multilayer Transformers",
+    "summary": "Researchers present an end-to-end full-parameter extraction attack achieving high-precision numerical recovery on Llama-2-style decoders. The attack uses discrete token-ID inputs and observes full last-position logits.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Llama-2"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.30743",
+        "publisher": "arXiv",
+        "title": "Full Parameter Extraction on Multilayer Transformers with Discrete Token-ID Inputs",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "model-extraction",
+      "transformer",
+      "llama-2"
+    ],
+    "created_at": "2026-12-21T06:52:03.212Z",
+    "updated_at": "2026-12-21T06:52:03.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "Full Parameter Extraction on Multilayer Transformers with Discrete Token-ID Inputs",
+        "source_url": "https://arxiv.org/abs/2612.30743",
+        "added_at": "2026-12-21T06:52:03.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating model extraction with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2822",
+    "slug": "capability-preserving-payload-injection-in-open-weight-llms",
+    "title": "Capability-Preserving Payload Injection in Open-Weight LLMs",
+    "summary": "Researchers demonstrate supply-chain risks in open-weight models through trigger-dependent payload injection using LoRA fine-tuning. The study evaluates multiple training configurations and vulnerability limits.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain",
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29739",
+        "publisher": "arXiv",
+        "title": "Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "lora",
+      "trojan"
+    ],
+    "created_at": "2026-12-21T06:52:03.212Z",
+    "updated_at": "2026-12-21T06:52:03.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense",
+        "source_url": "https://arxiv.org/abs/2612.29739",
+        "added_at": "2026-12-21T06:52:03.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a proof-of-concept supply-chain vulnerability.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2821",
+    "slug": "tool-hijacking-via-indirect-prompt-injection-in-agentic-driv",
+    "title": "Tool Hijacking via Indirect Prompt Injection in Agentic Driving",
+    "summary": "A security analysis demonstrates how indirect prompt injection can manipulate agentic autonomous driving systems into inappropriate tool invocations. The paper explores environmental context manipulation affecting agent decision-making.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment",
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.29683",
+        "publisher": "arXiv",
+        "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "autonomous-driving",
+      "agent-hijack"
+    ],
+    "created_at": "2026-12-21T06:52:03.212Z",
+    "updated_at": "2026-12-21T06:52:03.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+        "source_url": "https://arxiv.org/abs/2612.29683",
+        "added_at": "2026-12-21T06:52:03.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel attack vector with no confirmed real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2820",
+    "slug": "forced-iteration-state-attack-on-retrieval-augmented-generat",
+    "title": "Forced-Iteration State Attack on Retrieval-Augmented Generation",
+    "summary": "Researchers introduce the Forced-Iteration State Attack, demonstrating how query adversaries can deplete RAG resources by preventing termination signals. The paper details the mechanism and costs associated with unmanaged iterative retrieval loops.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "other"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.30341",
+        "publisher": "arXiv",
+        "title": "Uninterrupted Retrievals: Depleting Resources in Retrieval-Augmented Generation",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rag",
+      "resource-depletion",
+      "llm"
+    ],
+    "created_at": "2026-12-21T06:52:03.212Z",
+    "updated_at": "2026-12-21T06:52:03.212Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "Uninterrupted Retrievals: Depleting Resources in Retrieval-Augmented Generation",
+        "source_url": "https://arxiv.org/abs/2612.30341",
+        "added_at": "2026-12-21T06:52:03.212Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel attack with no confirmed real-world exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2819",
     "slug": "gpuscope-browser-side-channel-attack-allows-cross-tab-spying",
     "title": "GPUScope browser side-channel attack allows cross-tab spying",
