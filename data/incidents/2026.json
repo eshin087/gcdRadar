@@ -1,5 +1,310 @@
 [
   {
+    "id": "AIR-2026-2840",
+    "slug": "cve-2026-156573-flowise-missing-authorization-chatbot-config",
+    "title": "CVE-2026-156573: Flowise missing authorization chatbot config vulnerability",
+    "summary": "Flowise through 3.1.4 contains a missing authorization vulnerability exposing system prompts and chatflow data via the public chatbot configuration endpoint. No fix information is provided.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "data_leak"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Flowise"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156573",
+        "publisher": "NVD",
+        "title": "CVE-2026-156573: Flowise through 3.1.4 contains a missing authorization vulnerability in the GET /api/v1/public-chatbotConfig/:id endpoint that…",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-156573",
+      "flowise"
+    ],
+    "created_at": "2026-12-21T16:41:31.912Z",
+    "updated_at": "2026-12-21T16:41:31.912Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-21",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-156573"
+    ],
+    "affected": [
+      "Flowise <= 3.1.4"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "CVE-2026-156573: Flowise through 3.1.4 contains a missing authorization vulnerability in the GET /api/v1/public-chatbotConfig/:id endpoint that…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156573",
+        "added_at": "2026-12-21T16:41:31.912Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with medium CVSS score and unknown patch status.",
+    "cvss": 6.9
+  },
+  {
+    "id": "AIR-2026-2839",
+    "slug": "cve-2026-156572-flowise-missing-authentication-vulnerability",
+    "title": "CVE-2026-156572: Flowise missing authentication vulnerability",
+    "summary": "Flowise through 3.1.4 contains a missing authentication vulnerability in the chat message feedback API allowing unauthenticated manipulation of feedback records. The patch status is currently unknown.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Flowise"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156572",
+        "publisher": "NVD",
+        "title": "CVE-2026-156572: Flowise through 3.1.4 contains a missing authentication vulnerability in the chat message feedback API because /api/v1/feedback…",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-156572",
+      "flowise"
+    ],
+    "created_at": "2026-12-21T16:41:31.912Z",
+    "updated_at": "2026-12-21T16:41:31.912Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-21",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-156572"
+    ],
+    "affected": [
+      "Flowise <= 3.1.4"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "CVE-2026-156572: Flowise through 3.1.4 contains a missing authentication vulnerability in the chat message feedback API because /api/v1/feedback…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156572",
+        "added_at": "2026-12-21T16:41:31.912Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with a medium CVSS score and unknown patch status.",
+    "cvss": 6.9
+  },
+  {
+    "id": "AIR-2026-2838",
+    "slug": "cve-2026-156567-langchain4j-aideepin-authorization-bypass-vu",
+    "title": "CVE-2026-156567: langchain4j-aideepin authorization bypass vulnerability",
+    "summary": "An authorization bypass vulnerability in langchain4j-aideepin before 3.34.0 allows authenticated users to execute private workflows. Upgrading to version 3.34.0 or later fixes the issue.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "langchain4j-aideepin"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156567",
+        "publisher": "NVD",
+        "title": "CVE-2026-156567: langchain4j-aideepin before 3.34.0 contains an authorization bypass vulnerability that allows authenticated users to execute…",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-156567",
+      "langchain4j-aideepin"
+    ],
+    "created_at": "2026-12-21T16:41:31.912Z",
+    "updated_at": "2026-12-21T16:41:31.912Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-21",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-156567"
+    ],
+    "affected": [
+      "langchain4j-aideepin < 3.34.0"
+    ],
+    "fixed_in": [
+      "langchain4j-aideepin 3.34.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "CVE-2026-156567: langchain4j-aideepin before 3.34.0 contains an authorization bypass vulnerability that allows authenticated users to execute…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156567",
+        "added_at": "2026-12-21T16:41:31.912Z"
+      }
+    ],
+    "action": "Upgrade to langchain4j-aideepin version 3.34.0 or later.",
+    "severity_note": "Disclosed vulnerability with a medium CVSS score and an available fix.",
+    "cvss": 6
+  },
+  {
+    "id": "AIR-2026-2837",
+    "slug": "cve-2026-156574-flowise-missing-authorization-vulnerability",
+    "title": "CVE-2026-156574: Flowise missing authorization vulnerability",
+    "summary": "Flowise through version 3.1.4 contains a missing authorization vulnerability in the NVIDIA NIM router allowing low-privileged users to manage Docker containers. No official fix release status is stated in the record.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Flowise"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156574",
+        "publisher": "NVD",
+        "title": "CVE-2026-156574: Flowise through 3.1.4 contains a missing authorization vulnerability in the NVIDIA NIM router that allows low-privileged…",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-156574",
+      "flowise"
+    ],
+    "created_at": "2026-12-21T16:41:31.912Z",
+    "updated_at": "2026-12-21T16:41:31.912Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-21",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-156574"
+    ],
+    "affected": [
+      "Flowise <= 3.1.4"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "CVE-2026-156574: Flowise through 3.1.4 contains a missing authorization vulnerability in the NVIDIA NIM router that allows low-privileged…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156574",
+        "added_at": "2026-12-21T16:41:31.912Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed high severity vulnerability with unknown patch status.",
+    "cvss": 7.2
+  },
+  {
+    "id": "AIR-2026-2836",
+    "slug": "cve-2026-156353-sglang-improper-input-validation-vulnerabili",
+    "title": "CVE-2026-156353: SGLang improper input validation vulnerability",
+    "summary": "An improper input validation vulnerability exists in SGLang up to version 1.0.0 via the video API endpoint. Upgrading to version 1.0.1 resolves the issue.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156353",
+        "publisher": "NVD",
+        "title": "CVE-2026-156353: A vulnerability was detected in sgl-project SGLang up to 1.0.0.",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-156353",
+      "sglang"
+    ],
+    "created_at": "2026-12-21T16:41:31.912Z",
+    "updated_at": "2026-12-21T16:41:31.912Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-21",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-156353"
+    ],
+    "affected": [
+      "SGLang <= 1.0.0"
+    ],
+    "fixed_in": [
+      "SGLang 1.0.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "CVE-2026-156353: A vulnerability was detected in sgl-project SGLang up to 1.0.0.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156353",
+        "added_at": "2026-12-21T16:41:31.912Z"
+      }
+    ],
+    "action": "Upgrade to SGLang 1.0.1.",
+    "severity_note": "Disclosed vulnerability with low CVSS score and a patch available.",
+    "cvss": 2.1
+  },
+  {
     "id": "AIR-2026-2835",
     "slug": "lastpass-warns-users-of-phishing-campaign-targeting-master-p",
     "title": "LastPass warns users of phishing campaign targeting master passwords",
