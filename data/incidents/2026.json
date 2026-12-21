@@ -1,5 +1,61 @@
 [
   {
+    "id": "AIR-2026-2846",
+    "slug": "yazio-data-breach-exposes-personal-data-of-26-5-million-user",
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "summary": "Calorie-tracking application Yazio suffered a data breach in an internal analytics environment that exposed personal information for over 26 million users. The breach resulted in the compromise of user data.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Yazio"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
+        "publisher": "BleepingComputer",
+        "title": "Yazio data breach exposes personal data of 26.5 million users",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data_breach",
+      "pii_exposure"
+    ],
+    "created_at": "2026-12-21T23:07:00.786Z",
+    "updated_at": "2026-12-21T23:07:00.786Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "Yazio data breach exposes personal data of 26.5 million users",
+        "source_url": "https://bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
+        "added_at": "2026-12-21T23:07:00.786Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world loss of personal data affecting millions of users",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2843",
     "slug": "silver-fox-hackers-target-belarus-with-valleyrat-via-telegra",
     "title": "Silver Fox Hackers Target Belarus With ValleyRAT via Telegram Phishing",
@@ -99474,6 +99530,126 @@
     "action": "",
     "severity_note": "",
     "cvss": 4.1
+  },
+  {
+    "id": "AIR-2026-2845",
+    "slug": "cve-2026-52001-mcp-remote-sse-bearer-token-origin-binding-cl",
+    "title": "CVE-2026-52001: mcp-remote SSE bearer-token origin binding claim requires validity review",
+    "summary": "An issue in mcp-remote versions 0.1.18 through 0.1.38 permits a remote attacker to obtain sensitive information via the SSE transport fetch wrapper. No active exploitation has been confirmed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "mcp-remote"
+    ],
+    "incident_date": "2026-09-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-09-24",
+    "sources": [
+      {
+        "url": "https://github.com/advisories/GHSA-4gh6-j99c-x6g2",
+        "publisher": "GitHub Advisory Database",
+        "title": "CVE-2026-52001: mcp-remote: SSE bearer-token origin binding claim requires validity review",
+        "published_at": "2026-09-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_ghsa",
+    "tags": [
+      "CVE-2026-52001",
+      "information_disclosure"
+    ],
+    "created_at": "2026-12-21T23:07:00.786Z",
+    "updated_at": "2026-12-21T23:07:00.786Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-09-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-52001"
+    ],
+    "affected": [
+      "mcp-remote >= 0.1.18, <= 0.1.38"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-09-24",
+        "title": "CVE-2026-52001: mcp-remote: SSE bearer-token origin binding claim requires validity review",
+        "source_url": "https://github.com/advisories/GHSA-4gh6-j99c-x6g2",
+        "added_at": "2026-12-21T23:07:00.786Z"
+      }
+    ],
+    "action": "Update mcp-remote to a fixed release.",
+    "severity_note": "Disclosed vulnerability with high rating and a patch, no exploitation confirmed",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2844",
+    "slug": "cve-2026-51995-mcp-remote-oauth-authorization-server-metadat",
+    "title": "CVE-2026-51995: mcp-remote OAuth authorization-server metadata allows blind SSRF",
+    "summary": "An issue in mcp-remote versions 0.1.32 through 0.1.38 permits a remote attacker to obtain sensitive information via metadata and utility components. No active exploitation has been reported.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "mcp-remote"
+    ],
+    "incident_date": "2026-09-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-09-24",
+    "sources": [
+      {
+        "url": "https://github.com/advisories/GHSA-5wmf-76f4-cg47",
+        "publisher": "GitHub Advisory Database",
+        "title": "CVE-2026-51995: mcp-remote OAuth authorization-server metadata allows blind SSRF",
+        "published_at": "2026-09-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_ghsa",
+    "tags": [
+      "CVE-2026-51995",
+      "ssrf"
+    ],
+    "created_at": "2026-12-21T23:07:00.786Z",
+    "updated_at": "2026-12-21T23:07:00.786Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-09-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-51995"
+    ],
+    "affected": [
+      "mcp-remote >= 0.1.32, <= 0.1.38"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-09-24",
+        "title": "CVE-2026-51995: mcp-remote OAuth authorization-server metadata allows blind SSRF",
+        "source_url": "https://github.com/advisories/GHSA-5wmf-76f4-cg47",
+        "added_at": "2026-12-21T23:07:00.786Z"
+      }
+    ],
+    "action": "Update mcp-remote to a fixed release.",
+    "severity_note": "Disclosed vulnerability with high rating and a patch, no exploitation confirmed",
+    "cvss": 7.5
   },
   {
     "id": "AIR-2026-0197",
