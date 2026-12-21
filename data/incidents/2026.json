@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2829",
+    "slug": "hm-revenue-and-customs-data-breach-impacts-8-5-million",
+    "title": "HM Revenue and Customs Data Breach Impacts 8.5 Million",
+    "summary": "HM Revenue and Customs suffered a data breach in 2023 due to an unpatched Oracle WebLogic vulnerability. The incident exposed the personal data of 8.5 million individuals.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Oracle WebLogic"
+    ],
+    "incident_date": "2023",
+    "incident_date_precision": "year",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://securityweek.com/british-tax-agency-data-breach-impacts-8-5-million",
+        "publisher": "SecurityWeek",
+        "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "oracle-weblogic",
+      "unpatched-vulnerability"
+    ],
+    "created_at": "2026-12-21T10:51:44.430Z",
+    "updated_at": "2026-12-21T10:51:44.430Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+        "source_url": "https://securityweek.com/british-tax-agency-data-breach-impacts-8-5-million",
+        "added_at": "2026-12-21T10:51:44.430Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world data breach impacting millions of individuals.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2828",
     "slug": "cve-2026-156189-comfyui-manager-missing-authentication-leaks",
     "title": "CVE-2026-156189: ComfyUI-Manager missing authentication leaks third-party credentials",
@@ -849,9 +906,15 @@
         "publisher": "SecurityWeek",
         "title": "Konami Data Breach May Affect 2.2 Million Records",
         "published_at": "2026-12-21"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts",
+        "publisher": "Help Net Security",
+        "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
+        "published_at": "2026-12-21"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -860,7 +923,7 @@
       "konami"
     ],
     "created_at": "2026-12-19T15:41:27.325Z",
-    "updated_at": "2026-12-21T08:41:20.515Z",
+    "updated_at": "2026-12-21T10:51:44.430Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
