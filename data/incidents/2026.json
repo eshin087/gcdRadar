@@ -99154,9 +99154,15 @@
         "publisher": "NVD",
         "title": "CVE-2026-89032: BerriAI LiteLLM before 1.101.0-rc.1 contains a tenant isolation bypass vulnerability in the semantic cache layer that allows…",
         "published_at": "2026-09-25"
+      },
+      {
+        "url": "https://github.com/advisories/GHSA-237m-2qxv-ww7c",
+        "publisher": "GitHub Advisory Database",
+        "title": "CVE-2026-89032:  LiteLLM: semantic cache can return cross-tenant responses",
+        "published_at": "2026-09-25"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -99166,22 +99172,32 @@
       "cache-poisoning"
     ],
     "created_at": "2026-10-18T06:33:31.967Z",
-    "updated_at": "2026-10-18T06:33:31.967Z",
+    "updated_at": "2026-12-21T18:45:27.271Z",
     "lane": "patch",
     "state": "closed",
     "closed_at": "2026-09-25",
-    "patch_status": "unknown",
+    "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-89032"
     ],
-    "affected": [],
-    "fixed_in": [],
+    "affected": [
+      "litellm >= 1.90.0rc1, < 1.101.0"
+    ],
+    "fixed_in": [
+      "litellm 1.101.0"
+    ],
     "timeline": [
       {
         "date": "2026-09-25",
         "title": "CVE-2026-89032: BerriAI LiteLLM before 1.101.0-rc.1 contains a tenant isolation bypass vulnerability in the semantic cache layer that allows…",
         "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89032",
         "added_at": "2026-10-18T06:33:31.967Z"
+      },
+      {
+        "date": "2026-09-25",
+        "title": "GitHub advisory published",
+        "source_url": "https://github.com/advisories/GHSA-237m-2qxv-ww7c",
+        "added_at": "2026-12-21T18:45:27.271Z"
       }
     ],
     "action": "",
