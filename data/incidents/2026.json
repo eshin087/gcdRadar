@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2826",
+    "slug": "native-instruments-discloses-customer-data-breach-caused-by",
+    "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+    "summary": "Native Instruments disclosed that an unrevoked technical access credential was used to copy customer account information. The music technology company began notifying affected individuals.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Kontakt",
+      "Maschine",
+      "Traktor"
+    ],
+    "incident_date": "2026-12-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://helpnetsecurity.com/2026/12/21/native-instruments-data-breach",
+        "publisher": "Help Net Security",
+        "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "credential-abuse",
+      "native-instruments"
+    ],
+    "created_at": "2026-12-21T08:41:20.515Z",
+    "updated_at": "2026-12-21T08:41:20.515Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+        "source_url": "https://helpnetsecurity.com/2026/12/21/native-instruments-data-breach",
+        "added_at": "2026-12-21T08:41:20.515Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed customer data breach affecting account information.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2825",
     "slug": "dormant-agent-cross-agent-manipulation-in-multi-agent-system",
     "title": "Dormant Agent: Cross-Agent Manipulation in Multi-Agent Systems via Emotion Steering",
@@ -662,9 +721,15 @@
         "publisher": "BleepingComputer",
         "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
         "published_at": "2026-12-19"
+      },
+      {
+        "url": "https://securityweek.com/konami-data-breach-may-affect-2-2-million-records",
+        "publisher": "SecurityWeek",
+        "title": "Konami Data Breach May Affect 2.2 Million Records",
+        "published_at": "2026-12-21"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -673,7 +738,7 @@
       "konami"
     ],
     "created_at": "2026-12-19T15:41:27.325Z",
-    "updated_at": "2026-12-19T15:41:27.325Z",
+    "updated_at": "2026-12-21T08:41:20.515Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
