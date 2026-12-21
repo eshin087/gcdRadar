@@ -1,5 +1,126 @@
 [
   {
+    "id": "AIR-2026-2832",
+    "slug": "nearly-5-000-fake-ai-agent-skills-flood-skills-sh-to-spread",
+    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh to Spread Windows Infostealer",
+    "summary": "Thousands of fake AI agent skills flooded the skills.sh registry to distribute a Windows information stealer. The campaign manipulated directory rankings using artificial installation counts to target AI coding agents.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "supply_chain",
+      "agent_hijack"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling",
+      "individual_victims"
+    ],
+    "products": [
+      "skills.sh"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "publisher": "The Hacker News",
+        "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "infostealer",
+      "ai-agents",
+      "skills.sh"
+    ],
+    "created_at": "2026-12-21T13:21:45.873Z",
+    "updated_at": "2026-12-21T13:21:45.873Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+        "source_url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "added_at": "2026-12-21T13:21:45.873Z"
+      }
+    ],
+    "action": "Avoid installing unverified agent skills from skills.sh and audit development environments for infostealer malware.",
+    "severity_note": "Confirmed malicious package distribution campaign targeting users through AI skill registries.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2831",
+    "slug": "attackers-run-malicious-code-in-gemini-cli-and-other-builds",
+    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged PRs",
+    "summary": "Attackers executed malicious code in builds of the Gemini CLI and other open-source projects via unmerged pull requests. The incident exposed API keys used in test jobs, though no active credential theft has been confirmed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain",
+      "infra_vuln"
+    ],
+    "severity": 3,
+    "targets": [
+      "Google",
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Gemini CLI",
+      "Genesis",
+      "tRPC"
+    ],
+    "incident_date": "2026-12-19",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+        "publisher": "The Hacker News",
+        "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "ci-cd",
+      "gemini-cli"
+    ],
+    "created_at": "2026-12-21T13:21:45.873Z",
+    "updated_at": "2026-12-21T13:21:45.873Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+        "source_url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+        "added_at": "2026-12-21T13:21:45.873Z"
+      }
+    ],
+    "action": "Review CI/CD configurations for unmerged pull request triggers and rotate exposed test keys.",
+    "severity_note": "Confirmed malicious code execution in builds with credential exposure.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2830",
     "slug": "eurostar-discloses-customer-data-breach-following-cyber-inci",
     "title": "Eurostar discloses customer data breach following cyber incident",
@@ -24,9 +145,15 @@
         "publisher": "BleepingComputer",
         "title": "European railway operator Eurostar discloses data breach",
         "published_at": "2026-12-21"
+      },
+      {
+        "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+        "publisher": "The Record",
+        "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+        "published_at": "2026-12-21"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -36,7 +163,7 @@
       "extortion"
     ],
     "created_at": "2026-12-21T11:52:05.798Z",
-    "updated_at": "2026-12-21T11:52:05.798Z",
+    "updated_at": "2026-12-21T13:21:45.873Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -50,6 +177,12 @@
         "title": "European railway operator Eurostar discloses data breach",
         "source_url": "https://bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach",
         "added_at": "2026-12-21T11:52:05.798Z"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "Breach confirmed to involve a third-party software provider",
+        "source_url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+        "added_at": "2026-12-21T13:21:45.873Z"
       }
     ],
     "action": "Review account security and monitor for targeted phishing attempts.",
@@ -2410,9 +2543,15 @@
         "publisher": "The Hacker News",
         "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
         "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server",
+        "publisher": "SecurityWeek",
+        "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+        "published_at": "2026-12-21"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -2422,7 +2561,7 @@
       "cve"
     ],
     "created_at": "2026-12-18T11:21:35.094Z",
-    "updated_at": "2026-12-18T11:21:35.094Z",
+    "updated_at": "2026-12-21T13:21:45.873Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
