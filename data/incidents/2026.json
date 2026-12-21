@@ -1,5 +1,180 @@
 [
   {
+    "id": "AIR-2026-2843",
+    "slug": "silver-fox-hackers-target-belarus-with-valleyrat-via-telegra",
+    "title": "Silver Fox Hackers Target Belarus With ValleyRAT via Telegram Phishing",
+    "summary": "The Silver Fox threat actor expanded its campaign to target users in Belarus using Telegram-based phishing distribution. The attacks deploy ValleyRAT to gather information and provide remote access capabilities.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "ValleyRAT"
+    ],
+    "incident_date": "2026-10",
+    "incident_date_precision": "month",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+        "publisher": "The Hacker News",
+        "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "silver-fox",
+      "valleyrat",
+      "telegram",
+      "phishing",
+      "malware"
+    ],
+    "created_at": "2026-12-21T19:07:17.384Z",
+    "updated_at": "2026-12-21T19:07:17.384Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+        "source_url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+        "added_at": "2026-12-21T19:07:17.384Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed active malware campaign against targets.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2842",
+    "slug": "ivanti-suspends-cloud-itsm-after-credential-database-comprom",
+    "title": "Ivanti Suspends Cloud ITSM After Credential Database Compromise",
+    "summary": "Ivanti suspended its cloud-hosted IT Service Management service after attackers accessed customer credentials stored on the platform. The stolen credentials were subsequently used to target a limited number of customer environments.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Ivanti Cloud ITSM"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "publisher": "The Hacker News",
+        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ivanti",
+      "credential-theft",
+      "cloud-security",
+      "itsm"
+    ],
+    "created_at": "2026-12-21T19:07:17.384Z",
+    "updated_at": "2026-12-21T19:07:17.384Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+        "source_url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "added_at": "2026-12-21T19:07:17.384Z"
+      }
+    ],
+    "action": "Suspend use of affected credentials and review Microsoft 365 environments for unauthorized access.",
+    "severity_note": "Confirmed real-world exploitation and unauthorized access to customer environments.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2841",
+    "slug": "researcher-demos-zero-click-code-execution-flaw-in-google-me",
+    "title": "Researcher Demos Zero-Click Code Execution Flaw in Google Messages",
+    "summary": "A security researcher demonstrated a zero-click code execution vulnerability in Google Messages for Android involving RCS attachment handling. Google has updated recent versions of the app to address the underlying issues.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Google Messages"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+        "publisher": "The Hacker News",
+        "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rcs",
+      "zero-click",
+      "android",
+      "code-execution"
+    ],
+    "created_at": "2026-12-21T19:07:17.384Z",
+    "updated_at": "2026-12-21T19:07:17.384Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+        "source_url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+        "added_at": "2026-12-21T19:07:17.384Z"
+      }
+    ],
+    "action": "Update Google Messages to the latest version.",
+    "severity_note": "Demonstrated by researchers with no known wild exploitation reported.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2840",
     "slug": "cve-2026-156573-flowise-missing-authorization-chatbot-config",
     "title": "CVE-2026-156573: Flowise missing authorization chatbot config vulnerability",
@@ -98078,9 +98253,15 @@
         "publisher": "MITRE ATLAS",
         "title": "AI-Driven ARTEX Attack Targeting South Korean Financial Organizations",
         "published_at": "2026-11-27"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies",
+        "publisher": "BleepingComputer",
+        "title": "AI-Powered ARTEX attacks target US chipmakers, federal agencies",
+        "published_at": "2026-12-21"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.9,
     "status": "published",
     "origin": "seed_aiid",
@@ -98091,10 +98272,10 @@
       "ai-assisted-intrusion"
     ],
     "created_at": "2026-10-30T13:27:13.057Z",
-    "updated_at": "2026-12-12T00:06:47.120Z",
+    "updated_at": "2026-12-21T19:07:17.384Z",
     "lane": "breach",
-    "state": "closed",
-    "closed_at": "2026-12-11",
+    "state": "live",
+    "closed_at": null,
     "patch_status": "no_fix_needed",
     "cve_ids": [],
     "affected": [],
@@ -98111,6 +98292,12 @@
         "title": "AI-Driven ARTEX Attack Targeting South Korean Financial Organizations",
         "source_url": "https://atlas.mitre.org/studies/AML.CS0084",
         "added_at": "2026-12-09T11:35:25.759Z"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "Threat actors using the ARTEX framework expand campaigns to target US semiconductor makers, federal agencies, and media entities.",
+        "source_url": "https://bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies",
+        "added_at": "2026-12-21T19:07:17.384Z"
       }
     ],
     "action": "",
