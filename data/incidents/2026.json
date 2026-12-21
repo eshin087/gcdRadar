@@ -1,5 +1,69 @@
 [
   {
+    "id": "AIR-2026-2819",
+    "slug": "gpuscope-browser-side-channel-attack-allows-cross-tab-spying",
+    "title": "GPUScope browser side-channel attack allows cross-tab spying",
+    "summary": "Researchers demonstrated a cross-site side-channel attack named GPUScope using JavaScript to monitor browser activity in other tabs. Google, Mozilla, and Apple acknowledged the risk but have not released fixes.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Chrome",
+      "Safari",
+      "Firefox"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack",
+        "publisher": "Help Net Security",
+        "title": "Your browser tabs can spy on each other through the GPU",
+        "published_at": "2026-12-21"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "side-channel",
+      "gpu",
+      "browser",
+      "cross-origin"
+    ],
+    "created_at": "2026-12-21T06:08:24.662Z",
+    "updated_at": "2026-12-21T06:08:24.662Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [
+      "Chrome",
+      "Safari",
+      "Firefox"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "title": "Your browser tabs can spy on each other through the GPU",
+        "source_url": "https://helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack",
+        "added_at": "2026-12-21T06:08:24.662Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known fix or exploitation in the wild",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2818",
     "slug": "cve-2026-156181-berriai-litellm-server-side-request-forgery",
     "title": "CVE-2026-156181: BerriAI LiteLLM server-side request forgery vulnerability",
