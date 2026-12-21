@@ -1,0 +1,159 @@
+{
+  "week": "2026-W51",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "counts": {
+    "records": 97,
+    "incidents": 34,
+    "real_world": 8,
+    "disclosed_vulnerabilities": 63,
+    "by_type": {
+      "attack_on_ai": 24,
+      "ai_enabled_attack": 10
+    },
+    "by_family": {
+      "injection": 3,
+      "infra": 1,
+      "exposure": 5,
+      "agent": 7,
+      "supply": 8,
+      "social": 2,
+      "offense": 7,
+      "other": 1
+    },
+    "by_severity": {
+      "1": 26,
+      "2": 0,
+      "3": 7,
+      "4": 1
+    }
+  },
+  "previous": {
+    "week": "2026-W50",
+    "incidents": 47,
+    "real_world": 5,
+    "disclosed_vulnerabilities": 51
+  },
+  "deltas": {
+    "incidents": {
+      "now": 34,
+      "before": 47,
+      "change": -13,
+      "pct": -27.659574468085108
+    },
+    "real_world": {
+      "now": 8,
+      "before": 5,
+      "change": 3,
+      "pct": 60
+    },
+    "disclosed_vulnerabilities": {
+      "now": 63,
+      "before": 51,
+      "change": 12,
+      "pct": 23.52941176470588
+    }
+  },
+  "busiest_family": {
+    "family": "supply",
+    "count": 8
+  },
+  "top_targets": [
+    {
+      "target": "open_weight_model",
+      "count": 17
+    },
+    {
+      "target": "framework_or_tooling",
+      "count": 7
+    },
+    {
+      "target": "enterprise_deployment",
+      "count": 5
+    }
+  ],
+  "notable": [
+    {
+      "id": "AIR-2026-2647",
+      "slug": "ukraine-busts-call-center-networks-that-used-deepfakes-for-d",
+      "title": "Ukraine busts call center networks that used deepfakes for dating scams",
+      "type": "ai_enabled_attack",
+      "category": "deepfake_fraud",
+      "family": "social",
+      "severity": 4,
+      "targets": [
+        "individual_victims"
+      ],
+      "first_reported": "2026-12-15",
+      "source_count": 1
+    },
+    {
+      "id": "AIR-2026-2618",
+      "slug": "us-government-servers-compromised-via-nemesiis-in-ai-driven",
+      "title": "US Government Servers Compromised via NemesIIS in AI-Driven Attacks",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "n/a"
+      ],
+      "first_reported": "2026-12-14",
+      "source_count": 4
+    },
+    {
+      "id": "AIR-2026-2813",
+      "slug": "threat-actors-distribute-malware-via-fake-bug-fixes-in-ai-re",
+      "title": "Threat actors distribute malware via fake bug fixes in AI repositories",
+      "type": "ai_enabled_attack",
+      "category": "ai_phishing_social_engineering",
+      "family": "social",
+      "severity": 3,
+      "targets": [
+        "OpenAI",
+        "Anthropic",
+        "framework_or_tooling"
+      ],
+      "first_reported": "2026-12-19",
+      "source_count": 2
+    },
+    {
+      "id": "AIR-2026-2645",
+      "slug": "supply-chain-attack-on-serdia-update-hosting-service",
+      "title": "Supply Chain Attack on SerDia Update Hosting Service",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "n/a"
+      ],
+      "first_reported": "2026-12-15",
+      "source_count": 2
+    },
+    {
+      "id": "AIR-2026-2637",
+      "slug": "agentic-offensive-framework-used-in-software-supply-chain-at",
+      "title": "Agentic offensive framework used in software supply chain attack",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "individual_victims"
+      ],
+      "first_reported": "2026-12-14",
+      "source_count": 2
+    }
+  ],
+  "generated_at": "2026-12-21T16:20:08.054Z",
+  "narrative": null,
+  "notes": [
+    "No language model was available when this briefing was generated; the numbers and the list stand on their own."
+  ],
+  "dataset": {
+    "records": 2723,
+    "incidents": 895,
+    "last_collector_run": "2026-12-21T16:06:45.985Z"
+  }
+}
