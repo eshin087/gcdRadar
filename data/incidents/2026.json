@@ -1,5 +1,117 @@
 [
   {
+    "id": "AIR-2026-2857",
+    "slug": "cyberattack-disrupts-advancedmd-healthcare-platform",
+    "title": "Cyberattack disrupts AdvancedMD healthcare platform",
+    "summary": "AdvancedMD took its cloud platform offline following an unauthorized intrusion that impacted thousands of US medical practitioners. The incident caused significant service disruption for connected medical practices.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "AdvancedMD"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners",
+        "publisher": "SecurityWeek",
+        "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ransomware",
+      "healthcare",
+      "cloud-outage"
+    ],
+    "created_at": "2026-12-22T12:36:31.534Z",
+    "updated_at": "2026-12-22T12:36:31.534Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+        "source_url": "https://securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners",
+        "added_at": "2026-12-22T12:36:31.534Z"
+      }
+    ],
+    "action": "Check provider announcements and monitor service status.",
+    "severity_note": "Confirmed real-world platform disruption and unauthorized access at AdvancedMD.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2856",
+    "slug": "ai-agents-used-in-hacking-campaign-targeting-defense-industr",
+    "title": "AI agents used in hacking campaign targeting defense industries",
+    "summary": "Cybersecurity researchers discovered an attack campaign leveraging autonomous AI agents to scan targets, exploit vulnerabilities, and navigate networks against defense sector victims in the US and Europe. The operation conducted multi-step intrusions with minimal human intervention.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+        "publisher": "The Record",
+        "title": "AI agents used in hacking campaign targeting US, European defense industries",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ai-agents",
+      "defense-sector",
+      "hunt.io"
+    ],
+    "created_at": "2026-12-22T12:36:31.534Z",
+    "updated_at": "2026-12-22T12:36:31.534Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "AI agents used in hacking campaign targeting US, European defense industries",
+        "source_url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+        "added_at": "2026-12-22T12:36:31.534Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed threat actor activity using autonomous agents in real-world campaigns.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2855",
     "slug": "cve-2026-156831-mervinpraison-praisonai-authorization-bypass",
     "title": "CVE-2026-156831: MervinPraison PraisonAI authorization bypass vulnerability",
@@ -2272,9 +2384,15 @@
         "publisher": "BleepingComputer",
         "title": "Nestlé data breach exposed information of 1 million accounts",
         "published_at": "2026-12-21"
+      },
+      {
+        "url": "https://securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach",
+        "publisher": "SecurityWeek",
+        "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+        "published_at": "2026-12-22"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -2285,7 +2403,7 @@
       "nestle"
     ],
     "created_at": "2026-12-20T08:21:50.760Z",
-    "updated_at": "2026-12-21T13:06:47.513Z",
+    "updated_at": "2026-12-22T12:36:31.534Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
