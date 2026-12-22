@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2859",
+    "slug": "attackers-breach-yodeck-cloud-push-malware-to-devices-runnin",
+    "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+    "summary": "Attackers accessed Yodeck’s cloud infrastructure on December 19, 2026 and pushed a malicious widget to customer screens, causing blank displays and possible data exposure. The breach may have allowed access to account content and device behavior.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Yodeck"
+    ],
+    "incident_date": "2026-12-19",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed",
+        "publisher": "Help Net Security",
+        "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "cloud",
+      "malware",
+      "digital_signage",
+      "yodeck",
+      "breach"
+    ],
+    "created_at": "2026-12-22T13:51:56.360Z",
+    "updated_at": "2026-12-22T13:51:56.360Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+        "source_url": "https://helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed",
+        "added_at": "2026-12-22T13:51:56.360Z"
+      }
+    ],
+    "action": "Investigate the compromise, rotate credentials, and remove malicious widgets from devices",
+    "severity_note": "Exploitation confirmed via unauthorized cloud access and malware delivery",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2858",
     "slug": "cve-2026-156352-vulnerability-in-sgl-project-sglang",
     "title": "CVE-2026-156352: Vulnerability in sgl-project SGLang",
