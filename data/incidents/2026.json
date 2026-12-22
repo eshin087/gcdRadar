@@ -1,5 +1,68 @@
 [
   {
+    "id": "AIR-2026-2858",
+    "slug": "cve-2026-156352-vulnerability-in-sgl-project-sglang",
+    "title": "CVE-2026-156352: Vulnerability in sgl-project SGLang",
+    "summary": "A resource allocation vulnerability exists in the build_sampling_params function of SGLang up to version 1.0.0 via remote manipulation of the Profile argument. Upgrading to version 1.0.1 resolves the issue.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156352",
+        "publisher": "NVD",
+        "title": "CVE-2026-156352: A security vulnerability has been detected in sgl-project SGLang up to 1.0.0.",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-156352",
+      "sglang",
+      "infra_vuln"
+    ],
+    "created_at": "2026-12-22T12:56:06.628Z",
+    "updated_at": "2026-12-22T12:56:06.628Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-22",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-156352"
+    ],
+    "affected": [
+      "sgl-project SGLang <= 1.0.0"
+    ],
+    "fixed_in": [
+      "1.0.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "CVE-2026-156352: A security vulnerability has been detected in sgl-project SGLang up to 1.0.0.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156352",
+        "added_at": "2026-12-22T12:56:06.628Z"
+      }
+    ],
+    "action": "Upgrade to version 1.0.1.",
+    "severity_note": "Disclosed vulnerability with a patch and no confirmed exploitation; medium CVSS score.",
+    "cvss": 5.5
+  },
+  {
     "id": "AIR-2026-2857",
     "slug": "cyberattack-disrupts-advancedmd-healthcare-platform",
     "title": "Cyberattack disrupts AdvancedMD healthcare platform",
