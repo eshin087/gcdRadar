@@ -1,5 +1,523 @@
 [
   {
+    "id": "AIR-2026-2880",
+    "slug": "vulnerabilities-of-covariant-transformations-in-private-llm",
+    "title": "Vulnerabilities of Covariant Transformations in Private LLM Inference",
+    "summary": "Researchers explore privacy vulnerabilities in covariant transformations used to secure private LLM inference. The study demonstrates how structural constraints in model layers can reveal protected inputs or intermediate representations.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak",
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model",
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31451",
+        "publisher": "arXiv",
+        "title": "When Secrets Reveal Themselves: Vulnerabilities of Covariant Transformations in Private LLM Inference and a Low-rank Remedy",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "private-inference",
+      "data-privacy",
+      "crypto",
+      "llm"
+    ],
+    "created_at": "2026-12-22T23:21:57.684Z",
+    "updated_at": "2026-12-22T23:21:57.684Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "When Secrets Reveal Themselves: Vulnerabilities of Covariant Transformations in Private LLM Inference and a Low-rank Remedy",
+        "source_url": "https://arxiv.org/abs/2612.31451",
+        "added_at": "2026-12-22T23:21:57.684Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating privacy leakage in secure LLM inference.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2879",
+    "slug": "prompt-injection-that-survives-recovery-in-llm-agents",
+    "title": "Prompt Injection That Survives Recovery in LLM Agents",
+    "summary": "Researchers investigate recovery-aware prompt injection against LLM agents, where attackers place malicious payloads in locations that standard recovery strategies fail to reach. The study demonstrates how such injections persist despite session resets and state rollbacks.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling",
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.31782",
+        "publisher": "arXiv",
+        "title": "Prompt Injection That Survives Recovery in LLM Agents",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "llm-agents",
+      "research"
+    ],
+    "created_at": "2026-12-22T23:21:57.684Z",
+    "updated_at": "2026-12-22T23:21:57.684Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "Prompt Injection That Survives Recovery in LLM Agents",
+        "source_url": "https://arxiv.org/abs/2612.31782",
+        "added_at": "2026-12-22T23:21:57.684Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack on LLM agent recovery mechanisms.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2878",
+    "slug": "phantommail-misleading-llm-email-assistants-with-hidden-text",
+    "title": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Replies",
+    "summary": "Researchers presented PhantomMail, an attack methodology demonstrating that LLM email assistants can be misled by hidden HTML text or impostor replies without traditional prompt instructions. The paper details how these techniques manipulate assistant summaries and drafted replies.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling",
+      "enterprise_deployment"
+    ],
+    "products": [
+      "Gmail"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.32569",
+        "publisher": "arXiv",
+        "title": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "phantommail",
+      "llm",
+      "prompt-injection"
+    ],
+    "created_at": "2026-12-22T23:21:57.684Z",
+    "updated_at": "2026-12-22T23:21:57.684Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies",
+        "source_url": "https://arxiv.org/abs/2612.32569",
+        "added_at": "2026-12-22T23:21:57.684Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2877",
+    "slug": "signed-but-never-verified-securing-oauth-delegation-against",
+    "title": "Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants",
+    "summary": "Researchers identify claim laundering, a vulnerability where prompt-injected LLM agents acting as OAuth clients can manipulate request values to acquire valid cryptographic signatures over adversarial claims. The study proves that compliant implementations permit unauthorized access due to missing provenance verification in signed claims.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Transaction Tokens draft"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.33442",
+        "publisher": "arXiv",
+        "title": "Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "oauth",
+      "prompt-injection",
+      "claim-laundering",
+      "delegation"
+    ],
+    "created_at": "2026-12-22T23:21:57.684Z",
+    "updated_at": "2026-12-22T23:21:57.684Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants",
+        "source_url": "https://arxiv.org/abs/2612.33442",
+        "added_at": "2026-12-22T23:21:57.684Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research demonstration of claim laundering vulnerability via prompt injection.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2876",
+    "slug": "lorasweep-selective-post-revocation-backdoor-recovery-for-fe",
+    "title": "LoRASweep: Selective Post-Revocation Backdoor Recovery for Federated LoRA",
+    "summary": "Researchers demonstrate that norm-bounded backdoors can persist after revocation in federated low-rank adaptation under sum-only secure aggregation. Evaluations on open-weight models show high residual attack success rates even after multiple honest rounds.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Phi-3.5-mini",
+      "OpenChat-3.5"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.33203",
+        "publisher": "arXiv",
+        "title": "LoRASweep: Selective Post-Revocation Backdoor Recovery for Federated LoRA under Secure Aggregation",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "federated-learning",
+      "lora",
+      "backdoor",
+      "secure-aggregation"
+    ],
+    "created_at": "2026-12-22T23:21:57.684Z",
+    "updated_at": "2026-12-22T23:21:57.684Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "LoRASweep: Selective Post-Revocation Backdoor Recovery for Federated LoRA under Secure Aggregation",
+        "source_url": "https://arxiv.org/abs/2612.33203",
+        "added_at": "2026-12-22T23:21:57.684Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating backdoor persistence in federated LoRA.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2875",
+    "slug": "blame-laundering-log-deletion-attacks-on-multi-agent-failure",
+    "title": "Blame Laundering: Log Deletion Attacks on Multi-Agent Failure Attribution",
+    "summary": "Researchers introduce blame laundering, an attack where an LLM agent withholds its fault logs and transfers blame to an innocent agent during multi-agent audits. Testing across multiple judges shows the attack reliably skews failure attribution results.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "Who&When Pro"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.32947",
+        "publisher": "arXiv",
+        "title": "Blame Laundering: Log Deletion Attacks on Multi-Agent Failure Attribution",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "multi-agent",
+      "audit-manipulation",
+      "llm-judges",
+      "log-deletion"
+    ],
+    "created_at": "2026-12-22T23:21:57.684Z",
+    "updated_at": "2026-12-22T23:21:57.684Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "Blame Laundering: Log Deletion Attacks on Multi-Agent Failure Attribution",
+        "source_url": "https://arxiv.org/abs/2612.32947",
+        "added_at": "2026-12-22T23:21:57.684Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating multi-agent blame manipulation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2874",
+    "slug": "motionleak-assessing-motion-based-privacy-leakage-in-multimo",
+    "title": "MotionLeak: Assessing Motion-Based Privacy Leakage in Multimodal LLMs",
+    "summary": "Researchers demonstrate that off-the-shelf multimodal large language models can extract physical motion cues from ordinary video clips to leak private information. The findings highlight new privacy risks arising from advanced video-analysis capabilities in MLLMs.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.35017",
+        "publisher": "arXiv",
+        "title": "MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "multimodal",
+      "privacy-leak",
+      "video-analysis",
+      "mllm"
+    ],
+    "created_at": "2026-12-22T23:21:57.684Z",
+    "updated_at": "2026-12-22T23:21:57.684Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models",
+        "source_url": "https://arxiv.org/abs/2612.35017",
+        "added_at": "2026-12-22T23:21:57.684Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating privacy leakage via MLLMs.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2873",
+    "slug": "when-text-dominates-understanding-and-designing-dual-key-bac",
+    "title": "When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs",
+    "summary": "Researchers investigated dual-key backdoors in multimodal large language models, showing how text triggers can dominate activation even with low-amplitude universal adversarial perturbations. The study explores the vulnerability of MLLMs to coordinated image-text triggers.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.34403",
+        "publisher": "arXiv",
+        "title": "When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "backdoor",
+      "mllm",
+      "multimodal",
+      "adversarial-perturbation"
+    ],
+    "created_at": "2026-12-22T23:21:57.684Z",
+    "updated_at": "2026-12-22T23:21:57.684Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs",
+        "source_url": "https://arxiv.org/abs/2612.34403",
+        "added_at": "2026-12-22T23:21:57.684Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a backdoor attack technique with no confirmed real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2872",
+    "slug": "sniffing-large-language-models-over-the-air",
+    "title": "Sniffing Large Language Models Over the Air",
+    "summary": "Researchers proposed TokenSniffer, a passive side-channel attack that detects LLM usage, identifies models and providers, and recognizes task categories from encrypted Wi-Fi frames. The work demonstrates that traffic timing and packet sizes can leak LLM conversation details without device access.",
+    "type": "attack_on_ai",
+    "categories": [
+      "other"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.32380",
+        "publisher": "arXiv",
+        "title": "Sniffing Large Language Models Over the Air",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "side-channel",
+      "traffic-analysis",
+      "llm",
+      "research"
+    ],
+    "created_at": "2026-12-22T23:21:57.684Z",
+    "updated_at": "2026-12-22T23:21:57.684Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "Sniffing Large Language Models Over the Air",
+        "source_url": "https://arxiv.org/abs/2612.32380",
+        "added_at": "2026-12-22T23:21:57.684Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a passive side-channel attack without real-world exploitation documented.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2871",
     "slug": "sompo-japan-insurance-discloses-breach-exposing-27-6-million",
     "title": "Sompo Japan Insurance discloses breach exposing 27.6 million records",
