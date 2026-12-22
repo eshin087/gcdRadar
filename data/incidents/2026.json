@@ -1,5 +1,124 @@
 [
   {
+    "id": "AIR-2026-2850",
+    "slug": "cve-2026-145459-apple-patches-mobilebackup-zero-day-exploite",
+    "title": "CVE-2026-145459: Apple Patches MobileBackup Zero-Day Exploited in Attacks",
+    "summary": "Apple released software updates to address a zero-day vulnerability in MobileBackup that may have been exploited in targeted attacks. The flaw allows arbitrary code execution via maliciously crafted SQLite databases.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "Apple"
+    ],
+    "products": [
+      "iOS",
+      "iPadOS",
+      "MobileBackup"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "publisher": "The Hacker News",
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-145459",
+      "zero-day",
+      "arbitrary-code-execution"
+    ],
+    "created_at": "2026-12-22T03:21:52.574Z",
+    "updated_at": "2026-12-22T03:21:52.574Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-145459"
+    ],
+    "affected": [],
+    "fixed_in": [
+      "latest"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "source_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "added_at": "2026-12-22T03:21:52.574Z"
+      }
+    ],
+    "action": "Update iOS and iPadOS to the latest patched version immediately.",
+    "severity_note": "Vendor reports the vulnerability may have been exploited in targeted attacks.",
+    "cvss": 7
+  },
+  {
+    "id": "AIR-2026-2849",
+    "slug": "clickdimensions-takes-platform-offline-after-app-secret-abus",
+    "title": "ClickDimensions Takes Platform Offline After App Secret Abuse Across Tenants",
+    "summary": "Marketing automation platform ClickDimensions took its services offline following unauthorized abuse of customer application secrets affecting multiple tenants. Technical teams are investigating the unusual activity.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "ClickDimensions"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+        "publisher": "The Hacker News",
+        "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "credential-abuse",
+      "service-outage"
+    ],
+    "created_at": "2026-12-22T03:21:52.574Z",
+    "updated_at": "2026-12-22T03:21:52.574Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+        "source_url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+        "added_at": "2026-12-22T03:21:52.574Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed compromise and service outage across tenants.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2848",
     "slug": "cve-2026-156594-flaw-in-sgl-project-sglang-multimodal-genera",
     "title": "CVE-2026-156594: Flaw in sgl-project SGLang multimodal generation runtime",
@@ -259,9 +378,15 @@
         "publisher": "The Hacker News",
         "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
         "published_at": "2026-12-21"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+        "publisher": "The Hacker News",
+        "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+        "published_at": "2026-12-22"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -272,7 +397,7 @@
       "itsm"
     ],
     "created_at": "2026-12-21T19:07:17.384Z",
-    "updated_at": "2026-12-21T19:07:17.384Z",
+    "updated_at": "2026-12-22T03:21:52.574Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -286,6 +411,12 @@
         "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
         "source_url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
         "added_at": "2026-12-21T19:07:17.384Z"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Researchers attribute the credential abuse campaign to threat group Storm-3429.",
+        "source_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+        "added_at": "2026-12-22T03:21:52.574Z"
       }
     ],
     "action": "Suspend use of affected credentials and review Microsoft 365 environments for unauthorized access.",
