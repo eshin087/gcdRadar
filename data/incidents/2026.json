@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2866",
+    "slug": "vercel-removes-thousands-of-malicious-ai-skills-stealing-cre",
+    "title": "Vercel removes thousands of malicious AI skills stealing credentials",
+    "summary": "Threat actors flooded Vercel's skills.sh rankings with 9,100 malicious AI agent skills. The packages delivered Windows malware designed to steal browser data, crypto wallets, and gaming session tokens.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain",
+      "agent_hijack"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Vercel skills.sh"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
+        "publisher": "BleepingComputer",
+        "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply_chain",
+      "infostealer",
+      "vercel",
+      "malware"
+    ],
+    "created_at": "2026-12-22T16:37:15.346Z",
+    "updated_at": "2026-12-22T16:37:15.346Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+        "source_url": "https://bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
+        "added_at": "2026-12-22T16:37:15.346Z"
+      }
+    ],
+    "action": "Review any AI skills integrated from the affected platform and check systems for infostealer artifacts.",
+    "severity_note": "Thousands of malicious packages distributed via a developer platform with confirmed removal.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2865",
     "slug": "usps-reports-cyberattack-after-detecting-suspicious-server-a",
     "title": "USPS reports cyberattack after detecting suspicious server activity",
