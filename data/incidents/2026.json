@@ -1,5 +1,67 @@
 [
   {
+    "id": "AIR-2026-2855",
+    "slug": "cve-2026-156831-mervinpraison-praisonai-authorization-bypass",
+    "title": "CVE-2026-156831: MervinPraison PraisonAI authorization bypass vulnerability",
+    "summary": "An authorization bypass flaw in MervinPraison PraisonAI up to version 4.8.4 allows local attackers to manipulate the disallowed_tools argument via the Claude Code Integration SDK execution path. Upgrading to version 4.8.5 resolves the issue.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "PraisonAI"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156831",
+        "publisher": "NVD",
+        "title": "CVE-2026-156831: A vulnerability was identified in MervinPraison PraisonAI up to 4.8.4.",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-156831",
+      "authorization-bypass"
+    ],
+    "created_at": "2026-12-22T10:56:09.730Z",
+    "updated_at": "2026-12-22T10:56:09.730Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-22",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-156831"
+    ],
+    "affected": [
+      "PraisonAI <= 4.8.4"
+    ],
+    "fixed_in": [
+      "PraisonAI 4.8.5"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "CVE-2026-156831: A vulnerability was identified in MervinPraison PraisonAI up to 4.8.4.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156831",
+        "added_at": "2026-12-22T10:56:09.730Z"
+      }
+    ],
+    "action": "Upgrade to PraisonAI version 4.8.5.",
+    "severity_note": "Disclosed vulnerability with a patch available and public exploit.",
+    "cvss": 1.9
+  },
+  {
     "id": "AIR-2026-2854",
     "slug": "personal-data-breach-involving-a-service-provider-managing-i",
     "title": "Personal data breach involving a service provider managing IKEA product reviews",
