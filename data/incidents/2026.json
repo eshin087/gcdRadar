@@ -1,5 +1,121 @@
 [
   {
+    "id": "AIR-2026-2869",
+    "slug": "w3c-breached-via-html-validator-flaw-leading-to-password-has",
+    "title": "W3C Breached via HTML Validator Flaw Leading to Password Hash Theft",
+    "summary": "The World Wide Web Consortium suffered a breach after an attacker exploited an HTML validator flaw to access internal systems for 32 hours. The intruder stole password hashes and forced a universal password reset.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "HTML Validator"
+    ],
+    "incident_date": "2026-12-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+        "publisher": "The Hacker News",
+        "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "breach",
+      "w3c",
+      "credential-theft",
+      "html-validator"
+    ],
+    "created_at": "2026-12-22T18:21:54.966Z",
+    "updated_at": "2026-12-22T18:21:54.966Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+        "source_url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+        "added_at": "2026-12-22T18:21:54.966Z"
+      }
+    ],
+    "action": "Reset all affected account passwords and investigate internal systems access",
+    "severity_note": "Confirmed breach with unauthorized internal access and theft of password hashes",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2868",
+    "slug": "demon-cookies-phishing-kit-enables-microsoft-365-account-tak",
+    "title": "Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover",
+    "summary": "Researchers uncovered the Demon Cookies adversary-in-the-middle phishing kit used to hijack Microsoft 365 accounts bypassing multi-factor authentication. The campaign relied on malicious Adobe Sign lures.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Microsoft 365"
+    ],
+    "incident_date": "2026-12-11",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+        "publisher": "The Hacker News",
+        "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "phishing",
+      "mfa-bypass",
+      "account-takeover",
+      "demon-cookies"
+    ],
+    "created_at": "2026-12-22T18:21:54.966Z",
+    "updated_at": "2026-12-22T18:21:54.966Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+        "source_url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+        "added_at": "2026-12-22T18:21:54.966Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world phishing campaign targeting accounts",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2867",
     "slug": "uk-labour-party-confirms-member-data-accessed-in-cyber-incid",
     "title": "UK Labour Party confirms member data accessed in cyber incident",
@@ -193,9 +309,15 @@
         "publisher": "BleepingComputer",
         "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
         "published_at": "2026-12-22"
+      },
+      {
+        "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft",
+        "publisher": "CyberScoop",
+        "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+        "published_at": "2026-12-22"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -207,7 +329,7 @@
       "extortion"
     ],
     "created_at": "2026-12-22T15:37:00.816Z",
-    "updated_at": "2026-12-22T15:37:00.816Z",
+    "updated_at": "2026-12-22T18:21:54.966Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -221,6 +343,12 @@
         "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
         "source_url": "https://bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft",
         "added_at": "2026-12-22T15:37:00.816Z"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Postal service successfully contained the intrusion and maintained normal holiday operations.",
+        "source_url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft",
+        "added_at": "2026-12-22T18:21:54.966Z"
       }
     ],
     "action": "",
