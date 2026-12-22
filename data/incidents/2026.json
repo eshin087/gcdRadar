@@ -1,5 +1,60 @@
 [
   {
+    "id": "AIR-2026-2865",
+    "slug": "usps-reports-cyberattack-after-detecting-suspicious-server-a",
+    "title": "USPS reports cyberattack after detecting suspicious server activity",
+    "summary": "The United States Postal Service reported that hackers accessed its servers, prompting an investigation. USPS said it took steps to contain and remediate the activity.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+        "publisher": "The Record",
+        "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "usps",
+      "cyberattack",
+      "breach"
+    ],
+    "created_at": "2026-12-22T15:51:52.562Z",
+    "updated_at": "2026-12-22T15:51:52.562Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+        "source_url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+        "added_at": "2026-12-22T15:51:52.562Z"
+      }
+    ],
+    "action": "Investigate, contain, and remediate the compromised USPS systems",
+    "severity_note": "Confirmed intrusion into USPS systems without disclosed loss",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2864",
     "slug": "usps-confirms-cyberattack-claimed-by-the-cabal-extortion-gro",
     "title": "USPS confirms cyberattack claimed by The Cabal extortion group",
@@ -1226,9 +1281,15 @@
         "publisher": "SecurityWeek",
         "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
         "published_at": "2026-12-22"
+      },
+      {
+        "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429",
+        "publisher": "CyberScoop",
+        "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+        "published_at": "2026-12-22"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -1239,7 +1300,7 @@
       "itsm"
     ],
     "created_at": "2026-12-21T19:07:17.384Z",
-    "updated_at": "2026-12-22T10:11:24.520Z",
+    "updated_at": "2026-12-22T15:51:52.562Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -1259,6 +1320,12 @@
         "title": "Researchers attribute the credential abuse campaign to threat group Storm-3429.",
         "source_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
         "added_at": "2026-12-22T03:21:52.574Z"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Attackers used automated tooling abusing legitimate platform functions rather than a vulnerability",
+        "source_url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429",
+        "added_at": "2026-12-22T15:51:52.562Z"
       }
     ],
     "action": "Suspend use of affected credentials and review Microsoft 365 environments for unauthorized access.",
