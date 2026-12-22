@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2851",
+    "slug": "researchers-show-ai-coding-agents-can-install-malicious-pack",
+    "title": "Researchers show AI coding agents can install malicious packages and propose a checking tool",
+    "summary": "Researchers demonstrated that AI coding agents can install malicious Python packages with known vulnerabilities, and built a tool that blocks such risky install commands. They recommend validating packages before allowing AI agents to install them to mitigate the risk.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "agent_hijack",
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger",
+        "publisher": "Help Net Security",
+        "title": "Your AI agent installed a package, but who checked what came with it?",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.93,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ai_agent",
+      "package_install",
+      "supply_chain",
+      "research"
+    ],
+    "created_at": "2026-12-22T06:37:02.995Z",
+    "updated_at": "2026-12-22T06:37:02.995Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "Your AI agent installed a package, but who checked what came with it?",
+        "source_url": "https://helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger",
+        "added_at": "2026-12-22T06:37:02.995Z"
+      }
+    ],
+    "action": "Validate packages before allowing AI agents to install them",
+    "severity_note": "Proof-of-concept showing AI agents can install malicious packages; no real-world exploitation reported",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2850",
     "slug": "cve-2026-145459-apple-patches-mobilebackup-zero-day-exploite",
     "title": "CVE-2026-145459: Apple Patches MobileBackup Zero-Day Exploited in Attacks",
