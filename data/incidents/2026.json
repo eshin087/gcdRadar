@@ -1171,19 +1171,26 @@
         "publisher": "CyberScoop",
         "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
         "published_at": "2026-12-22"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459",
+        "publisher": "CISA",
+        "title": "CVE-2026-145459: Apple iOS and iPadOS — Apple iOS and iPadOS SQL Injection Vulnerability",
+        "published_at": "2026-12-22"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
     "tags": [
       "CVE-2026-145459",
       "zero-day",
-      "arbitrary-code-execution"
+      "arbitrary-code-execution",
+      "cisa-kev"
     ],
     "created_at": "2026-12-22T03:21:52.574Z",
-    "updated_at": "2026-12-22T17:22:17.000Z",
+    "updated_at": "2026-12-22T18:56:13.961Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -1201,6 +1208,12 @@
         "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
         "source_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
         "added_at": "2026-12-22T03:21:52.574Z"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459",
+        "added_at": "2026-12-22T18:56:13.961Z"
       }
     ],
     "action": "Update iOS and iPadOS to the latest patched version immediately.",
@@ -4977,9 +4990,15 @@
         "publisher": "The Hacker News",
         "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
         "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-138442",
+        "publisher": "CISA",
+        "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+        "published_at": "2026-12-22"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -4987,10 +5006,11 @@
       "CVE-2026-138442",
       "sandbox-escape",
       "rce",
-      "servicenow"
+      "servicenow",
+      "cisa-kev"
     ],
     "created_at": "2026-12-18T05:36:58.432Z",
-    "updated_at": "2026-12-18T05:36:58.432Z",
+    "updated_at": "2026-12-22T18:56:13.961Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -5008,6 +5028,12 @@
         "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
         "source_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
         "added_at": "2026-12-18T05:36:58.432Z"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-138442",
+        "added_at": "2026-12-22T18:56:13.961Z"
       }
     ],
     "action": "Update ServiceNow AI Platform instances to the latest patched version.",
