@@ -1,5 +1,184 @@
 [
   {
+    "id": "AIR-2026-2863",
+    "slug": "pymilvus-supply-chain-attack-targets-cloud-and-ai-developer",
+    "title": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
+    "summary": "A malicious release of the PyMilvus Python SDK was distributed to harvest sensitive credentials upon import. The affected package impacts developers using the Milvus vector database.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "PyMilvus"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://socket.dev/blog/pymilvus-compromise",
+        "publisher": "socket.dev",
+        "title": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "malicious-package",
+      "credential-harvesting"
+    ],
+    "created_at": "2026-12-22T14:56:29.585Z",
+    "updated_at": "2026-12-22T14:56:29.585Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [
+      "PyMilvus malicious release"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
+        "source_url": "https://socket.dev/blog/pymilvus-compromise",
+        "added_at": "2026-12-22T14:56:29.585Z"
+      }
+    ],
+    "action": "Uninstall the malicious version, inspect environment variables, and rotate any exposed credentials.",
+    "severity_note": "Confirmed malicious package distributed in the wild.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2862",
+    "slug": "cve-2026-47460-nvidia-nemo-labs-oo-agents-credential-protect",
+    "title": "CVE-2026-47460: NVIDIA NeMo Labs-OO-Agents Credential Protection Flaw",
+    "summary": "NVIDIA NeMo Labs-OO-Agents for Linux contains an insufficiently protected credentials vulnerability. Exploitation can result in information disclosure and data tampering.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NVIDIA NeMo Labs-OO-Agents"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47460",
+        "publisher": "NVD",
+        "title": "CVE-2026-47460: NVIDIA NeMo Labs-OO-Agents for Linux contains a vulnerability where an attacker could cause insufficiently protected credentials.",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-47460",
+      "credentials"
+    ],
+    "created_at": "2026-12-22T14:56:29.585Z",
+    "updated_at": "2026-12-22T14:56:29.585Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-22",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-47460"
+    ],
+    "affected": [
+      "NVIDIA NeMo Labs-OO-Agents for Linux"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "CVE-2026-47460: NVIDIA NeMo Labs-OO-Agents for Linux contains a vulnerability where an attacker could cause insufficiently protected credentials.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47460",
+        "added_at": "2026-12-22T14:56:29.585Z"
+      }
+    ],
+    "action": "Review credentials and check for vendor patches.",
+    "severity_note": "CVSS 7.1 High disclosed vulnerability without active exploitation.",
+    "cvss": 7.1
+  },
+  {
+    "id": "AIR-2026-2861",
+    "slug": "cve-2026-47457-nvidia-nemo-labs-oo-agents-deserialization-vu",
+    "title": "CVE-2026-47457: NVIDIA NeMo Labs-OO-Agents Deserialization Vulnerability",
+    "summary": "NVIDIA NeMo Labs-OO-Agents contains a deserialization flaw allowing untrusted data execution. A successful exploit could lead to code execution, privilege escalation, and information disclosure.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "NVIDIA NeMo Labs-OO-Agents"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47457",
+        "publisher": "NVD",
+        "title": "CVE-2026-47457: NVIDIA Nemo labs-OO-Agents for Linux and macOS contains a vulnerability where an attacker could cause deserialization of…",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-47457",
+      "deserialization"
+    ],
+    "created_at": "2026-12-22T14:56:29.585Z",
+    "updated_at": "2026-12-22T14:56:29.585Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-22",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-47457"
+    ],
+    "affected": [
+      "NVIDIA NeMo Labs-OO-Agents for Linux and macOS"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "CVE-2026-47457: NVIDIA Nemo labs-OO-Agents for Linux and macOS contains a vulnerability where an attacker could cause deserialization of…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47457",
+        "added_at": "2026-12-22T14:56:29.585Z"
+      }
+    ],
+    "action": "Check vendor advisories for updates and patches.",
+    "severity_note": "CVSS 7.7 High disclosed vulnerability without active exploitation.",
+    "cvss": 7.7
+  },
+  {
     "id": "AIR-2026-2860",
     "slug": "trmnl-data-breach-exposes-customer-data",
     "title": "TRMNL Data Breach Exposes Customer Data",
