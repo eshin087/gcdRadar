@@ -7344,23 +7344,32 @@
         "publisher": "The Hacker News",
         "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
         "published_at": "2026-12-17"
+      },
+      {
+        "url": "https://microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js",
+        "publisher": "Microsoft Security",
+        "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+        "published_at": "2026-12-23"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
     "tags": [
       "rce",
-      "json-parse"
+      "json-parse",
+      "CVE-2026-143945"
     ],
     "created_at": "2026-12-17T20:52:05.288Z",
-    "updated_at": "2026-12-17T20:52:05.288Z",
+    "updated_at": "2026-12-23T03:37:53.465Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
     "patch_status": "patched",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-143945"
+    ],
     "affected": [
       "Node.js 26"
     ],
