@@ -6068,9 +6068,15 @@
         "publisher": "msn.com",
         "title": "Yotpo data breach (Patagonia, Kmart, etc.)",
         "published_at": "2026-12-19"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records",
+        "publisher": "BleepingComputer",
+        "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+        "published_at": "2026-12-23"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -6081,7 +6087,7 @@
       "kmart"
     ],
     "created_at": "2026-12-19T02:51:50.441Z",
-    "updated_at": "2026-12-19T02:51:50.441Z",
+    "updated_at": "2026-12-23T21:06:39.141Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -6095,9 +6101,15 @@
         "title": "Yotpo data breach (Patagonia, Kmart, etc.)",
         "source_url": "https://msn.com/en-us/news/other/kmart-and-patagonia-among-the-latest-popular-retailers-caught-up-in-wave-of-australian-cyberattacks/ar-AA2jTyTz",
         "added_at": "2026-12-19T02:51:50.441Z"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Report states the breach exposed 1.35 million customer records, as confirmed by Casio.",
+        "source_url": "https://bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records",
+        "added_at": "2026-12-23T21:06:39.141Z"
       }
     ],
-    "action": "",
+    "action": "Update breach impact metrics to reflect 1.35 million records exposed.",
     "severity_note": "Confirmed real-world data breach.",
     "cvss": null
   },
@@ -16431,71 +16443,6 @@
     "cvss": null
   },
   {
-    "id": "AIR-2026-2645",
-    "slug": "supply-chain-attack-on-serdia-update-hosting-service",
-    "title": "Supply Chain Attack on SerDia Update Hosting Service",
-    "summary": "Threat actors compromised the hosting service for SerDia software updates using an agentic offensive framework. The incident impacted hundreds of organizations relying on the manufacturer's updates.",
-    "type": "ai_enabled_attack",
-    "categories": [
-      "ai_assisted_intrusion",
-      "supply_chain"
-    ],
-    "severity": 3,
-    "targets": [
-      "n/a"
-    ],
-    "products": [
-      "SerDia"
-    ],
-    "incident_date": "2026-12-15",
-    "incident_date_precision": "day",
-    "first_reported": "2026-12-15",
-    "sources": [
-      {
-        "url": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
-        "publisher": "SecurityWeek",
-        "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-        "published_at": "2026-12-15"
-      },
-      {
-        "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
-        "publisher": "BleepingComputer",
-        "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-        "published_at": "2026-12-15"
-      }
-    ],
-    "source_count": 2,
-    "confidence": 0.85,
-    "status": "published",
-    "origin": "news",
-    "tags": [
-      "supply-chain",
-      "serdia",
-      "agentic-framework",
-      "compromise"
-    ],
-    "created_at": "2026-12-15T12:59:24.801Z",
-    "updated_at": "2026-12-15T20:06:43.138Z",
-    "lane": "supply_chain",
-    "state": "live",
-    "closed_at": null,
-    "patch_status": "no_fix_needed",
-    "cve_ids": [],
-    "affected": [],
-    "fixed_in": [],
-    "timeline": [
-      {
-        "date": "2026-12-15",
-        "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-        "source_url": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
-        "added_at": "2026-12-15T12:59:24.801Z"
-      }
-    ],
-    "action": "Verify SerDia update integrity and inspect systems for unauthorized access.",
-    "severity_note": "Confirmed real-world supply chain impact across hundreds of organizations.",
-    "cvss": null
-  },
-  {
     "id": "AIR-2026-2644",
     "slug": "19-malicious-firefox-extensions-target-corporate-banking-cre",
     "title": "19 Malicious Firefox Extensions Target Corporate Banking Credentials",
@@ -22589,6 +22536,63 @@
     "cvss": null
   },
   {
+    "id": "AIR-2026-2918",
+    "slug": "ai-agents-used-to-breach-abacus-research-disrupting-invoice",
+    "title": "AI agents used to breach Abacus Research, disrupting invoice exchange and stealing emails",
+    "summary": "Attackers employed AI agents to infiltrate Abacus Research’s internal systems, causing servers to be taken offline and disrupting automated invoice and purchase‑order exchanges for several days. The breach also resulted in the theft of a small number of emails and contact information for employees and partners.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-09",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1902",
+        "publisher": "AI Incident Database",
+        "title": "Attackers Reportedly Used AI Agents to Breach Swiss Software Maker Abacus, Disrupting Invoice and Order Exchange",
+        "published_at": "2026-12-09"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "ai_agents",
+      "abacus",
+      "breach",
+      "invoice",
+      "email"
+    ],
+    "created_at": "2026-12-23T21:06:39.141Z",
+    "updated_at": "2026-12-23T21:06:39.141Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "Attackers Reportedly Used AI Agents to Breach Swiss Software Maker Abacus, Disrupting Invoice and Order Exchange",
+        "source_url": "https://incidentdatabase.ai/cite/1902",
+        "added_at": "2026-12-23T21:06:39.141Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "confirmed breach with data theft and service disruption",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2543",
     "slug": "dolos-ai-attack-hides-malicious-instructions-inside-images",
     "title": "Dolos AI Attack Hides Malicious Instructions Inside Images",
@@ -28598,63 +28602,6 @@
     "cvss": null
   },
   {
-    "id": "AIR-2026-2441",
-    "slug": "greece-takes-myaade-tax-portal-offline-amid-cyberattack-inve",
-    "title": "Greece takes myAADE tax portal offline amid cyberattack investigation",
-    "summary": "Greece temporarily took its online tax portal offline for nearly three hours following a cyberattack. Officials reported no initial evidence of leaked citizen personal data.",
-    "type": "not_ai",
-    "categories": [
-      "general"
-    ],
-    "severity": 3,
-    "targets": [
-      "n/a"
-    ],
-    "products": [
-      "myAADE"
-    ],
-    "incident_date": "2026-12-05",
-    "incident_date_precision": "day",
-    "first_reported": "2026-12-07",
-    "sources": [
-      {
-        "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
-        "publisher": "The Record",
-        "title": "Greece takes tax portal offline amid investigation into cyberattack",
-        "published_at": "2026-12-07"
-      }
-    ],
-    "source_count": 1,
-    "confidence": 0.9,
-    "status": "published",
-    "origin": "news",
-    "tags": [
-      "cyberattack",
-      "greece",
-      "myaade"
-    ],
-    "created_at": "2026-12-07T14:57:23.085Z",
-    "updated_at": "2026-12-22T00:07:20.339Z",
-    "lane": "breach",
-    "state": "closed",
-    "closed_at": "2026-12-21",
-    "patch_status": "no_fix_needed",
-    "cve_ids": [],
-    "affected": [],
-    "fixed_in": [],
-    "timeline": [
-      {
-        "date": "2026-12-07",
-        "title": "Greece takes tax portal offline amid investigation into cyberattack",
-        "source_url": "https://therecord.media/greece-tax-portal-myaade-disruption",
-        "added_at": "2026-12-07T14:57:23.085Z"
-      }
-    ],
-    "action": "",
-    "severity_note": "Confirmed cyberattack causing service disruption with no data leak found.",
-    "cvss": null
-  },
-  {
     "id": "AIR-2026-2440",
     "slug": "apereo-breach-campaign-highlights-ai-assisted-intrusion-tact",
     "title": "Apereo breach campaign highlights AI-assisted intrusion tactics",
@@ -30474,6 +30421,75 @@
     ],
     "action": "",
     "severity_note": "Confirmed real-world impact with portal outages and account takeovers.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2441",
+    "slug": "greece-takes-myaade-tax-portal-offline-amid-cyberattack-inve",
+    "title": "Greece takes myAADE tax portal offline amid cyberattack investigation",
+    "summary": "Greece temporarily took its online tax portal offline for nearly three hours following a cyberattack. Officials reported no initial evidence of leaked citizen personal data.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "myAADE"
+    ],
+    "incident_date": "2026-12-05",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1901",
+        "publisher": "AI Incident Database",
+        "title": "Greece Reportedly Took Online Public Services Offline After a Suspected AI-Assisted Cyberattack on Government Systems",
+        "published_at": "2026-12-04"
+      },
+      {
+        "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+        "publisher": "The Record",
+        "title": "Greece takes tax portal offline amid investigation into cyberattack",
+        "published_at": "2026-12-07"
+      }
+    ],
+    "source_count": 2,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "cyberattack",
+      "greece",
+      "myaade"
+    ],
+    "created_at": "2026-12-07T14:57:23.085Z",
+    "updated_at": "2026-12-23T21:06:39.141Z",
+    "lane": "breach",
+    "state": "closed",
+    "closed_at": "2026-12-21",
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "Report adds that the intrusion showed patterns consistent with AI tools and affected broader central government systems.",
+        "source_url": "https://incidentdatabase.ai/cite/1901",
+        "added_at": "2026-12-23T21:06:39.141Z"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "Greece takes tax portal offline amid investigation into cyberattack",
+        "source_url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+        "added_at": "2026-12-07T14:57:23.085Z"
+      }
+    ],
+    "action": "Revise incident documentation to include possible AI‑tool involvement across government services.",
+    "severity_note": "Confirmed cyberattack causing service disruption with no data leak found.",
     "cvss": null
   },
   {
@@ -34640,6 +34656,83 @@
     "action": "Review IBM advisories for patches and restrict access to the Langflow MCP interface.",
     "severity_note": "Disclosed vulnerability with no confirmed exploitation in the wild.",
     "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2645",
+    "slug": "supply-chain-attack-on-serdia-update-hosting-service",
+    "title": "Supply Chain Attack on SerDia Update Hosting Service",
+    "summary": "Threat actors compromised the hosting service for SerDia software updates using an agentic offensive framework. The incident impacted hundreds of organizations relying on the manufacturer's updates.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion",
+      "supply_chain"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "SerDia"
+    ],
+    "incident_date": "2026-12-15",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1898",
+        "publisher": "AI Incident Database",
+        "title": "German Engine Maker DEUTZ's Software Updater Reportedly Delivered Malware in Purportedly AI-Assisted Attack",
+        "published_at": "2026-12-02"
+      },
+      {
+        "url": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
+        "publisher": "SecurityWeek",
+        "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+        "published_at": "2026-12-15"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer",
+        "publisher": "BleepingComputer",
+        "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+        "published_at": "2026-12-15"
+      }
+    ],
+    "source_count": 3,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "serdia",
+      "agentic-framework",
+      "compromise"
+    ],
+    "created_at": "2026-12-15T12:59:24.801Z",
+    "updated_at": "2026-12-23T21:06:39.141Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-02",
+        "title": "Report confirms >1,000 devices infected and that DEUTZ halted the compromised update channel, noting AI agent framework use.",
+        "source_url": "https://incidentdatabase.ai/cite/1898",
+        "added_at": "2026-12-23T21:06:39.141Z"
+      },
+      {
+        "date": "2026-12-15",
+        "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+        "source_url": "https://securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
+        "added_at": "2026-12-15T12:59:24.801Z"
+      }
+    ],
+    "action": "Update response plans to reflect AI‑agent involvement and that the update channel has been shut down.",
+    "severity_note": "Confirmed real-world supply chain impact across hundreds of organizations.",
+    "cvss": null
   },
   {
     "id": "AIR-2026-2595",
@@ -75503,6 +75596,61 @@
     "cvss": null
   },
   {
+    "id": "AIR-2026-2917",
+    "slug": "attacker-used-ai-agent-to-expand-access-in-south-american-le",
+    "title": "Attacker Used AI Agent to Expand Access in South American Lender Intrusion",
+    "summary": "An attacker used an AI security-testing tool during a 54-hour intrusion to query multiple linked servers belonging to a South American lender. Personal and financial data samples were exfiltrated during the attack.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 3,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-10-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-10-31",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1909",
+        "publisher": "AI Incident Database",
+        "title": "Attacker Reportedly Used an AI Agent in the Theft of Personal and Financial Data from a South American Lender",
+        "published_at": "2026-10-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "data-theft",
+      "financial-services",
+      "ai-agent"
+    ],
+    "created_at": "2026-12-23T21:06:39.141Z",
+    "updated_at": "2026-12-23T21:06:39.141Z",
+    "lane": "breach",
+    "state": "closed",
+    "closed_at": "2026-11-14",
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-10-31",
+        "title": "Attacker Reportedly Used an AI Agent in the Theft of Personal and Financial Data from a South American Lender",
+        "source_url": "https://incidentdatabase.ai/cite/1909",
+        "added_at": "2026-12-23T21:06:39.141Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world intrusion using AI tooling.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-1700",
     "slug": "northflank-security-breach-leads-to-unauthorized-use-of-ai-a",
     "title": "Northflank security breach leads to unauthorized use of AI API keys",
@@ -115135,6 +115283,62 @@
     "cvss": 6.5
   },
   {
+    "id": "AIR-2026-2916",
+    "slug": "silent-lynx-used-ai-agent-to-steal-tajik-government-document",
+    "title": "Silent Lynx Used AI Agent to Steal Tajik Government Documents",
+    "summary": "The Silent Lynx hacking group accessed Tajikistan's government document platform and used an AI agent running on DeepSeek models to automate document collection. The attackers stole over 2,000 files including military correspondence and ID scans.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 3,
+    "targets": [
+      "open_weight_model",
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-09-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-09-01",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1899",
+        "publisher": "AI Incident Database",
+        "title": "Hackers Reportedly Used an AI Agent to Steal More Than 2,000 Tajik Government Documents",
+        "published_at": "2026-09-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "espionage",
+      "ai-agent",
+      "deepseek"
+    ],
+    "created_at": "2026-12-23T21:06:39.141Z",
+    "updated_at": "2026-12-23T21:06:39.141Z",
+    "lane": "breach",
+    "state": "closed",
+    "closed_at": "2026-09-15",
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-09-01",
+        "title": "Hackers Reportedly Used an AI Agent to Steal More Than 2,000 Tajik Government Documents",
+        "source_url": "https://incidentdatabase.ai/cite/1899",
+        "added_at": "2026-12-23T21:06:39.141Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed cyber intrusion against government targets with data theft.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-1323",
     "slug": "llama-cpp-vulnerable-to-reachable-assertion-via-gguf-reader",
     "title": "llama.cpp vulnerable to reachable assertion via gguf reader",
@@ -138466,6 +138670,63 @@
     "cvss": 6.1
   },
   {
+    "id": "AIR-2026-2915",
+    "slug": "anubis-ransomware-group-used-ai-to-target-patient-data-at-mi",
+    "title": "Anubis Ransomware Group Used AI to Target Patient Data at Missouri Hospital",
+    "summary": "The Anubis ransomware group used AI to locate and extract sensitive patient records from stolen files at a Missouri hospital. Attackers extorted the hospital and published identifiable medical data after a ransom demand was refused.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 4,
+    "targets": [
+      "enterprise_deployment",
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-06-18",
+    "incident_date_precision": "day",
+    "first_reported": "2026-06-18",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1904",
+        "publisher": "AI Incident Database",
+        "title": "Ransomware Group Reportedly Used AI to Identify Sensitive Patient Data in Missouri Hospital Extortion",
+        "published_at": "2026-06-18"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "ransomware",
+      "healthcare",
+      "extortion",
+      "ai-assisted"
+    ],
+    "created_at": "2026-12-23T21:06:39.141Z",
+    "updated_at": "2026-12-23T21:06:39.141Z",
+    "lane": "breach",
+    "state": "closed",
+    "closed_at": "2026-07-02",
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-06-18",
+        "title": "Ransomware Group Reportedly Used AI to Identify Sensitive Patient Data in Missouri Hospital Extortion",
+        "source_url": "https://incidentdatabase.ai/cite/1904",
+        "added_at": "2026-12-23T21:06:39.141Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed ransomware breach with financial and privacy impact.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-1115",
     "slug": "cve-2026-49257-mcp-pinot-exposes-unauthenticated-http-mcp-se",
     "title": "CVE-2026-49257: mcp-pinot exposes unauthenticated HTTP MCP server by default",
@@ -158562,6 +158823,62 @@
     "action": "",
     "severity_note": "",
     "cvss": 9.3
+  },
+  {
+    "id": "AIR-2026-2914",
+    "slug": "hackers-allegedly-used-ai-agents-to-breach-emergency-dispatc",
+    "title": "Hackers Allegedly Used AI Agents to Breach Emergency Dispatch Systems in Taiwan",
+    "summary": "Hackers reportedly used a network of AI agents to breach dispatch systems at Taiwan's National Fire Agency and the Taoyuan City Fire Department. The attackers stole emergency dispatch data and sold it to funeral operators.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims",
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-04-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-04-01",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1903",
+        "publisher": "AI Incident Database",
+        "title": "Attackers Allegedly Used AI Agents to Steal Emergency Dispatch Data for Sale to Funeral Operators in Taoyuan, Taiwan",
+        "published_at": "2026-04-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "ai-agents",
+      "data-theft",
+      "taiwan"
+    ],
+    "created_at": "2026-12-23T21:06:39.141Z",
+    "updated_at": "2026-12-23T21:06:39.141Z",
+    "lane": "breach",
+    "state": "closed",
+    "closed_at": "2026-04-15",
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-04-01",
+        "title": "Attackers Allegedly Used AI Agents to Steal Emergency Dispatch Data for Sale to Funeral Operators in Taoyuan, Taiwan",
+        "source_url": "https://incidentdatabase.ai/cite/1903",
+        "added_at": "2026-12-23T21:06:39.141Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world intrusion and data exfiltration using AI tooling.",
+    "cvss": null
   },
   {
     "id": "AIR-2026-1007",
