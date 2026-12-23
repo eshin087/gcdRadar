@@ -1,5 +1,351 @@
 [
   {
+    "id": "AIR-2026-2912",
+    "slug": "ck-red-red-teaming-voice-agents-with-spoken-multi-turn-attac",
+    "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+    "summary": "Researchers introduced CK-Red, a framework that evaluates voice agents using dynamic, multi-turn spoken attack strategies. The study demonstrated successful unauthorized tool executions across multiple evaluated voice agent platforms.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling",
+      "enterprise_deployment"
+    ],
+    "products": [
+      "tau2-bench"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.36128",
+        "publisher": "arXiv",
+        "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "red-teaming",
+      "voice-agent",
+      "multi-turn",
+      "agent-hijack"
+    ],
+    "created_at": "2026-12-23T19:51:41.107Z",
+    "updated_at": "2026-12-23T19:51:41.107Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+        "source_url": "https://arxiv.org/abs/2612.36128",
+        "added_at": "2026-12-23T19:51:41.107Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research proof of concept demonstrated in a lab environment.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2911",
+    "slug": "self-persisting-prompt-injection-and-suffix-cache-staleness",
+    "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+    "summary": "Researchers demonstrated that prompt injection payloads can survive context pruning and persist inside reused GPU cache memory in language models. The flaw allows hidden malicious commands to remain active even after being seemingly deleted from working notes.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Context Language Models"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.36131",
+        "publisher": "arXiv",
+        "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "cache-staleness",
+      "gpu-cache",
+      "llm-security"
+    ],
+    "created_at": "2026-12-23T19:51:41.107Z",
+    "updated_at": "2026-12-23T19:51:41.107Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+        "source_url": "https://arxiv.org/abs/2612.36131",
+        "added_at": "2026-12-23T19:51:41.107Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research proof of concept demonstrating persistent prompt injection via cache staleness.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2910",
+    "slug": "corepo-poisoning-attack-manipulates-sequential-recommender-m",
+    "title": "CoRePo Poisoning Attack Manipulates Sequential Recommender Models",
+    "summary": "Researchers developed CoRePo, a co-optimized refinement poisoning attack targeting sequential recommender systems. The technique crafts realistic synthetic profiles to boost target items during model training while evading detection.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.36097",
+        "publisher": "arXiv",
+        "title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-poisoning",
+      "recommender-systems",
+      "academic-paper"
+    ],
+    "created_at": "2026-12-23T19:51:41.107Z",
+    "updated_at": "2026-12-23T19:51:41.107Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
+        "source_url": "https://arxiv.org/abs/2612.36097",
+        "added_at": "2026-12-23T19:51:41.107Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated proof-of-concept attack on sequential recommenders with no real-world loss reported",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2909",
+    "slug": "defeating-the-backdoor-defense-playbook-weight-space-backdoo",
+    "title": "Defeating the Backdoor-Defense Playbook: Weight-Space Backdoors via LLMs",
+    "summary": "Researchers explore weight-space programming where large language models directly rewrite other network parameters to implant unremovable backdoors. The study evaluates how frontier models can bypass post-hoc defenses designed to detect such modifications.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain",
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.37432",
+        "publisher": "arXiv",
+        "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "weight-space-programming",
+      "backdoors",
+      "model-tampering",
+      "supply-chain"
+    ],
+    "created_at": "2026-12-23T19:51:41.107Z",
+    "updated_at": "2026-12-23T19:51:41.107Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+        "source_url": "https://arxiv.org/abs/2612.37432",
+        "added_at": "2026-12-23T19:51:41.107Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2908",
+    "slug": "insightleak-shared-reasoning-traces-reveal-private-tasks-in",
+    "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
+    "summary": "Researchers present InsightLeak, demonstrating that sharing reasoning traces among LLM agents can expose private task information even with low verbatim overlap. Experiments show that retrieval techniques can link uploads to source tasks across multiple models.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Qwen3-32B"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.36803",
+        "publisher": "arXiv",
+        "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-leak",
+      "reasoning-traces",
+      "multi-agent",
+      "privacy"
+    ],
+    "created_at": "2026-12-23T19:51:41.107Z",
+    "updated_at": "2026-12-23T19:51:41.107Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
+        "source_url": "https://arxiv.org/abs/2612.36803",
+        "added_at": "2026-12-23T19:51:41.107Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2907",
+    "slug": "entropy-signatures-of-adversarial-suffixes-for-indirect-prom",
+    "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection",
+    "summary": "Researchers studied indirect prompt injection attacks against tool-using LLM agents where adversarial suffixes bypass perplexity filters. The work proposes predictive entropy as a pre-action screen to detect such attacks without adjusting detector weights.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.36512",
+        "publisher": "arXiv",
+        "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "indirect-prompt-injection",
+      "llm-agents",
+      "adversarial-suffixes",
+      "entropy"
+    ],
+    "created_at": "2026-12-23T19:51:41.107Z",
+    "updated_at": "2026-12-23T19:51:41.107Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+        "source_url": "https://arxiv.org/abs/2612.36512",
+        "added_at": "2026-12-23T19:51:41.107Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2906",
     "slug": "syncpress-campaign-targets-wordpress-admins-with-credential",
     "title": "SyncPress campaign targets WordPress admins with credential theft and payment skimming",
