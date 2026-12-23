@@ -1,5 +1,246 @@
 [
   {
+    "id": "AIR-2026-2905",
+    "slug": "cve-2026-156442-quantum-catdv-server-sql-injection-allows-au",
+    "title": "CVE-2026-156442: Quantum CatDV Server SQL injection allows authenticated network compromise",
+    "summary": "Quantum CatDV Server contains an SQL injection vulnerability impacting application confidentiality and integrity. CISA has added the vulnerability to its Known Exploited Vulnerabilities catalog.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Quantum CatDV Server"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156442",
+        "publisher": "CISA",
+        "title": "CVE-2026-156442: Quantum CatDV — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-156442",
+      "cisa-kev",
+      "sqli",
+      "quantum-catdv"
+    ],
+    "created_at": "2026-12-23T18:21:46.888Z",
+    "updated_at": "2026-12-23T18:21:46.888Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-156442"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "CVE-2026-156442: Quantum CatDV — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156442",
+        "added_at": "2026-12-23T18:21:46.888Z"
+      }
+    ],
+    "action": "Follow vendor mitigation instructions and comply with CISA BOD 26-04 guidance.",
+    "severity_note": "Exploitation in the wild confirmed by CISA KEV catalog addition.",
+    "cvss": 7.7
+  },
+  {
+    "id": "AIR-2026-2904",
+    "slug": "cve-2026-125615-six-apart-movable-type-mt-wizard-cgi-allows",
+    "title": "CVE-2026-125615: Six Apart Movable Type mt-wizard.cgi allows unauthenticated remote command injection",
+    "summary": "Six Apart Movable Type contains an OS command injection flaw in mt-wizard.cgi that allows unauthenticated command execution. CISA confirmed the vulnerability is actively exploited in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Movable Type"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615",
+        "publisher": "CISA",
+        "title": "CVE-2026-125615: Six Apart Movable Type — Six Apart Movable Type OS Command Injection Vulnerability",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-125615",
+      "cisa-kev",
+      "command-injection",
+      "rce",
+      "movable-type"
+    ],
+    "created_at": "2026-12-23T18:21:46.888Z",
+    "updated_at": "2026-12-23T18:21:46.888Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-125615"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "CVE-2026-125615: Six Apart Movable Type — Six Apart Movable Type OS Command Injection Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125615",
+        "added_at": "2026-12-23T18:21:46.888Z"
+      }
+    ],
+    "action": "Apply vendor mitigations following CISA guidance immediately.",
+    "severity_note": "Exploitation in the wild confirmed by CISA KEV catalog addition.",
+    "cvss": 9.8
+  },
+  {
+    "id": "AIR-2026-2903",
+    "slug": "cve-2026-144980-six-apart-movable-type-data-api-observable-d",
+    "title": "CVE-2026-144980: Six Apart Movable Type Data API observable discrepancy leaks sensitive data",
+    "summary": "Six Apart Movable Type suffers from an observable discrepancy flaw in its Data API list endpoints. Attackers can leverage the issue remotely to extract sensitive information, with active exploitation confirmed by CISA.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Movable Type"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980",
+        "publisher": "CISA",
+        "title": "CVE-2026-144980: Six Apart Movable Type — Six Apart Movable Type Observable Discrepancy Vulnerability",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-144980",
+      "cisa-kev",
+      "info-leak",
+      "movable-type"
+    ],
+    "created_at": "2026-12-23T18:21:46.888Z",
+    "updated_at": "2026-12-23T18:21:46.888Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-144980"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "CVE-2026-144980: Six Apart Movable Type — Six Apart Movable Type Observable Discrepancy Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980",
+        "added_at": "2026-12-23T18:21:46.888Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions and BOD 26-04.",
+    "severity_note": "Exploitation in the wild confirmed by CISA KEV catalog addition.",
+    "cvss": 7.5
+  },
+  {
+    "id": "AIR-2026-2902",
+    "slug": "cve-2026-156441-quantum-catdv-server-authentication-bypass-a",
+    "title": "CVE-2026-156441: Quantum CatDV Server authentication bypass allows remote account creation",
+    "summary": "Quantum CatDV Server contains a missing authentication vulnerability allowing unauthenticated remote attackers to create administrator accounts. The flaw is actively exploited in the wild according to CISA.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Quantum CatDV Server"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441",
+        "publisher": "CISA",
+        "title": "CVE-2026-156441: Quantum CatDV — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-156441",
+      "cisa-kev",
+      "auth-bypass",
+      "quantum-catdv"
+    ],
+    "created_at": "2026-12-23T18:21:46.888Z",
+    "updated_at": "2026-12-23T18:21:46.888Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-156441"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "CVE-2026-156441: Quantum CatDV — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-156441",
+        "added_at": "2026-12-23T18:21:46.888Z"
+      }
+    ],
+    "action": "Apply mitigations according to vendor instructions and CISA guidance.",
+    "severity_note": "Exploitation in the wild confirmed by CISA KEV catalog addition.",
+    "cvss": 9.1
+  },
+  {
     "id": "AIR-2026-2901",
     "slug": "cve-2026-155101-critical-mongodb-ops-manager-flaw-permits-ad",
     "title": "CVE-2026-155101: Critical MongoDB Ops Manager Flaw Permits Admin Password Resets",
@@ -13477,7 +13718,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-16T18:21:34.178Z",
-    "updated_at": "2026-12-18T18:51:57.700Z",
+    "updated_at": "2026-12-23T18:21:46.888Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -13497,7 +13738,7 @@
     ],
     "action": "Apply mitigations in accordance with vendor instructions.",
     "severity_note": "Exploitation in the wild is confirmed by CISA KEV.",
-    "cvss": null
+    "cvss": 10
   },
   {
     "id": "AIR-2026-2678",
