@@ -1,5 +1,125 @@
 [
   {
+    "id": "AIR-2026-2899",
+    "slug": "grafana-patches-critical-sql-expressions-flaw-allowing-arbit",
+    "title": "Grafana Patches Critical SQL Expressions Flaw Allowing Arbitrary Code Execution",
+    "summary": "Grafana Labs released a patch for a critical SQL expressions flaw that could allow viewers to execute arbitrary code in the Grafana process. The vulnerability, reachable by users with the Viewer role or unauthenticated visitors, is fixed in the latest release.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Grafana"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+        "publisher": "The Hacker News",
+        "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.96,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "grafana",
+      "sql_injection",
+      "code_execution",
+      "patch",
+      "critical"
+    ],
+    "created_at": "2026-12-23T16:22:10.052Z",
+    "updated_at": "2026-12-23T16:22:10.052Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+        "source_url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+        "added_at": "2026-12-23T16:22:10.052Z"
+      }
+    ],
+    "action": "Update Grafana to the latest version that includes the fix",
+    "severity_note": "Critical vulnerability patched, no known exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2898",
+    "slug": "ai-powered-tool-used-to-hijack-gaming-download-sites-and-dis",
+    "title": "AI‑Powered Tool Used to Hijack Gaming Download Sites and Distribute Windows Malware",
+    "summary": "Researchers reported a campaign where a Russian‑language operator used an AI‑powered penetration testing tool to compromise five gaming and software download sites, replacing legitimate installers with Windows malware that provides remote access. The affected sites include Vimm’s Lair, MyRealGames and Ziperto, enabling the distribution of malicious payloads to unsuspecting users.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Vimm's Lair",
+      "MyRealGames",
+      "Ziperto"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+        "publisher": "The Hacker News",
+        "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ai_assisted_intrusion",
+      "malware",
+      "supply_chain",
+      "gaming",
+      "windows"
+    ],
+    "created_at": "2026-12-23T16:22:10.052Z",
+    "updated_at": "2026-12-23T16:22:10.052Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+        "source_url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+        "added_at": "2026-12-23T16:22:10.052Z"
+      }
+    ],
+    "action": "Remove malicious binaries from the compromised sites and restore legitimate downloads",
+    "severity_note": "Confirmed exploitation of compromised sites delivering malware",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2897",
     "slug": "cegid-investigates-security-incident-affecting-accounting-se",
     "title": "Cegid investigates security incident affecting accounting services",
