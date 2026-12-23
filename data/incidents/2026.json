@@ -1,5 +1,125 @@
 [
   {
+    "id": "AIR-2026-2901",
+    "slug": "cve-2026-155101-critical-mongodb-ops-manager-flaw-permits-ad",
+    "title": "CVE-2026-155101: Critical MongoDB Ops Manager Flaw Permits Admin Password Resets",
+    "summary": "A critical vulnerability in MongoDB Ops Manager allows unauthenticated attackers to reset administrator passwords on installations with self-registration enabled. MongoDB disclosed the flaw and advised administrators to review affected configurations.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "MongoDB Ops Manager"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+        "publisher": "The Hacker News",
+        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-155101",
+      "mongodb",
+      "ops-manager",
+      "authentication-bypass"
+    ],
+    "created_at": "2026-12-23T16:52:02.400Z",
+    "updated_at": "2026-12-23T16:52:02.400Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-155101"
+    ],
+    "affected": [
+      "MongoDB Ops Manager"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+        "source_url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+        "added_at": "2026-12-23T16:52:02.400Z"
+      }
+    ],
+    "action": "Disable self-registration in MongoDB Ops Manager and apply available updates from the vendor.",
+    "severity_note": "Critical rating disclosed by vendor with an authentication bypass risk.",
+    "cvss": 9.8
+  },
+  {
+    "id": "AIR-2026-2900",
+    "slug": "wa-sync-malware-steals-whatsapp-web-sessions-and-credentials",
+    "title": "WA Sync Malware Steals WhatsApp Web Sessions and Credentials",
+    "summary": "Threat actors deployed WA Sync malware against small and medium businesses in Southeast Asia to hijack corporate WhatsApp accounts. The attackers used compromised accounts to send fraudulent invoices and steal browser sessions, cookies, and saved passwords.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "WhatsApp Web"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+        "publisher": "The Hacker News",
+        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "wa-sync",
+      "infostealer",
+      "account-takeover",
+      "whatsapp"
+    ],
+    "created_at": "2026-12-23T16:52:02.400Z",
+    "updated_at": "2026-12-23T16:52:02.400Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+        "source_url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+        "added_at": "2026-12-23T16:52:02.400Z"
+      }
+    ],
+    "action": "Revoke active WhatsApp Web sessions and scan affected machines for infostealer malware.",
+    "severity_note": "Confirmed real-world targeting and account takeovers.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2899",
     "slug": "grafana-patches-critical-sql-expressions-flaw-allowing-arbit",
     "title": "Grafana Patches Critical SQL Expressions Flaw Allowing Arbitrary Code Execution",
@@ -257,9 +377,15 @@
         "publisher": "computing.co.uk",
         "title": "Fidelity Data Breach",
         "published_at": "2026-12-23"
+      },
+      {
+        "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+        "publisher": "The Record",
+        "title": "Fidelity becomes latest UK investment platform to report data breach",
+        "published_at": "2026-12-23"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.85,
     "status": "published",
     "origin": "news",
@@ -268,7 +394,7 @@
       "fidelity"
     ],
     "created_at": "2026-12-23T13:52:06.754Z",
-    "updated_at": "2026-12-23T13:52:06.754Z",
+    "updated_at": "2026-12-23T16:52:02.400Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
