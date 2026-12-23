@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-2892",
+    "slug": "hackers-deploy-darksword-and-coruna-exploits-on-internationa",
+    "title": "Hackers Deploy DarkSword and Coruna Exploits on International News Sites",
+    "summary": "Hackers compromised a cluster of international news sites, including the Khaleej Times, to serve DarkSword and Coruna exploit chains targeting visitor devices. The campaign aims to steal sensitive user data such as iPhone passwords, messages, and crypto wallets.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "DarkSword",
+      "Coruna",
+      "Khaleej Times"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "darksword",
+      "coruna",
+      "watering-hole",
+      "ios",
+      "exploit-chain"
+    ],
+    "created_at": "2026-12-23T12:22:03.969Z",
+    "updated_at": "2026-12-23T12:22:03.969Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+        "source_url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+        "added_at": "2026-12-23T12:22:03.969Z"
+      }
+    ],
+    "action": "Ensure devices and browsers are fully updated.",
+    "severity_note": "Confirmed active watering hole campaign delivering exploit chains.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2891",
     "slug": "digicert-and-barnes-noble-hit-by-quickfetch-supply-chain-att",
     "title": "DigiCert and Barnes & Noble hit by QuickFetch supply chain attack",
