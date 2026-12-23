@@ -1,5 +1,65 @@
 [
   {
+    "id": "AIR-2026-2887",
+    "slug": "trellix-patches-critical-hx-appliance-vulnerabilities-tied-t",
+    "title": "Trellix Patches Critical HX Appliance Vulnerabilities Tied to Zero-Day Attacks",
+    "summary": "Trellix addressed three critical vulnerabilities affecting its HX appliances following indications of zero-day exploitation in the wild. The vendor released patches for the affected systems while investigating the full scope of attacks.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Trellix HX appliance"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks",
+        "publisher": "SecurityWeek",
+        "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "trellix",
+      "hx",
+      "zero-day",
+      "vulnerability"
+    ],
+    "created_at": "2026-12-23T06:51:52.724Z",
+    "updated_at": "2026-12-23T06:51:52.724Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [
+      "Trellix HX appliance"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+        "source_url": "https://securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks",
+        "added_at": "2026-12-23T06:51:52.724Z"
+      }
+    ],
+    "action": "Update Trellix HX appliances to the latest patched version.",
+    "severity_note": "Critical rating with suspected zero-day exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2886",
     "slug": "cve-2026-158483-llama-cpp-heap-out-of-bounds-vulnerability-i",
     "title": "CVE-2026-158483: llama.cpp heap out-of-bounds vulnerability in rpc_server",
