@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2890",
+    "slug": "scylladb-attacker-re-entered-cloud-service-using-deleted-jen",
+    "title": "ScyllaDB attacker re-entered cloud service using deleted Jenkins credentials",
+    "summary": "An attacker who previously breached Scylla Cloud returned on 2026-12-19 by using credentials that had been removed from the company's Jenkins build server but were still accepted by the services that issued them. The incident shows credential revocation failures and prompted ScyllaDB to investigate and improve its credential management.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Scylla Cloud"
+    ],
+    "incident_date": "2026-12-19",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+        "publisher": "The Hacker News",
+        "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "credential_theft",
+      "jenkins",
+      "scylladb",
+      "cloud",
+      "intrusion"
+    ],
+    "created_at": "2026-12-23T10:52:05.796Z",
+    "updated_at": "2026-12-23T10:52:05.796Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+        "source_url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+        "added_at": "2026-12-23T10:52:05.796Z"
+      }
+    ],
+    "action": "Revoke compromised credentials, audit Jenkins for credential acceptance, and improve credential revocation processes",
+    "severity_note": "Confirmed intrusion using stolen credentials, no reported loss",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2889",
     "slug": "servicenow-ai-platform-zero-day-vulnerability-exploited-in-a",
     "title": "ServiceNow AI Platform zero-day vulnerability exploited in attacks",
@@ -81,9 +140,15 @@
         "publisher": "SecurityWeek",
         "title": "Voya Financial Discloses Data Breach Impacting Thousands",
         "published_at": "2026-12-23"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info",
+        "publisher": "BleepingComputer",
+        "title": "Financial services giant Voya discloses data breach affecting advisors",
+        "published_at": "2026-12-23"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -94,7 +159,7 @@
       "financial"
     ],
     "created_at": "2026-12-23T09:36:28.509Z",
-    "updated_at": "2026-12-23T09:36:28.509Z",
+    "updated_at": "2026-12-23T10:52:05.796Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
