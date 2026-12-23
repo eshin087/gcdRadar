@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2888",
+    "slug": "voya-financial-discloses-data-breach-impacting-financial-adv",
+    "title": "Voya Financial Discloses Data Breach Impacting Financial Advisors",
+    "summary": "Hackers accessed two Voya portals and stole personal data belonging to financial advisors, including Social Security numbers. The breach occurred in October and has been formally disclosed.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Voya Portals"
+    ],
+    "incident_date": "2026-10",
+    "incident_date_precision": "month",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://securityweek.com/voya-financial-discloses-data-breach-impacting-thousands",
+        "publisher": "SecurityWeek",
+        "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "voya",
+      "data-breach",
+      "pii",
+      "financial"
+    ],
+    "created_at": "2026-12-23T09:36:28.509Z",
+    "updated_at": "2026-12-23T09:36:28.509Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+        "source_url": "https://securityweek.com/voya-financial-discloses-data-breach-impacting-thousands",
+        "added_at": "2026-12-23T09:36:28.509Z"
+      }
+    ],
+    "action": "Review exposed advisor accounts and notify affected individuals.",
+    "severity_note": "Confirmed real-world PII breach with sensitive data theft.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2887",
     "slug": "trellix-patches-critical-hx-appliance-vulnerabilities-tied-t",
     "title": "Trellix Patches Critical HX Appliance Vulnerabilities Tied to Zero-Day Attacks",
@@ -2637,9 +2695,15 @@
         "publisher": "The Hacker News",
         "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
         "published_at": "2026-12-23"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials",
+        "publisher": "Help Net Security",
+        "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+        "published_at": "2026-12-23"
       }
     ],
-    "source_count": 6,
+    "source_count": 7,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -2650,7 +2714,7 @@
       "itsm"
     ],
     "created_at": "2026-12-21T19:07:17.384Z",
-    "updated_at": "2026-12-23T08:37:11.733Z",
+    "updated_at": "2026-12-23T09:36:28.509Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -6091,9 +6155,15 @@
         "publisher": "CISA",
         "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform — ServiceNow AI Platform Unsafe Reflection Vulnerability",
         "published_at": "2026-12-22"
+      },
+      {
+        "url": "https://securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day",
+        "publisher": "SecurityWeek",
+        "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+        "published_at": "2026-12-23"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
@@ -6105,7 +6175,7 @@
       "cisa-kev"
     ],
     "created_at": "2026-12-18T05:36:58.432Z",
-    "updated_at": "2026-12-22T18:56:13.961Z",
+    "updated_at": "2026-12-23T09:36:28.509Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
