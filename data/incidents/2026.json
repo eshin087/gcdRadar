@@ -132475,9 +132475,15 @@
         "publisher": "NVD",
         "title": "CVE-2026-56273: Flowise before 3.1.0 contains a path traversal vulnerability in Faiss and SimpleStore vector store implementations that accept…",
         "published_at": "2026-07-08"
+      },
+      {
+        "url": "https://github.com/advisories/GHSA-g8g5-48h4-5r8h",
+        "publisher": "GitHub Advisory Database",
+        "title": "GHSA-g8g5-48h4-5r8h: Duplicate Advisory: Flowise has path traversal in vector store `basePath'",
+        "published_at": "2026-07-08"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -132486,22 +132492,34 @@
       "path-traversal"
     ],
     "created_at": "2026-10-18T10:04:21.885Z",
-    "updated_at": "2026-10-18T10:04:21.885Z",
+    "updated_at": "2026-12-23T19:21:58.004Z",
     "lane": "patch",
     "state": "closed",
     "closed_at": "2026-07-08",
-    "patch_status": "unknown",
+    "patch_status": "patched",
     "cve_ids": [
       "CVE-2026-56273"
     ],
-    "affected": [],
-    "fixed_in": [],
+    "affected": [
+      "flowise < 3.1.0",
+      "flowise-components < 3.1.0"
+    ],
+    "fixed_in": [
+      "flowise 3.1.0",
+      "flowise-components 3.1.0"
+    ],
     "timeline": [
       {
         "date": "2026-07-08",
         "title": "CVE-2026-56273: Flowise before 3.1.0 contains a path traversal vulnerability in Faiss and SimpleStore vector store implementations that accept…",
         "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-56273",
         "added_at": "2026-10-18T10:04:21.885Z"
+      },
+      {
+        "date": "2026-07-08",
+        "title": "GitHub advisory published",
+        "source_url": "https://github.com/advisories/GHSA-g8g5-48h4-5r8h",
+        "added_at": "2026-12-23T19:21:58.004Z"
       }
     ],
     "action": "",
