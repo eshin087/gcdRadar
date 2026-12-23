@@ -1,5 +1,190 @@
 [
   {
+    "id": "AIR-2026-2922",
+    "slug": "cve-2026-128527-flowiseai-flowise-missing-authorization-in-e",
+    "title": "CVE-2026-128527: FlowiseAI Flowise missing authorization in endpoint",
+    "summary": "FlowiseAI Flowise through 3.1.4 suffers from a missing authorization vulnerability in the generate endpoint allowing sandbox escape and credential exfiltration. Users should update to the latest patched version.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Flowise"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128527",
+        "publisher": "NVD",
+        "title": "CVE-2026-128527: Missing authorization in the POST /api/v1/agentflowv2-generator/generate endpoint in FlowiseAI Flowise through 3.1.4 allows a…",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-128527",
+      "ssrf",
+      "sandbox-escape"
+    ],
+    "created_at": "2026-12-23T23:41:41.169Z",
+    "updated_at": "2026-12-23T23:41:41.169Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-23",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-128527"
+    ],
+    "affected": [
+      "FlowiseAI Flowise <= 3.1.4"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "CVE-2026-128527: Missing authorization in the POST /api/v1/agentflowv2-generator/generate endpoint in FlowiseAI Flowise through 3.1.4 allows a…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128527",
+        "added_at": "2026-12-23T23:41:41.169Z"
+      }
+    ],
+    "action": "Check for vendor updates and apply the latest patches for Flowise.",
+    "severity_note": "Disclosed vulnerability without confirmed real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2921",
+    "slug": "cve-2026-154673-open-webui-denial-of-service-in-calendar-han",
+    "title": "CVE-2026-154673: Open WebUI denial of service in calendar handler",
+    "summary": "Open WebUI before 0.14.0 contains a vulnerability where recurring calendar events can stall the request worker and cause a denial of service. A patch has been released to resolve the issue.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154673",
+        "publisher": "NVD",
+        "title": "CVE-2026-154673: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154673",
+      "denial-of-service"
+    ],
+    "created_at": "2026-12-23T23:41:41.169Z",
+    "updated_at": "2026-12-23T23:41:41.169Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-23",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154673"
+    ],
+    "affected": [
+      "Open WebUI >= 0.9.0, < 0.14.0"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.14.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "CVE-2026-154673: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154673",
+        "added_at": "2026-12-23T23:41:41.169Z"
+      }
+    ],
+    "action": "Update to Open WebUI 0.14.0 or later.",
+    "severity_note": "Disclosed vulnerability with a patch available and no confirmed exploitation.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2920",
+    "slug": "cve-2026-154672-open-webui-access-control-bypass-in-terminal",
+    "title": "CVE-2026-154672: Open WebUI access control bypass in terminal proxy",
+    "summary": "Open WebUI before 0.13.4 has an access control flaw in the terminal proxy allowing authenticated users to run commands under policies they were not granted. The issue has been addressed in fixed versions.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154672",
+        "publisher": "NVD",
+        "title": "CVE-2026-154672: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154672",
+      "access-control"
+    ],
+    "created_at": "2026-12-23T23:41:41.169Z",
+    "updated_at": "2026-12-23T23:41:41.169Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-23",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154672"
+    ],
+    "affected": [
+      "Open WebUI >= 0.8.11, < 0.13.4"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.4"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "CVE-2026-154672: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154672",
+        "added_at": "2026-12-23T23:41:41.169Z"
+      }
+    ],
+    "action": "Update to Open WebUI 0.13.4 or later.",
+    "severity_note": "Disclosed vulnerability with a patch available and no confirmed exploitation.",
+    "cvss": 5.4
+  },
+  {
     "id": "AIR-2026-2919",
     "slug": "stanley-black-decker-data-breach-exposes-4-5-million-account",
     "title": "Stanley Black & Decker data breach exposes 4.5 million accounts",
