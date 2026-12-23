@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2906",
+    "slug": "syncpress-campaign-targets-wordpress-admins-with-credential",
+    "title": "SyncPress campaign targets WordPress admins with credential theft and payment skimming",
+    "summary": "The SyncPress campaign targets WordPress sites by deploying credential‑stealing malware, ClickFix attacks, and payment‑skimming modules to steal admin credentials and financial data. The operation has resulted in compromised accounts and monetary loss for site owners and their visitors.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "WordPress"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+        "publisher": "Dark Reading",
+        "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "wordpress",
+      "credential_stealing",
+      "payment_skimming",
+      "clickfix",
+      "campaign"
+    ],
+    "created_at": "2026-12-23T19:06:43.807Z",
+    "updated_at": "2026-12-23T19:06:43.807Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+        "source_url": "https://darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+        "added_at": "2026-12-23T19:06:43.807Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed financial theft and credential compromise in the wild",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2905",
     "slug": "cve-2026-156442-quantum-catdv-server-sql-injection-allows-au",
     "title": "CVE-2026-156442: Quantum CatDV Server SQL injection allows authenticated network compromise",
