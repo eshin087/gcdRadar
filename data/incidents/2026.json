@@ -1,5 +1,315 @@
 [
   {
+    "id": "AIR-2026-2885",
+    "slug": "cve-2026-157949-quarkus-model-context-protocol-server-client",
+    "title": "CVE-2026-157949: Quarkus Model Context Protocol server client response confusion vulnerability",
+    "summary": "The Model Context Protocol server implementation in Quarkus contains a tracking flaw allowing one client to answer a request intended for another client. An attacker can inject malicious data by predicting request IDs, though no real-world exploitation has been confirmed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Quarkus"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157949",
+        "publisher": "NVD",
+        "title": "CVE-2026-157949: The Model Context Protocol (MCP) server in Quarkus allows the server to request information from clients.",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-157949",
+      "mcp",
+      "quarkus"
+    ],
+    "created_at": "2026-12-23T01:22:17.374Z",
+    "updated_at": "2026-12-23T01:22:17.374Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-23",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-157949"
+    ],
+    "affected": [
+      "Quarkus MCP server"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "CVE-2026-157949: The Model Context Protocol (MCP) server in Quarkus allows the server to request information from clients.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157949",
+        "added_at": "2026-12-23T01:22:17.374Z"
+      }
+    ],
+    "action": "Review Quarkus advisories and apply available patches for the MCP server.",
+    "severity_note": "Disclosed vulnerability rated medium with no confirmed exploitation.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2884",
+    "slug": "cve-2026-158233-dify-authentication-bypass-vulnerability-in",
+    "title": "CVE-2026-158233: Dify authentication bypass vulnerability in knowledge base retrieval endpoint",
+    "summary": "Dify before 1.17.0 contains a missing authentication vulnerability in its retrieval endpoint that lets unauthenticated users access knowledge base content using server credentials. The flaw is documented by the vendor with no known active exploitation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "data_leak"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Dify"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158233",
+        "publisher": "NVD",
+        "title": "CVE-2026-158233: Dify before 1.17.0 contains a missing authentication vulnerability in BedrockRetrievalApi.post() that allows unauthenticated…",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-158233",
+      "auth-bypass",
+      "aws"
+    ],
+    "created_at": "2026-12-23T01:22:17.374Z",
+    "updated_at": "2026-12-23T01:22:17.374Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-22",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-158233"
+    ],
+    "affected": [
+      "Dify < 1.17.0"
+    ],
+    "fixed_in": [
+      "Dify 1.17.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "CVE-2026-158233: Dify before 1.17.0 contains a missing authentication vulnerability in BedrockRetrievalApi.post() that allows unauthenticated…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158233",
+        "added_at": "2026-12-23T01:22:17.374Z"
+      }
+    ],
+    "action": "Update Dify to version 1.17.0 or later.",
+    "severity_note": "Disclosed vulnerability with a high CVSS score and no reported exploitation.",
+    "cvss": 8.2
+  },
+  {
+    "id": "AIR-2026-2883",
+    "slug": "cve-2026-158327-sglang-denial-of-service-vulnerability-in-lo",
+    "title": "CVE-2026-158327: SGLang denial of service vulnerability in LoRA lm_head pruning",
+    "summary": "SGLang before 1.0.1 contains a denial of service vulnerability caused by ignoring prefill-only paths when computing LoRA row counts, triggering a server-terminating RuntimeError. The vulnerability is publicly disclosed with no confirmed real-world exploitation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158327",
+        "publisher": "NVD",
+        "title": "CVE-2026-158327: SGLang before 1.0.1 contains a denial of service vulnerability in get_lm_head_pruned_lens() that ignores the prefill-only…",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-158327",
+      "denial-of-service",
+      "lora"
+    ],
+    "created_at": "2026-12-23T01:22:17.374Z",
+    "updated_at": "2026-12-23T01:22:17.374Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-22",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-158327"
+    ],
+    "affected": [
+      "SGLang < 1.0.1"
+    ],
+    "fixed_in": [
+      "SGLang 1.0.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "CVE-2026-158327: SGLang before 1.0.1 contains a denial of service vulnerability in get_lm_head_pruned_lens() that ignores the prefill-only…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158327",
+        "added_at": "2026-12-23T01:22:17.374Z"
+      }
+    ],
+    "action": "Update SGLang to version 1.0.1 or later.",
+    "severity_note": "Disclosed vulnerability with a high rating and no confirmed real-world exploitation.",
+    "cvss": 8.7
+  },
+  {
+    "id": "AIR-2026-2882",
+    "slug": "cve-2026-158328-sglang-denial-of-service-vulnerability-in-mo",
+    "title": "CVE-2026-158328: SGLang denial of service vulnerability in ModelRunner forward kwargs",
+    "summary": "SGLang through 1.0.1 contains a denial of service vulnerability where passing input_embeds to incompatible models triggers an uncaught TypeError and terminates the server. The issue is documented as a disclosed vulnerability without reported wild exploitation.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158328",
+        "publisher": "NVD",
+        "title": "CVE-2026-158328: SGLang through 1.0.1 contains a denial of service vulnerability in ModelRunner._extend_forward_kwargs() that passes input_embeds…",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-158328",
+      "denial-of-service"
+    ],
+    "created_at": "2026-12-23T01:22:17.374Z",
+    "updated_at": "2026-12-23T01:22:17.374Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-22",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-158328"
+    ],
+    "affected": [
+      "SGLang <= 1.0.1"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "CVE-2026-158328: SGLang through 1.0.1 contains a denial of service vulnerability in ModelRunner._extend_forward_kwargs() that passes input_embeds…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158328",
+        "added_at": "2026-12-23T01:22:17.374Z"
+      }
+    ],
+    "action": "Check for updates and restrict unauthenticated access to generation endpoints.",
+    "severity_note": "Disclosed vulnerability with a high rating and no reported real-world exploitation.",
+    "cvss": 8.7
+  },
+  {
+    "id": "AIR-2026-2881",
+    "slug": "cve-2026-158234-flowise-information-disclosure-vulnerability",
+    "title": "CVE-2026-158234: Flowise information disclosure vulnerability in public endpoint data sanitization",
+    "summary": "Flowise versions 3.1.0 through 3.1.4 contain an information disclosure vulnerability that allows unauthenticated attackers to read MCP bearer tokens and other sensitive headers via public chatflow endpoints. The vendor has disclosed the flaw but exploitation in the wild is not reported.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "data_leak"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Flowise"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158234",
+        "publisher": "NVD",
+        "title": "CVE-2026-158234: Flowise 3.1.0 through 3.1.4 contains an information disclosure vulnerability in sanitizeFlowDataForPublicEndpoint() that allows…",
+        "published_at": "2026-12-22"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-158234",
+      "information-disclosure",
+      "mcp"
+    ],
+    "created_at": "2026-12-23T01:22:17.374Z",
+    "updated_at": "2026-12-23T01:22:17.374Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-22",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-158234"
+    ],
+    "affected": [
+      "Flowise 3.1.0 to 3.1.4"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "title": "CVE-2026-158234: Flowise 3.1.0 through 3.1.4 contains an information disclosure vulnerability in sanitizeFlowDataForPublicEndpoint() that allows…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158234",
+        "added_at": "2026-12-23T01:22:17.374Z"
+      }
+    ],
+    "action": "Review public chatflow configurations and monitor for updates from Flowise.",
+    "severity_note": "Disclosed vulnerability with a high CVSS score and no confirmed exploitation.",
+    "cvss": 8.7
+  },
+  {
     "id": "AIR-2026-2880",
     "slug": "vulnerabilities-of-covariant-transformations-in-private-llm",
     "title": "Vulnerabilities of Covariant Transformations in Private LLM Inference",
