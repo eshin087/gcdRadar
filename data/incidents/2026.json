@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2889",
+    "slug": "servicenow-ai-platform-zero-day-vulnerability-exploited-in-a",
+    "title": "ServiceNow AI Platform zero-day vulnerability exploited in attacks",
+    "summary": "ServiceNow warned customers of a critical zero-day vulnerability affecting its AI Platform that is actively exploited in the wild. Users should apply the available patches immediately.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "ServiceNow AI Platform"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
+        "publisher": "BleepingComputer",
+        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "zeroday",
+      "servicenow",
+      "exploitation"
+    ],
+    "created_at": "2026-12-23T10:37:08.949Z",
+    "updated_at": "2026-12-23T10:37:08.949Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+        "source_url": "https://bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
+        "added_at": "2026-12-23T10:37:08.949Z"
+      }
+    ],
+    "action": "Apply the vendor patch immediately.",
+    "severity_note": "Confirmed exploitation in the wild on a critical vulnerability.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2888",
     "slug": "voya-financial-discloses-data-breach-impacting-financial-adv",
     "title": "Voya Financial Discloses Data Breach Impacting Financial Advisors",
