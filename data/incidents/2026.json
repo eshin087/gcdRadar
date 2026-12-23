@@ -1,5 +1,122 @@
 [
   {
+    "id": "AIR-2026-2894",
+    "slug": "dnssec-validation-flaw-in-bind-knot-resolver-and-powerdns-re",
+    "title": "DNSSEC Validation Flaw in BIND, Knot Resolver, and PowerDNS Recursor",
+    "summary": "A vulnerability in DNSSEC validation allowed multiple major DNS resolvers to authenticate and return forged answers for nonexistent names. Attackers required only a signed domain to trick vulnerable resolvers.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "BIND",
+      "Knot Resolver",
+      "PowerDNS Recursor"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+        "publisher": "The Hacker News",
+        "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "dnssec",
+      "dns",
+      "bind",
+      "powerdns"
+    ],
+    "created_at": "2026-12-23T13:07:18.388Z",
+    "updated_at": "2026-12-23T13:07:18.388Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+        "source_url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+        "added_at": "2026-12-23T13:07:18.388Z"
+      }
+    ],
+    "action": "Apply available security updates from your DNS resolver vendors.",
+    "severity_note": "Disclosed vulnerability without confirmed active exploitation in the wild.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2893",
+    "slug": "linux-kernel-tun-driver-memory-read-vulnerability",
+    "title": "Linux Kernel TUN Driver Memory Read Vulnerability",
+    "summary": "A 14-year-old flaw in the Linux kernel TUN network driver lets unprivileged users read kernel memory under specific conditions. A fix has already been included in stable kernel releases.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Linux kernel"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+        "publisher": "The Hacker News",
+        "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "linux",
+      "kernel",
+      "memory-read"
+    ],
+    "created_at": "2026-12-23T13:07:18.388Z",
+    "updated_at": "2026-12-23T13:07:18.388Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+        "source_url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+        "added_at": "2026-12-23T13:07:18.388Z"
+      }
+    ],
+    "action": "Update to the latest stable Linux kernel release.",
+    "severity_note": "Disclosed vulnerability with a fix available.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2892",
     "slug": "hackers-deploy-darksword-and-coruna-exploits-on-internationa",
     "title": "Hackers Deploy DarkSword and Coruna Exploits on International News Sites",
@@ -13760,9 +13877,15 @@
         "publisher": "BleepingComputer",
         "title": "Redis suffers security breach exposing customer database backups",
         "published_at": "2026-12-17"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+        "publisher": "The Hacker News",
+        "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+        "published_at": "2026-12-23"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -13774,7 +13897,7 @@
       "code-signing"
     ],
     "created_at": "2026-12-16T14:06:36.064Z",
-    "updated_at": "2026-12-17T19:38:16.814Z",
+    "updated_at": "2026-12-23T13:07:18.388Z",
     "lane": "supply_chain",
     "state": "live",
     "closed_at": null,
@@ -13800,9 +13923,15 @@
         "title": "Disclosure confirms the security incident exposed customer database backups",
         "source_url": "https://bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups",
         "added_at": "2026-12-17T19:38:16.814Z"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Company reports stolen credentials are being used for unauthorized access, with ongoing attempts but no new customers affected.",
+        "source_url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+        "added_at": "2026-12-23T13:07:18.388Z"
       }
     ],
-    "action": "Notify affected customers of potential data exposure.",
+    "action": "Revoke any compromised credentials and monitor for further unauthorized access attempts.",
     "severity_note": "Exploitation of engineer accounts confirmed with malicious workflows pushed to repositories",
     "cvss": null
   },
