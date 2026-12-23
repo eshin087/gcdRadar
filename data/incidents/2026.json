@@ -1,5 +1,67 @@
 [
   {
+    "id": "AIR-2026-2886",
+    "slug": "cve-2026-158483-llama-cpp-heap-out-of-bounds-vulnerability-i",
+    "title": "CVE-2026-158483: llama.cpp heap out-of-bounds vulnerability in rpc_server",
+    "summary": "llama.cpp through b13638 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() allowing attackers to bypass buffer bounds checks. Unauthenticated attackers can cause memory corruption or server crashes by sending crafted requests.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158483",
+        "publisher": "NVD",
+        "title": "CVE-2026-158483: llama.cpp through b13638 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that…",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-158483",
+      "heap-overflow",
+      "out-of-bounds",
+      "llama.cpp"
+    ],
+    "created_at": "2026-12-23T05:10:41.109Z",
+    "updated_at": "2026-12-23T05:10:41.109Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-23",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-158483"
+    ],
+    "affected": [
+      "llama.cpp <= b13638"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "CVE-2026-158483: llama.cpp through b13638 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158483",
+        "added_at": "2026-12-23T05:10:41.109Z"
+      }
+    ],
+    "action": "Check for vendor updates and apply patches once available.",
+    "severity_note": "Disclosed vulnerability with CVSS 8.8 and no confirmed exploitation.",
+    "cvss": 8.8
+  },
+  {
     "id": "AIR-2026-2885",
     "slug": "cve-2026-157949-quarkus-model-context-protocol-server-client",
     "title": "CVE-2026-157949: Quarkus Model Context Protocol server client response confusion vulnerability",
