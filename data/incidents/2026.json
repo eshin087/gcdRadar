@@ -5834,9 +5834,15 @@
         "publisher": "The Hacker News",
         "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
         "published_at": "2026-12-22"
+      },
+      {
+        "url": "https://strix.ai/blog/pymilvus-pypi-supply-chain-attack",
+        "publisher": "strix.ai",
+        "title": "A hijacked CI bot pushed a backdoored pymilvus 3.0.6 package to PyPI",
+        "published_at": "2026-12-24"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -5846,7 +5852,7 @@
       "credential-harvesting"
     ],
     "created_at": "2026-12-22T14:56:29.585Z",
-    "updated_at": "2026-12-22T16:07:16.159Z",
+    "updated_at": "2026-12-24T15:07:07.876Z",
     "lane": "supply_chain",
     "state": "live",
     "closed_at": null,
@@ -5862,6 +5868,12 @@
         "title": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
         "source_url": "https://socket.dev/blog/pymilvus-compromise",
         "added_at": "2026-12-22T14:56:29.585Z"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "Attacker hijacked the project CI bot to push a backdoored version 3.0.6 package to PyPI",
+        "source_url": "https://strix.ai/blog/pymilvus-pypi-supply-chain-attack",
+        "added_at": "2026-12-24T15:07:07.876Z"
       }
     ],
     "action": "Uninstall the malicious version, inspect environment variables, and rotate any exposed credentials.",
