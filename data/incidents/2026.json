@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-2960",
+    "slug": "scylladb-cloud-breach-exposes-customer-data-and-source-code",
+    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+    "summary": "An unauthorized threat actor exploited a zero-day vulnerability to compromise ScyllaDB development and production environments. The breach resulted in the exposure of customer data and proprietary source code.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "ScyllaDB Cloud"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+        "publisher": "SecurityWeek",
+        "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "breach",
+      "zero-day",
+      "scylladb",
+      "ci-cd"
+    ],
+    "created_at": "2026-12-24T12:21:37.126Z",
+    "updated_at": "2026-12-24T12:21:37.126Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+        "source_url": "https://securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+        "added_at": "2026-12-24T12:21:37.126Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world intrusion and exposure of internal environments.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2959",
     "slug": "hugging-face-repositories-abused-for-ai-infrastructure-attac",
     "title": "Hugging Face Repositories Abused for AI Infrastructure Attacks",
