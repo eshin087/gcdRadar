@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-2962",
+    "slug": "papercut-ng-and-mf-servers-targeted-in-ai-assisted-attacks",
+    "title": "PaperCut NG and MF servers targeted in AI-assisted attacks",
+    "summary": "Threat actors are using artificial intelligence tools to exploit complex vulnerability chains in internet-facing PaperCut servers. PaperCut issued a warning to urge administrators to secure affected printing software installations.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "PaperCut NG",
+      "PaperCut MF"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+        "publisher": "BleepingComputer",
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "papercut",
+      "zero-day",
+      "ai-assisted"
+    ],
+    "created_at": "2026-12-24T13:07:02.870Z",
+    "updated_at": "2026-12-24T13:07:02.870Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [
+      "PaperCut NG",
+      "PaperCut MF"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "source_url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+        "added_at": "2026-12-24T13:07:02.870Z"
+      }
+    ],
+    "action": "Review internet-facing PaperCut NG and MF server exposures immediately.",
+    "severity_note": "Confirmed real-world exploitation in the wild.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2961",
     "slug": "three-movable-type-vulnerabilities-exploited-in-attacks",
     "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
