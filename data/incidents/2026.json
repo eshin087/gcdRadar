@@ -372,9 +372,15 @@
         "publisher": "The Hacker News",
         "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
         "published_at": "2026-12-24"
+      },
+      {
+        "url": "https://papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026",
+        "publisher": "papercut.com",
+        "title": "PaperCut NG/MF hit by AI-generated zero-day chains; fix not until Dec 28",
+        "published_at": "2026-12-24"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -384,7 +390,7 @@
       "ai-assisted"
     ],
     "created_at": "2026-12-24T13:07:02.870Z",
-    "updated_at": "2026-12-24T16:21:42.612Z",
+    "updated_at": "2026-12-24T21:55:48.493Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -394,16 +400,25 @@
       "PaperCut NG",
       "PaperCut MF"
     ],
-    "fixed_in": [],
+    "fixed_in": [
+      "26.0.8",
+      "25.0.15"
+    ],
     "timeline": [
       {
         "date": "2026-12-24",
         "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
         "source_url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
         "added_at": "2026-12-24T13:07:02.870Z"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "Vendor schedules security updates 26.0.8 and 25.0.15 for December 29 to address zero-day vulnerabilities",
+        "source_url": "https://papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026",
+        "added_at": "2026-12-24T21:55:48.493Z"
       }
     ],
-    "action": "Review internet-facing PaperCut NG and MF server exposures immediately.",
+    "action": "Prepare to apply PaperCut NG and MF updates versions 26.0.8 or 25.0.15 as soon as they become available.",
     "severity_note": "Confirmed real-world exploitation in the wild.",
     "cvss": null
   },
