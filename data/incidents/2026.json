@@ -1,5 +1,2129 @@
 [
   {
+    "id": "AIR-2026-2956",
+    "slug": "cve-2026-154779-open-webui-regular-expression-denial-of-serv",
+    "title": "CVE-2026-154779: Open WebUI regular expression denial of service flaw",
+    "summary": "An inefficient regular expression in Open WebUI versions 0.6.11 through 0.11.x can cause excessive backtracking during image cleanup tasks. The issue has been patched in version 0.12.0.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154779",
+        "publisher": "NVD",
+        "title": "CVE-2026-154779: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154779",
+      "redos",
+      "open-webui"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154779"
+    ],
+    "affected": [
+      "Open WebUI >= 0.6.11, < 0.12.0"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.12.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154779: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154779",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update to Open WebUI 0.12.0 or later.",
+    "severity_note": "Medium severity vulnerability with a patch and no known exploitation.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2955",
+    "slug": "cve-2026-154713-open-webui-session-revocation-bypass-vulnera",
+    "title": "CVE-2026-154713: Open WebUI session revocation bypass vulnerability",
+    "summary": "A race condition in Open WebUI versions 0.12.0 through 0.13.x allows revoked chat participants to continue receiving messages during session cleanup. This issue is fixed in version 0.14.0.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154713",
+        "publisher": "NVD",
+        "title": "CVE-2026-154713: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154713",
+      "session-bypass",
+      "open-webui"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154713"
+    ],
+    "affected": [
+      "Open WebUI >= 0.12.0, < 0.14.0"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.14.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154713: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154713",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update to Open WebUI 0.14.0 or later.",
+    "severity_note": "Low severity vulnerability with a patch and no known exploitation.",
+    "cvss": 3.1
+  },
+  {
+    "id": "AIR-2026-2954",
+    "slug": "cve-2026-154778-open-webui-analytics-attribution-spoofing-vu",
+    "title": "CVE-2026-154778: Open WebUI analytics attribution spoofing vulnerability",
+    "summary": "A validation issue in Open WebUI versions 0.12.0 through 0.12.3 permits users to forge author attributes in analytics and token records. The vulnerability has been resolved in version 0.12.4.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154778",
+        "publisher": "NVD",
+        "title": "CVE-2026-154778: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154778",
+      "spoofing",
+      "open-webui"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154778"
+    ],
+    "affected": [
+      "Open WebUI >= 0.12.0, < 0.12.4"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.12.4"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154778: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154778",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update to Open WebUI 0.12.4 or later.",
+    "severity_note": "Medium severity vulnerability with a patch and no known exploitation.",
+    "cvss": 4.3
+  },
+  {
+    "id": "AIR-2026-2953",
+    "slug": "cve-2026-154692-open-webui-authorization-flaw-allows-chat-me",
+    "title": "CVE-2026-154692: Open WebUI authorization flaw allows chat message editing",
+    "summary": "An authorization flaw in Open WebUI versions 0.12.0 through 0.13.4 allows chat owners to edit collaborator messages without verifying authorship. The issue is fixed in version 0.13.5.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154692",
+        "publisher": "NVD",
+        "title": "CVE-2026-154692: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154692",
+      "authorization",
+      "open-webui"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154692"
+    ],
+    "affected": [
+      "Open WebUI >= 0.12.0, < 0.13.5"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.5"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154692: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154692",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update to Open WebUI 0.13.5 or later.",
+    "severity_note": "Low severity vulnerability with a patch and no known exploitation.",
+    "cvss": 3.5
+  },
+  {
+    "id": "AIR-2026-2952",
+    "slug": "cve-2026-154788-open-webui-group-listing-membership-check-om",
+    "title": "CVE-2026-154788: Open WebUI group listing membership check omission flaw",
+    "summary": "Open WebUI omits membership checks when listing groups with sharing set to no one. Signed-in non-members can read group permissions, configurations, and member counts.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154788",
+        "publisher": "NVD",
+        "title": "CVE-2026-154788: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154788"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154788"
+    ],
+    "affected": [
+      "Open WebUI >= 0.7.0, < 0.13.5"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.5"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154788: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154788",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.13.5 or later.",
+    "severity_note": "Medium severity disclosed vulnerability with a patch available.",
+    "cvss": 4.3
+  },
+  {
+    "id": "AIR-2026-2951",
+    "slug": "cve-2026-154787-open-webui-trusted-header-sign-in-stale-logi",
+    "title": "CVE-2026-154787: Open WebUI trusted-header sign-in stale login record flaw",
+    "summary": "Open WebUI trusted-header sign-in can improperly select stale login records when SCIM changes an account email. If reassigned, a new holder can obtain sessions and read or overwrite private notes.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154787",
+        "publisher": "NVD",
+        "title": "CVE-2026-154787: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154787",
+      "scim"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154787"
+    ],
+    "affected": [
+      "Open WebUI >= 0.6.19, <= 0.13.5"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.5"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154787: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154787",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.13.5 or later.",
+    "severity_note": "Disclosed vendor vulnerability with a patch and no exploitation reported.",
+    "cvss": 4.2
+  },
+  {
+    "id": "AIR-2026-2950",
+    "slug": "cve-2026-154697-open-webui-shared-folder-attachment-permissi",
+    "title": "CVE-2026-154697: Open WebUI shared-folder attachment permission validation flaw",
+    "summary": "Open WebUI validates shared-folder attachments against folder owner permissions rather than editor permissions. This allows users with write access to attach unauthorized resources and retrieve their contents in RAG chats.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154697",
+        "publisher": "NVD",
+        "title": "CVE-2026-154697: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154697",
+      "rag"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154697"
+    ],
+    "affected": [
+      "Open WebUI >= 0.11.0, < 0.12.0"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.12.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154697: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154697",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.12.0 or later.",
+    "severity_note": "Disclosed vendor vulnerability with a patch and no exploitation reported.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2949",
+    "slug": "cve-2026-154675-open-webui-collaboration-handler-task-cancel",
+    "title": "CVE-2026-154675: Open WebUI collaboration handler task cancellation flaw",
+    "summary": "Open WebUI features a flaw in the live collaboration handler that accepts non-note document IDs and cancels background tasks without checking chat access. A caller knowing another user's chat ID can interrupt in-progress replies.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154675",
+        "publisher": "NVD",
+        "title": "CVE-2026-154675: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154675"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154675"
+    ],
+    "affected": [
+      "Open WebUI >= 0.6.16, < 0.12.0",
+      "Open WebUI >= 0.12.5, < 0.13.1"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154675: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154675",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.13.1 or later.",
+    "severity_note": "Disclosed vendor vulnerability with a patch and no exploitation reported.",
+    "cvss": 3.7
+  },
+  {
+    "id": "AIR-2026-2948",
+    "slug": "cve-2026-154792-open-webui-socket-io-channel-token-binding-v",
+    "title": "CVE-2026-154792: Open WebUI Socket.IO channel token binding vulnerability",
+    "summary": "Open WebUI contains a vulnerability where Socket.IO channel and note joins accept user tokens without proper account binding. This allows revoked sessions to potentially maintain subscriptions.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154792",
+        "publisher": "NVD",
+        "title": "CVE-2026-154792: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154792",
+      "socket.io"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154792"
+    ],
+    "affected": [
+      "Open WebUI >= 0.9.0, < 0.14.1"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.14.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154792: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154792",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.14.1 or later.",
+    "severity_note": "Disclosed vendor vulnerability with a patch available and no exploitation reported.",
+    "cvss": 4.3
+  },
+  {
+    "id": "AIR-2026-2947",
+    "slug": "cve-2026-154790-open-webui-notification-target-hostname-reso",
+    "title": "CVE-2026-154790: Open WebUI notification target hostname resolution denial of service",
+    "summary": "A denial of service vulnerability in Open WebUI allows users with Webhooks permissions to stall workers via slow DNS lookups during notification target creation. A patch is available to fix the problem.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154790",
+        "publisher": "NVD",
+        "title": "CVE-2026-154790: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154790",
+      "dns",
+      "dos"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154790"
+    ],
+    "affected": [
+      "Open WebUI >= 0.11.0, <= 0.14.0"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.14.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154790: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154790",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.14.1 or later.",
+    "severity_note": "Disclosed vulnerability with a fix and no confirmed exploitation.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2946",
+    "slug": "cve-2026-154780-open-webui-prompt-and-skill-history-diff-den",
+    "title": "CVE-2026-154780: Open WebUI prompt and skill history diff denial of service",
+    "summary": "A denial of service vulnerability exists in Open WebUI due to unbounded line comparisons in prompt and skill history diff handlers. Users are advised to update their deployments.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154780",
+        "publisher": "NVD",
+        "title": "CVE-2026-154780: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154780",
+      "dos",
+      "diff"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154780"
+    ],
+    "affected": [
+      "Open WebUI >= 0.12.0, < 0.13.1"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154780: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154780",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.13.1 or later.",
+    "severity_note": "Disclosed vulnerability with a fix and no confirmed exploitation.",
+    "cvss": 5.3
+  },
+  {
+    "id": "AIR-2026-2945",
+    "slug": "cve-2026-154777-open-webui-shared-chat-clone-access-control",
+    "title": "CVE-2026-154777: Open WebUI shared-chat clone access control bypass",
+    "summary": "An access control vulnerability in Open WebUI allows users knowing a restricted share identifier to obtain a persistent copy of private chats. A patch has been released to resolve the issue.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154777",
+        "publisher": "NVD",
+        "title": "CVE-2026-154777: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154777",
+      "access-control",
+      "chat"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154777"
+    ],
+    "affected": [
+      "Open WebUI >= 0.9.0, < 0.12.0"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.12.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154777: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154777",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.12.0 or later.",
+    "severity_note": "Disclosed vulnerability with a fix and no confirmed exploitation.",
+    "cvss": 4.8
+  },
+  {
+    "id": "AIR-2026-2944",
+    "slug": "cve-2026-154714-open-webui-chat-search-preview-denial-of-ser",
+    "title": "CVE-2026-154714: Open WebUI chat search preview denial of service vulnerability",
+    "summary": "A denial of service flaw in Open WebUI allows verified users to stall worker threads via unbounded search term comparisons during chat preview generation. Users should update to the latest patched version.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154714",
+        "publisher": "NVD",
+        "title": "CVE-2026-154714: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154714",
+      "dos",
+      "search"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154714"
+    ],
+    "affected": [
+      "Open WebUI >= 0.11.1, < 0.13.1"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154714: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154714",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.13.1 or later.",
+    "severity_note": "Disclosed vulnerability with a fix and no confirmed exploitation.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2943",
+    "slug": "cve-2026-154700-open-webui-authorization-flaw-in-calendar-up",
+    "title": "CVE-2026-154700: Open WebUI authorization flaw in calendar update and delete tools",
+    "summary": "An authorization bypass vulnerability exists in Open WebUI where former collaborators can modify calendar events after losing access. A fixed release is available to address the issue.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154700",
+        "publisher": "NVD",
+        "title": "CVE-2026-154700: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154700",
+      "authorization",
+      "calendar"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154700"
+    ],
+    "affected": [
+      "Open WebUI >= 0.9.3, < 0.12.0"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.12.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154700: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154700",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.12.0 or later.",
+    "severity_note": "Disclosed vulnerability with a fix and no confirmed exploitation.",
+    "cvss": 5.4
+  },
+  {
+    "id": "AIR-2026-2942",
+    "slug": "cve-2026-154698-open-webui-remote-document-fetch-decompressi",
+    "title": "CVE-2026-154698: Open WebUI remote-document fetch decompression memory exhaustion",
+    "summary": "A resource management flaw in Open WebUI allows verified users to exhaust server memory through unconstrained HTTP decompression during retrieval. The issue is fixed in version 0.12.5.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154698",
+        "publisher": "NVD",
+        "title": "CVE-2026-154698: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154698",
+      "denial-of-service"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "research",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-154698"
+    ],
+    "affected": [
+      "0.1.124 to 0.12.4"
+    ],
+    "fixed_in": [
+      "0.12.5"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154698: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154698",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update to version 0.12.5 or later.",
+    "severity_note": "Disclosed vulnerability with a patch and no confirmed wild exploitation.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2941",
+    "slug": "cve-2026-154690-open-webui-socket-io-channel-subscription-pe",
+    "title": "CVE-2026-154690: Open WebUI Socket.IO channel subscription permission bypass",
+    "summary": "An access control flaw in Open WebUI allows users denied channel permissions to still receive channel messages. The issue affects versions 0.6.41 through 0.11.x.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154690",
+        "publisher": "NVD",
+        "title": "CVE-2026-154690: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154690",
+      "access-control"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "research",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-154690"
+    ],
+    "affected": [
+      "0.6.41 to 0.11.x"
+    ],
+    "fixed_in": [
+      "0.12.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154690: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154690",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update to version 0.12.0 or later.",
+    "severity_note": "Disclosed vulnerability with a patch and no confirmed wild exploitation.",
+    "cvss": 4.3
+  },
+  {
+    "id": "AIR-2026-2940",
+    "slug": "cve-2026-154793-open-webui-chat-variable-model-list-denial-o",
+    "title": "CVE-2026-154793: Open WebUI chat-variable model list denial of service",
+    "summary": "A parsing flaw in Open WebUI allows users to store deeply nested chat-variable values, causing model-list requests to fail globally. The issue affects versions 0.11.0 through 0.11.x.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154793",
+        "publisher": "NVD",
+        "title": "CVE-2026-154793: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154793",
+      "denial-of-service"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "research",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-154793"
+    ],
+    "affected": [
+      "0.11.0 to 0.11.x"
+    ],
+    "fixed_in": [
+      "0.12.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154793: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154793",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update to version 0.12.0 or later.",
+    "severity_note": "Disclosed vulnerability with a patch and no confirmed wild exploitation.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2939",
+    "slug": "cve-2026-154783-open-webui-spreadsheet-archive-decompression",
+    "title": "CVE-2026-154783: Open WebUI spreadsheet archive decompression memory exhaustion",
+    "summary": "A parsing flaw in Open WebUI allows authenticated users to bypass archive limits using legacy spreadsheet extensions, causing memory exhaustion. The issue is fixed in version 0.13.0.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154783",
+        "publisher": "NVD",
+        "title": "CVE-2026-154783: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154783",
+      "denial-of-service"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "research",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-154783"
+    ],
+    "affected": [
+      "0.11.1 to 0.12.x"
+    ],
+    "fixed_in": [
+      "0.13.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154783: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154783",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update to version 0.13.0 or later.",
+    "severity_note": "Disclosed vulnerability with a patch and no confirmed wild exploitation.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2938",
+    "slug": "cve-2026-154781-open-webui-live-note-collaboration-permissio",
+    "title": "CVE-2026-154781: Open WebUI live note collaboration permission bypass",
+    "summary": "An access control flaw in Open WebUI allows users denied Notes permission to read shared notes during live editing sessions. The issue affects versions 0.6.16 through 0.11.x.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154781",
+        "publisher": "NVD",
+        "title": "CVE-2026-154781: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154781",
+      "access-control"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "research",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-154781"
+    ],
+    "affected": [
+      "0.6.16 to 0.11.x"
+    ],
+    "fixed_in": [
+      "0.12.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154781: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154781",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update to version 0.12.0 or later.",
+    "severity_note": "Disclosed vulnerability with a patch and no confirmed wild exploitation.",
+    "cvss": 4.2
+  },
+  {
+    "id": "AIR-2026-2937",
+    "slug": "cve-2026-154693-open-webui-channel-membership-re-addition-vu",
+    "title": "CVE-2026-154693: Open WebUI channel membership re-addition vulnerability",
+    "summary": "An access control issue in Open WebUI allows removed group-channel members to accidentally or intentionally restore their access. Overlapping message insertions, webhooks, or muting behaviors can inadvertently recreate membership permissions.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154693",
+        "publisher": "NVD",
+        "title": "CVE-2026-154693: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154693",
+      "access-control"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154693"
+    ],
+    "affected": [
+      "Open WebUI 0.6.41 to 0.13.9"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.14.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154693: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154693",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.14.0 or later.",
+    "severity_note": "Disclosed vulnerability with a patch available and no confirmed exploitation.",
+    "cvss": 5.4
+  },
+  {
+    "id": "AIR-2026-2936",
+    "slug": "cve-2026-154784-open-webui-calendar-tooltip-html-rendering-i",
+    "title": "CVE-2026-154784: Open WebUI calendar tooltip HTML rendering issue",
+    "summary": "A vulnerability in Open WebUI causes the calendar event chip to render HTML content within tooltips by default. Authenticated users can exploit this via shared calendars to trigger limited UI modifications or file deletions when recipients interact with the element.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154784",
+        "publisher": "NVD",
+        "title": "CVE-2026-154784: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154784",
+      "html-injection"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154784"
+    ],
+    "affected": [
+      "Open WebUI 0.9.0 to 0.12.3"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.12.4"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154784: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154784",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.12.4 or later.",
+    "severity_note": "Disclosed vulnerability with a patch available and no confirmed exploitation.",
+    "cvss": 7.6
+  },
+  {
+    "id": "AIR-2026-2935",
+    "slug": "cve-2026-154717-open-webui-chat-collaborator-terminal-select",
+    "title": "CVE-2026-154717: Open WebUI chat collaborator terminal selection flaw",
+    "summary": "An access control flaw in Open WebUI allows a continue-mode chat collaborator to modify a chat's terminal selection without verifying permissions against their own grants. Collaborators can initialize terminals using restricted orchestrator templates under certain conditions.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154717",
+        "publisher": "NVD",
+        "title": "CVE-2026-154717: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154717",
+      "access-control"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154717"
+    ],
+    "affected": [
+      "Open WebUI 0.13.4"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.5"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154717: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154717",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to the latest patched version.",
+    "severity_note": "Disclosed vulnerability with a patch available and no confirmed exploitation.",
+    "cvss": 4.2
+  },
+  {
+    "id": "AIR-2026-2934",
+    "slug": "cve-2026-154716-open-webui-notes-feature-authorization-bypas",
+    "title": "CVE-2026-154716: Open WebUI notes feature authorization bypass vulnerability",
+    "summary": "An authorization bypass flaw in Open WebUI allows users to access or modify restricted notes by abusing client-controlled chat import metadata. This permits authenticated users to bypass instance-wide notes restrictions and permission controls.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154716",
+        "publisher": "NVD",
+        "title": "CVE-2026-154716: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154716",
+      "authorization-bypass"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154716"
+    ],
+    "affected": [
+      "Open WebUI 0.11.1 to 0.13.4"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.5"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154716: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154716",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.13.5 or later.",
+    "severity_note": "Disclosed vulnerability with a patch available and no confirmed exploitation.",
+    "cvss": 5.4
+  },
+  {
+    "id": "AIR-2026-2933",
+    "slug": "cve-2026-154691-open-webui-xss-vulnerability-in-chat-input-v",
+    "title": "CVE-2026-154691: Open WebUI XSS vulnerability in chat input variables",
+    "summary": "A cross-site scripting vulnerability exists in Open WebUI where the chat input variables form improperly assigns prompt-variable properties to browser form inputs. An attacker can leverage this via crafted links or shared content to execute scripts in the victim's browser session.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154691",
+        "publisher": "NVD",
+        "title": "CVE-2026-154691: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154691",
+      "xss"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154691"
+    ],
+    "affected": [
+      "Open WebUI 0.6.16 to 0.12.3"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.12.4"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154691: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154691",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.12.4 or later.",
+    "severity_note": "Disclosed vulnerability with a patch available and no confirmed exploitation.",
+    "cvss": 8.1
+  },
+  {
+    "id": "AIR-2026-2932",
+    "slug": "cve-2026-154676-open-webui-channel-message-metadata-trust-al",
+    "title": "CVE-2026-154676: Open WebUI channel message metadata trust allows webhook spoofing",
+    "summary": "Open WebUI trusts client-supplied metadata for webhook attribution during channel message creation and editing. Channel members can forge messages to appear as if they originate from existing webhooks within the same channel.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154676",
+        "publisher": "NVD",
+        "title": "CVE-2026-154676: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154676",
+      "spoofing",
+      "webhook"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154676"
+    ],
+    "affected": [
+      "Open WebUI >= 0.7.0, < 0.12.2"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.12.2"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154676: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154676",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.12.2 or later.",
+    "severity_note": "Medium severity vulnerability addressed by vendor patch.",
+    "cvss": 4.3
+  },
+  {
+    "id": "AIR-2026-2931",
+    "slug": "cve-2026-154795-open-webui-knowledge-base-pending-files-feed",
+    "title": "CVE-2026-154795: Open WebUI knowledge base pending-files feed discloses file metadata",
+    "summary": "Open WebUI fails to continuously enforce account authorization on open knowledge base pending-files feeds. Deactivated accounts or revoked users can continue polling file metadata for up to an hour.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154795",
+        "publisher": "NVD",
+        "title": "CVE-2026-154795: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154795",
+      "information-disclosure",
+      "metadata"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154795"
+    ],
+    "affected": [
+      "Open WebUI >= 0.9.6, < 0.13.0"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154795: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154795",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.13.0 or later.",
+    "severity_note": "Medium severity vulnerability with a vendor fix and no active exploitation.",
+    "cvss": 4.3
+  },
+  {
+    "id": "AIR-2026-2930",
+    "slug": "cve-2026-154791-open-webui-fails-to-revoke-socket-io-subscri",
+    "title": "CVE-2026-154791: Open WebUI fails to revoke Socket.IO subscriptions on permission change",
+    "summary": "Open WebUI does not properly remove authorized Socket.IO subscriptions when channel grants or user roles are revoked. Users who keep connections open can continue receiving new channel messages or note edits after access is denied.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154791",
+        "publisher": "NVD",
+        "title": "CVE-2026-154791: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154791",
+      "authorization-bypass",
+      "socket.io"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-154791"
+    ],
+    "affected": [
+      "Open WebUI >= 0.5.0, < 0.12.0"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154791: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154791",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with no confirmed exploitation or critical score.",
+    "cvss": 4.3
+  },
+  {
+    "id": "AIR-2026-2929",
+    "slug": "cve-2026-154789-open-webui-custom-sqlite-like-function-allow",
+    "title": "CVE-2026-154789: Open WebUI custom SQLite LIKE function allows denial of service",
+    "summary": "Open WebUI features a custom Unicode-aware SQLite LIKE function that can cause excessive backtracking from user-supplied search patterns. This allows an approved user to exhaust request workers and make the single-worker SQLite deployment unresponsive.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154789",
+        "publisher": "NVD",
+        "title": "CVE-2026-154789: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154789",
+      "denial-of-service",
+      "sqlite"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154789"
+    ],
+    "affected": [
+      "Open WebUI >= 0.11.2, < 0.12.0"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.12.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154789: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154789",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.12.0 or later.",
+    "severity_note": "Medium severity disclosed vulnerability with a vendor patch.",
+    "cvss": 6.5
+  },
+  {
+    "id": "AIR-2026-2928",
+    "slug": "cve-2026-154786-open-webui-terminal-preview-proxy-allows-una",
+    "title": "CVE-2026-154786: Open WebUI terminal preview proxy allows unauthorized terminal access",
+    "summary": "Open WebUI contains a path normalization flaw in the terminal preview proxy that allows authenticated users to reach non-administrative terminal API operations when tool servers are enabled. The vulnerability results in file operations and code execution within the terminal service.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154786",
+        "publisher": "NVD",
+        "title": "CVE-2026-154786: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154786",
+      "path-traversal",
+      "code-execution"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154786"
+    ],
+    "affected": [
+      "Open WebUI >= 0.13.0, < 0.13.5"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.5"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154786: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154786",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.13.5 or later.",
+    "severity_note": "Disclosed vulnerability with a vendor patch and no reported exploitation.",
+    "cvss": 9.6
+  },
+  {
+    "id": "AIR-2026-2927",
+    "slug": "cve-2026-154782-open-webui-note-updates-allow-unauthorized-f",
+    "title": "CVE-2026-154782: Open WebUI note updates allow unauthorized file attachment access",
+    "summary": "Open WebUI collaborative note saves accepted attachment IDs without validating whether the user had read access to those files. A write collaborator could reference private file IDs and expose their content via ordinary file routes.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154782",
+        "publisher": "NVD",
+        "title": "CVE-2026-154782: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154782",
+      "access-control",
+      "infravuln"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154782"
+    ],
+    "affected": [
+      "Open WebUI >= 0.12.0, < 0.12.4"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.12.4"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154782: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154782",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.12.4 or later.",
+    "severity_note": "Disclosed vulnerability with a fixed release and no confirmed exploitation.",
+    "cvss": 5.3
+  },
+  {
+    "id": "AIR-2026-2926",
+    "slug": "cve-2026-154715-open-webui-socket-io-encrypted-channel-relay",
+    "title": "CVE-2026-154715: Open WebUI Socket.IO encrypted-channel relay issue",
+    "summary": "Open WebUI failed to validate participation identifiers properly in its encrypted-channel relay. Authorized group members could exploit this to terminate private group chats for other participants on the same worker node.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154715",
+        "publisher": "NVD",
+        "title": "CVE-2026-154715: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154715",
+      "socketio",
+      "infravuln"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154715"
+    ],
+    "affected": [
+      "Open WebUI >= 0.12.3, < 0.13.5"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.5"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154715: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154715",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.13.5 or later.",
+    "severity_note": "Disclosed vulnerability with a fixed release and no confirmed exploitation.",
+    "cvss": 4.3
+  },
+  {
+    "id": "AIR-2026-2925",
+    "slug": "cve-2026-154696-open-webui-channel-automation-runner-permiss",
+    "title": "CVE-2026-154696: Open WebUI channel automation runner permission flaw",
+    "summary": "Open WebUI channel automations improperly verified active channel permissions after initial creation. Existing automations could continue posting as their owners even after the owner lost the corresponding feature permission.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154696",
+        "publisher": "NVD",
+        "title": "CVE-2026-154696: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154696",
+      "permissions",
+      "infravuln"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154696"
+    ],
+    "affected": [
+      "Open WebUI >= 0.11.1, < 0.12.0"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.12.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154696: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154696",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.12.0 or later.",
+    "severity_note": "Disclosed vulnerability with a fixed release and no confirmed exploitation.",
+    "cvss": 3.1
+  },
+  {
+    "id": "AIR-2026-2924",
+    "slug": "cve-2026-154694-open-webui-live-note-collaboration-bypasses",
+    "title": "CVE-2026-154694: Open WebUI live note collaboration bypasses Notes switch",
+    "summary": "Open WebUI failed to enforce instance-wide Notes disable settings within live note collaboration handlers. Users could open new live connections to read or edit notes when the feature should have been disabled.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154694",
+        "publisher": "NVD",
+        "title": "CVE-2026-154694: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154694",
+      "access-control",
+      "infravuln"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154694"
+    ],
+    "affected": [
+      "Open WebUI >= 0.6.16, < 0.13.1"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.13.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154694: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154694",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.13.1 or later.",
+    "severity_note": "Disclosed vulnerability with a fixed release and no confirmed exploitation.",
+    "cvss": 4.2
+  },
+  {
+    "id": "AIR-2026-2923",
+    "slug": "cve-2026-154674-open-webui-leaks-session-tokens-via-verify-c",
+    "title": "CVE-2026-154674: Open WebUI leaks session tokens via Verify Connection",
+    "summary": "Open WebUI contains a flaw where the Verify Connection form sends signed-in user session tokens to external servers under specific configurations. The receiving server can potentially misuse these tokens to act with the victim's permissions.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Open WebUI"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154674",
+        "publisher": "NVD",
+        "title": "CVE-2026-154674: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-154674",
+      "session-token",
+      "infravuln"
+    ],
+    "created_at": "2026-12-24T01:41:10.801Z",
+    "updated_at": "2026-12-24T01:41:10.801Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-154674"
+    ],
+    "affected": [
+      "Open WebUI >= 0.6.27, < 0.12.4"
+    ],
+    "fixed_in": [
+      "Open WebUI 0.12.4"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-154674: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154674",
+        "added_at": "2026-12-24T01:41:10.801Z"
+      }
+    ],
+    "action": "Update Open WebUI to version 0.12.4 or later.",
+    "severity_note": "Disclosed vulnerability with a fixed release and no confirmed exploitation.",
+    "cvss": 6.8
+  },
+  {
     "id": "AIR-2026-2922",
     "slug": "cve-2026-128527-flowiseai-flowise-missing-authorization-in-e",
     "title": "CVE-2026-128527: FlowiseAI Flowise missing authorization in endpoint",
