@@ -1,5 +1,67 @@
 [
   {
+    "id": "AIR-2026-2958",
+    "slug": "microsoft-warns-of-unpatched-smb-flaw-that-defeats-signing-i",
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "summary": "Microsoft warned of an unpatched flaw in Windows SMB signing that allows attackers to forge session traffic using the AES-GMAC algorithm. An attacker can intercept traffic to read, modify, or delete files accessible to the signed-in user without server credentials.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Windows 11",
+      "Windows Server"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "publisher": "The Hacker News",
+        "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "smb",
+      "windows",
+      "unpatched",
+      "cryptography"
+    ],
+    "created_at": "2026-12-24T07:07:00.161Z",
+    "updated_at": "2026-12-24T07:07:00.161Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [],
+    "affected": [
+      "Windows 11",
+      "Windows Server"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+        "source_url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "added_at": "2026-12-24T07:07:00.161Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Vendor advisory issued for an unpatched flaw with no fix yet available",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2957",
     "slug": "cve-2026-159204-n8n-ai-integration-nodes-information-disclos",
     "title": "CVE-2026-159204: n8n AI integration nodes information disclosure vulnerability",
