@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2961",
+    "slug": "three-movable-type-vulnerabilities-exploited-in-attacks",
+    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "summary": "Three vulnerabilities in Movable Type are reported as being actively exploited in attacks. The flaws allow threat actors to execute arbitrary operating system commands and obtain sensitive information.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Movable Type"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks",
+        "publisher": "SecurityWeek",
+        "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "movable type",
+      "remote code execution",
+      "information disclosure"
+    ],
+    "created_at": "2026-12-24T12:37:02.057Z",
+    "updated_at": "2026-12-24T12:37:02.057Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+        "source_url": "https://securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks",
+        "added_at": "2026-12-24T12:37:02.057Z"
+      }
+    ],
+    "action": "Check vendor advisories and apply available patches or mitigations.",
+    "severity_note": "Confirmed exploitation in the wild",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2960",
     "slug": "scylladb-cloud-breach-exposes-customer-data-and-source-code",
     "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
@@ -3295,9 +3352,15 @@
         "publisher": "The Hacker News",
         "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
         "published_at": "2026-12-24"
+      },
+      {
+        "url": "https://securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days",
+        "publisher": "SecurityWeek",
+        "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+        "published_at": "2026-12-24"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "seed_nvd",
@@ -3308,7 +3371,7 @@
       "quantum-catdv"
     ],
     "created_at": "2026-12-23T18:21:46.888Z",
-    "updated_at": "2026-12-24T06:22:08.286Z",
+    "updated_at": "2026-12-24T12:37:02.057Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
