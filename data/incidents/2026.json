@@ -1,5 +1,65 @@
 [
   {
+    "id": "AIR-2026-2959",
+    "slug": "hugging-face-repositories-abused-for-ai-infrastructure-attac",
+    "title": "Hugging Face Repositories Abused for AI Infrastructure Attacks",
+    "summary": "Researchers uncovered over 40 Hugging Face repositories hosting malicious pickle payloads and crafted model files designed to target AI infrastructure. The campaign demonstrates attack techniques against machine learning pipelines without confirmed real-world losses.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain",
+      "infra_vuln"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Hugging Face"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "publisher": "The Hacker News",
+        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "hugging face",
+      "supply chain",
+      "malicious payload",
+      "pickle",
+      "safetensors"
+    ],
+    "created_at": "2026-12-24T09:36:17.860Z",
+    "updated_at": "2026-12-24T09:36:17.860Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+        "source_url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "added_at": "2026-12-24T09:36:17.860Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2958",
     "slug": "microsoft-warns-of-unpatched-smb-flaw-that-defeats-signing-i",
     "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
@@ -4069,9 +4129,15 @@
         "publisher": "SecurityWeek",
         "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
         "published_at": "2026-12-23"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "publisher": "The Hacker News",
+        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "published_at": "2026-12-24"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -4079,15 +4145,18 @@
       "trellix",
       "hx",
       "zero-day",
-      "vulnerability"
+      "vulnerability",
+      "CVE-2026-107101"
     ],
     "created_at": "2026-12-23T06:51:52.724Z",
-    "updated_at": "2026-12-23T06:51:52.724Z",
+    "updated_at": "2026-12-24T09:36:17.860Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
     "patch_status": "patched",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-107101"
+    ],
     "affected": [
       "Trellix HX appliance"
     ],
