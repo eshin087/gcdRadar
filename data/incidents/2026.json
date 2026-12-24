@@ -1,5 +1,74 @@
 [
   {
+    "id": "AIR-2026-2957",
+    "slug": "cve-2026-159204-n8n-ai-integration-nodes-information-disclos",
+    "title": "CVE-2026-159204: n8n AI integration nodes information disclosure vulnerability",
+    "summary": "n8n contains an information disclosure vulnerability in specific AI provider nodes that skip identity and header guards. Authenticated users can exploit this to leak sensitive API headers and identifiers to external controlled servers.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "data_leak"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling",
+      "OpenAI",
+      "Microsoft"
+    ],
+    "products": [
+      "n8n"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159204",
+        "publisher": "NVD",
+        "title": "CVE-2026-159204: n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the…",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-159204",
+      "information-disclosure"
+    ],
+    "created_at": "2026-12-24T03:40:42.675Z",
+    "updated_at": "2026-12-24T03:40:42.675Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-159204"
+    ],
+    "affected": [
+      "n8n 2.22.0 to 2.50.18",
+      "n8n 3.0.0 to 3.7.4",
+      "n8n 3.8.0"
+    ],
+    "fixed_in": [
+      "n8n 2.50.19",
+      "n8n 3.7.5",
+      "n8n 3.8.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-159204: n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159204",
+        "added_at": "2026-12-24T03:40:42.675Z"
+      }
+    ],
+    "action": "Update n8n to version 2.50.19, 3.7.5, 3.8.1 or later.",
+    "severity_note": "Disclosed vulnerability with a CVE and vendor patch, rated CVSS 7.1 high with no exploitation reported.",
+    "cvss": 7.1
+  },
+  {
     "id": "AIR-2026-2956",
     "slug": "cve-2026-154779-open-webui-regular-expression-denial-of-serv",
     "title": "CVE-2026-154779: Open WebUI regular expression denial of service flaw",
