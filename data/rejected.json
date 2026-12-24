@@ -1,5 +1,135 @@
 [
   {
+    "key": "d2d7e756ebeba980",
+    "title": "2026 Wrapped: Unit 42 Insights Edition",
+    "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped",
+    "publisher": "Unit 42",
+    "source_id": "unit42-ai",
+    "reason": "out of scope: Roundups, newsletters, podcasts, opinion and explainers without a specific incident",
+    "confidence": 0.95,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
+    "key": "e99da5d7430a9bb7",
+    "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+    "url": "https://arxiv.org/abs/2612.38059",
+    "publisher": "arXiv",
+    "source_id": "arxiv-cscr",
+    "reason": "out of scope: Papers that only propose defences or benchmarks",
+    "confidence": 0.9,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
+    "key": "a95813f13ff1ef77",
+    "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+    "url": "https://arxiv.org/abs/2612.39352",
+    "publisher": "arXiv",
+    "source_id": "arxiv-cscr",
+    "reason": "out of scope: Papers that only propose defences or benchmarks",
+    "confidence": 0.9,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
+    "key": "119f16fea59b5c6d",
+    "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+    "url": "https://arxiv.org/abs/2612.38128",
+    "publisher": "arXiv",
+    "source_id": "arxiv-cscr",
+    "reason": "out of scope: Papers that only propose defences or benchmarks",
+    "confidence": 0.9,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
+    "key": "ce9f8908177fe3fd",
+    "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+    "url": "https://arxiv.org/abs/2612.38115",
+    "publisher": "arXiv",
+    "source_id": "arxiv-cscr",
+    "reason": "out of scope: Papers that only propose defences or benchmarks",
+    "confidence": 0.9,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
+    "key": "5fab029ff2992258",
+    "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
+    "url": "https://arxiv.org/abs/2612.38423",
+    "publisher": "arXiv",
+    "source_id": "arxiv-cscr",
+    "reason": "out of scope: It is a benchmark and evaluation paper for detectors, which falls under out-of-scope survey or benchmark research.",
+    "confidence": 0.95,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
+    "key": "c787554bcaca3930",
+    "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+    "url": "https://arxiv.org/abs/2612.37840",
+    "publisher": "arXiv",
+    "source_id": "arxiv-cscr",
+    "reason": "out of scope: It is a theoretical and governance paper about safety claims, provenance, and handoffs, not a specific demonstrated attack.",
+    "confidence": 0.9,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
+    "key": "61ae039cdf195e1f",
+    "title": "How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices in Public GitHub Workflows",
+    "url": "https://arxiv.org/abs/2612.39463",
+    "publisher": "arXiv",
+    "source_id": "arxiv-cscr",
+    "reason": "out of scope: It is a statistics and survey study of public GitHub workflows and CI/CD gating practices.",
+    "confidence": 0.95,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
+    "key": "5cfe1f691bdd808a",
+    "title": "PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles",
+    "url": "https://arxiv.org/abs/2612.37756",
+    "publisher": "arXiv",
+    "source_id": "arxiv-cscr",
+    "reason": "out of scope, no AI role (0.60): Paper focuses on defense analysis without demonstrating a new attack or vulnerability.",
+    "confidence": 0.6,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
+    "key": "a1062af00e376066",
+    "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+    "url": "https://arxiv.org/abs/2612.39364",
+    "publisher": "arXiv",
+    "source_id": "arxiv-cscr",
+    "reason": "out of scope, no AI role (0.60): Defense‑oriented paper that proposes privacy‑preserving modulation but does not expose a new attack.",
+    "confidence": 0.6,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
+    "key": "7e98065778d5919d",
+    "title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
+    "url": "https://arxiv.org/abs/2612.37759",
+    "publisher": "arXiv",
+    "source_id": "arxiv-cscr",
+    "reason": "out of scope, no AI role (0.60): Evaluates KV‑cache compression as a jailbreak defense and finds it ineffective, but does not present a new attack.",
+    "confidence": 0.6,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
+    "key": "59a50199eaf6b428",
+    "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+    "url": "https://arxiv.org/abs/2612.39179",
+    "publisher": "arXiv",
+    "source_id": "arxiv-cscr",
+    "reason": "out of scope, no AI role (0.60): Paper proposes a detection method for agent omission risk but does not expose an active attack or vulnerability.",
+    "confidence": 0.6,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
+    "key": "6e49effc6f52fb53",
+    "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+    "url": "https://github.com/anthod0/fast-prompt-guard",
+    "publisher": "GitHub",
+    "source_id": "hn",
+    "reason": "out of scope: Product launch and tool release without a specific security incident or attack",
+    "confidence": 0.95,
+    "rejected_at": "2026-12-24T16:07:00.902Z"
+  },
+  {
     "key": "85146fb91c0115b9",
     "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
     "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",

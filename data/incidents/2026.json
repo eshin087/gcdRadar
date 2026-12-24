@@ -1,5 +1,232 @@
 [
   {
+    "id": "AIR-2026-2967",
+    "slug": "cve-2026-157950-flaw-in-quarkus-mcp-extension-model-context",
+    "title": "CVE-2026-157950: Flaw in Quarkus MCP extension Model Context Protocol server",
+    "summary": "A flaw in the Quarkus MCP extension Model Context Protocol server uses predictable identifiers and lacks proper ownership validation. Authenticated attackers can intercept, modify, or terminate notification streams belonging to other users.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Quarkus MCP extension"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950",
+        "publisher": "NVD",
+        "title": "CVE-2026-157950: A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension.",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-157950",
+      "mcp",
+      "quarkus"
+    ],
+    "created_at": "2026-12-24T16:07:00.902Z",
+    "updated_at": "2026-12-24T16:07:00.902Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-24",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-157950"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "CVE-2026-157950: A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950",
+        "added_at": "2026-12-24T16:07:00.902Z"
+      }
+    ],
+    "action": "Check the vendor advisory for updates or patches.",
+    "severity_note": "High severity disclosed vulnerability without confirmed in-the-wild exploitation.",
+    "cvss": 8.8
+  },
+  {
+    "id": "AIR-2026-2966",
+    "slug": "the-hidden-cost-of-telling-a-retrieval-augmented-model-its-o",
+    "title": "The Hidden Cost of Telling a Retrieval‑Augmented Model Its Own Answer",
+    "summary": "The study shows that providing a retrieval‑augmented language model with its own closed‑book answer can cause it to ignore correct retrieved passages and produce incorrect results. This vulnerability enables a prompt‑injection style attack that steers the model toward wrong answers.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak",
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39682",
+        "publisher": "arXiv",
+        "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "retrieval-augmented",
+      "prompt-injection",
+      "jailbreak"
+    ],
+    "created_at": "2026-12-24T16:07:00.902Z",
+    "updated_at": "2026-12-24T16:07:00.902Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+        "source_url": "https://arxiv.org/abs/2612.39682",
+        "added_at": "2026-12-24T16:07:00.902Z"
+      }
+    ],
+    "action": "Avoid prompting models with their own generated answers when using retrieval augmentation.",
+    "severity_note": "Demonstrated attack on AI model without known real‑world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2965",
+    "slug": "beyond-a-single-agent-information-flow-control-against-promp",
+    "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection",
+    "summary": "Researchers demonstrate that prompt infection propagates across multi-agent LLM systems via routine messages, leading to data exfiltration. The study evaluates the breakdown of single-agent information-flow controls in multi-agent environments.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.37946",
+        "publisher": "arXiv",
+        "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "multi-agent",
+      "prompt-injection",
+      "information-flow"
+    ],
+    "created_at": "2026-12-24T16:07:00.902Z",
+    "updated_at": "2026-12-24T16:07:00.902Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+        "source_url": "https://arxiv.org/abs/2612.37946",
+        "added_at": "2026-12-24T16:07:00.902Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research proof-of-concept demonstrating multi-agent prompt infection.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2964",
+    "slug": "resource-cloaking-injecting-content-to-trigger-safeguards-an",
+    "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+    "summary": "Researchers introduce resource cloaking, a threat model where an adversarial publisher injects content to trigger safeguards and disrupt agentic systems. The paper demonstrates how this technique denies auditing and interrupts agent workflows.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39062",
+        "publisher": "arXiv",
+        "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+        "published_at": "2026-12-24"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agent",
+      "safeguards",
+      "adversarial-attack"
+    ],
+    "created_at": "2026-12-24T16:07:00.902Z",
+    "updated_at": "2026-12-24T16:07:00.902Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-24",
+        "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+        "source_url": "https://arxiv.org/abs/2612.39062",
+        "added_at": "2026-12-24T16:07:00.902Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research proof-of-concept demonstrating an attack on AI agents.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2963",
     "slug": "kfc-japan-discloses-data-breach-affecting-17-45-million-cust",
     "title": "KFC Japan Discloses Data Breach Affecting 17.45 Million Customers",
