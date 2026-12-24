@@ -1,1 +1,39 @@
-[]
+[
+  {
+    "key": "d2d7e756ebeba980",
+    "source_id": "unit42-ai",
+    "origin": "news",
+    "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped",
+    "title": "2026 Wrapped: Unit 42 Insights Edition",
+    "published_at": "2026-12-23",
+    "publisher": "Unit 42",
+    "hint": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-24T15:51:41.914Z",
+    "extra": {
+      "ai_hint": false
+    }
+  },
+  {
+    "key": "2cc0a144b1fa00aa",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950",
+    "title": "CVE-2026-157950: A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension.",
+    "published_at": "2026-12-24",
+    "publisher": "NVD",
+    "hint": "A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can exploit this to intercept, modify, or terminate notification streams belonging to other users. CVSS 8.8 HIGH. Published 2026-12-24.",
+    "cve_ids": [
+      "CVE-2026-157950"
+    ],
+    "discovered_at": "2026-12-24T15:52:56.954Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": 8.8,
+      "kev": false,
+      "matched_keyword": "Model Context Protocol",
+      "incident_date": "2026-12-24",
+      "ai_hint": true
+    }
+  }
+]
