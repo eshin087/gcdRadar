@@ -1,5 +1,69 @@
 [
   {
+    "id": "AIR-2026-2971",
+    "slug": "cve-2026-114015-ios-airdrop-certificate-flaw-enables-forced",
+    "title": "CVE-2026-114015: iOS AirDrop Certificate Flaw Enables Forced File Opening",
+    "summary": "A certificate validation flaw in iOS allowed nearby attackers to spoof device owners and push AirDrop files that opened automatically without user interaction. Apple addressed the vulnerability in iOS 27.3.1.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "iOS"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+        "publisher": "The Hacker News",
+        "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+        "published_at": "2026-12-25"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-114015",
+      "airdrop",
+      "ios",
+      "certificate-validation"
+    ],
+    "created_at": "2026-12-25T07:07:39.007Z",
+    "updated_at": "2026-12-25T07:07:39.007Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-114015"
+    ],
+    "affected": [
+      "iOS < 27.3.1"
+    ],
+    "fixed_in": [
+      "iOS 27.3.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+        "source_url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+        "added_at": "2026-12-25T07:07:39.007Z"
+      }
+    ],
+    "action": "Update to iOS 27.3.1 to patch the certificate validation flaw.",
+    "severity_note": "Vendor advisory and patch available without confirmed in-the-wild exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2970",
     "slug": "leaked-adoptium-signing-key-used-for-eclipse-temurin-marketp",
     "title": "Leaked Adoptium Signing Key Used for Eclipse Temurin Marketplace Listing Tampering",
