@@ -1,5 +1,415 @@
 [
   {
+    "id": "AIR-2026-2979",
+    "slug": "vulnerabilities-in-llm-judges-for-cross-organization-multi-a",
+    "title": "Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems",
+    "summary": "Researchers demonstrate an attack called record-anchored claims that exploits LLM judges used to authorize actions in multi-agent systems. The technique manipulates policy verification by citing records that contain subtle falsifications.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-25",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.39883",
+        "publisher": "arXiv",
+        "title": "Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems",
+        "published_at": "2026-12-25"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "llm-judge",
+      "multi-agent",
+      "prompt-injection",
+      "research"
+    ],
+    "created_at": "2026-12-25T12:22:10.465Z",
+    "updated_at": "2026-12-25T12:22:10.465Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "title": "Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems",
+        "source_url": "https://arxiv.org/abs/2612.39883",
+        "added_at": "2026-12-25T12:22:10.465Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2978",
+    "slug": "cross-carrier-composition-attacks-in-pluggable-llm-agent-har",
+    "title": "Cross-Carrier Composition Attacks in Pluggable LLM Agent Harnesses",
+    "summary": "Researchers reveal cross-carrier composition attacks where individually safe third-party components violate security boundaries when combined. The study demonstrates a working attack vector across pluggable LLM agent harnesses.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LLM Agent Harness"
+    ],
+    "incident_date": "2026-12-25",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41397",
+        "publisher": "arXiv",
+        "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+        "published_at": "2026-12-25"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agent-harness",
+      "composition-attack",
+      "mcp",
+      "skills"
+    ],
+    "created_at": "2026-12-25T12:22:10.465Z",
+    "updated_at": "2026-12-25T12:22:10.465Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+        "source_url": "https://arxiv.org/abs/2612.41397",
+        "added_at": "2026-12-25T12:22:10.465Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2977",
+    "slug": "memory-is-not-permission-guarding-tool-calls-driven-by-agent",
+    "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+    "summary": "Researchers examine how poisoned or tampered long-term memories can steer LLM agents to populate tool arguments with unauthorized values. The study highlights the security risks when systems conflate informational memory usage with tool execution authority.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "other"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-25",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.40629",
+        "publisher": "arXiv",
+        "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+        "published_at": "2026-12-25"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "llm-agents",
+      "long-term-memory",
+      "tool-abuse",
+      "research"
+    ],
+    "created_at": "2026-12-25T12:22:10.465Z",
+    "updated_at": "2026-12-25T12:22:10.465Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+        "source_url": "https://arxiv.org/abs/2612.40629",
+        "added_at": "2026-12-25T12:22:10.465Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack concerning memory manipulation in LLM agents.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2976",
+    "slug": "typed-effect-metamorphic-testing-for-llm-agent-prompt-inject",
+    "title": "Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+    "summary": "Researchers propose a typed-effect metamorphic testing harness to measure LLM agent robustness against indirect prompt injection. The approach addresses the test-oracle problem by declaring privileged effects once rather than relying on per-case judgments.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Typed-Effect Metamorphic Testing"
+    ],
+    "incident_date": "2026-12-25",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.40396",
+        "publisher": "arXiv",
+        "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+        "published_at": "2026-12-25"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "llm-agents",
+      "metamorphic-testing",
+      "research"
+    ],
+    "created_at": "2026-12-25T12:22:10.465Z",
+    "updated_at": "2026-12-25T12:22:10.465Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+        "source_url": "https://arxiv.org/abs/2612.40396",
+        "added_at": "2026-12-25T12:22:10.465Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research methodology for prompt injection vulnerabilities.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2975",
+    "slug": "ask2attack-manipulating-llm-tool-selection-through-self-repo",
+    "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
+    "summary": "Researchers introduce Ask2Attack, a framework that uses a target model's self-reported preferences to guide description rewrites and manipulate tool selection. The study demonstrates attack vectors against LLM tool use without requiring per-tool trial iterations.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model",
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Ask2Attack"
+    ],
+    "incident_date": "2026-12-25",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.40575",
+        "publisher": "arXiv",
+        "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
+        "published_at": "2026-12-25"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "llm",
+      "tool-selection",
+      "prompt-manipulation",
+      "research"
+    ],
+    "created_at": "2026-12-25T12:22:10.465Z",
+    "updated_at": "2026-12-25T12:22:10.465Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
+        "source_url": "https://arxiv.org/abs/2612.40575",
+        "added_at": "2026-12-25T12:22:10.465Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated attack in a research paper with no real-world exploitation reported.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2974",
+    "slug": "a-security-analysis-of-ephemeral-software-in-ai-coding-agent",
+    "title": "A Security Analysis of Ephemeral Software in AI Coding Agents",
+    "summary": "Researchers analyze security risks in AI coding agents where uncommitted scripts run locally and can exfiltrate secrets before patches are reviewed. The study highlights risks in environments like GitHub Agentic Workflows.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "supply_chain"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "GitHub Agentic Workflows"
+    ],
+    "incident_date": "2026-12-25",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41217",
+        "publisher": "arXiv",
+        "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+        "published_at": "2026-12-25"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.88,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ai-coding-agents",
+      "ephemeral-software",
+      "exfiltration",
+      "supply-chain"
+    ],
+    "created_at": "2026-12-25T12:22:10.465Z",
+    "updated_at": "2026-12-25T12:22:10.465Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+        "source_url": "https://arxiv.org/abs/2612.41217",
+        "added_at": "2026-12-25T12:22:10.465Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel agentic threat vector.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2973",
+    "slug": "latentattack-a-black-box-framework-for-audio-watermark-remov",
+    "title": "LatentAttack: A Black-Box Framework for Audio Watermark Removal",
+    "summary": "Researchers proposed LatentAttack, a black-box framework targeting neural audio codec latent spaces to remove watermarks from AI-generated speech. The approach relies on a generator trained on clean and watermarked audio pairs to predict and strip the watermark.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion",
+      "other"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "LatentAttack"
+    ],
+    "incident_date": "2026-12-25",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.40493",
+        "publisher": "arXiv",
+        "title": "LatentAttack: A Black-Box Framework for Audio Watermark Removal in Neural Codec Latent Spaces",
+        "published_at": "2026-12-25"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "watermark-removal",
+      "neural-codec",
+      "audio-generation",
+      "evasion"
+    ],
+    "created_at": "2026-12-25T12:22:10.465Z",
+    "updated_at": "2026-12-25T12:22:10.465Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "title": "LatentAttack: A Black-Box Framework for Audio Watermark Removal in Neural Codec Latent Spaces",
+        "source_url": "https://arxiv.org/abs/2612.40493",
+        "added_at": "2026-12-25T12:22:10.465Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a proof-of-concept attack without real-world exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2972",
     "slug": "lazarus-deploys-rewritten-blindingcan-backdoor-in-japanese-i",
     "title": "Lazarus Deploys Rewritten BLINDINGCAN Backdoor in Japanese Intrusion",
