@@ -1,5 +1,125 @@
 [
   {
+    "id": "AIR-2026-2970",
+    "slug": "leaked-adoptium-signing-key-used-for-eclipse-temurin-marketp",
+    "title": "Leaked Adoptium Signing Key Used for Eclipse Temurin Marketplace Listing Tampering",
+    "summary": "A bot account for Eclipse Adoptium pointed a marketplace download link for Eclipse Temurin 17 to an external host using a leaked signing key. The altered listing was active for a brief period before being addressed.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Eclipse Temurin"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+        "publisher": "The Hacker News",
+        "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+        "published_at": "2026-12-25"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply_chain",
+      "signing_key",
+      "java",
+      "eclipse"
+    ],
+    "created_at": "2026-12-25T06:22:18.326Z",
+    "updated_at": "2026-12-25T06:22:18.326Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [
+      "Eclipse Temurin 17 Marketplace Listing"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+        "source_url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+        "added_at": "2026-12-25T06:22:18.326Z"
+      }
+    ],
+    "action": "Rotate the compromised CI and marketplace signing keys immediately.",
+    "severity_note": "Leaked signing key used to sign altered download links in the marketplace.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2969",
+    "slug": "linux-backdoor-discovered-in-anacron-package-shipped-with-de",
+    "title": "Linux Backdoor Discovered in Anacron Package Shipped with Debian and Ubuntu",
+    "summary": "Researchers uncovered a backdoor inserted into the Debian anacron package capable of running payloads with root privileges. The modification affected package versions 2.3-46 through 2.3-53.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "anacron"
+    ],
+    "incident_date": "2025-12",
+    "incident_date_precision": "month",
+    "first_reported": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "publisher": "The Hacker News",
+        "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+        "published_at": "2026-12-25"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "backdoor",
+      "linux",
+      "debian",
+      "ubuntu"
+    ],
+    "created_at": "2026-12-25T06:22:18.326Z",
+    "updated_at": "2026-12-25T06:22:18.326Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [],
+    "affected": [
+      "anacron 2.3-46 to 2.3-53"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+        "source_url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "added_at": "2026-12-25T06:22:18.326Z"
+      }
+    ],
+    "action": "Update anacron to a clean version when available or apply vendor patches.",
+    "severity_note": "Backdoor discovered in widely used package allowing root execution.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2968",
     "slug": "nhg-health-data-breach-impacts-1-1-million-individuals-in-si",
     "title": "NHG Health data breach impacts 1.1 million individuals in Singapore",
