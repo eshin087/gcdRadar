@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-2972",
+    "slug": "lazarus-deploys-rewritten-blindingcan-backdoor-in-japanese-i",
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN Backdoor in Japanese Intrusion",
+    "summary": "North Korean threat actor Lazarus Group deployed a rewritten BLINDINGCAN backdoor against a system in Japan. The revised malware incorporates updated cryptographic routines alongside tools designed to decrypt Chrome and Edge browser passwords.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "BLINDINGCAN",
+      "Google Chrome",
+      "Microsoft Edge"
+    ],
+    "incident_date": "2026-11",
+    "incident_date_precision": "month",
+    "first_reported": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+        "publisher": "The Hacker News",
+        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+        "published_at": "2026-12-25"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "lazarus",
+      "blindingcan",
+      "backdoor",
+      "credential-theft",
+      "apt"
+    ],
+    "created_at": "2026-12-25T10:52:01.622Z",
+    "updated_at": "2026-12-25T10:52:01.622Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+        "source_url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+        "added_at": "2026-12-25T10:52:01.622Z"
+      }
+    ],
+    "action": "Hunt for indicators of compromise tied to rewritten BLINDINGCAN binaries and audit credential stores.",
+    "severity_note": "Confirmed active deployment against live targets by a known state-sponsored actor.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2971",
     "slug": "cve-2026-114015-ios-airdrop-certificate-flaw-enables-forced",
     "title": "CVE-2026-114015: iOS AirDrop Certificate Flaw Enables Forced File Opening",
