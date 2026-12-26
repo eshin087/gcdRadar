@@ -1,5 +1,67 @@
 [
   {
+    "id": "AIR-2026-2987",
+    "slug": "cve-2026-160079-path-traversal-in-langgenius-dify-execution",
+    "title": "CVE-2026-160079: Path traversal in langgenius dify execution bindings",
+    "summary": "A path traversal vulnerability exists in langgenius dify in the resolve_binding_path function of binding_files.py. The flaw allows remote attackers to manipulate the path argument, and the exploit has been publicly disclosed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "dify"
+    ],
+    "incident_date": "2026-12-26",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-26",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160079",
+        "publisher": "NVD",
+        "title": "CVE-2026-160079: A vulnerability was determined in langgenius dify 1.20.0/1.21.0.",
+        "published_at": "2026-12-26"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-160079",
+      "path-traversal",
+      "infra_vuln"
+    ],
+    "created_at": "2026-12-26T18:12:07.050Z",
+    "updated_at": "2026-12-26T18:12:07.050Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-26",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-160079"
+    ],
+    "affected": [
+      "1.20.0",
+      "1.21.0"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-26",
+        "title": "CVE-2026-160079: A vulnerability was determined in langgenius dify 1.20.0/1.21.0.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160079",
+        "added_at": "2026-12-26T18:12:07.050Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Disclosed vulnerability with medium CVSS score and no confirmed exploitation.",
+    "cvss": 5.5
+  },
+  {
     "id": "AIR-2026-2986",
     "slug": "cve-2026-160205-dots-ocr-code-injection-vulnerability-in-gra",
     "title": "CVE-2026-160205: dots.ocr code injection vulnerability in Gradio demo",
