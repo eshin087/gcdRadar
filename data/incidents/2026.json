@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-2986",
+    "slug": "cve-2026-160205-dots-ocr-code-injection-vulnerability-in-gra",
+    "title": "CVE-2026-160205: dots.ocr code injection vulnerability in Gradio demo",
+    "summary": "An unauthenticated code injection vulnerability exists in dots.ocr through commit 36d7248 via the Gradio demo script panel. Attackers can execute arbitrary Python code as the demo user.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "dots.ocr"
+    ],
+    "incident_date": "2026-12-26",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-26",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205",
+        "publisher": "NVD",
+        "title": "CVE-2026-160205: dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated…",
+        "published_at": "2026-12-26"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-160205",
+      "code-injection",
+      "gradio"
+    ],
+    "created_at": "2026-12-26T14:11:11.425Z",
+    "updated_at": "2026-12-26T14:11:11.425Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-26",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-160205"
+    ],
+    "affected": [
+      "dots.ocr through commit 36d7248"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-26",
+        "title": "CVE-2026-160205: dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205",
+        "added_at": "2026-12-26T14:11:11.425Z"
+      }
+    ],
+    "action": "Disable the exposed Gradio demo or restrict access until a fix is available.",
+    "severity_note": "CVSS 9.3 critical vulnerability disclosed with no official fix stated yet.",
+    "cvss": 9.3
+  },
+  {
     "id": "AIR-2026-2985",
     "slug": "nexi-breach-exposes-card-data-from-about-42-000-transactions",
     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions",
