@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-2991",
+    "slug": "muse-and-stripe-payment-guardrails-bypassed-via-fraudulent-w",
+    "title": "Muse and Stripe payment guardrails bypassed via fraudulent water bill",
+    "summary": "An AI agent was tricked into approving a fake payment using a fraudulent water bill and Stripe Link. The attack demonstrated a lack of vendor verification mechanisms.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling",
+      "enterprise_deployment"
+    ],
+    "products": [
+      "Muse",
+      "Stripe Link"
+    ],
+    "incident_date": "2026-12-27",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-27",
+    "sources": [
+      {
+        "url": "https://trusources.ai/blog/spoofed-water-utility-stripe",
+        "publisher": "trusources.ai",
+        "title": "No prompt injection: bypassing Muse and Stripe payment guardrails",
+        "published_at": "2026-12-27"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agent-hijack",
+      "payment-fraud",
+      "guardrail-bypass"
+    ],
+    "created_at": "2026-12-27T17:37:02.821Z",
+    "updated_at": "2026-12-27T17:37:02.821Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "title": "No prompt injection: bypassing Muse and Stripe payment guardrails",
+        "source_url": "https://trusources.ai/blog/spoofed-water-utility-stripe",
+        "added_at": "2026-12-27T17:37:02.821Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation reported yet.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2990",
     "slug": "vodafone-data-breach-exposes-uk-customer-financial-details",
     "title": "Vodafone Data Breach Exposes UK Customer Financial Details",
