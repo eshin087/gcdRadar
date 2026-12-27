@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-2988",
+    "slug": "cve-2026-160148-vulnerability-in-ggml-org-llama-cpp",
+    "title": "CVE-2026-160148: Vulnerability in ggml-org llama.cpp",
+    "summary": "A numeric truncation error vulnerability exists in ggml-org llama.cpp up to b13235 within the get_arr function. Local attackers could potentially exploit the flaw, though the CVSS score is low and a fix pull request is pending.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-12-27",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-27",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160148",
+        "publisher": "NVD",
+        "title": "CVE-2026-160148: A vulnerability has been found in ggml-org llama.cpp up to b13235.",
+        "published_at": "2026-12-27"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-160148",
+      "numeric-truncation",
+      "llama.cpp"
+    ],
+    "created_at": "2026-12-27T06:41:11.192Z",
+    "updated_at": "2026-12-27T06:41:11.192Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-27",
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-160148"
+    ],
+    "affected": [
+      "llama.cpp <= b13235"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "title": "CVE-2026-160148: A vulnerability has been found in ggml-org llama.cpp up to b13235.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160148",
+        "added_at": "2026-12-27T06:41:11.192Z"
+      }
+    ],
+    "action": "Monitor the llama.cpp repository for the acceptance of the fix pull request.",
+    "severity_note": "Disclosed vulnerability with a low CVSS rating and no confirmed exploitation.",
+    "cvss": 1.9
+  },
+  {
     "id": "AIR-2026-2987",
     "slug": "cve-2026-160079-path-traversal-in-langgenius-dify-execution",
     "title": "CVE-2026-160079: Path traversal in langgenius dify execution bindings",
