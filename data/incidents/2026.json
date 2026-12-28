@@ -1959,9 +1959,15 @@
         "publisher": "papercut.com",
         "title": "PaperCut NG/MF hit by AI-generated zero-day chains; fix not until Dec 28",
         "published_at": "2026-12-24"
+      },
+      {
+        "url": "https://securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
+        "publisher": "SecurityWeek",
+        "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+        "published_at": "2026-12-28"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -1971,7 +1977,7 @@
       "ai-assisted"
     ],
     "created_at": "2026-12-24T13:07:02.870Z",
-    "updated_at": "2026-12-24T21:55:48.493Z",
+    "updated_at": "2026-12-28T07:37:26.767Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -1997,9 +2003,15 @@
         "title": "Vendor schedules security updates 26.0.8 and 25.0.15 for December 29 to address zero-day vulnerabilities",
         "source_url": "https://papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026",
         "added_at": "2026-12-24T21:55:48.493Z"
+      },
+      {
+        "date": "2026-12-28",
+        "title": "Vendor recommends disconnecting internet-facing servers until patches are released",
+        "source_url": "https://securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
+        "added_at": "2026-12-28T07:37:26.767Z"
       }
     ],
-    "action": "Prepare to apply PaperCut NG and MF updates versions 26.0.8 or 25.0.15 as soon as they become available.",
+    "action": "Disconnect affected PaperCut servers from the internet until security updates are applied.",
     "severity_note": "Confirmed real-world exploitation in the wild.",
     "cvss": null
   },
