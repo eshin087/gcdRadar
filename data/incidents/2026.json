@@ -1,5 +1,126 @@
 [
   {
+    "id": "AIR-2026-2993",
+    "slug": "critical-apache-activemq-flaw-allows-unauthenticated-rce-via",
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE via WebSockets",
+    "summary": "A critical vulnerability in Apache ActiveMQ Classic and version 6 enables unauthenticated remote code execution when a WebSocket connector is reachable. Fixed releases 5.19.13 and 6.4.1 were issued alongside the advisory.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Apache ActiveMQ Classic",
+      "Apache ActiveMQ 6"
+    ],
+    "incident_date": "2026-12-27",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+        "publisher": "The Hacker News",
+        "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+        "published_at": "2026-12-28"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "apache",
+      "activemq",
+      "rce",
+      "websocket",
+      "cve"
+    ],
+    "created_at": "2026-12-28T05:11:16.897Z",
+    "updated_at": "2026-12-28T05:11:16.897Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [
+      "Apache ActiveMQ Classic 5.19.13",
+      "Apache ActiveMQ 6.4.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+        "source_url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+        "added_at": "2026-12-28T05:11:16.897Z"
+      }
+    ],
+    "action": "Update to the patched versions and disable unnecessary WebSocket connectors",
+    "severity_note": "Critical disclosed vulnerability with vendor‑provided patches",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2992",
+    "slug": "mistral-ai-vibe-sandboxes-breached-customer-code-exposed",
+    "title": "Mistral AI Vibe Sandboxes Breached, Customer Code Exposed",
+    "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, exposing source code and secrets of affected customers. Mistral AI notified customers but the issue remains unresolved.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Vibe"
+    ],
+    "incident_date": "2026-11",
+    "incident_date_precision": "month",
+    "first_reported": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "publisher": "The Hacker News",
+        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "published_at": "2026-12-28"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "mistral",
+      "vibe",
+      "sandbox",
+      "breach"
+    ],
+    "created_at": "2026-12-28T05:11:16.897Z",
+    "updated_at": "2026-12-28T05:11:16.897Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "source_url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "added_at": "2026-12-28T05:11:16.897Z"
+      }
+    ],
+    "action": "Investigate compromised sandboxes and rotate any exposed credentials",
+    "severity_note": "Confirmed exploitation leading to data exposure",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2991",
     "slug": "muse-and-stripe-payment-guardrails-bypassed-via-fraudulent-w",
     "title": "Muse and Stripe payment guardrails bypassed via fraudulent water bill",
