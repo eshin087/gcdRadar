@@ -1,5 +1,124 @@
 [
   {
+    "id": "AIR-2026-3005",
+    "slug": "cve-2026-139968-six-apart-movable-type-code-injection-vulner",
+    "title": "CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability",
+    "summary": "Six Apart Movable Type contains a code injection vulnerability that allows remote unauthenticated attackers to execute arbitrary Perl code. Exploitation is confirmed in the wild via CISA KEV.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Movable Type"
+    ],
+    "incident_date": "2026-12-28",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968",
+        "publisher": "CISA",
+        "title": "CVE-2026-139968: Six Apart Movable Type — Six Apart Movable Type Code Injection Vulnerability",
+        "published_at": "2026-12-28"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-139968",
+      "code-injection",
+      "kev"
+    ],
+    "created_at": "2026-12-28T19:36:45.733Z",
+    "updated_at": "2026-12-28T19:36:45.733Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-139968"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "title": "CVE-2026-139968: Six Apart Movable Type — Six Apart Movable Type Code Injection Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139968",
+        "added_at": "2026-12-28T19:36:45.733Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": 9.8
+  },
+  {
+    "id": "AIR-2026-3004",
+    "slug": "cve-2026-155261-rocket-software-rocket-terminal-emulator-aut",
+    "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator Authentication Bypass",
+    "summary": "Rocket Software Rocket Terminal Emulator contains a missing authentication vulnerability allowing remote unauthenticated attackers to use the application as a TCP proxy. Exploitation is confirmed in the wild via CISA KEV.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Rocket Terminal Emulator"
+    ],
+    "incident_date": "2026-12-28",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261",
+        "publisher": "CISA",
+        "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+        "published_at": "2026-12-28"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-155261",
+      "missing-authentication",
+      "proxy",
+      "kev"
+    ],
+    "created_at": "2026-12-28T19:36:45.733Z",
+    "updated_at": "2026-12-28T19:36:45.733Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-155261"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-155261",
+        "added_at": "2026-12-28T19:36:45.733Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": 7.2
+  },
+  {
     "id": "AIR-2026-3003",
     "slug": "cyberattack-disrupts-access-to-springer-nature-scientific-jo",
     "title": "Cyberattack disrupts access to Springer Nature scientific journals",
@@ -13086,19 +13205,26 @@
         "publisher": "BleepingComputer",
         "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
         "published_at": "2026-12-18"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654",
+        "publisher": "CISA",
+        "title": "CVE-2026-152654: SonicWall SMA1000 Appliances — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "published_at": "2026-12-28"
       }
     ],
-    "source_count": 3,
+    "source_count": 4,
     "confidence": 0.98,
     "status": "published",
     "origin": "news",
     "tags": [
       "CVE-2026-152654",
       "authentication-bypass",
-      "sonicwall"
+      "sonicwall",
+      "cisa-kev"
     ],
     "created_at": "2026-12-18T05:36:58.432Z",
-    "updated_at": "2026-12-18T09:22:01.785Z",
+    "updated_at": "2026-12-28T19:36:45.733Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -13116,6 +13242,12 @@
         "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
         "source_url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
         "added_at": "2026-12-18T05:36:58.432Z"
+      },
+      {
+        "date": "2026-12-28",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152654",
+        "added_at": "2026-12-28T19:36:45.733Z"
       }
     ],
     "action": "Apply the security updates provided by SonicWall immediately.",
