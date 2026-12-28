@@ -62,8 +62,8 @@ FIELD RULES:
 - summary: exactly two sentences, at most 60 words, in your own words (never quote the source), stating what happened and the known impact or response. No speculation.
 - incident_date: when it happened or was disclosed, never later than the report date. Use YYYY-MM-DD with precision "day" when known, YYYY-MM with "month", or YYYY with "year".
 - products: proper names only, of the specific product, service, model or library involved (e.g. "ChatGPT", "vLLM", "FortiOS", "Oracle E-Business Suite"). Never a description of a kind of thing ("assistant interface", "dark web leak site", "deepfake generator", "phishing websites") and never the attacker's operation; [] when the sources name no product.
-- affected, fixed_in: version entries such as "vLLM < 0.9.1" or "FortiOS 7.4.0 to 7.4.3", only when a source states them; otherwise [].
-- action: one imperative sentence in your own words saying what an affected team should do ("Update to 1.107.1 and rotate any keys the proxy logged"), or "" when no source says.
+- affected, fixed_in: version entries such as "vLLM < 0.9.1" or "FortiOS 7.4.0 to 7.4.3", only when a source states them; otherwise []. Never work out a fixed version from an affected range: "1.2.0 through 1.2.31 are affected" does not say that 1.2.32 exists or fixes it, so fixed_in is [] and patch_status is unknown or unpatched.
+- action: one imperative sentence in your own words saying what an affected team should do ("Update to 1.107.1 and rotate any keys the proxy logged"), or "" when no source says. Name a version only when the item's text names it.
 - severity_note: one short clause saying why this severity (what was confirmed: exploitation, loss, a fix), at most 200 characters.
 - cvss: the CVSS base score as a source states it, else 0.
 - tags: 1 to 6 short lowercase tags (technique names, CVE ids in uppercase are fine, campaign or actor names; general incidents may use the same technique vocabulary).
@@ -154,8 +154,8 @@ const UPDATE_RULES = `A new report has been matched to an existing record of ${S
 - add_entry: true when the report says something the record does not yet (a patch, a fixed version, new victims, a vendor statement, exploitation confirmed, a root cause, an attribution); false when it only repeats what is known.
 - entry: one neutral clause of at most 200 characters stating what changed, in your own words, no publisher name, no quotes, no links ("Vendor ships 1.107.1 fixing the compromised release", "Breach confirmed to affect 2.1 million customers"). Empty when add_entry is false.
 - patch_status: the record's new fix status when the report states one (${PATCH_STATUSES.join(", ")}), else "keep". Never move patched back to unpatched on a reprint.
-- fixed_in: fixed versions the report states ("product version"), else [].
-- action: a new one-sentence imperative action when the report changes what an affected team should do, else "".
+- fixed_in: fixed versions the report states ("product version"), else []. Never work one out from an affected range.
+- action: a new one-sentence imperative action when the report changes what an affected team should do, else "". Name a version only when the report or the record names it.
 Return only JSON matching the schema, one result per input index.`;
 
 export function updatePrompt(items: UpdateItem[]): { system: string; user: string } {

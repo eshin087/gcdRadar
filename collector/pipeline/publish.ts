@@ -1,7 +1,9 @@
 import { closedAtOf, cveIdsOf, stateOf, timelineOf, type FullIncident } from "../../lib/lifecycle";
 import { SourceSchema, type Incident, type Source } from "../../lib/schema";
 import { isAiType, type Category, type Lane, type PatchStatus, type Status } from "../../lib/taxonomy";
+import { log } from "../lib/log";
 import { advisoryCves, cleanProducts, extractCves, truncate } from "../lib/text";
+import { guardVersions, namedNumbers } from "../lib/versions";
 import type { ClassificationItem } from "../llm/schemas";
 import type { Candidate } from "../sources/types";
 import type { Cluster } from "./dedupe";
@@ -170,14 +172,18 @@ function memberCvss(cluster: Cluster): number | null {
   return null;
 }
 
+/** The record a classified cluster becomes. Versions the model gave that no report in the cluster names are left out (lib/versions.ts). */
 export function buildIncident(
   cluster: Cluster,
-  item: ClassificationItem,
+  classified: ClassificationItem,
   status: Status,
   id: string,
   slug: string,
   now: string,
 ): FullIncident {
+  const { item, dropped } = guardVersions(classified, namedNumbers(cluster.members));
+  if (dropped.length) log.warn(`${id}: left out versions its reports do not name`, { dropped });
+
   const byUrl = new Map<string, Source>();
   for (const m of cluster.members) if (!byUrl.has(m.url)) byUrl.set(m.url, sourceFromCandidate(m));
   // Structured seeds (ATLAS, AIID, AVID) carry the original reports they cite.
