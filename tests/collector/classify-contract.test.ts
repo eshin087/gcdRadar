@@ -115,7 +115,14 @@ describe("decide with the curation bar", () => {
 describe("buildIncident lifecycle form", () => {
   const now = "2026-10-25T12:00:00.000Z";
   const a = candidate({ title: "Oracle EBS zero-day exploited by Cl0p", url: "https://example.org/ebs-1", published_at: "2026-10-20", publisher: "The Record" });
-  const b = candidate({ title: "Oracle patches E-Business Suite flaw under attack", url: "https://example.org/ebs-2", published_at: "2026-10-21", publisher: "CyberScoop", cve_ids: ["CVE-2026-61882"] });
+  const b = candidate({
+    title: "Oracle patches E-Business Suite flaw under attack",
+    url: "https://example.org/ebs-2",
+    published_at: "2026-10-21",
+    publisher: "CyberScoop",
+    cve_ids: ["CVE-2026-61882"],
+    hint: "Versions 12.2.3 to 12.2.14 are affected; patch 38281877 fixes 12.2.14.",
+  });
 
   it("returns a complete record that validates, with the lane, versions, action and a seeded timeline", () => {
     const item = classification({

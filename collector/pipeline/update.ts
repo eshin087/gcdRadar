@@ -4,6 +4,7 @@ import type { PatchStatus } from "../../lib/taxonomy";
 import type { Settings } from "../lib/config";
 import { errorMessage, log } from "../lib/log";
 import { truncate } from "../lib/text";
+import { guardUpdate, namedNumbers } from "../lib/versions";
 import { updatePrompt, type UpdateItem } from "../llm/prompts";
 import type { LlmRouter } from "../llm/router";
 import { UPDATE_JSON_SCHEMA, UpdateBatchSchema, type UpdateResult } from "../llm/schemas";
@@ -172,8 +173,19 @@ export function structuredUpdate(t: FullIncident, c: Candidate, now: string): { 
   return null;
 }
 
-/** Applies one model answer to a record. */
-export function applyModelUpdate(t: FullIncident, c: Candidate, r: UpdateResult, now: string): { applied: boolean; reopened: boolean; entry: boolean } {
+/** How a hand-made correction opens on a record's timeline. The versions it names are the ones that were wrong. */
+const CORRECTION = "Corrected:";
+
+/**
+ * Applies one model answer to a record. A version in it counts only when the
+ * report or the record names it (lib/versions.ts); a correction on the
+ * timeline does not count as naming one.
+ */
+export function applyModelUpdate(t: FullIncident, c: Candidate, answer: UpdateResult, now: string): { applied: boolean; reopened: boolean; entry: boolean } {
+  const onRecord = [t.title, t.summary, t.action, ...t.affected, ...t.fixed_in, ...t.timeline.map((e) => e.title).filter((e) => !e.startsWith(CORRECTION))];
+  const { item: r, dropped } = guardUpdate(answer, c, namedNumbers([c], onRecord));
+  if (dropped.length) log.warn(`${t.id}: left out versions the report does not name`, { dropped });
+
   let changed = false;
   let entry = false;
   if (r.add_entry) {

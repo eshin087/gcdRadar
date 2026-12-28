@@ -27,7 +27,7 @@ function fakeRouter(answers: unknown[] | null, calls: { n: number } = { n: 0 }):
   } as unknown as LlmRouter;
 }
 
-function merge(target: Incident, c = candidate({ title: "Vendor ships a fix for the exploited flaw", url: "https://example.org/fix", published_at: "2026-10-24" })): Merge {
+function merge(target: Incident, c = candidate({ title: "Vendor ships a fix for the exploited flaw", url: "https://example.org/fix", published_at: "2026-10-24", hint: "Example 2.0 closes the hole." })): Merge {
   target.sources.push({ url: c.url, publisher: c.publisher, title: c.title, published_at: c.published_at });
   target.source_count = target.sources.length;
   return { candidate: c, target, pool: "incidents", how: "llm" };
@@ -36,7 +36,7 @@ function merge(target: Incident, c = candidate({ title: "Vendor ships a fix for 
 describe("applyModelUpdate", () => {
   it("appends the entry, raises the fix status, unions fixed_in, sets the action and reopens a closed record", () => {
     const t = withLifecycle(incident({ first_reported: "2026-09-20", state: "closed", closed_at: "2026-10-04", patch_status: "unpatched", fixed_in: ["Example 1.0"] }), "2026-10-25");
-    const c = candidate({ title: "Fix shipped", url: "https://example.org/fix", published_at: "2026-10-24" });
+    const c = candidate({ title: "Fix shipped", url: "https://example.org/fix", published_at: "2026-10-24", hint: "Version 1.1 closes the hole." });
     const r = applyModelUpdate(t, c, { index: 0, add_entry: true, entry: "Vendor ships 1.1 fixing the flaw", patch_status: "patched", fixed_in: ["Example 1.1"], action: "Update to 1.1." }, NOW);
     expect(r).toEqual({ applied: true, reopened: true, entry: true });
     expect(t.timeline.at(-1)).toEqual({ date: "2026-10-24", title: "Vendor ships 1.1 fixing the flaw", source_url: c.url, added_at: NOW });
