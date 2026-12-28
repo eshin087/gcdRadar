@@ -1,5 +1,181 @@
 [
   {
+    "id": "AIR-2026-3001",
+    "slug": "adalflow-pypi-package-versions-backdoored-with-credential-st",
+    "title": "AdalFlow PyPI Package Versions Backdoored With Credential Stealer",
+    "summary": "Attackers pushed nine backdoored versions of the adalflow Python library to PyPI over a two-hour window. The compromised releases contained a persistent credential stealer targeting AI API keys and SSH credentials.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "adalflow"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+        "published_at": "2026-12-28"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "pypi",
+      "supply_chain",
+      "credential_stealer",
+      "adalflow"
+    ],
+    "created_at": "2026-12-28T16:37:31.131Z",
+    "updated_at": "2026-12-28T16:37:31.131Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [
+      "adalflow 1.1.5 to 1.1.13"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+        "source_url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+        "added_at": "2026-12-28T16:37:31.131Z"
+      }
+    ],
+    "action": "Upgrade to a clean version of adalflow and rotate any exposed AI API keys or credentials.",
+    "severity_note": "Confirmed malicious packages published to PyPI.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3000",
+    "slug": "cryraster-campaign-distributes-crybound-rat-via-npm-packages",
+    "title": "CryRaster Campaign Distributes CryBound RAT via npm Packages",
+    "summary": "Threat actors distributed the CryBound RAT across three malicious npm packages by hiding a large Windows installer inside an SVG logo. The packages have since been taken down from the registry.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "npm"
+    ],
+    "incident_date": "2026-12-28",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+        "publisher": "The Hacker News",
+        "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+        "published_at": "2026-12-28"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "npm",
+      "supply_chain",
+      "rat",
+      "malware"
+    ],
+    "created_at": "2026-12-28T16:37:31.131Z",
+    "updated_at": "2026-12-28T16:37:31.131Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+        "source_url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+        "added_at": "2026-12-28T16:37:31.131Z"
+      }
+    ],
+    "action": "Audit dependencies for affected packages and check systems for indicators of compromise.",
+    "severity_note": "Confirmed malicious supply chain artifacts with reach.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-2999",
+    "slug": "react2shell-attack-compromises-litellm-master-key",
+    "title": "React2Shell Attack Compromises LiteLLM Master Key",
+    "summary": "An unknown threat actor targeted AI infrastructure to steal a LiteLLM master key and generate a virtual key with a one million dollar budget. The campaign occurred between October 10 and 16, 2026, using cloud credential compromise techniques.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "data_leak"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "LiteLLM"
+    ],
+    "incident_date": "2026-10-10",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+        "publisher": "The Hacker News",
+        "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+        "published_at": "2026-12-28"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "litellm",
+      "credential_theft",
+      "ai_infrastructure"
+    ],
+    "created_at": "2026-12-28T16:37:31.131Z",
+    "updated_at": "2026-12-28T16:37:31.131Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+        "source_url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+        "added_at": "2026-12-28T16:37:31.131Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed exploitation and credential theft against AI tooling infrastructure.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2998",
     "slug": "leaked-cx-data-breach-exposes-327-296-accounts",
     "title": "Leaked.cx data breach exposes 327,296 accounts",
