@@ -57,84 +57,6 @@
     "cvss": null
   },
   {
-    "id": "AIR-2026-2994",
-    "slug": "cacti-flaw-allows-unauthenticated-administrator-account-crea",
-    "title": "Cacti Flaw Allows Unauthenticated Administrator Account Creation",
-    "summary": "A critical vulnerability in the Cacti network monitoring tool allows unauthenticated attackers to create administrator accounts under specific Nginx and PHP-FPM configurations. No fixed release exists yet, and the attack code is public.",
-    "type": "not_ai",
-    "categories": [
-      "general"
-    ],
-    "severity": 2,
-    "targets": [
-      "n/a"
-    ],
-    "products": [
-      "Cacti"
-    ],
-    "incident_date": "2026-12-27",
-    "incident_date_precision": "day",
-    "first_reported": "2026-12-27",
-    "sources": [
-      {
-        "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
-        "publisher": "GitHub",
-        "title": "Cacti 1.2.31 and develop: a stranger without a login creates an administrator account (nginx without a file check)",
-        "published_at": "2026-12-27"
-      },
-      {
-        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-        "publisher": "The Hacker News",
-        "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-        "published_at": "2026-12-28"
-      }
-    ],
-    "source_count": 2,
-    "confidence": 0.95,
-    "status": "published",
-    "origin": "news",
-    "tags": [
-      "cacti",
-      "authentication-bypass",
-      "php-fpm",
-      "nginx"
-    ],
-    "created_at": "2026-12-28T06:07:40.675Z",
-    "updated_at": "2026-12-28T09:30:13.000Z",
-    "lane": "patch",
-    "state": "live",
-    "closed_at": null,
-    "patch_status": "unpatched",
-    "cve_ids": [],
-    "affected": [
-      "Cacti 1.2.0 to 1.2.31"
-    ],
-    "fixed_in": [],
-    "timeline": [
-      {
-        "date": "2026-12-27",
-        "title": "Cacti publishes the advisory; it lists no fixed version",
-        "source_url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
-        "added_at": "2026-12-28T09:30:13.000Z"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-        "source_url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-        "added_at": "2026-12-28T06:07:40.675Z"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "Corrected: no fixed release exists yet. This record had named Cacti 1.2.32 and 1.3.0, which have not been released.",
-        "source_url": "https://github.com/Cacti/cacti/releases",
-        "added_at": "2026-12-28T09:30:13.000Z"
-      }
-    ],
-    "action": "Make nginx return 404 for PHP files that do not exist, in every server block that can serve Cacti, including the packaged default one. Then check for administrator accounts you did not create.",
-    "severity_note": "Rated critical by the project; attack code is public and no fixed release exists.",
-    "cvss": 9.8
-  },
-  {
     "id": "AIR-2026-2993",
     "slug": "critical-apache-activemq-flaw-allows-unauthenticated-rce-via",
     "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE via WebSockets",
@@ -254,6 +176,84 @@
     "action": "Investigate compromised sandboxes and rotate any exposed credentials",
     "severity_note": "Confirmed exploitation leading to data exposure",
     "cvss": null
+  },
+  {
+    "id": "AIR-2026-2994",
+    "slug": "cacti-flaw-allows-unauthenticated-administrator-account-crea",
+    "title": "Cacti Flaw Allows Unauthenticated Administrator Account Creation",
+    "summary": "A critical vulnerability in the Cacti network monitoring tool allows unauthenticated attackers to create administrator accounts under specific Nginx and PHP-FPM configurations. No fixed release exists yet, and the attack code is public.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Cacti"
+    ],
+    "incident_date": "2026-12-27",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-27",
+    "sources": [
+      {
+        "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+        "publisher": "GitHub",
+        "title": "Cacti 1.2.31 and develop: a stranger without a login creates an administrator account (nginx without a file check)",
+        "published_at": "2026-12-27"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+        "publisher": "The Hacker News",
+        "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+        "published_at": "2026-12-28"
+      }
+    ],
+    "source_count": 2,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "cacti",
+      "authentication-bypass",
+      "php-fpm",
+      "nginx"
+    ],
+    "created_at": "2026-12-28T06:07:40.675Z",
+    "updated_at": "2026-12-28T09:30:13.000Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [],
+    "affected": [
+      "Cacti 1.2.0 to 1.2.31"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-27",
+        "title": "Cacti publishes the advisory; it lists no fixed version",
+        "source_url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+        "added_at": "2026-12-28T09:30:13.000Z"
+      },
+      {
+        "date": "2026-12-28",
+        "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+        "source_url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+        "added_at": "2026-12-28T06:07:40.675Z"
+      },
+      {
+        "date": "2026-12-28",
+        "title": "Corrected: no fixed release exists yet. This record had named Cacti 1.2.32 and 1.3.0, which have not been released.",
+        "source_url": "https://github.com/Cacti/cacti/releases",
+        "added_at": "2026-12-28T09:30:13.000Z"
+      }
+    ],
+    "action": "Make nginx return 404 for PHP files that do not exist, in every server block that can serve Cacti, including the packaged default one. Then check for administrator accounts you did not create.",
+    "severity_note": "Rated critical by the project; attack code is public and no fixed release exists.",
+    "cvss": 9.8
   },
   {
     "id": "AIR-2026-2991",
