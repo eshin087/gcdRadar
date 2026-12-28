@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-2998",
+    "slug": "leaked-cx-data-breach-exposes-327-296-accounts",
+    "title": "Leaked.cx data breach exposes 327,296 accounts",
+    "summary": "The unreleased music forum Leaked.cx suffered a data breach exposing over 327,000 user accounts. The incident led to the permanent closure of the platform following the theft of database records including email addresses and passwords.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Leaked.cx"
+    ],
+    "incident_date": "2026-12-27",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://haveibeenpwned.com/Breach/LeakedCx",
+        "publisher": "Have I Been Pwned",
+        "title": "Leaked.cx data breach exposes 327,296 accounts",
+        "published_at": "2026-12-28"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "credential-leak",
+      "leaked.cx"
+    ],
+    "created_at": "2026-12-28T15:51:46.666Z",
+    "updated_at": "2026-12-28T15:51:46.666Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "title": "Leaked.cx data breach exposes 327,296 accounts",
+        "source_url": "https://haveibeenpwned.com/Breach/LeakedCx",
+        "added_at": "2026-12-28T15:51:46.666Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world data breach exposing personal information of over 327,000 users.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2997",
     "slug": "french-law-firm-representing-high-profile-figures-confirms-r",
     "title": "French law firm representing high-profile figures confirms ransomware attack",
@@ -262,9 +319,15 @@
         "publisher": "SecurityWeek",
         "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
         "published_at": "2026-12-28"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+        "publisher": "BleepingComputer",
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "published_at": "2026-12-28"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.85,
     "status": "published",
     "origin": "news",
@@ -275,7 +338,7 @@
       "breach"
     ],
     "created_at": "2026-12-28T05:11:16.897Z",
-    "updated_at": "2026-12-28T12:22:08.145Z",
+    "updated_at": "2026-12-28T15:51:46.666Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
