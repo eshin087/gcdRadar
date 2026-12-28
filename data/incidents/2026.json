@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-3006",
+    "slug": "halopsa-zero-day-exploit-triggers-urgent-offline-recommendat",
+    "title": "HaloPSA Zero-Day Exploit Triggers Urgent Offline Recommendations",
+    "summary": "Attackers are actively exploiting a critical vulnerability in self-hosted HaloPSA instances following public exploit disclosure. The vendor advises affected self-hosted users to take their instances offline immediately.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "HaloPSA"
+    ],
+    "incident_date": "2026-12-28",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+        "publisher": "BleepingComputer",
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "published_at": "2026-12-28"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "halopsa",
+      "zero-day",
+      "exploitation"
+    ],
+    "created_at": "2026-12-28T20:06:55.723Z",
+    "updated_at": "2026-12-28T20:06:55.723Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "source_url": "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+        "added_at": "2026-12-28T20:06:55.723Z"
+      }
+    ],
+    "action": "Take self-hosted HaloPSA instances offline until a patch is applied.",
+    "severity_note": "Confirmed exploitation in the wild.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3005",
     "slug": "cve-2026-139968-six-apart-movable-type-code-injection-vulner",
     "title": "CVE-2026-139968: Six Apart Movable Type Code Injection Vulnerability",
