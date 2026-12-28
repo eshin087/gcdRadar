@@ -1,0 +1,161 @@
+{
+  "week": "2026-W52",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "counts": {
+    "records": 102,
+    "incidents": 42,
+    "real_world": 8,
+    "disclosed_vulnerabilities": 60,
+    "by_type": {
+      "attack_on_ai": 37,
+      "ai_enabled_attack": 5
+    },
+    "by_family": {
+      "injection": 10,
+      "infra": 1,
+      "exposure": 4,
+      "agent": 12,
+      "supply": 11,
+      "social": 0,
+      "offense": 3,
+      "other": 1
+    },
+    "by_severity": {
+      "1": 34,
+      "2": 0,
+      "3": 8,
+      "4": 0
+    }
+  },
+  "previous": {
+    "week": "2026-W51",
+    "incidents": 33,
+    "real_world": 7,
+    "disclosed_vulnerabilities": 63
+  },
+  "deltas": {
+    "incidents": {
+      "now": 42,
+      "before": 33,
+      "change": 9,
+      "pct": 27.27272727272727
+    },
+    "real_world": {
+      "now": 8,
+      "before": 7,
+      "change": 1,
+      "pct": 14.285714285714285
+    },
+    "disclosed_vulnerabilities": {
+      "now": 60,
+      "before": 63,
+      "change": -3,
+      "pct": -4.761904761904762
+    }
+  },
+  "busiest_family": {
+    "family": "agent",
+    "count": 12
+  },
+  "top_targets": [
+    {
+      "target": "framework_or_tooling",
+      "count": 22
+    },
+    {
+      "target": "open_weight_model",
+      "count": 12
+    },
+    {
+      "target": "enterprise_deployment",
+      "count": 11
+    }
+  ],
+  "notable": [
+    {
+      "id": "AIR-2026-2962",
+      "slug": "papercut-ng-and-mf-servers-targeted-in-ai-assisted-attacks",
+      "title": "PaperCut NG and MF servers targeted in AI-assisted attacks",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "n/a"
+      ],
+      "first_reported": "2026-12-24",
+      "source_count": 4
+    },
+    {
+      "id": "AIR-2026-2856",
+      "slug": "ai-agents-used-in-hacking-campaign-targeting-defense-industr",
+      "title": "AI agents used in hacking campaign targeting defense industries",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "individual_victims"
+      ],
+      "first_reported": "2026-12-22",
+      "source_count": 3
+    },
+    {
+      "id": "AIR-2026-2863",
+      "slug": "pymilvus-supply-chain-attack-targets-cloud-and-ai-developer",
+      "title": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
+      "type": "attack_on_ai",
+      "category": "supply_chain",
+      "family": "supply",
+      "severity": 3,
+      "targets": [
+        "framework_or_tooling"
+      ],
+      "first_reported": "2026-12-22",
+      "source_count": 3
+    },
+    {
+      "id": "AIR-2026-2889",
+      "slug": "servicenow-ai-platform-zero-day-vulnerability-exploited-in-a",
+      "title": "ServiceNow AI Platform zero-day vulnerability exploited in attacks",
+      "type": "attack_on_ai",
+      "category": "infra_vuln",
+      "family": "infra",
+      "severity": 3,
+      "targets": [
+        "framework_or_tooling"
+      ],
+      "first_reported": "2026-12-23",
+      "source_count": 1
+    },
+    {
+      "id": "AIR-2026-2898",
+      "slug": "ai-powered-tool-used-to-hijack-gaming-download-sites-and-dis",
+      "title": "AI‑Powered Tool Used to Hijack Gaming Download Sites and Distribute Windows Malware",
+      "type": "ai_enabled_attack",
+      "category": "ai_assisted_intrusion",
+      "family": "offense",
+      "severity": 3,
+      "targets": [
+        "n/a"
+      ],
+      "first_reported": "2026-12-23",
+      "source_count": 1
+    }
+  ],
+  "generated_at": "2026-12-28T17:19:14.025Z",
+  "narrative": {
+    "headline": "AI-assisted attacks and supply chain compromises target software and infrastructure",
+    "text": "The week had 42 incidents, up 9 from 33, including 8 real-world incidents, up 1 from 7. Threat actors used artificial intelligence tools to exploit vulnerability chains in PaperCut servers, autonomous AI agents to target defense industries, and an AI-powered penetration testing tool to compromise gaming and software download sites. Supply chain campaigns distributed a malicious PyMilvus SDK to harvest developer credentials, flooded Vercel skills.sh and code registries with thousands of malicious AI agent skills and fake packages delivering Windows infostealers, and executed malicious code via unmerged pull requests in Gemini CLI builds. ServiceNow reported a zero-day vulnerability in its AI Platform actively exploited in the wild. Numerous research studies demonstrated agent hijacking, prompt injections, watermark removals, memory poisoning, and data exposures across multi-agent systems and models. The week also had 60 disclosed vulnerabilities, down 3 from 63.",
+    "provider": "gemini-lite",
+    "model": "gemini-3.5-flash-lite",
+    "generated_at": "2026-12-28T17:19:14.025Z"
+  },
+  "notes": [],
+  "dataset": {
+    "records": 2825,
+    "incidents": 936,
+    "last_collector_run": "2026-12-28T17:10:47.910Z"
+  }
+}
