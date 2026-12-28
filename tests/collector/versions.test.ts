@@ -117,6 +117,23 @@ describe("version guard on a new record", () => {
     expect(guard("Apache fixed the flaw in 5.19.13 and 6.4.1.", { fixed_in: ["ActiveMQ 6.4"], action: "Update to 6.4." }).item).toMatchObject({ fixed_in: [], action: "" });
   });
 
+  it("does not take a release line for the release that has the fix", () => {
+    const report = "Apache fixed the flaw in 5.19.13 and 6.4.1.";
+    const what = "A flaw in ActiveMQ lets attackers run code on the server without a login.";
+    expect(guard(report, { summary: `${what} Version 6.4 fixes the vulnerability.`, patch_status: "patched" }).item).toMatchObject({ summary: what, patch_status: "unknown" });
+    expect(guard(report, { summary: `${what} It affects 5.19.x and the 6.4 branch.` }).dropped).toEqual([]);
+  });
+
+  it("reads a build number in running text, and takes the advice out with it", () => {
+    const report = "llama.cpp builds up to b12658 are affected.";
+    const what = "A flaw in llama.cpp lets a crafted file run code on the computer that loads it.";
+    const invented = { summary: `${what} Build b12659 fixes it.`, fixed_in: ["llama.cpp b12659"], action: "Upgrade llama.cpp to b12659.", patch_status: "patched" as const };
+    const nothing = { summary: what, fixed_in: [], action: "", patch_status: "unknown" };
+    expect(guard(report, invented).item).toMatchObject(nothing);
+    expect(guard(report, { ...invented, fixed_in: [] }).item).toMatchObject(nothing);
+    expect(guard(report, { summary: "A B2B platform that runs llama.cpp b12658 was breached." }).dropped).toEqual([]);
+  });
+
   it("reads the version fields of a GitHub advisory, and lets the title speak when the summary's opening goes", () => {
     const advisory = candidate({ title: "CVE-2026-1: vLLM flaw", url: "https://github.com/advisories/GHSA-aaaa-bbbb-cccc", extra: { vulnerabilities: [{ package: "vllm", range: "< 0.9.1", first_patched: "0.9.1" }] } });
     expect(guardVersions(classification({ affected: ["vllm < 0.9.1"], fixed_in: ["vllm 0.9.1"] }), namedNumbers([advisory])).dropped).toEqual([]);
@@ -146,6 +163,13 @@ describe("version guard on a follow-up", () => {
     applyModelUpdate(t, report, answer, NOW);
     expect([t.patch_status, t.fixed_in, t.action]).toEqual(["unpatched", [], "Make nginx return 404 for PHP files that do not exist."]);
     expect(t.timeline.at(-1)!.title).toBe("Thousands of Cacti servers still exposed");
+  });
+
+  it("keeps the fix status when an invented version in the entry is all that a fix rests on", () => {
+    const t = cacti();
+    const report = candidate({ title: "Thousands of Cacti servers still exposed", url: "https://example.org/exposed", published_at: "2026-12-29" });
+    applyModelUpdate(t, report, { ...answer, fixed_in: [], action: "" }, NOW);
+    expect([t.patch_status, t.timeline.at(-1)!.title]).toEqual(["unpatched", "Thousands of Cacti servers still exposed"]);
   });
 
   it("raises the record as soon as a report names the release", () => {

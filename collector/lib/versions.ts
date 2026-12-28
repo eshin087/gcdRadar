@@ -79,24 +79,26 @@ function entryNumbers(entry: string): NumberUse[] {
 /** An amount or a score: "$1.5 million", "CVSS 9.8", "2.1 million people", "3.5 TB", "99.9%". */
 const AMOUNT_BEFORE = /(?:[$€£¥]\s?|\b(?:cvss|epss|scor(?:e|es|ed|ing)|rat(?:ed|ing)|severity)\b[^.;,]{0,24})$/i;
 const AMOUNT_AFTER = /^\s?(?:%|(?:percent|million|billion|trillion|thousand|bn|m|k|[kmgtp]i?b|terabytes?|gigabytes?|megabytes?|hours?|days?|weeks?|months?|years?|out of|times|x)\b|\/\s?10\b)/i;
-/** A whole number is a version only where the text calls it one: "version 9", "build 12658", "KB5050009". */
+/** A whole number is a version only where the text calls it one: "version 9", "build 12658", "KB5050009", "b12658" (not "B2B"). */
 const CALLED_VERSION = /(?:\b(?:versions?|releases?|builds?|firmware|patch level)\s+|\bv|\bkb)$/i;
+const BUILD_PREFIX = /\bb$/i;
 
 function proseVersions(text: string): NumberUse[] {
   return numbers(text).filter((n) => {
-    if (n.dots === 0) return CALLED_VERSION.test(n.before);
+    if (n.dots === 0) return CALLED_VERSION.test(n.before) || (n.raw.length > 2 && BUILD_PREFIX.test(n.before));
     return n.dots > 1 || !(AMOUNT_BEFORE.test(n.before) || AMOUNT_AFTER.test(n.after));
   });
 }
 
 const isNamed = (n: NumberUse, named: Named) => named.has(normal(n.raw));
-/** "version 6" or "the 12.2 branch", of reports that name 6.4.1 or 12.2.14. */
+/** "6" or "12.2", of reports that name 6.4.1 or 12.2.14. */
 const isLineOfNamed = (n: NumberUse, named: Named) => n.dots < 2 && [...named].some((v) => v.startsWith(`${n.raw}.`));
-/** Said of what is affected, or of what happened. */
-const isDescribed = (n: NumberUse, named: Named) => isNamed(n, named) || isLineOfNamed(n, named) || impliedByRange(n, named);
+/** "version 6", "6.4.x", "the 12.2 branch". "Version 6.4 fixes it" names a release, and the wrong one when the fix is 6.4.1. */
+const CALLED_LINE = /^(?:\.x\b|\s+(?:branch|line|series|train)\b)/i;
+const isCalledLine = (n: NumberUse, named: Named) => (n.dots === 0 || CALLED_LINE.test(n.after)) && isLineOfNamed(n, named);
 
-const affectedEntryHolds = (entry: string, named: Named) => entryNumbers(entry).every((n) => isDescribed(n, named));
-const sentenceHolds = (text: string, named: Named) => proseVersions(text).every((n) => isDescribed(n, named));
+const affectedEntryHolds = (entry: string, named: Named) => entryNumbers(entry).every((n) => isNamed(n, named) || isLineOfNamed(n, named) || impliedByRange(n, named));
+const sentenceHolds = (text: string, named: Named) => proseVersions(text).every((n) => isNamed(n, named) || isCalledLine(n, named) || impliedByRange(n, named));
 // a fixed version and an instruction are what a reader acts on: the number itself has to be there
 const fixedEntryHolds = (entry: string, named: Named) => entryNumbers(entry).every((n) => isNamed(n, named));
 const actionHolds = (text: string, named: Named) => proseVersions(text).every((n) => isNamed(n, named) || (n.dots === 0 && isLineOfNamed(n, named)));
@@ -140,10 +142,11 @@ export function guardVersions(item: ClassificationItem, named: Named): Guarded<C
   const action = actionHolds(item.action, named) ? item.action : "";
   if (action !== item.action) dropped.push(`action: ${item.action}`);
 
-  const summary = sentenceHolds(item.summary, named) ? item.summary : heldSummary(item.summary, item.title, named);
-  if (summary !== item.summary) dropped.push(`summary: ${item.summary}`);
+  const lost = item.summary.split(SENTENCE_END).filter((s) => !sentenceHolds(s, named));
+  const summary = lost.length ? heldSummary(item.summary, item.title, named) : item.summary;
+  if (lost.length) dropped.push(`summary: ${item.summary}`);
 
-  const inventedFix = fixed_in.length === 0 && (item.fixed_in.length > 0 || action !== item.action);
+  const inventedFix = fixed_in.length === 0 && (item.fixed_in.length > 0 || action !== item.action || lost.some((s) => CLAIMS_A_FIX.test(s)));
   const patch_status = inventedFix && (item.patch_status === "patched" || item.patch_status === "partial") ? "unknown" : item.patch_status;
 
   let severity_note = item.severity_note;
@@ -164,9 +167,10 @@ export function guardUpdate(result: UpdateResult, report: Candidate, named: Name
   const fixed_in = split(result.fixed_in, fixedEntryHolds, named, dropped);
   const action = actionHolds(result.action, named) ? result.action : "";
   if (action !== result.action) dropped.push(`action: ${result.action}`);
-  const inventedFix = fixed_in.length === 0 && dropped.length > 0;
   const entry = sentenceHolds(result.entry, named) ? result.entry : report.title.slice(0, 200);
   if (entry !== result.entry) dropped.push(`entry: ${result.entry}`);
+  // decided last: an invented version in the entry alone may be all that "patched" rests on
+  const inventedFix = fixed_in.length === 0 && dropped.length > 0;
   const patch_status = inventedFix && (result.patch_status === "patched" || result.patch_status === "partial") ? "keep" : result.patch_status;
   return { item: { ...result, fixed_in, action, entry, patch_status }, dropped };
 }
