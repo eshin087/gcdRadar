@@ -1,5 +1,60 @@
 [
   {
+    "id": "AIR-2026-3002",
+    "slug": "fraudulent-security-warning-emails-sent-to-chaos-communicati",
+    "title": "Fraudulent security warning emails sent to Chaos Communication Congress attendees",
+    "summary": "Fraudulent emails were sent to attendees of the 40th Chaos Communication Congress, claiming a security threat to the conference. The messages, written in German and English, aimed to deceive participants with fake warnings.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-28",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+        "publisher": "The Record",
+        "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+        "published_at": "2026-12-28"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "phishing",
+      "social-engineering",
+      "chaos-communication-congress"
+    ],
+    "created_at": "2026-12-28T17:36:55.357Z",
+    "updated_at": "2026-12-28T17:36:55.357Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-28",
+        "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+        "source_url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+        "added_at": "2026-12-28T17:36:55.357Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "The campaign was executed and attendees received fraudulent warnings, but no loss reported.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3001",
     "slug": "adalflow-pypi-package-versions-backdoored-with-credential-st",
     "title": "AdalFlow PyPI Package Versions Backdoored With Credential Stealer",
