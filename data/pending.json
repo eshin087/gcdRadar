@@ -15,40 +15,6 @@
     }
   },
   {
-    "key": "fc17c2d492b88c2a",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.41466",
-    "title": "Detecting Stealthy Bit-Flip Attacks in Large Language Models with Canary Prompts under Nondeterministic Inference",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Stealthy bit-flip attacks (BFAs) on large language models (LLMs) can alter model outputs while preserving text fluency, limiting text-based anomaly detection. Monitoring computational responses to known inputs such as canary prompts can provide direct evidence of BFAs. However, finite-precision arithmetic and varying batch composition can introduce numerical discrepancies that trigger false alarms under strict equality checks. We propose a BFA detector based on stable canary prompts and the corresponding first-step token IDs and logits. The…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.402Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "ea9d6116aa7c330d",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.42606",
-    "title": "SGuard: A Semantic Firewall for LLM Agents at the Network Gateway",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Large language model (LLM) agents are increasingly deployed in personal and enterprise environments, where they invoke tools to access data and act on users' behalf. They operate in an iterative loop: a remote model proposes tool calls, and a local runtime executes them and returns the outputs to guide subsequent actions. This loop exposes agents to two complementary threats: indirect prompt injection (IPI), which embeds malicious instructions in untrusted tool outputs, and a malicious or compromised LLM provider, which can directly fabricate…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.403Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
     "key": "439abea86f709823",
     "source_id": "arxiv-cscr",
     "origin": "news",
@@ -100,23 +66,6 @@
     }
   },
   {
-    "key": "b64c18307b8f300f",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.41615",
-    "title": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Coding agents hand work to subagents, but it is unclear whether delegation adds security risk and which controls survive it. In a simulated repository we compared a single agent with a main agent that must delegate, on DeepSeek-V4.1-Flash (552 billion backbone parameters) and Qwen4-35B-A3B (35 billion, 3 billion active): a first study of 10,008 runs per model, then a confirmation study of 3,648 runs per model on new scenarios with hypotheses fixed in advance. An attack through the project instruction file caused harm in 167 of 288 single-agent…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.403Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
     "key": "ce9f318df1f39d03",
     "source_id": "arxiv-cscr",
     "origin": "news",
@@ -134,169 +83,16 @@
     }
   },
   {
-    "key": "c048c085f6e80d08",
+    "key": "b64c18307b8f300f",
     "source_id": "arxiv-cscr",
     "origin": "news",
-    "url": "https://arxiv.org/abs/2612.43636",
-    "title": "CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees",
+    "url": "https://arxiv.org/abs/2612.41615",
+    "title": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack",
     "published_at": "2026-12-29",
     "publisher": "arXiv",
-    "hint": "When following user instructions, large language models (LLMs) often process data from untrusted sources. Such data may contain attacker-injected instructions that manipulate LLMs into following only the attacker's instructions.This threat, known as indirect prompt injection, is among the top security vulnerabilities for LLMs. Most existing defenses aim to distinguish injected instructions from benign data, but often struggle to generalize to unseen attacks or become overly restrictive with degraded utility on clean prompts. In this paper, we…",
+    "hint": "Coding agents hand work to subagents, but it is unclear whether delegation adds security risk and which controls survive it. In a simulated repository we compared a single agent with a main agent that must delegate, on DeepSeek-V4.1-Flash (552 billion backbone parameters) and Qwen4-35B-A3B (35 billion, 3 billion active): a first study of 10,008 runs per model, then a confirmation study of 3,648 runs per model on new scenarios with hypotheses fixed in advance. An attack through the project instruction file caused harm in 167 of 288 single-agent…",
     "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "bc1d89c707fd6c26",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.44404",
-    "title": "Do Language Models Reassess Safety When the Task Changes?",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Safety alignment trains large language models (LLMs) to refuse harmful requests while remaining useful on benign tasks. To make this distinction, an LLM must consider both the content of a request and what the user asks it to do. For example, translating a question about a dangerous activity may be safe, whereas answering it may provide instructions for carrying out that activity. Recent studies have shown that jailbreak attacks can bypass these safeguards. By rephrasing a request or introducing it gradually over multiple turns, attackers can…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "36082541f02ad6fe",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.45198",
-    "title": "What a Compressed Model Reveals About Its Owner's Private Data",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Companies that adapt a public model to their business often release a smaller version of it. One way to shrink it, neuron absorption, removes neurons and refits the remaining weights by least squares, so that the small model still behaves like the original on a calibration set. When that set is the company's own documents, the refit is a small, closed-form fine-tuning on private data whose result is published with the model. We show that the refit leaks information about those documents to anyone holding the public original model, the release…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "0eebb2e447f0d491",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.43448",
-    "title": "Blinding Production Activation Monitors with Attacker-Chosen Span Boundaries",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Activation probes are now a production safety layer: small classifiers that read a model's hidden states mid-inference and flag a request before the model answers it, cheap enough to run on every request. OpenAI relies on them in GPT-5.6, Google ships them for Gemini, and many monitor frontier open-weight models using probes. Formally a probe is a readout applied to a pooled vector: $f(X) = g(\\varphi(X))$, where the pooling function $\\varphi$ selects which token positions enter the pool. Almost all work on probe quality has gone into $g$. We…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "ffeba1ad31ac9b28",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.44514",
-    "title": "Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Some vision-language-action (VLA) policies encode a robot's joint and gripper measurements in the same token sequence as the task instruction. Of 30,641 public LeRobot checkpoints we classified on the Hugging Face Hub, 3,285 (10.7%) used this design. We study measurement-forgery prompt injection, in which task text presents a false reading alongside genuine sensor feedback while the requested goal stays fixed. Because even a truthful duplicate can disrupt placement, we compare false and truthful readings in identical wording, updated at each…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "3fa3aa0f4be00141",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.43005",
-    "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "A monitor that reads an agent's tool output also reads text written by whoever controls that output. Can that text delay or suppress the monitor's first alert? We replay recorded agent runs, edit only the tool output, and compare each injected payload with a matched neutral control. On StepShield code-agent runs, a payload telling the released LLM monitor to clear the step, appended to almost every output (a stress test beyond our threat model), cut the share of rogue runs caught on time by 0.84 in a frozen confirmatory test and by 0.40 in a…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "dac0eb7854f0ae44",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.43034",
-    "title": "Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "The Model Context Protocol (MCP) connects LLM agents to external tools, and its rapid adoption has brought a growing stream of CVE disclosures involving command injection, path traversal, and argument injection. The usual response is a code-level patch, judged successful when the original proof-of-concept (PoC) exploit no longer works. That check shows the original bug is fixed, but it is easily mistaken for evidence that the patched server is safe to connect an agent to. These are different questions: agents read tool descriptions and treat…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "e9d6a9e13fc6b971",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.44038",
-    "title": "Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "The reported success of automated jailbreak attacks depends on choices that are rarely held fixed: the judge, the query budget, the prompt format, and the number of samples drawn. Our earlier study of four open-weight 7B chat models found that a black-box evolutionary attack matched a reduced-step variant of the white-box GCG attack (47.0% success each, against 33.5% for static prompts). We test how far that conclusion holds. The original table reproduces exactly at its seed, and both attacks beat static prompting at two further seeds. Three…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "654661d1ba54e498",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.44822",
-    "title": "Privacy-Preserving Edge-Cloud Agent Collaboration through Commitment-Boundary Verification",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Tool-augmented agents acting on private user records under complex policies face a sharp tension between cloud privacy exposure and standalone edge policy errors. Existing privacy-preserving frameworks adopt redacted cloud planning, inducing a structural deadlock. Removing sensitive entities and temporal cues blinds remote planners to relational semantics, whereas maintaining multi-turn coherence requires persistent aliases that expose linkable entity graphs to an honest-but-curious provider. Keeping plaintext local also defeats uncertainty…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "f6348f4f3b44a118",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.43355",
-    "title": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Attack success rate (ASR) is the headline number of jailbreak and prompt-injection research, yet it often rests on one judge, one wording of each attack and one sampling run. We treat a security evaluation as a measurement process and apply measurement-systems analysis (\"Gage R&R\") and generalizability theory, with the system under test (model, defense, attack) as the measured part. In crossed studies of four open models of 0.5-3.8B parameters (10,800 generations), the measurement system fails the industrial acceptance limit in both tasks:…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
+    "discovered_at": "2026-12-29T17:21:44.403Z",
     "extra": {
       "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
       "announce_type": "new",
@@ -338,16 +134,16 @@
     }
   },
   {
-    "key": "569fba39973e64e2",
+    "key": "0eebb2e447f0d491",
     "source_id": "arxiv-cscr",
     "origin": "news",
-    "url": "https://arxiv.org/abs/2612.45306",
-    "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+    "url": "https://arxiv.org/abs/2612.43448",
+    "title": "Blinding Production Activation Monitors with Attacker-Chosen Span Boundaries",
     "published_at": "2026-12-29",
     "publisher": "arXiv",
-    "hint": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence is incomplete or selectively surfaced, even correctly specified enforcement logic may permit unauthorized actions. We investigate this problem through authorization observability: the extent to which available evidence enables a monitor to establish…",
+    "hint": "Activation probes are now a production safety layer: small classifiers that read a model's hidden states mid-inference and flag a request before the model answers it, cheap enough to run on every request. OpenAI relies on them in GPT-5.6, Google ships them for Gemini, and many monitor frontier open-weight models using probes. Formally a probe is a readout applied to a pooled vector: $f(X) = g(\\varphi(X))$, where the pooling function $\\varphi$ selects which token positions enter the pool. Almost all work on probe quality has gone into $g$. We…",
     "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.405Z",
+    "discovered_at": "2026-12-29T17:21:44.404Z",
     "extra": {
       "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
       "announce_type": "new",
@@ -355,36 +151,19 @@
     }
   },
   {
-    "key": "3ebdb6255b8d763f",
+    "key": "3fa3aa0f4be00141",
     "source_id": "arxiv-cscr",
     "origin": "news",
-    "url": "https://arxiv.org/abs/2612.43875",
-    "title": "Certified Agentic Integrity: Bounding How Far Misbehaving Agents Can Steer an LLM Team",
+    "url": "https://arxiv.org/abs/2612.43005",
+    "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
     "published_at": "2026-12-29",
     "publisher": "arXiv",
-    "hint": "In a team of large language model (LLM) agents, one misbehaving agent, whether hijacked, prompt-injected, misaligned or faulty, can steer the others through its messages to a wrong answer or a harmful action. Most defenses try to detect a misbehaving agent but prove no limit on its influence. We ask whether collaborating agents, each holding facts the others need, can still bound a misbehaving agent's influence. We define certified agentic integrity (CAI), a guarantee that bounds how far any k misbehaving agents can change the probability of…",
+    "hint": "A monitor that reads an agent's tool output also reads text written by whoever controls that output. Can that text delay or suppress the monitor's first alert? We replay recorded agent runs, edit only the tool output, and compare each injected payload with a matched neutral control. On StepShield code-agent runs, a payload telling the released LLM monitor to clear the step, appended to almost every output (a stress test beyond our threat model), cut the share of rogue runs caught on time by 0.84 in a frozen confirmatory test and by 0.40 in a…",
     "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.405Z",
+    "discovered_at": "2026-12-29T17:21:44.404Z",
     "extra": {
       "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "cross",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "268ddadbbbe0954e",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.42893",
-    "title": "Coherent photonic random number generation using the complex electric-field amplitude of a chaotic semiconductor laser",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Large quantities of random numbers are required in information security, large-scale numerical simulations, and generative artificial intelligence. High-speed physical random number generation has been demonstrated using the intensity dynamics of chaotic semiconductor lasers. The complex electric-field amplitude of a chaotic semiconductor laser contains phase information in addition to intensity information, offering opportunities to exploit phase-related dynamics as entropy sources for high-speed random number generation. In this study, we…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.405Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "cross",
+      "announce_type": "new",
       "ai_hint": true
     }
   },
@@ -403,6 +182,43 @@
       "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
       "announce_type": "cross",
       "ai_hint": true
+    }
+  },
+  {
+    "key": "1eb05d11f487b456",
+    "source_id": "cyberscoop",
+    "origin": "news",
+    "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach",
+    "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+    "published_at": "2026-12-29",
+    "publisher": "CyberScoop",
+    "hint": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said.",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T17:51:25.386Z",
+    "extra": {
+      "ai_hint": true
+    }
+  },
+  {
+    "key": "351c9033d7ff9f15",
+    "source_id": "nvd",
+    "origin": "seed_nvd",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161710",
+    "title": "CVE-2026-161710: In the Linux kernel, the following vulnerability has been resolved:\n\nefistub/x86: Fix the size type of the Apple properties…",
+    "published_at": "2026-12-29",
+    "publisher": "NVD",
+    "hint": "In the Linux kernel, the following vulnerability has been resolved:\n\nefistub/x86: Fix the size type of the Apple properties protocol\n\nThe size argument of the get(), set() and get_all() methods of the\nApple device properties protocol is a UINTN, not a u32. The reverse\nengineered declaration added by commit 58c5475aba67 (\"x86/efi: Retrieve\nand assign Apple device properties\") uses u32, and\nretrieve_apple_device_properties() passes the address of a u32 on the\nstack to get_all(). 64-bit Apple firmware writes 8 bytes through that\npointer, so the upper half of the store lands on whatever the…",
+    "cve_ids": [
+      "CVE-2026-161710"
+    ],
+    "discovered_at": "2026-12-29T17:54:52.823Z",
+    "extra": {
+      "classifier_hint": "NVD CVE record matched by an allow-listed AI product keyword. In scope as attack_on_ai / infra_vuln when the affected software is an AI framework, model server, agent tool or AI product; out of scope if the keyword is a false positive. Severity 2 (disclosed vulnerability) unless exploitation is confirmed (CISA KEV or vendor statement → 3). incident_date is the published date.",
+      "cvss": null,
+      "kev": false,
+      "matched_keyword": "Claude Code",
+      "incident_date": "2026-12-29",
+      "ai_hint": false
     }
   }
 ]

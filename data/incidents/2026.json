@@ -1,5 +1,394 @@
 [
   {
+    "id": "AIR-2026-3030",
+    "slug": "detecting-stealthy-bit-flip-attacks-in-large-language-models",
+    "title": "Detecting Stealthy Bit-Flip Attacks in Large Language Models with Canary Prompts under Nondeterministic Inference",
+    "summary": "The paper presents a detector for stealthy bit‑flip attacks on large language models using stable canary prompts and token logits. It shows that such attacks can modify model outputs while remaining fluent, and that the proposed method can identify them despite nondeterministic inference.",
+    "type": "attack_on_ai",
+    "categories": [
+      "other"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41466",
+        "publisher": "arXiv",
+        "title": "Detecting Stealthy Bit-Flip Attacks in Large Language Models with Canary Prompts under Nondeterministic Inference",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.92,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "bit-flip",
+      "canary-prompt",
+      "fault-injection",
+      "llm",
+      "detection"
+    ],
+    "created_at": "2026-12-29T17:57:10.991Z",
+    "updated_at": "2026-12-29T17:57:10.991Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Detecting Stealthy Bit-Flip Attacks in Large Language Models with Canary Prompts under Nondeterministic Inference",
+        "source_url": "https://arxiv.org/abs/2612.41466",
+        "added_at": "2026-12-29T17:57:10.991Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrates a novel attack on LLMs without known real‑world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3029",
+    "slug": "evolutionary-red-teaming-of-open-weight-chat-models-effects",
+    "title": "Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling",
+    "summary": "The study presents evolutionary red‑team attacks that jailbreak open‑weight 7B chat models, analyzing the impact of judges, query budgets, prompt formats and sampling. Results reveal high success rates, demonstrating effective jailbreak techniques against these models.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "Open-weight 7B chat models"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.44038",
+        "publisher": "arXiv",
+        "title": "Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.94,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "evolutionary-red-teaming",
+      "open-weight-model"
+    ],
+    "created_at": "2026-12-29T17:57:10.991Z",
+    "updated_at": "2026-12-29T17:57:10.991Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling",
+        "source_url": "https://arxiv.org/abs/2612.44038",
+        "added_at": "2026-12-29T17:57:10.991Z"
+      }
+    ],
+    "action": "Implement stronger jailbreak defenses and monitor prompt inputs",
+    "severity_note": "Proof‑of‑concept jailbreak attacks demonstrated without known real‑world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3028",
+    "slug": "evaluating-the-robustness-of-mcp-vulnerability-patches-again",
+    "title": "Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks",
+    "summary": "The paper evaluates how patches for Model Context Protocol (MCP) vulnerabilities hold up against tool‑poisoning attacks. It shows that while patches stop the original exploits, agents can still be misled by malicious tool descriptions.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "prompt_injection",
+      "infra_vuln"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Model Context Protocol"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.43034",
+        "publisher": "arXiv",
+        "title": "Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "tool-poisoning",
+      "mcp",
+      "agent-hijack"
+    ],
+    "created_at": "2026-12-29T17:57:10.991Z",
+    "updated_at": "2026-12-29T17:57:10.991Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks",
+        "source_url": "https://arxiv.org/abs/2612.43034",
+        "added_at": "2026-12-29T17:57:10.991Z"
+      }
+    ],
+    "action": "Test MCP deployments for tool‑poisoning vulnerabilities and verify patch effectiveness",
+    "severity_note": "Proof‑of‑concept attacks demonstrated against MCP agents without known real‑world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3027",
+    "slug": "forged-proprioception-measurement-forgery-prompt-injection-i",
+    "title": "Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies",
+    "summary": "The work identifies measurement‑forgery prompt injection in vision‑language‑action policies, where false sensor readings are embedded in task text to mislead robots. Experiments on LeRobot checkpoints show the technique can alter robot actions while keeping the goal unchanged.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.44514",
+        "publisher": "arXiv",
+        "title": "Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt_injection",
+      "vision-language-action"
+    ],
+    "created_at": "2026-12-29T17:57:10.991Z",
+    "updated_at": "2026-12-29T17:57:10.991Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies",
+        "source_url": "https://arxiv.org/abs/2612.44514",
+        "added_at": "2026-12-29T17:57:10.991Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof‑of‑concept prompt injection demonstrated, no known real‑world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3026",
+    "slug": "don-t-let-the-agent-choose-the-evidence-agentbounds-for-prev",
+    "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+    "summary": "The study reveals that LLM agents can select incomplete evidence, allowing them to perform out‑of‑scope tool calls despite policy guards. This authorization observability gap enables unauthorized actions.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45306",
+        "publisher": "arXiv",
+        "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agent_hijack",
+      "authorization"
+    ],
+    "created_at": "2026-12-29T17:57:10.991Z",
+    "updated_at": "2026-12-29T17:57:10.991Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+        "source_url": "https://arxiv.org/abs/2612.45306",
+        "added_at": "2026-12-29T17:57:10.991Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof‑of‑concept agent hijack demonstrated, no known real‑world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3025",
+    "slug": "what-a-compressed-model-reveals-about-its-owner-s-private-da",
+    "title": "What a Compressed Model Reveals About Its Owner's Private Data",
+    "summary": "Researchers show that compressing a model via neuron absorption can leak private documents from the fine‑tuning dataset. The leaked information can be recovered by anyone with access to the original public model.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45198",
+        "publisher": "arXiv",
+        "title": "What a Compressed Model Reveals About Its Owner's Private Data",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data_leak",
+      "model_compression"
+    ],
+    "created_at": "2026-12-29T17:57:10.991Z",
+    "updated_at": "2026-12-29T17:57:10.991Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "What a Compressed Model Reveals About Its Owner's Private Data",
+        "source_url": "https://arxiv.org/abs/2612.45198",
+        "added_at": "2026-12-29T17:57:10.991Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof‑of‑concept data leakage demonstrated, no known real‑world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3024",
+    "slug": "do-language-models-reassess-safety-when-the-task-changes",
+    "title": "Do Language Models Reassess Safety When the Task Changes?",
+    "summary": "The paper demonstrates that jailbreak attacks can bypass LLM safety by rephrasing requests or using multi‑turn interactions. It shows how models can be tricked into providing harmful instructions despite alignment training.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.44404",
+        "publisher": "arXiv",
+        "title": "Do Language Models Reassess Safety When the Task Changes?",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "llm"
+    ],
+    "created_at": "2026-12-29T17:57:10.991Z",
+    "updated_at": "2026-12-29T17:57:10.991Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Do Language Models Reassess Safety When the Task Changes?",
+        "source_url": "https://arxiv.org/abs/2612.44404",
+        "added_at": "2026-12-29T17:57:10.991Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof‑of‑concept attack demonstrated in research paper, no known real‑world exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3023",
     "slug": "read-only-is-not-safe-isolation-gaps-and-specification-laund",
     "title": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
