@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-3021",
+    "slug": "atomic-bilateral-flow-contracts-and-offline-attenuatable-cap",
+    "title": "Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows",
+    "summary": "The paper presents attacks on stateless LLM agent protocols that allow a dishonest participant to abort exchanges and exploit relay injection. It demonstrates how existing safeguards fail under an asymmetric disclosure scenario.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41825",
+        "publisher": "arXiv",
+        "title": "Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.94,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agent_hijack",
+      "prompt_injection",
+      "security",
+      "research"
+    ],
+    "created_at": "2026-12-29T17:21:59.534Z",
+    "updated_at": "2026-12-29T17:21:59.534Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows",
+        "source_url": "https://arxiv.org/abs/2612.41825",
+        "added_at": "2026-12-29T17:21:59.534Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Severity 1 as the work is a proof‑of‑concept attack without known real‑world exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3020",
     "slug": "qemu-vm-escape-flaw-forces-vps-power-cycles-at-netcup",
     "title": "QEMU VM Escape Flaw Forces VPS Power Cycles at netcup",
