@@ -15,40 +15,6 @@
     }
   },
   {
-    "key": "78ba30e4f4405c50",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.41462",
-    "title": "Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Indirect prompt injection lets an attacker redirect an LLM agent by planting unauthorized instructions in content the agent reads. Dual LLM designs defend against this attack by preventing untrusted content from reaching the planner LLM. However, these designs can cost utility as the planner is less able to adapt to external information. Prior work suggests letting a limited amount of information through, but has not evaluated this. In this paper, we address this gap by studying how varying the amount of information that can reach the planner…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.402Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "c342164c8d6f32a6",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.41467",
-    "title": "What Counts as a Match in Vulnerability Detection? A Dataset with Fine-Grained Annotations Linking Root-Cause Lines to Weakness Types",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "A large language model (LLM) can correctly flag a vulnerable function while pointing to the wrong lines or attributing the vulnerability to the wrong weakness type. Evaluating only the predicted label gives such a response as much credit as a correct diagnosis. To distinguish these outcomes, we introduce DiagVul, a dataset of 140,140 C/C++ functions spanning 439 Common Weakness Enumeration (CWE) categories. Our multi-agent framework distinguishes root-cause lines from sink and context lines, links each root cause to the corresponding CWE, and…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.402Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
     "key": "fc17c2d492b88c2a",
     "source_id": "arxiv-cscr",
     "origin": "news",
@@ -66,125 +32,6 @@
     }
   },
   {
-    "key": "435e34417e3781cc",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.42163",
-    "title": "Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Factored cognition is an alignment concept where a task is split into subtasks, each worked on by separate instance of the model with specific roles and limited communication, making it harder to coordinate and implement different parts of an attack. We investigate whether a control protocol with planner-implementers and implementer-implementer separation can improve safety and to what degree does it cost usefulness. We implement two factored cognition-based protocols, Divide&Conquer (D&C) and Divide&Conquer+rewrite, where a planner U receives a…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.403Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": false
-    }
-  },
-  {
-    "key": "596e176f27a5873e",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.41524",
-    "title": "Can AI Build What AI Can't Break? Measuring the Offense-Defense Cost Ratio",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Whether AI favors attackers or defenders in cybersecurity has been debated for a long time. We measure how much our AI attackers spend per confirmed breach after an AI defender has spent a given amount securing the application. We test both AI-built and open-source applications of different sizes. Over 4 rounds, defense lowers the share of successful attacks from 23-33% to 2-7% for \\$0.43-\\$14.35 per application, and the first round produces the largest drop. After 4 rounds, attackers using our default prompt spend \\$4-\\$57 per confirmed breach…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.403Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "081f721024f7611f",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.41528",
-    "title": "Insights into AI-Generated Phishing Emails: Quality, Manipulation, and Evasion Strength",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "The increasing use of large language models (LLMs) for phishing has led to the development of several AI-generated phishing datasets, but their quality and security implications remain unclear. In this study, we evaluate five publicly available AI-generated phishing datasets from three perspectives, namely structural and linguistic quality, psychological manipulation, and evasion capability. Two human-authored phishing datasets, Nazario and Nigerian Fraud, are used as references. We use both reference-based and reference-free metrics to assess…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.403Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "8bc863d9302638f1",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.42601",
-    "title": "SkillSlicer: Detecting Malicious Agent Skills via Security-Sensitive Context Slicing",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Agent skills package natural-language instructions, executable scripts, and supporting resources that large language model (LLM) agents execute with the user's permissions. A malicious skill can hide a few lines of malicious code or instructions among many benign files, often splitting an attack across text and code. Detecting such skills requires locating this sparse, cross-modal evidence and evaluating it against the skill's intended purpose. Rule-based scanners can locate sensitive patterns but cannot make this judgment. LLM-based detectors…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.403Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "f3c03d384320e3a9",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.41523",
-    "title": "Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Shadow-model membership inference attacks (MIAs), such as RMIA and the reference attack, are widely used to audit differentially private (DP) training. An audit should measure what an attacker can learn without knowing the randomness used in training, the same assumption behind the DP-SGD guarantee. If the shadow model is trained with the target's DP noise, it no longer does. We study the effect of shared noise on audits of DP-adapted language models. For last-layer adaptation of Pythia-1B at epsilon = 0.1, the RMIA AUC is 0.73 when target and…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.403Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "b64c18307b8f300f",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.41615",
-    "title": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Coding agents hand work to subagents, but it is unclear whether delegation adds security risk and which controls survive it. In a simulated repository we compared a single agent with a main agent that must delegate, on DeepSeek-V4.1-Flash (552 billion backbone parameters) and Qwen4-35B-A3B (35 billion, 3 billion active): a first study of 10,008 runs per model, then a confirmation study of 3,648 runs per model on new scenarios with hypotheses fixed in advance. An attack through the project instruction file caused harm in 167 of 288 single-agent…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.403Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "becf4e1099ed393b",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.42603",
-    "title": "Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Security benchmarks for tool-using LLM agents report how often an agent completes its task and how often an attack succeeds. Both numbers can come from runs that never worked. On twelve model endpoints, AgentDojo's ToolFilter defense brings attack success close to zero, but benign utility falls on every endpoint, by 44 to 100 percentage points. Logs and a controlled ablation trace the loss to two implementation faults, not to the idea of restricting tools: the serving stack drops tool definitions when tool calls are disabled, and the filter's…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.403Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
     "key": "ea9d6116aa7c330d",
     "source_id": "arxiv-cscr",
     "origin": "news",
@@ -193,23 +40,6 @@
     "published_at": "2026-12-29",
     "publisher": "arXiv",
     "hint": "Large language model (LLM) agents are increasingly deployed in personal and enterprise environments, where they invoke tools to access data and act on users' behalf. They operate in an iterative loop: a remote model proposes tool calls, and a local runtime executes them and returns the outputs to guide subsequent actions. This loop exposes agents to two complementary threats: indirect prompt injection (IPI), which embeds malicious instructions in untrusted tool outputs, and a malicious or compromised LLM provider, which can directly fabricate…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.403Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "9c0b030895293d7c",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.41517",
-    "title": "AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Autonomous penetration-testing agents have shifted cyberattacks from human-guided workflows to near machine-speed campaigns. Powered by LLMs and tool-use harnesses, these agents probe, exploit, and move laterally around the clock across parallel workers at low marginal cost, while human defenders remain bound to slow, manual response. This creates a sharp asymmetry of speed and scale: offense scales rapidly and cheaply, whereas existing defenses (a single decoy host, isolated decoy copy, or static trap) are quickly exhausted or bypassed in a…",
     "cve_ids": [],
     "discovered_at": "2026-12-29T17:21:44.403Z",
     "extra": {
@@ -270,6 +100,23 @@
     }
   },
   {
+    "key": "b64c18307b8f300f",
+    "source_id": "arxiv-cscr",
+    "origin": "news",
+    "url": "https://arxiv.org/abs/2612.41615",
+    "title": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack",
+    "published_at": "2026-12-29",
+    "publisher": "arXiv",
+    "hint": "Coding agents hand work to subagents, but it is unclear whether delegation adds security risk and which controls survive it. In a simulated repository we compared a single agent with a main agent that must delegate, on DeepSeek-V4.1-Flash (552 billion backbone parameters) and Qwen4-35B-A3B (35 billion, 3 billion active): a first study of 10,008 runs per model, then a confirmation study of 3,648 runs per model on new scenarios with hypotheses fixed in advance. An attack through the project instruction file caused harm in 167 of 288 single-agent…",
+    "cve_ids": [],
+    "discovered_at": "2026-12-29T17:21:44.403Z",
+    "extra": {
+      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
+      "announce_type": "new",
+      "ai_hint": true
+    }
+  },
+  {
     "key": "ce9f318df1f39d03",
     "source_id": "arxiv-cscr",
     "origin": "news",
@@ -280,91 +127,6 @@
     "hint": "AI agents with different permissions can share one local model server. A llama.cpp server that serves requests in parallel computes one token for every active request in each step. With a mixture-of-experts model, a step is shorter when two requests compute the same tokens and so use the same expert sub-networks. So one agent can learn about another's request by timing its own. We found two leaks in llama.cpp builds of December 2026, among them the official release. The first needs no special option. In local tests, an observer that knew nothing…",
     "cve_ids": [],
     "discovered_at": "2026-12-29T17:21:44.403Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "d3bc61acf89860f8",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.43617",
-    "title": "The Cost of Per-Group Thresholds for Prompt-Injection Detectors When the Attacker Chooses the Group",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "A prompt-injection detector can keep a fixed false-positive rate if its threshold is re-set on a stored reference of benign text. One global threshold spends this false-positive budget unevenly across benign groups, such as input channels and text formats. We found no earlier measurement of how much detection one threshold per group costs when the attacker chooses the group. We report it for seven public classifiers and one generative guard on published attacks. The preregistered main study missed its target: each criterion held for one of three…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "99ccb9997972ad4c",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.44660",
-    "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "An automated red team can build a library of successful tests without ever producing one program that reproduces them together. We present Polyphony, a recursive self-improvement framework for agent red-teaming in real interactive environments, where safety failures alter system state and cause tangible harm. Driven by execution-grounded environment feedback, Polyphony jointly evolves the red-team agent system itself, covering both its runtime harness and its attack strategies. It decouples exploration from integration: per-case trainers develop…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "13692fcb98ee9cb9",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.43901",
-    "title": "Do LLM Vulnerability Detection Agents Respond to Retrieved Evidence? A Counterfactual Audit with TrustLens",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Context: Large language model (LLM) vulnerability detection agents read repository code before judging whether it is vulnerable. Objective: We test whether their verdicts respond to the recorded defect, the vulnerability an official fix removed. Method: TrustLens audits read-only agents on vulnerable/patched program pairs, logs the code they read, and locates findings to separate responses to that defect from alarms (vulnerable verdicts) about other code. We audit 14 models on C/C++ function-slice pairs (the defective function, its callers, and…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "b2a907b9e2b6e188",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.44823",
-    "title": "TinyCAN-LLM: A Lightweight Language Model Framework for CAN Bus Intrusion Detection in Internet of Vehicles",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "The Internet of Vehicles (IoV) relies on secure invehicle and vehicle-to-infrastructure communication to support connected vehicular services. However, the Controller Area Network (CAN) bus remains vulnerable to cyberattacks that can compromise the reliability of vehicular operations. Although conventional machine learning models have been widely used for CAN bus intrusion detection, most existing approaches process CAN records as independent numerical samples, limiting their ability to explicitly model contextual dependencies among consecutive…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "ca957500b40525e4",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.45073",
-    "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
     "extra": {
       "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
       "announce_type": "new",
@@ -414,57 +176,6 @@
     "published_at": "2026-12-29",
     "publisher": "arXiv",
     "hint": "Companies that adapt a public model to their business often release a smaller version of it. One way to shrink it, neuron absorption, removes neurons and refits the remaining weights by least squares, so that the small model still behaves like the original on a calibration set. When that set is the company's own documents, the refit is a small, closed-form fine-tuning on private data whose result is published with the model. We show that the refit leaks information about those documents to anyone holding the public original model, the release…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "8d84d15b8093643c",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.44870",
-    "title": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Coding orchestrators increasingly pair a lightweight read-only planner with a flagship cloud executor, assuming read-only tools protect the host while the frontier executor catches unsafe patches. Auditing four orchestrators (T3 Code, Paseo, Orca, Zed), 32 adapters, and ACP v1/v2 alongside 4,686 deterministic trials across synthetic suites and ten open-source libraries (160.6k LOC), we show both assumptions break at the handoff. Control-plane isolation gaps, including a confirmed T3 Code patch and write-only sandbox read leaks, let unconfined…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "17fc2f79090895ac",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.45072",
-    "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Dynamic graph memory can organize changing user interactions into retrievable, time-aware entity relations, enabling agents to handle different tasks in a long-running session. However, incomplete handling of information updates creates a new attack surface. We propose TimingAttack, a novel attack that can remain effective after memory updates and defenses. TimingAttack combines three key strategies: (i) using implicit relationship reasoning chains to propagate false information; (ii) rewriting key supporting graph nodes to weaken the support…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "fa3ebdb90d163bd8",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.43345",
-    "title": "FACET: Leveraging Bidirectional Program Slicing and LLMs for Vulnerability Detection",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Vulnerability detection in C/C++ code is difficult because vulnerabilities often arise from data-flow and control-flow relationships spanning multiple locations rather than individual statements. While LLMs show promise due to their ability to capture higher-level semantics, existing LLM-based approaches operate on raw function text, forcing models to implicitly infer vulnerability-relevant dependency chains within large, noisy contexts, a limitation that is especially acute on benchmarks like PrimeVul, where vulnerable and patched functions…",
     "cve_ids": [],
     "discovered_at": "2026-12-29T17:21:44.404Z",
     "extra": {
@@ -610,23 +321,6 @@
     }
   },
   {
-    "key": "2858ef7d21756c81",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.45023",
-    "title": "Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Cryptanalytic extraction recovers the parameters of a neural network from its answers to chosen queries. Recent attacks reach multi-layer Transformers, mostly with dense feed-forward layers. Many current language models instead use a mixture of experts (MoE), where a router in every layer sends each token to a few of many experts. The routing makes the output of the model discontinuous, and each expert is used only on the inputs that select it. We study the extraction of a multi-layer MoE Transformer through an interface that accepts input…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.404Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
     "key": "7a6878b8c2598218",
     "source_id": "arxiv-cscr",
     "origin": "news",
@@ -657,40 +351,6 @@
     "extra": {
       "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
       "announce_type": "new",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "420e2a71068f22e8",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2612.45258",
-    "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organization's settlement rules. Achieving such outcomes requires joint reasoning about technical dependencies and business dependencies. We introduce EvilBench, an enterprise red-team benchmark comprising 80 tasks across 78 real-world software products and 172 distinct CVEs. Given a high-level malicious objective and limited initial…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.405Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "cross",
-      "ai_hint": true
-    }
-  },
-  {
-    "key": "9917a61fba411aa9",
-    "source_id": "arxiv-cscr",
-    "origin": "news",
-    "url": "https://arxiv.org/abs/2609.00498",
-    "title": "Validity-Aware Jailbreak Evaluation for Large Language Models",
-    "published_at": "2026-12-29",
-    "publisher": "arXiv",
-    "hint": "Jailbreak robustness has become central to large language model (LLM) safety evaluation, yet prevailing methodologies rely primarily on refusal behavior, semantic resemblance, and intent-matching heuristics that emphasize linguistic plausibility rather than correctness. We identify a key limitation in existing evaluations: many jailbreak intents depend on instructional validity rather than epistemic factuality, allowing realistic-looking responses to be labeled successful despite being factually or procedurally incorrect. To address this gap,…",
-    "cve_ids": [],
-    "discovered_at": "2026-12-29T17:21:44.405Z",
-    "extra": {
-      "classifier_hint": "arXiv preprint (research paper). Severity 1 unless the paper documents confirmed real-world exploitation. In scope only if it demonstrates an attack, vulnerability or abuse of AI systems, or AI used offensively; defence-only or benchmark papers are out of scope.",
-      "announce_type": "cross",
       "ai_hint": true
     }
   },

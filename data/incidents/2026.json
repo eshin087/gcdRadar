@@ -1,5 +1,122 @@
 [
   {
+    "id": "AIR-2026-3023",
+    "slug": "read-only-is-not-safe-isolation-gaps-and-specification-laund",
+    "title": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
+    "summary": "Researchers demonstrate isolation gaps and specification laundering vulnerabilities in multi-agent coding orchestrators allowing unconfined execution. The study uncovers control-plane flaws across multiple coding tools and adapters during agent handoffs.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "T3 Code",
+      "Paseo",
+      "Orca",
+      "Zed"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.44870",
+        "publisher": "arXiv",
+        "title": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "multi-agent",
+      "code-orchestrator",
+      "sandbox-escape"
+    ],
+    "created_at": "2026-12-29T17:37:31.979Z",
+    "updated_at": "2026-12-29T17:37:31.979Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Read-Only Is Not Safe: Isolation Gaps and Specification Laundering at the Multi-Agent Coding Handoff",
+        "source_url": "https://arxiv.org/abs/2612.44870",
+        "added_at": "2026-12-29T17:37:31.979Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a novel attack vector against AI agent coding handoffs.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3022",
+    "slug": "polyphony-recursive-self-improvement-for-agent-red-teaming",
+    "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",
+    "summary": "Researchers presented Polyphony, a recursive self-improvement framework that evolves red-team agent systems in interactive environments. The system jointly develops attack strategies and test libraries using execution feedback.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.44660",
+        "publisher": "arXiv",
+        "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "red-teaming",
+      "agent",
+      "self-improvement",
+      "automated-attacks"
+    ],
+    "created_at": "2026-12-29T17:37:31.979Z",
+    "updated_at": "2026-12-29T17:37:31.979Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",
+        "source_url": "https://arxiv.org/abs/2612.44660",
+        "added_at": "2026-12-29T17:37:31.979Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating an automated red-teaming framework.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3021",
     "slug": "atomic-bilateral-flow-contracts-and-offline-attenuatable-cap",
     "title": "Atomic Bilateral Flow Contracts and Offline-Attenuatable Capabilities for Cross-Domain Agent Workflows",
@@ -31051,9 +31168,15 @@
         "publisher": "arXiv",
         "title": "One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
         "published_at": "2026-12-09"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.45072",
+        "publisher": "arXiv",
+        "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
+        "published_at": "2026-12-29"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -31063,7 +31186,7 @@
       "data-tampering"
     ],
     "created_at": "2026-12-10T03:14:07.237Z",
-    "updated_at": "2026-12-24T00:07:58.767Z",
+    "updated_at": "2026-12-29T17:37:31.979Z",
     "lane": "research",
     "state": "closed",
     "closed_at": "2026-12-23",
@@ -31077,6 +31200,12 @@
         "title": "One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
         "source_url": "https://arxiv.org/abs/2612.13381",
         "added_at": "2026-12-10T03:14:07.237Z"
+      },
+      {
+        "date": "2026-12-29",
+        "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
+        "source_url": "https://arxiv.org/abs/2612.45072",
+        "added_at": "2026-12-29T17:37:31.979Z"
       }
     ],
     "action": "",
@@ -44769,9 +44898,15 @@
         "publisher": "arXiv",
         "title": "Cryptanalytic Extraction on a Single Full Transformer Block with Arbitrary Precision",
         "published_at": "2026-12-01"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.45023",
+        "publisher": "arXiv",
+        "title": "Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers",
+        "published_at": "2026-12-29"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -44781,7 +44916,7 @@
       "cryptanalysis"
     ],
     "created_at": "2026-12-01T11:41:06.545Z",
-    "updated_at": "2026-12-16T00:06:36.722Z",
+    "updated_at": "2026-12-29T17:37:31.979Z",
     "lane": "research",
     "state": "closed",
     "closed_at": "2026-12-15",
@@ -44795,6 +44930,12 @@
         "title": "Cryptanalytic Extraction on a Single Full Transformer Block with Arbitrary Precision",
         "source_url": "https://arxiv.org/abs/2611.39341",
         "added_at": "2026-12-01T11:41:06.545Z"
+      },
+      {
+        "date": "2026-12-29",
+        "title": "Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers",
+        "source_url": "https://arxiv.org/abs/2612.45023",
+        "added_at": "2026-12-29T17:37:31.979Z"
       }
     ],
     "action": "",
