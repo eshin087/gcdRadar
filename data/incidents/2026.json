@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-3015",
+    "slug": "phoenix-contact-hit-by-cyberattack-and-data-theft",
+    "title": "Phoenix Contact Hit by Cyberattack and Data Theft",
+    "summary": "Industrial automation company Phoenix Contact took its IT systems offline following a cyberattack involving data theft. Attackers exfiltrated data in an apparent preparation for a ransomware deployment.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Phoenix Contact IT systems"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
+        "publisher": "SecurityWeek",
+        "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ransomware",
+      "data-theft",
+      "cyberattack"
+    ],
+    "created_at": "2026-12-29T08:52:12.660Z",
+    "updated_at": "2026-12-29T08:52:12.660Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+        "source_url": "https://securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
+        "added_at": "2026-12-29T08:52:12.660Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed cyberattack and data theft with systems taken offline.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3014",
     "slug": "cve-2026-81735-bytedance-ui-tars-flaw-exploited-in-the-wild",
     "title": "CVE-2026-81735: ByteDance UI-TARS Flaw Exploited in the Wild",
@@ -3216,9 +3273,15 @@
         "publisher": "The Hacker News",
         "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
         "published_at": "2026-12-29"
+      },
+      {
+        "url": "https://securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days",
+        "publisher": "SecurityWeek",
+        "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+        "published_at": "2026-12-29"
       }
     ],
-    "source_count": 5,
+    "source_count": 6,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -3228,7 +3291,7 @@
       "ai-assisted"
     ],
     "created_at": "2026-12-24T13:07:02.870Z",
-    "updated_at": "2026-12-29T05:03:32.273Z",
+    "updated_at": "2026-12-29T08:52:12.660Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
