@@ -1,5 +1,120 @@
 [
   {
+    "id": "AIR-2026-3020",
+    "slug": "qemu-vm-escape-flaw-forces-vps-power-cycles-at-netcup",
+    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles at netcup",
+    "summary": "A high-severity QEMU virtual machine escape flaw requires hosting provider netcup customers to perform complete power cycles. An internal reboot from the guest OS is insufficient to fully apply the mitigation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "QEMU"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+        "publisher": "The Hacker News",
+        "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "qemu",
+      "vm-escape",
+      "virtualization"
+    ],
+    "created_at": "2026-12-29T16:52:04.466Z",
+    "updated_at": "2026-12-29T16:52:04.466Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+        "source_url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+        "added_at": "2026-12-29T16:52:04.466Z"
+      }
+    ],
+    "action": "Power cycle the virtual private server completely.",
+    "severity_note": "High-severity advisory requiring full host power cycle.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3019",
+    "slug": "anthropic-removes-hidden-claude-desktop-fingerprinting-modul",
+    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module",
+    "summary": "Anthropic removed an intrusive fingerprinting module from the Claude Desktop app after running it as a fraud prevention test. The company also announced plans to disable similar code within its Android and iOS applications.",
+    "type": "attack_on_ai",
+    "categories": [
+      "other"
+    ],
+    "severity": 2,
+    "targets": [
+      "Anthropic"
+    ],
+    "products": [
+      "Claude Desktop"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+        "publisher": "The Hacker News",
+        "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "anthropic",
+      "claude",
+      "privacy",
+      "fingerprinting"
+    ],
+    "created_at": "2026-12-29T16:52:04.466Z",
+    "updated_at": "2026-12-29T16:52:04.466Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+        "source_url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+        "added_at": "2026-12-29T16:52:04.466Z"
+      }
+    ],
+    "action": "Update the Claude application to the latest version.",
+    "severity_note": "Vendor disclosed and removed the module.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3018",
     "slug": "google-confirms-hackers-stole-gemini-model-code-in-breach",
     "title": "Google confirms hackers stole Gemini model code in breach",
@@ -30,9 +145,15 @@
         "publisher": "The Record",
         "title": "Testing environment for two AI models penetrated by attacker, Google says",
         "published_at": "2026-12-29"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+        "publisher": "The Hacker News",
+        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+        "published_at": "2026-12-29"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -43,7 +164,7 @@
       "model-theft"
     ],
     "created_at": "2026-12-29T15:07:20.946Z",
-    "updated_at": "2026-12-29T16:07:12.627Z",
+    "updated_at": "2026-12-29T16:52:04.466Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
