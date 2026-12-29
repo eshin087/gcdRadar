@@ -7285,6 +7285,65 @@
     "cvss": 6.8
   },
   {
+    "id": "AIR-2026-3043",
+    "slug": "attackers-used-artex-ai-tool-to-exfiltrate-19-25-million-fin",
+    "title": "Attackers Used ARTEX AI Tool to Exfiltrate 19.25 Million Financial Records",
+    "summary": "Microsoft discovered that attackers used the ARTEX AI tool to exfiltrate approximately 19.25 million rows of financial and identity data from a financial institution, later posted on a public server. The breach exposed passports, bank statements and other sensitive information, prompting a law‑enforcement referral.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 4,
+    "targets": [
+      "enterprise_deployment",
+      "individual_victims"
+    ],
+    "products": [
+      "ARTEX"
+    ],
+    "incident_date": "2026-12-23",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1913",
+        "publisher": "AI Incident Database",
+        "title": "Attackers Reportedly Used the ARTEX AI Tool to Steal Financial and Identity Data Later Found on a Public Server",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "artex",
+      "data_exfiltration",
+      "financial_data",
+      "ai_assisted_intrusion"
+    ],
+    "created_at": "2026-12-29T21:07:19.165Z",
+    "updated_at": "2026-12-29T21:07:19.165Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-23",
+        "title": "Attackers Reportedly Used the ARTEX AI Tool to Steal Financial and Identity Data Later Found on a Public Server",
+        "source_url": "https://incidentdatabase.ai/cite/1913",
+        "added_at": "2026-12-29T21:07:19.165Z"
+      }
+    ],
+    "action": "Contain the breach, secure the server, and notify affected institutions.",
+    "severity_note": "Confirmed theft of financial and identity data from institutions",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-2922",
     "slug": "cve-2026-128527-flowiseai-flowise-missing-authorization-in-e",
     "title": "CVE-2026-128527: FlowiseAI Flowise missing authorization in endpoint",
@@ -11733,124 +11792,6 @@
     "cvss": null
   },
   {
-    "id": "AIR-2026-2842",
-    "slug": "ivanti-suspends-cloud-itsm-after-credential-database-comprom",
-    "title": "Ivanti Suspends Cloud ITSM After Credential Database Compromise",
-    "summary": "Ivanti suspended its cloud-hosted IT Service Management service after attackers accessed customer credentials stored on the platform. The stolen credentials were subsequently used to target a limited number of customer environments.",
-    "type": "not_ai",
-    "categories": [
-      "general"
-    ],
-    "severity": 3,
-    "targets": [
-      "n/a"
-    ],
-    "products": [
-      "Ivanti Cloud ITSM"
-    ],
-    "incident_date": "2026-12-21",
-    "incident_date_precision": "day",
-    "first_reported": "2026-12-21",
-    "sources": [
-      {
-        "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-        "publisher": "The Hacker News",
-        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-        "published_at": "2026-12-21"
-      },
-      {
-        "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-        "publisher": "The Hacker News",
-        "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-        "published_at": "2026-12-22"
-      },
-      {
-        "url": "https://securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack",
-        "publisher": "SecurityWeek",
-        "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-        "published_at": "2026-12-22"
-      },
-      {
-        "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429",
-        "publisher": "CyberScoop",
-        "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
-        "published_at": "2026-12-22"
-      },
-      {
-        "url": "https://microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access",
-        "publisher": "Microsoft Security",
-        "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-        "published_at": "2026-12-23"
-      },
-      {
-        "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-        "publisher": "The Hacker News",
-        "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-        "published_at": "2026-12-23"
-      },
-      {
-        "url": "https://helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials",
-        "publisher": "Help Net Security",
-        "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
-        "published_at": "2026-12-23"
-      }
-    ],
-    "source_count": 7,
-    "confidence": 0.95,
-    "status": "published",
-    "origin": "news",
-    "tags": [
-      "ivanti",
-      "credential-theft",
-      "cloud-security",
-      "itsm"
-    ],
-    "created_at": "2026-12-21T19:07:17.384Z",
-    "updated_at": "2026-12-23T09:36:28.509Z",
-    "lane": "breach",
-    "state": "live",
-    "closed_at": null,
-    "patch_status": "no_fix_needed",
-    "cve_ids": [],
-    "affected": [],
-    "fixed_in": [],
-    "timeline": [
-      {
-        "date": "2026-12-21",
-        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-        "source_url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-        "added_at": "2026-12-21T19:07:17.384Z"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "Researchers attribute the credential abuse campaign to threat group Storm-3429.",
-        "source_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-        "added_at": "2026-12-22T03:21:52.574Z"
-      },
-      {
-        "date": "2026-12-22",
-        "title": "Attackers used automated tooling abusing legitimate platform functions rather than a vulnerability",
-        "source_url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429",
-        "added_at": "2026-12-22T15:51:52.562Z"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Threat actors utilized compromised Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes.",
-        "source_url": "https://microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access",
-        "added_at": "2026-12-23T03:52:01.725Z"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Attackers generated new application secrets to maintain access, showing credential replacement alone may not fully remediate.",
-        "source_url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-        "added_at": "2026-12-23T08:37:11.733Z"
-      }
-    ],
-    "action": "Revoke and rotate all application secrets created in the compromised tenant.",
-    "severity_note": "Confirmed real-world exploitation and unauthorized access to customer environments.",
-    "cvss": null
-  },
-  {
     "id": "AIR-2026-2841",
     "slug": "researcher-demos-zero-click-code-execution-flaw-in-google-me",
     "title": "Researcher Demos Zero-Click Code Execution Flaw in Google Messages",
@@ -13236,6 +13177,64 @@
     ],
     "action": "",
     "severity_note": "Demonstrated by researchers with no known fix or exploitation in the wild",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3042",
+    "slug": "orlando-health-takes-systems-offline-after-artex-ai-tool-att",
+    "title": "Orlando Health Takes Systems Offline After ARTEX AI Tool Attack",
+    "summary": "Orlando Health took select systems offline following a cyberattack attributed to the ARTEX AI tool, disrupting electronic records, phone lines, and the MyChart portal. Staff resorted to paper records, causing patient care delays.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion"
+    ],
+    "severity": 4,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "MyChart"
+    ],
+    "incident_date": "2026-12-20",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1914",
+        "publisher": "AI Incident Database",
+        "title": "Florida-Based Hospital System Orlando Health Reportedly Took Systems Offline After a Cyberattack It Attributed to the ARTEX AI Tool",
+        "published_at": "2026-12-20"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "artex",
+      "hospital",
+      "healthcare",
+      "ransomware"
+    ],
+    "created_at": "2026-12-29T21:07:19.165Z",
+    "updated_at": "2026-12-29T21:07:19.165Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-20",
+        "title": "Florida-Based Hospital System Orlando Health Reportedly Took Systems Offline After a Cyberattack It Attributed to the ARTEX AI Tool",
+        "source_url": "https://incidentdatabase.ai/cite/1914",
+        "added_at": "2026-12-29T21:07:19.165Z"
+      }
+    ],
+    "action": "Isolate affected clinical networks and implement offline backup procedures.",
+    "severity_note": "Confirmed operational disruption of hospital systems and patient care delays.",
     "cvss": null
   },
   {
@@ -15394,6 +15393,136 @@
     "action": "Apply the security updates provided by SonicWall immediately.",
     "severity_note": "Critical vulnerability with suspected exploitation in the wild.",
     "cvss": 9.8
+  },
+  {
+    "id": "AIR-2026-2842",
+    "slug": "ivanti-suspends-cloud-itsm-after-credential-database-comprom",
+    "title": "Ivanti Suspends Cloud ITSM After Credential Database Compromise",
+    "summary": "Ivanti suspended its cloud-hosted IT Service Management service after attackers accessed customer credentials stored on the platform. The stolen credentials were subsequently used to target a limited number of customer environments.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Ivanti Cloud ITSM"
+    ],
+    "incident_date": "2026-12-21",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1912",
+        "publisher": "AI Incident Database",
+        "title": "Attackers Reportedly Used AI Agents in Ivanti Cloud Help Desk Breach and Accessed Customers' Microsoft 365 Environments",
+        "published_at": "2026-12-17"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "publisher": "The Hacker News",
+        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+        "published_at": "2026-12-21"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+        "publisher": "The Hacker News",
+        "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+        "published_at": "2026-12-22"
+      },
+      {
+        "url": "https://securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack",
+        "publisher": "SecurityWeek",
+        "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+        "published_at": "2026-12-22"
+      },
+      {
+        "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429",
+        "publisher": "CyberScoop",
+        "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+        "published_at": "2026-12-22"
+      },
+      {
+        "url": "https://microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access",
+        "publisher": "Microsoft Security",
+        "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+        "published_at": "2026-12-23"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+        "published_at": "2026-12-23"
+      },
+      {
+        "url": "https://helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials",
+        "publisher": "Help Net Security",
+        "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+        "published_at": "2026-12-23"
+      }
+    ],
+    "source_count": 8,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "ivanti",
+      "credential-theft",
+      "cloud-security",
+      "itsm"
+    ],
+    "created_at": "2026-12-21T19:07:17.384Z",
+    "updated_at": "2026-12-29T21:07:19.165Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "title": "Report adds that attackers employed AI agents (ARTEX) and were linked to Storm‑3429, accessing customers’ Microsoft 365 mailboxes.",
+        "source_url": "https://incidentdatabase.ai/cite/1912",
+        "added_at": "2026-12-29T21:07:19.165Z"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+        "source_url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+        "added_at": "2026-12-21T19:07:17.384Z"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Researchers attribute the credential abuse campaign to threat group Storm-3429.",
+        "source_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+        "added_at": "2026-12-22T03:21:52.574Z"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "Attackers used automated tooling abusing legitimate platform functions rather than a vulnerability",
+        "source_url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429",
+        "added_at": "2026-12-22T15:51:52.562Z"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Threat actors utilized compromised Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes.",
+        "source_url": "https://microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access",
+        "added_at": "2026-12-23T03:52:01.725Z"
+      },
+      {
+        "date": "2026-12-23",
+        "title": "Attackers generated new application secrets to maintain access, showing credential replacement alone may not fully remediate.",
+        "source_url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+        "added_at": "2026-12-23T08:37:11.733Z"
+      }
+    ],
+    "action": "Incorporate AI‑agent detection into threat‑hunting procedures.",
+    "severity_note": "Confirmed real-world exploitation and unauthorized access to customer environments.",
+    "cvss": null
   },
   {
     "id": "AIR-2026-2797",
@@ -48738,6 +48867,64 @@
     "action": "Upgrade llama.cpp to version 0.7.0",
     "severity_note": "Disclosed CVE with CVSS 4.8, no exploitation reported",
     "cvss": 4.8
+  },
+  {
+    "id": "AIR-2026-3041",
+    "slug": "kinatico-reports-data-breach-due-to-external-ai-agent-activi",
+    "title": "Kinatico Reports Data Breach Due to External AI Agent Activity",
+    "summary": "Australian workforce screening firm Kinatico experienced unauthorized access to personal data for 320 individuals via external AI agent activity on its Cited platform. The company took the platform offline, notified regulators, and alerted affected users.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "ai_assisted_intrusion",
+      "data_leak"
+    ],
+    "severity": 4,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "Cited"
+    ],
+    "incident_date": "2026-11-27",
+    "incident_date_precision": "day",
+    "first_reported": "2026-11-27",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1916",
+        "publisher": "AI Incident Database",
+        "title": "Purported AI Agent-Linked Intrusion Reportedly Exposed Personal Data of 320 People at Australian Workforce Screening Firm Kinatico",
+        "published_at": "2026-11-27"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.8,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "ai_agents",
+      "data_breach",
+      "unauthorized_access"
+    ],
+    "created_at": "2026-12-29T21:07:19.165Z",
+    "updated_at": "2026-12-29T21:07:19.165Z",
+    "lane": "breach",
+    "state": "closed",
+    "closed_at": "2026-12-11",
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-11-27",
+        "title": "Purported AI Agent-Linked Intrusion Reportedly Exposed Personal Data of 320 People at Australian Workforce Screening Firm Kinatico",
+        "source_url": "https://incidentdatabase.ai/cite/1916",
+        "added_at": "2026-12-29T21:07:19.165Z"
+      }
+    ],
+    "action": "Review platform access logs and secure legacy platform endpoints.",
+    "severity_note": "Confirmed personal data breach affecting 320 people.",
+    "cvss": null
   },
   {
     "id": "AIR-2026-2477",
@@ -175978,6 +176165,61 @@
     ],
     "action": "",
     "severity_note": "",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3040",
+    "slug": "ai-voice-impersonation-fraud-costs-swiss-company-millions",
+    "title": "AI Voice Impersonation Fraud Costs Swiss Company Millions",
+    "summary": "Fraudsters used AI-manipulated voice impersonation to trick a company owner in Switzerland into making several bank transfers totaling millions of Swiss francs. Cantonal police and prosecutors launched an investigation after the scam was discovered.",
+    "type": "ai_enabled_attack",
+    "categories": [
+      "deepfake_fraud"
+    ],
+    "severity": 4,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [],
+    "incident_date": "2026-01-19",
+    "incident_date_precision": "day",
+    "first_reported": "2026-01-19",
+    "sources": [
+      {
+        "url": "https://incidentdatabase.ai/cite/1917",
+        "publisher": "AI Incident Database",
+        "title": "Purported AI Voice Impersonation Reportedly Cost a Company in Switzerland's Canton of Schwyz Several Million Francs",
+        "published_at": "2026-01-19"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "seed_aiid",
+    "tags": [
+      "deepfake",
+      "voice_cloning",
+      "fraud"
+    ],
+    "created_at": "2026-12-29T21:07:19.165Z",
+    "updated_at": "2026-12-29T21:07:19.165Z",
+    "lane": "breach",
+    "state": "closed",
+    "closed_at": "2026-02-02",
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-01-19",
+        "title": "Purported AI Voice Impersonation Reportedly Cost a Company in Switzerland's Canton of Schwyz Several Million Francs",
+        "source_url": "https://incidentdatabase.ai/cite/1917",
+        "added_at": "2026-12-29T21:07:19.165Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world financial loss of several million Swiss francs.",
     "cvss": null
   },
   {
