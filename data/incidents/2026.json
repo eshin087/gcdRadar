@@ -1,5 +1,179 @@
 [
   {
+    "id": "AIR-2026-3012",
+    "slug": "lantern-vpn-breach-exposed-android-and-linux-signing-keys-di",
+    "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+    "summary": "The Lantern VPN breach revealed that its Android app signing key was exposed and continues to be used for test builds. No public evidence of malicious updates has been found yet.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "Lantern VPN"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+        "publisher": "The Hacker News",
+        "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "signing-key",
+      "supply-chain",
+      "vpn",
+      "lantern"
+    ],
+    "created_at": "2026-12-29T05:03:32.273Z",
+    "updated_at": "2026-12-29T05:03:32.273Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+        "source_url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+        "added_at": "2026-12-29T05:03:32.273Z"
+      }
+    ],
+    "action": "Replace the exposed signing keys and re‑sign all Lantern APKs",
+    "severity_note": "Disclosed vulnerability with high impact potential, no confirmed exploitation yet.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3011",
+    "slug": "citrix-says-hacker-stole-customer-data-in-endpoint-managemen",
+    "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+    "summary": "A hacker accessed Citrix Endpoint Management’s cloud service and exfiltrated customer data on Thursday. Citrix advises all customers to rotate every credential configured through the service.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [
+      "Citrix Endpoint Management"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+        "publisher": "The Hacker News",
+        "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "data-breach",
+      "citrix",
+      "cloud",
+      "credential-theft"
+    ],
+    "created_at": "2026-12-29T05:03:32.273Z",
+    "updated_at": "2026-12-29T05:03:32.273Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+        "source_url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+        "added_at": "2026-12-29T05:03:32.273Z"
+      }
+    ],
+    "action": "Rotate all credentials in Citrix Endpoint Management and investigate compromised accounts",
+    "severity_note": "Confirmed breach with data loss affecting customers.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3010",
+    "slug": "hackers-breached-ansible-galaxy-and-planted-code-targeting-u",
+    "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+    "summary": "Attackers compromised the Ansible Galaxy registry and uploaded malicious collections that query the platform’s database for users’ GitHub OAuth tokens. The stolen credentials can be used to access the victims’ GitHub accounts.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "Ansible Galaxy"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "credential-theft",
+      "ansible",
+      "github-oauth"
+    ],
+    "created_at": "2026-12-29T05:03:32.273Z",
+    "updated_at": "2026-12-29T05:03:32.273Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+        "source_url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+        "added_at": "2026-12-29T05:03:32.273Z"
+      }
+    ],
+    "action": "Remove malicious collections from Ansible Galaxy and rotate all affected OAuth tokens",
+    "severity_note": "Confirmed exploitation: attackers stole credentials using malicious packages.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3009",
     "slug": "mailcow-warns-of-attacks-exploiting-sogo-flaw-that-can-expos",
     "title": "mailcow warns of attacks exploiting SOGo flaw that can expose all mailboxes",
@@ -203,9 +377,15 @@
         "publisher": "BleepingComputer",
         "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
         "published_at": "2026-12-28"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+        "publisher": "The Hacker News",
+        "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+        "published_at": "2026-12-29"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -215,7 +395,7 @@
       "exploitation"
     ],
     "created_at": "2026-12-28T20:06:55.723Z",
-    "updated_at": "2026-12-28T20:06:55.723Z",
+    "updated_at": "2026-12-29T05:03:32.273Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
@@ -229,6 +409,12 @@
         "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
         "source_url": "https://bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
         "added_at": "2026-12-28T20:06:55.723Z"
+      },
+      {
+        "date": "2026-12-29",
+        "title": "Vendor confirms hosted HaloPSA instances are patched and show no exploitation, while unpatched self‑hosted instances see limited attacks.",
+        "source_url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+        "added_at": "2026-12-29T05:03:32.273Z"
       }
     ],
     "action": "Take self-hosted HaloPSA instances offline until a patch is applied.",
@@ -2897,9 +3083,15 @@
         "publisher": "SecurityWeek",
         "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
         "published_at": "2026-12-28"
+      },
+      {
+        "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+        "publisher": "The Hacker News",
+        "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+        "published_at": "2026-12-29"
       }
     ],
-    "source_count": 4,
+    "source_count": 5,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -2909,17 +3101,20 @@
       "ai-assisted"
     ],
     "created_at": "2026-12-24T13:07:02.870Z",
-    "updated_at": "2026-12-28T09:30:13.000Z",
+    "updated_at": "2026-12-29T05:03:32.273Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
-    "patch_status": "unpatched",
+    "patch_status": "patched",
     "cve_ids": [],
     "affected": [
       "PaperCut NG",
       "PaperCut MF"
     ],
-    "fixed_in": [],
+    "fixed_in": [
+      "26.0.8",
+      "25.0.15"
+    ],
     "timeline": [
       {
         "date": "2026-12-24",
@@ -2943,9 +3138,15 @@
         "date": "2026-12-28",
         "title": "Corrected: no fix is out yet. This record had said no fix was needed and had listed 26.0.8 and 25.0.15, due 28 December at 23:00 UTC, as available.",
         "added_at": "2026-12-28T09:30:13.000Z"
+      },
+      {
+        "date": "2026-12-29",
+        "title": "PaperCut released updates 26.0.8 and 25.0.15 fixing the zero‑day flaws.",
+        "source_url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+        "added_at": "2026-12-29T05:03:32.273Z"
       }
     ],
-    "action": "Take internet-facing PaperCut servers offline now and check them for signs of compromise. Install 26.0.8 or 25.0.15 once released (due 28 December, 23:00 UTC). Version 24 and older get no fix: move to 26.",
+    "action": "Apply the 26.0.8 and 25.0.15 updates to affected PaperCut servers.",
     "severity_note": "Confirmed real-world exploitation in the wild.",
     "cvss": null
   },
