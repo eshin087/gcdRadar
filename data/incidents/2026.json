@@ -1,5 +1,67 @@
 [
   {
+    "id": "AIR-2026-3014",
+    "slug": "cve-2026-81735-bytedance-ui-tars-flaw-exploited-in-the-wild",
+    "title": "CVE-2026-81735: ByteDance UI-TARS Flaw Exploited in the Wild",
+    "summary": "A maximum-severity missing authentication flaw in ByteDance UI-TARS allows arbitrary command execution. Attackers are actively exploiting the vulnerability across unpatched npm packages.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "agent_hijack"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "UI-TARS"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-81735",
+      "rce",
+      "authentication-bypass"
+    ],
+    "created_at": "2026-12-29T08:22:06.709Z",
+    "updated_at": "2026-12-29T08:22:06.709Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [
+      "CVE-2026-81735"
+    ],
+    "affected": [
+      "UI-TARS"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+        "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+        "added_at": "2026-12-29T08:22:06.709Z"
+      }
+    ],
+    "action": "Disable or restrict access to the affected UI-TARS server until patches become available.",
+    "severity_note": "Confirmed exploitation in the wild with a CVSS score of 10.0.",
+    "cvss": 10
+  },
+  {
     "id": "AIR-2026-3013",
     "slug": "cve-2026-62895-elevation-of-privilege-vulnerability-in-azure",
     "title": "CVE-2026-62895: Elevation of Privilege Vulnerability in Azure Arc SQL Server",
@@ -141,9 +203,15 @@
         "publisher": "The Hacker News",
         "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
         "published_at": "2026-12-29"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
+        "publisher": "BleepingComputer",
+        "title": "Citrix discloses breach, urges customers to rotate credentials",
+        "published_at": "2026-12-29"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -154,7 +222,7 @@
       "credential-theft"
     ],
     "created_at": "2026-12-29T05:03:32.273Z",
-    "updated_at": "2026-12-29T05:03:32.273Z",
+    "updated_at": "2026-12-29T08:22:06.709Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
