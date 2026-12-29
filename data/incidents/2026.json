@@ -1,5 +1,64 @@
 [
   {
+    "id": "AIR-2026-3013",
+    "slug": "cve-2026-62895-elevation-of-privilege-vulnerability-in-azure",
+    "title": "CVE-2026-62895: Elevation of Privilege Vulnerability in Azure Arc SQL Server",
+    "summary": "A local elevation of privilege vulnerability in the Azure Arc SQL Server Extension allows arbitrary T-SQL execution. The issue stems from a missing signature check on authentication tokens combined with CORS and SQL injection flaws.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Azure Arc SQL Server Extension"
+    ],
+    "incident_date": "2026-11-01",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude",
+        "publisher": "Embrace The Red",
+        "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-62895",
+      "elevation-of-privilege",
+      "sql-injection"
+    ],
+    "created_at": "2026-12-29T07:51:37.484Z",
+    "updated_at": "2026-12-29T07:51:37.484Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-62895"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+        "source_url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude",
+        "added_at": "2026-12-29T07:51:37.484Z"
+      }
+    ],
+    "action": "Check the vendor advisory for updates regarding CVE-2026-62895.",
+    "severity_note": "Disclosed vulnerability with no confirmed exploitation mentioned.",
+    "cvss": 8.8
+  },
+  {
     "id": "AIR-2026-3012",
     "slug": "lantern-vpn-breach-exposed-android-and-linux-signing-keys-di",
     "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
