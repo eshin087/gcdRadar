@@ -1,5 +1,537 @@
 [
   {
+    "id": "AIR-2026-3039",
+    "slug": "two-vienna-students-compromised-a-starlink-dish-and-earned-a",
+    "title": "Two Vienna students compromised a Starlink dish and earned a SpaceX bug bounty",
+    "summary": "Two university students discovered a method to take control of a Starlink satellite terminal operating system using second-hand hardware. SpaceX awarded them a one hundred thousand dollar bug bounty for the finding.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Starlink dish"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://therecord.media/starlink-hack-vienna-students",
+        "publisher": "The Record",
+        "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "hardware",
+      "starlink",
+      "spacex",
+      "exploit"
+    ],
+    "created_at": "2026-12-29T18:07:29.277Z",
+    "updated_at": "2026-12-29T18:07:29.277Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+        "source_url": "https://therecord.media/starlink-hack-vienna-students",
+        "added_at": "2026-12-29T18:07:29.277Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated by researchers with no known real-world exploitation reported.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3038",
+    "slug": "few-shot-backdoors-in-radiology-report-generation",
+    "title": "Few-Shot Backdoors in Radiology Report Generation",
+    "summary": "Researchers demonstrate few‑shot backdoor attacks on the CheXagent‑2‑3b radiology report generator by poisoning a small set of training studies. The attack changes generated report findings, showing a proof‑of‑concept vulnerability.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "CheXagent-2-3b"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.43089",
+        "publisher": "arXiv",
+        "title": "Few-Shot Backdoors in Radiology Report Generation",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "backdoor",
+      "radiology",
+      "poisoning"
+    ],
+    "created_at": "2026-12-29T18:07:29.277Z",
+    "updated_at": "2026-12-29T18:07:29.277Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Few-Shot Backdoors in Radiology Report Generation",
+        "source_url": "https://arxiv.org/abs/2612.43089",
+        "added_at": "2026-12-29T18:07:29.277Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Proof‑of‑concept backdoor attack, no known real‑world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3037",
+    "slug": "stress-testing-step-level-agent-monitors-against-prompt-inje",
+    "title": "Stress-Testing Step-Level Agent Monitors Against Prompt Injection",
+    "summary": "Researchers demonstrated how prompt injection payloads embedded in tool outputs can delay or suppress alerts from step-level agent monitors. The stress tests show significant drops in rogue run detection rates when malicious strings manipulate the monitor.",
+    "type": "attack_on_ai",
+    "categories": [
+      "prompt_injection",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment",
+      "open_weight_model"
+    ],
+    "products": [
+      "StepShield"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.43005",
+        "publisher": "arXiv",
+        "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "prompt-injection",
+      "agent-monitors",
+      "tool-output"
+    ],
+    "created_at": "2026-12-29T18:07:29.277Z",
+    "updated_at": "2026-12-29T18:07:29.277Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [
+      "StepShield"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
+        "source_url": "https://arxiv.org/abs/2612.43005",
+        "added_at": "2026-12-29T18:07:29.277Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Demonstrated research attack bypassing agent monitor controls.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3036",
+    "slug": "bypassing-production-activation-monitors-in-llms-with-attack",
+    "title": "Bypassing Production Activation Monitors in LLMs with Attacker-Chosen Span Boundaries",
+    "summary": "Researchers demonstrated an adversarial technique that blinds production activation probes and safety layers by exploiting attacker-chosen span boundaries. The method bypasses mid-inference safety classifiers used by frontier models.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion"
+    ],
+    "severity": 1,
+    "targets": [
+      "OpenAI",
+      "Google",
+      "open_weight_model"
+    ],
+    "products": [
+      "GPT-5.6",
+      "Gemini"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.43448",
+        "publisher": "arXiv",
+        "title": "Blinding Production Activation Monitors with Attacker-Chosen Span Boundaries",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "activation-probes",
+      "evasion",
+      "safety-bypass"
+    ],
+    "created_at": "2026-12-29T18:07:29.277Z",
+    "updated_at": "2026-12-29T18:07:29.277Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "Blinding Production Activation Monitors with Attacker-Chosen Span Boundaries",
+        "source_url": "https://arxiv.org/abs/2612.43448",
+        "added_at": "2026-12-29T18:07:29.277Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research demonstration of an adversarial evasion attack on safety monitors.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3035",
+    "slug": "timing-side-channel-between-ai-agents-sharing-a-mixture-of-e",
+    "title": "Timing Side Channel Between AI Agents Sharing a Mixture-of-Experts Model in llama.cpp",
+    "summary": "Researchers demonstrated a timing side-channel attack in llama.cpp where one AI agent can infer another agent's requests by measuring execution time differences in shared mixture-of-experts models. The paper highlights information leakage vulnerabilities in parallel model serving.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak",
+      "infra_vuln"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "llama.cpp"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.41835",
+        "publisher": "arXiv",
+        "title": "The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "side-channel",
+      "mixture-of-experts",
+      "timing-attack"
+    ],
+    "created_at": "2026-12-29T18:07:29.277Z",
+    "updated_at": "2026-12-29T18:07:29.277Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [
+      "llama.cpp builds of December 2026"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model",
+        "source_url": "https://arxiv.org/abs/2612.41835",
+        "added_at": "2026-12-29T18:07:29.277Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a side-channel attack with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3034",
+    "slug": "cve-2026-161211-validator-nu-validator-code-generation-vulne",
+    "title": "CVE-2026-161211: Validator Nu.Validator Code Generation Vulnerability",
+    "summary": "Validator Nu.Validator contains a code generation vulnerability allowing remote attackers to execute arbitrary commands via crafted schemas. CISA confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Validator Nu.Validator"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211",
+        "publisher": "CISA",
+        "title": "CVE-2026-161211: Validator Nu.Validator — Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-161211",
+      "cisa-kev",
+      "remote-code-execution"
+    ],
+    "created_at": "2026-12-29T18:07:29.277Z",
+    "updated_at": "2026-12-29T18:07:29.277Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-161211"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "CVE-2026-161211: Validator Nu.Validator — Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211",
+        "added_at": "2026-12-29T18:07:29.277Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation confirmed in the wild.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3033",
+    "slug": "cve-2026-149358-carel-boss-supervisors-weak-credentials-vuln",
+    "title": "CVE-2026-149358: CAREL boss Supervisors Weak Credentials Vulnerability",
+    "summary": "CAREL boss supervisors contain a weak credentials vulnerability allowing remote attackers to access administrative accounts. CISA confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "CAREL boss Supervisors"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149358",
+        "publisher": "CISA",
+        "title": "CVE-2026-149358: CAREL boss Supervisors — CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-149358",
+      "cisa-kev",
+      "weak-credentials"
+    ],
+    "created_at": "2026-12-29T18:07:29.277Z",
+    "updated_at": "2026-12-29T18:07:29.277Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-149358"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "CVE-2026-149358: CAREL boss Supervisors — CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149358",
+        "added_at": "2026-12-29T18:07:29.277Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation confirmed in the wild.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3032",
+    "slug": "cve-2020-15175-teclib-glpi-directory-access-vulnerability",
+    "title": "CVE-2020-15175: Teclib GLPI Directory Access Vulnerability",
+    "summary": "A directory access vulnerability in Teclib GLPI allows unauthenticated attackers to remove .htaccess protection and expose sensitive files. CISA confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Teclib GLPI"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175",
+        "publisher": "CISA",
+        "title": "CVE-2020-15175: GLPI Project / Teclib GLPI — Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2020-15175",
+      "cisa-kev",
+      "directory-traversal"
+    ],
+    "created_at": "2026-12-29T18:07:29.277Z",
+    "updated_at": "2026-12-29T18:07:29.277Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2020-15175"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "CVE-2020-15175: GLPI Project / Teclib GLPI — Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2020-15175",
+        "added_at": "2026-12-29T18:07:29.277Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation confirmed in the wild.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3031",
+    "slug": "cve-2026-52728-pluginsglpi-genericobject-code-execution-vuln",
+    "title": "CVE-2026-52728: pluginsGLPI GenericObject Code Execution Vulnerability",
+    "summary": "An improper code generation flaw in pluginsGLPI GenericObject allows authenticated users to inject PHP code into locale files. CISA confirmed exploitation in the wild.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "pluginsGLPI GenericObject"
+    ],
+    "incident_date": "2026-12-29",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52728",
+        "publisher": "CISA",
+        "title": "CVE-2026-52728: pluginsGLPI GenericObject — pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+        "published_at": "2026-12-29"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-52728",
+      "cisa-kev",
+      "remote-code-execution"
+    ],
+    "created_at": "2026-12-29T18:07:29.277Z",
+    "updated_at": "2026-12-29T18:07:29.277Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-52728"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-29",
+        "title": "CVE-2026-52728: pluginsGLPI GenericObject — pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-52728",
+        "added_at": "2026-12-29T18:07:29.277Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation confirmed in the wild.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3030",
     "slug": "detecting-stealthy-bit-flip-attacks-in-large-language-models",
     "title": "Detecting Stealthy Bit-Flip Attacks in Large Language Models with Canary Prompts under Nondeterministic Inference",
@@ -714,9 +1246,21 @@
         "publisher": "The Hacker News",
         "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
         "published_at": "2026-12-29"
+      },
+      {
+        "url": "https://securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code",
+        "publisher": "SecurityWeek",
+        "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+        "published_at": "2026-12-29"
+      },
+      {
+        "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach",
+        "publisher": "CyberScoop",
+        "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+        "published_at": "2026-12-29"
       }
     ],
-    "source_count": 3,
+    "source_count": 5,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -727,7 +1271,7 @@
       "model-theft"
     ],
     "created_at": "2026-12-29T15:07:20.946Z",
-    "updated_at": "2026-12-29T16:52:04.466Z",
+    "updated_at": "2026-12-29T18:07:29.277Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
@@ -747,6 +1291,12 @@
         "title": "Google confirms the breach involved compromised employee credentials and affected specific Gemini 4 models",
         "source_url": "https://therecord.media/google-gemini-cyberattack-ai",
         "added_at": "2026-12-29T16:07:12.627Z"
+      },
+      {
+        "date": "2026-12-29",
+        "title": "Google discloses in SEC filing that attackers stole Gemini 4 Hydrogen and Gemini 4 Carbon models",
+        "source_url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach",
+        "added_at": "2026-12-29T18:07:29.277Z"
       }
     ],
     "action": "",
