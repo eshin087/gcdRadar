@@ -1,5 +1,68 @@
 [
   {
+    "id": "AIR-2026-3064",
+    "slug": "cve-2026-162197-flaw-found-in-artokun-comfyui-mcp",
+    "title": "CVE-2026-162197: Flaw found in artokun comfyui-mcp",
+    "summary": "An origin validation vulnerability exists in artokun comfyui-mcp up to version 1.0.1 within the ui-bridge WebSocket listener. Remote attackers can exploit the flaw, and a public exploit has been made available.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "comfyui-mcp"
+    ],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162197",
+        "publisher": "NVD",
+        "title": "CVE-2026-162197: A flaw has been found in artokun comfyui-mcp up to 1.0.1.",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-162197",
+      "websocket",
+      "origin-validation"
+    ],
+    "created_at": "2026-12-30T20:26:08.665Z",
+    "updated_at": "2026-12-30T20:26:08.665Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-30",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-162197"
+    ],
+    "affected": [
+      "artokun comfyui-mcp <= 1.0.1"
+    ],
+    "fixed_in": [
+      "1.1.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "CVE-2026-162197: A flaw has been found in artokun comfyui-mcp up to 1.0.1.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162197",
+        "added_at": "2026-12-30T20:26:08.665Z"
+      }
+    ],
+    "action": "Upgrade to version 1.1.0 to address the issue.",
+    "severity_note": "Disclosed vulnerability with a published exploit and an available patch.",
+    "cvss": 2.1
+  },
+  {
     "id": "AIR-2026-3063",
     "slug": "vail-resorts-data-breach-exposes-8-9-million-accounts",
     "title": "Vail Resorts data breach exposes 8.9 million accounts",
