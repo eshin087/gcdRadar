@@ -1,5 +1,66 @@
 [
   {
+    "id": "AIR-2026-3049",
+    "slug": "rpg-stealer-for-macos-masquerades-as-chrome-update-to-harves",
+    "title": "RPG Stealer for macOS Masquerades as Chrome Update to Harvest Credentials",
+    "summary": "A newly disclosed macOS information stealer called RPG Stealer disguises itself as a Google Chrome updater to harvest browser passwords, crypto wallets, and developer credentials. Researchers at Jamf Threat Labs discovered the malware campaign targeting user session data on compromised Apple systems.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Google Chrome",
+      "Claude Code",
+      "Codex"
+    ],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+        "publisher": "The Hacker News",
+        "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rpg-stealer",
+      "infostealer",
+      "macos",
+      "malware",
+      "credential-harvesting"
+    ],
+    "created_at": "2026-12-30T12:07:27.636Z",
+    "updated_at": "2026-12-30T12:07:27.636Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+        "source_url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+        "added_at": "2026-12-30T12:07:27.636Z"
+      }
+    ],
+    "action": "Ensure security software blocks unauthorized update scripts and monitor endpoint activity for suspicious credential access.",
+    "severity_note": "Demonstrated malware campaign reported by threat intelligence researchers with no active exploitation patch metric.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3048",
     "slug": "oscar-health-data-breaches-impact-8-1-million-people",
     "title": "Oscar Health Data Breaches Impact 8.1 Million People",
