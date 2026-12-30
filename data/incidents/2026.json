@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-3055",
+    "slug": "synkloader-malware-used-in-fake-it-support-campaign-exfiltra",
+    "title": "SynkLoader malware used in fake IT support campaign exfiltrates 43 GB of data in 80 minutes",
+    "summary": "Attackers used variants of the SynkLoader malware in a fake IT support campaign to exfiltrate over 43 GB of data from a victim organization in about 80 minutes. The rapid data theft highlights the danger of social‑engineered support scams.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "SynkLoader"
+    ],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes",
+        "publisher": "BleepingComputer",
+        "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "exfiltration",
+      "synkloader",
+      "malware",
+      "data_theft"
+    ],
+    "created_at": "2026-12-30T15:36:57.681Z",
+    "updated_at": "2026-12-30T15:36:57.681Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+        "source_url": "https://bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes",
+        "added_at": "2026-12-30T15:36:57.681Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed data exfiltration of >43 GB from a victim organization",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3054",
     "slug": "trojan-workers-in-decentralized-llm-inference",
     "title": "Trojan Workers in Decentralized LLM Inference",
