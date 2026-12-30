@@ -1,5 +1,67 @@
 [
   {
+    "id": "AIR-2026-3065",
+    "slug": "cve-2026-15977-sglang-server-info-endpoint-discloses-api-key",
+    "title": "CVE-2026-15977: SGLang server info endpoint discloses API keys",
+    "summary": "SGLang exposed sensitive configuration values including API keys and passwords via server information endpoints. This disclosure could allow unauthorized clients to gain administrative control.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "data_leak"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4",
+        "publisher": "GitHub Advisory Database",
+        "title": "CVE-2026-15977: SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_ghsa",
+    "tags": [
+      "CVE-2026-15977",
+      "sglang",
+      "credential-disclosure"
+    ],
+    "created_at": "2026-12-30T21:36:38.774Z",
+    "updated_at": "2026-12-30T21:36:38.774Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-30",
+    "patch_status": "unknown",
+    "cve_ids": [
+      "CVE-2026-15977"
+    ],
+    "affected": [
+      "SGLang >= 0.5.20"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "CVE-2026-15977: SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+        "source_url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4",
+        "added_at": "2026-12-30T21:36:38.774Z"
+      }
+    ],
+    "action": "Review server configuration and restrict access to the server info endpoints.",
+    "severity_note": "High severity disclosed vulnerability without confirmed in-the-wild exploitation.",
+    "cvss": 7.5
+  },
+  {
     "id": "AIR-2026-3064",
     "slug": "cve-2026-162197-flaw-found-in-artokun-comfyui-mcp",
     "title": "CVE-2026-162197: Flaw found in artokun comfyui-mcp",
