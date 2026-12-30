@@ -1,5 +1,69 @@
 [
   {
+    "id": "AIR-2026-3066",
+    "slug": "cve-2026-15978-sglang-unauthenticated-model-weight-exfiltrat",
+    "title": "CVE-2026-15978: SGLang unauthenticated model weight exfiltration vulnerability",
+    "summary": "SGLang exposed unauthenticated distributed weight-transfer endpoints that allowed remote attackers to broadcast and exfiltrate model weights. The vulnerability affects versions prior to 1.0.0 when configured without API keys.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "data_leak"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "SGLang"
+    ],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+        "publisher": "GitHub Advisory Database",
+        "title": "CVE-2026-15978: SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_ghsa",
+    "tags": [
+      "CVE-2026-15978",
+      "weight-exfiltration",
+      "sglang"
+    ],
+    "created_at": "2026-12-30T21:52:43.821Z",
+    "updated_at": "2026-12-30T21:52:43.821Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-30",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-15978"
+    ],
+    "affected": [
+      "SGLang < 1.0.0"
+    ],
+    "fixed_in": [
+      "SGLang 1.0.0"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "CVE-2026-15978: SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+        "source_url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+        "added_at": "2026-12-30T21:52:43.821Z"
+      }
+    ],
+    "action": "Update SGLang to version 1.0.0 or later and ensure API keys are properly configured.",
+    "severity_note": "Disclosed vulnerability with high impact on model confidentiality, patched in version 1.0.0.",
+    "cvss": 9.1
+  },
+  {
     "id": "AIR-2026-3065",
     "slug": "cve-2026-15977-sglang-server-info-endpoint-discloses-api-key",
     "title": "CVE-2026-15977: SGLang server info endpoint discloses API keys",
