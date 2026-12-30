@@ -1,5 +1,233 @@
 [
   {
+    "id": "AIR-2026-3054",
+    "slug": "trojan-workers-in-decentralized-llm-inference",
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "summary": "Researchers explore whether a Trojan worker can evade peer-to-peer activation monitors in decentralized LLM inference swarms. The study tests defensive disruption of model generation by introducing modified interior layers.",
+    "type": "attack_on_ai",
+    "categories": [
+      "supply_chain",
+      "other"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47153",
+        "publisher": "arXiv",
+        "title": "Trojan Workers in Decentralized LLM Inference",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "llm",
+      "decentralized",
+      "honeypot",
+      "research"
+    ],
+    "created_at": "2026-12-30T13:36:56.789Z",
+    "updated_at": "2026-12-30T13:36:56.789Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "Trojan Workers in Decentralized LLM Inference",
+        "source_url": "https://arxiv.org/abs/2612.47153",
+        "added_at": "2026-12-30T13:36:56.789Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating an attack concept with no known real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3053",
+    "slug": "beyond-attack-success-rates-understanding-cross-agent-attack",
+    "title": "Beyond Attack Success Rates: Understanding Cross-Agent Attacks with MASRange",
+    "summary": "Researchers presented MASRange to evaluate cross-agent attacks in multi-agent large language model systems. The framework connects attack propagation across roles and permissions to verified consequences.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.45723",
+        "publisher": "arXiv",
+        "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "multi-agent",
+      "agent-hijack",
+      "evaluation"
+    ],
+    "created_at": "2026-12-30T13:36:56.789Z",
+    "updated_at": "2026-12-30T13:36:56.789Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+        "source_url": "https://arxiv.org/abs/2612.45723",
+        "added_at": "2026-12-30T13:36:56.789Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating cross-agent attacks in multi-agent setups.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3052",
+    "slug": "mcp-trident-finding-mcp-server-vulnerabilities-through-query",
+    "title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Query Synthesis",
+    "summary": "Researchers introduced MCP-TRIDENT, an approach for detecting vulnerabilities in Model Context Protocol servers. The method uses repository-adaptive query synthesis to uncover security flaws in server implementations.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Model Context Protocol"
+    ],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.46434",
+        "publisher": "arXiv",
+        "title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "mcp",
+      "vulnerability-detection",
+      "agent-tooling"
+    ],
+    "created_at": "2026-12-30T13:36:56.789Z",
+    "updated_at": "2026-12-30T13:36:56.789Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
+        "source_url": "https://arxiv.org/abs/2612.46434",
+        "added_at": "2026-12-30T13:36:56.789Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating vulnerability detection in MCP servers.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3051",
+    "slug": "delete-to-deceive-attack-weaponizes-prompt-sanitizers-in-llm",
+    "title": "Delete-to-Deceive Attack Weaponizes Prompt Sanitizers in LLM Agents",
+    "summary": "Researchers demonstrated an attack technique that exploits detect-then-remove sanitizers within LLM agents. By positioning triggers adjacent to necessary task parameters, attackers induce sanitizers to strip critical data, forcing agent execution failures or unintended substitutions.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "prompt_injection"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment",
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.46389",
+        "publisher": "arXiv",
+        "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "agent-hijack",
+      "prompt-injection",
+      "sanitization-evasion",
+      "research"
+    ],
+    "created_at": "2026-12-30T13:36:56.789Z",
+    "updated_at": "2026-12-30T13:36:56.789Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+        "source_url": "https://arxiv.org/abs/2612.46389",
+        "added_at": "2026-12-30T13:36:56.789Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research study showing a novel conceptual attack without known in-the-wild exploitation",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3050",
     "slug": "autonomous-ai-agents-breach-dozens-of-systems-in-uzbekistan",
     "title": "Autonomous AI agents breach dozens of systems in Uzbekistan",
