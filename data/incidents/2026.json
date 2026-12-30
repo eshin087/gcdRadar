@@ -1,5 +1,123 @@
 [
   {
+    "id": "AIR-2026-3057",
+    "slug": "cve-2026-162355-ubiquiti-patches-critical-authentication-byp",
+    "title": "CVE-2026-162355: Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi OS",
+    "summary": "Ubiquiti released security updates addressing multiple vulnerabilities in UniFi OS, including CVE-2026-162355. The critical path traversal and authentication flaws allow attackers with network access to compromise affected routers and gateways.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "UniFi OS"
+    ],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+        "publisher": "The Hacker News",
+        "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-162355",
+      "path-traversal",
+      "unifi"
+    ],
+    "created_at": "2026-12-30T15:52:08.138Z",
+    "updated_at": "2026-12-30T15:52:08.138Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-162355"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+        "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+        "added_at": "2026-12-30T15:52:08.138Z"
+      }
+    ],
+    "action": "Update UniFi OS to the latest patched version.",
+    "severity_note": "Critical CVSS rating of 9.6 with an available vendor patch.",
+    "cvss": 9.6
+  },
+  {
+    "id": "AIR-2026-3056",
+    "slug": "cve-2026-19490-hacker-exploits-citrix-netscaler-authenticati",
+    "title": "CVE-2026-19490: Hacker Exploits Citrix NetScaler Authentication Bypass",
+    "summary": "Threat actors exploited CVE-2026-19490, a critical authentication bypass vulnerability in Citrix NetScaler, across thousands of endpoints. The campaign harvested unauthorized sessions globally before a patch was applied.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "NetScaler"
+    ],
+    "incident_date": "2026-12-24",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+        "publisher": "The Hacker News",
+        "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "CVE-2026-19490",
+      "authentication-bypass",
+      "netscaler"
+    ],
+    "created_at": "2026-12-30T15:52:08.138Z",
+    "updated_at": "2026-12-30T15:52:08.138Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-19490"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+        "source_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+        "added_at": "2026-12-30T15:52:08.138Z"
+      }
+    ],
+    "action": "Apply the available security updates provided by the vendor.",
+    "severity_note": "Confirmed exploitation in the wild against multiple targets.",
+    "cvss": 9.3
+  },
+  {
     "id": "AIR-2026-3055",
     "slug": "synkloader-malware-used-in-fake-it-support-campaign-exfiltra",
     "title": "SynkLoader malware used in fake IT support campaign exfiltrates 43 GB of data in 80 minutes",
