@@ -1,5 +1,182 @@
 [
   {
+    "id": "AIR-2026-3060",
+    "slug": "cve-2026-149566-broadcom-vmware-vcenter-os-command-injection",
+    "title": "CVE-2026-149566: Broadcom VMware vCenter OS Command Injection Vulnerability",
+    "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow allowing arbitrary command execution. Exploitation in the wild has been confirmed by CISA.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "VMware vCenter"
+    ],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566",
+        "publisher": "CISA",
+        "title": "CVE-2026-149566: Broadcom VMware vCenter — Broadcom VMware vCenter OS Command Injection Vulnerability",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-149566",
+      "command-injection",
+      "kev"
+    ],
+    "created_at": "2026-12-30T16:26:19.310Z",
+    "updated_at": "2026-12-30T16:26:19.310Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-149566"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "CVE-2026-149566: Broadcom VMware vCenter — Broadcom VMware vCenter OS Command Injection Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566",
+        "added_at": "2026-12-30T16:26:19.310Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed.",
+    "cvss": 7.2
+  },
+  {
+    "id": "AIR-2026-3059",
+    "slug": "cve-2026-107105-trellix-hx-console-authentication-bypass-vul",
+    "title": "CVE-2026-107105: Trellix HX Console Authentication Bypass Vulnerability",
+    "summary": "Trellix HX Console contains an authentication bypass vulnerability using an alternate path or channel. An unauthenticated remote attacker can bypass authorization controls and upload arbitrary files to the security-content update directory.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Trellix HX Console"
+    ],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105",
+        "publisher": "CISA",
+        "title": "CVE-2026-107105: Trellix Trellix HX Console — Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-107105",
+      "authentication-bypass",
+      "kev"
+    ],
+    "created_at": "2026-12-30T16:26:19.310Z",
+    "updated_at": "2026-12-30T16:26:19.310Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-107105"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "CVE-2026-107105: Trellix Trellix HX Console — Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105",
+        "added_at": "2026-12-30T16:26:19.310Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3058",
+    "slug": "cve-2026-13403-trellix-hx-console-server-side-request-forger",
+    "title": "CVE-2026-13403: Trellix HX Console Server-Side Request Forgery Vulnerability",
+    "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can exploit this to cause server-side requests and execute arbitrary code.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Trellix HX Console"
+    ],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403",
+        "publisher": "CISA",
+        "title": "CVE-2026-13403: Trellix Trellix HX Console — Trellix HX Console Server-Side Request Forgery Vulnerability",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-13403",
+      "ssrf",
+      "kev"
+    ],
+    "created_at": "2026-12-30T16:26:19.310Z",
+    "updated_at": "2026-12-30T16:26:19.310Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "partial",
+    "cve_ids": [
+      "CVE-2026-13403"
+    ],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "CVE-2026-13403: Trellix Trellix HX Console — Trellix HX Console Server-Side Request Forgery Vulnerability",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-13403",
+        "added_at": "2026-12-30T16:26:19.310Z"
+      }
+    ],
+    "action": "Apply mitigations in accordance with vendor instructions.",
+    "severity_note": "Exploitation in the wild is confirmed.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3057",
     "slug": "cve-2026-162355-ubiquiti-patches-critical-authentication-byp",
     "title": "CVE-2026-162355: Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi OS",
@@ -5632,24 +5809,52 @@
         "publisher": "BleepingComputer",
         "title": "PaperCut patches seven flaws exploited in zero-day attacks",
         "published_at": "2026-12-29"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616",
+        "publisher": "CISA",
+        "title": "CVE-2026-160616: PaperCut PaperCut NG/MF — PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+        "published_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619",
+        "publisher": "CISA",
+        "title": "CVE-2026-160619: PaperCut MF — PaperCut MF Deserialization of Untrusted Data Vulnerability",
+        "published_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182",
+        "publisher": "CISA",
+        "title": "CVE-2026-94182: PaperCut PaperCut NG/MF — PaperCut NG/MF Weak Authentication Vulnerability",
+        "published_at": "2026-12-30"
+      },
+      {
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618",
+        "publisher": "CISA",
+        "title": "CVE-2026-160618: PaperCut NG/MF — PaperCut MF External Control of File Name or Path Vulnerability",
+        "published_at": "2026-12-30"
       }
     ],
-    "source_count": 7,
+    "source_count": 11,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
     "tags": [
       "papercut",
       "zero-day",
-      "ai-assisted"
+      "ai-assisted",
+      "CVE-2026-160616",
+      "cisa-kev"
     ],
     "created_at": "2026-12-24T13:07:02.870Z",
-    "updated_at": "2026-12-29T20:52:44.511Z",
+    "updated_at": "2026-12-30T16:26:19.310Z",
     "lane": "patch",
     "state": "live",
     "closed_at": null,
     "patch_status": "patched",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-160616"
+    ],
     "affected": [
       "PaperCut NG",
       "PaperCut MF"
@@ -5687,6 +5892,30 @@
         "title": "PaperCut released updates 26.0.8 and 25.0.15 fixing the zero‑day flaws.",
         "source_url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
         "added_at": "2026-12-29T05:03:32.273Z"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616",
+        "added_at": "2026-12-30T16:26:19.310Z"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160619",
+        "added_at": "2026-12-30T16:26:19.310Z"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-94182",
+        "added_at": "2026-12-30T16:26:19.310Z"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "Added to the CISA KEV catalog (exploitation confirmed)",
+        "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618",
+        "added_at": "2026-12-30T16:26:19.310Z"
       }
     ],
     "action": "Apply the 26.0.8 and 25.0.15 updates to affected PaperCut servers.",
