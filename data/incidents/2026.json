@@ -1,5 +1,65 @@
 [
   {
+    "id": "AIR-2026-3046",
+    "slug": "p7-infostealer-malware-infects-thousands-of-iphones-worldwid",
+    "title": "P7 Infostealer Malware Infects Thousands of iPhones Worldwide",
+    "summary": "An active campaign named P7 has infected thousands of iPhones across more than 90 countries with data-stealing malware. The malware hides command-and-control server addresses within brand logos to exfiltrate credentials, cryptocurrency data, and messages.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "individual_victims"
+    ],
+    "products": [
+      "iPhone",
+      "P7"
+    ],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+        "publisher": "The Hacker News",
+        "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "infostealer",
+      "ios",
+      "malware",
+      "c2",
+      "cryptocurrency"
+    ],
+    "created_at": "2026-12-30T08:26:40.673Z",
+    "updated_at": "2026-12-30T08:26:40.673Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+        "source_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+        "added_at": "2026-12-30T08:26:40.673Z"
+      }
+    ],
+    "action": "Ensure devices are updated and monitor for suspicious authentication or cryptocurrency wallet activity.",
+    "severity_note": "Confirmed real-world malware infection campaign affecting thousands of devices.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3045",
     "slug": "eztaxreturn-data-breach-impacts-2-6-million-people",
     "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
@@ -40520,9 +40580,15 @@
         "publisher": "The Hacker News",
         "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
         "published_at": "2026-12-03"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
+        "publisher": "BleepingComputer",
+        "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+        "published_at": "2026-12-30"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.9,
     "status": "published",
     "origin": "news",
@@ -40534,10 +40600,10 @@
       "CVE-2026-139281"
     ],
     "created_at": "2026-12-03T19:36:48.714Z",
-    "updated_at": "2026-12-18T00:02:02.835Z",
+    "updated_at": "2026-12-30T08:26:40.673Z",
     "lane": "patch",
-    "state": "closed",
-    "closed_at": "2026-12-17",
+    "state": "live",
+    "closed_at": null,
     "patch_status": "unknown",
     "cve_ids": [
       "CVE-2026-139281"
