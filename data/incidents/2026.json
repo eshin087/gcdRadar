@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-3044",
+    "slug": "apache-software-foundation-breached-via-public-syncope-demo",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo",
+    "summary": "An intruder accessed internal systems and credentials at the Apache Software Foundation via a public demo of Apache Syncope. The breach exposed system backups and administrator credentials.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Apache Syncope"
+    ],
+    "incident_date": "2026-12-08",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+        "publisher": "The Hacker News",
+        "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+        "published_at": "2026-12-30"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "apache",
+      "syncope",
+      "breach",
+      "credential_exposure"
+    ],
+    "created_at": "2026-12-30T03:36:45.620Z",
+    "updated_at": "2026-12-30T03:36:45.620Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+        "source_url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+        "added_at": "2026-12-30T03:36:45.620Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed real-world intrusion and credential exposure",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3039",
     "slug": "two-vienna-students-compromised-a-starlink-dish-and-earned-a",
     "title": "Two Vienna students compromised a Starlink dish and earned a SpaceX bug bounty",
