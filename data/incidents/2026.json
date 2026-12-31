@@ -1,5 +1,131 @@
 [
   {
+    "id": "AIR-2026-3068",
+    "slug": "cve-2026-162811-baarai-artex-sandbox-network-isolation-flaw",
+    "title": "CVE-2026-162811: BaaRai ARTEX sandbox network isolation flaw",
+    "summary": "BaaRai ARTEX from 0.7.1 before 0.7.3 contains a sandbox network isolation flaw enabling sandboxed workers to reach Docker-host services. This bypasses egress controls and allows attackers to rewrite host prompt templates to inject instructions into agents.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "prompt_injection"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "BaaRai ARTEX"
+    ],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162811",
+        "publisher": "NVD",
+        "title": "CVE-2026-162811: BaaRai ARTEX from 0.7.1 before 0.7.3 contains a sandbox network isolation flaw that allows code in a sandboxed worker to reach…",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-162811",
+      "sandbox-escape"
+    ],
+    "created_at": "2026-12-31T02:26:15.703Z",
+    "updated_at": "2026-12-31T02:26:15.703Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-31",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-162811"
+    ],
+    "affected": [
+      "BaaRai ARTEX >= 0.7.1, < 0.7.3"
+    ],
+    "fixed_in": [
+      "BaaRai ARTEX 0.7.3"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "CVE-2026-162811: BaaRai ARTEX from 0.7.1 before 0.7.3 contains a sandbox network isolation flaw that allows code in a sandboxed worker to reach…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162811",
+        "added_at": "2026-12-31T02:26:15.703Z"
+      }
+    ],
+    "action": "Update to BaaRai ARTEX 0.7.3 or later.",
+    "severity_note": "Disclosed vulnerability with a patch and no known exploitation; CVSS 2.3.",
+    "cvss": 2.3
+  },
+  {
+    "id": "AIR-2026-3067",
+    "slug": "cve-2026-162830-baarai-artex-credential-exposure-vulnerabili",
+    "title": "CVE-2026-162830: BaaRai ARTEX credential exposure vulnerability in setLLM handler",
+    "summary": "BaaRai ARTEX before 0.7.3 contains a credential exposure flaw where authenticated operators can redirect stored API keys to an attacker-controlled endpoint. The vulnerability allows clear-text provider keys and prompts to be exfiltrated through subsequent calls.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln",
+      "data_leak"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "BaaRai ARTEX"
+    ],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162830",
+        "publisher": "NVD",
+        "title": "CVE-2026-162830: BaaRai ARTEX before 0.7.3 contains a credential exposure vulnerability in the setLLM handler behind POST /api/llm that allows…",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-162830",
+      "credential-exposure"
+    ],
+    "created_at": "2026-12-31T02:26:15.703Z",
+    "updated_at": "2026-12-31T02:26:15.703Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-31",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-162830"
+    ],
+    "affected": [
+      "BaaRai ARTEX < 0.7.3"
+    ],
+    "fixed_in": [
+      "BaaRai ARTEX 0.7.3"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "CVE-2026-162830: BaaRai ARTEX before 0.7.3 contains a credential exposure vulnerability in the setLLM handler behind POST /api/llm that allows…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162830",
+        "added_at": "2026-12-31T02:26:15.703Z"
+      }
+    ],
+    "action": "Update to BaaRai ARTEX 0.7.3 or later.",
+    "severity_note": "Disclosed vulnerability with a patch and no known exploitation; CVSS 5.1.",
+    "cvss": 5.1
+  },
+  {
     "id": "AIR-2026-3066",
     "slug": "cve-2026-15978-sglang-unauthenticated-model-weight-exfiltrat",
     "title": "CVE-2026-15978: SGLang unauthenticated model weight exfiltration vulnerability",
