@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2026-3081",
+    "slug": "github-fixes-flaw-affecting-ci-cd-workflows-in-actions",
+    "title": "GitHub Fixes Flaw Affecting CI/CD Workflows in Actions",
+    "summary": "GitHub addressed a security issue that could have compromised certain Actions workflows. The platform took immediate action to mitigate the potential vulnerability.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 2,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "GitHub Actions"
+    ],
+    "incident_date": "2026-12-30",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+        "publisher": "The Hacker News",
+        "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.85,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "github",
+      "ci-cd",
+      "actions",
+      "vulnerability"
+    ],
+    "created_at": "2026-12-31T12:41:15.400Z",
+    "updated_at": "2026-12-31T12:41:15.400Z",
+    "lane": "patch",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "patched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+        "source_url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+        "added_at": "2026-12-31T12:41:15.400Z"
+      }
+    ],
+    "action": "Ensure all GitHub Actions workflows are reviewed and monitor official GitHub advisories for further details.",
+    "severity_note": "Disclosed vulnerability with immediate vendor mitigation and no confirmed exploitation reported.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3080",
     "slug": "full-parameter-black-box-extraction-demonstrated-against-gpt",
     "title": "Full-Parameter Black-Box Extraction Demonstrated Against GPT-2-Style Transformers",
