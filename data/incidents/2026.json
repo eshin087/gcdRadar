@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-3074",
+    "slug": "vim-vulnerability-allows-arbitrary-command-execution-via-cra",
+    "title": "Vim vulnerability allows arbitrary command execution via crafted text file",
+    "summary": "A vulnerability in the Vim text editor on Linux and Unix-like systems enables attackers to execute arbitrary operating system commands when a user opens a specially crafted file. The flaw could be leveraged to gain unauthorized access on affected machines.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 1,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Vim"
+    ],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
+        "publisher": "BleepingComputer",
+        "title": "Vim flaw lets a crafted text file run commands when opened",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "vim",
+      "command-execution",
+      "vulnerability"
+    ],
+    "created_at": "2026-12-31T08:26:31.227Z",
+    "updated_at": "2026-12-31T08:26:31.227Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "Vim flaw lets a crafted text file run commands when opened",
+        "source_url": "https://bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
+        "added_at": "2026-12-31T08:26:31.227Z"
+      }
+    ],
+    "action": "Monitor for vendor patches and mitigate the issue until a fix is released",
+    "severity_note": "Research finding of command execution vulnerability, no known exploitation",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3073",
     "slug": "37signals-discloses-data-breach-affecting-basecamp-and-hey-a",
     "title": "37signals discloses data breach affecting Basecamp and HEY accounts",
