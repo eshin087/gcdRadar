@@ -1,5 +1,62 @@
 [
   {
+    "id": "AIR-2026-3085",
+    "slug": "zerotier-discloses-breach-linked-to-suspected-zero-day",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day",
+    "summary": "ZeroTier disclosed a breach of its Legacy Central platform caused by a suspected zero-day vulnerability. The intrusion compromised internal networks, databases, billing data, and potentially code repositories.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Legacy Central"
+    ],
+    "incident_date": "2026-12-22",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+        "publisher": "The Hacker News",
+        "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "breach",
+      "zerotier",
+      "zero-day"
+    ],
+    "created_at": "2026-12-31T16:06:43.732Z",
+    "updated_at": "2026-12-31T16:06:43.732Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+        "source_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+        "added_at": "2026-12-31T16:06:43.732Z"
+      }
+    ],
+    "action": "Recreate affected virtual networks as recommended by ZeroTier.",
+    "severity_note": "Confirmed real-world breach affecting internal networks and databases.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3084",
     "slug": "france-takes-tax-website-offline-after-cyber-intrusion",
     "title": "France takes tax website offline after cyber intrusion",
