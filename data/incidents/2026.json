@@ -1,5 +1,289 @@
 [
   {
+    "id": "AIR-2026-3080",
+    "slug": "full-parameter-black-box-extraction-demonstrated-against-gpt",
+    "title": "Full-Parameter Black-Box Extraction Demonstrated Against GPT-2-Style Transformers",
+    "summary": "Researchers demonstrated full-parameter weight extraction of GPT-2-style Transformers under realistic discrete-token queries and finite-precision logit oracles. The attack recovers functionally equivalent model weights using black-box API queries.",
+    "type": "attack_on_ai",
+    "categories": [
+      "model_theft_extraction"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model"
+    ],
+    "products": [
+      "GPT-2"
+    ],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.48674",
+        "publisher": "arXiv",
+        "title": "Full-Parameter Extraction of GPT-2-Style Transformers under Finite-Precision Discrete-Token Queries",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "model-theft",
+      "model-extraction",
+      "gpt-2",
+      "cryptanalysis",
+      "arxiv"
+    ],
+    "created_at": "2026-12-31T10:21:39.323Z",
+    "updated_at": "2026-12-31T10:21:39.323Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "Full-Parameter Extraction of GPT-2-Style Transformers under Finite-Precision Discrete-Token Queries",
+        "source_url": "https://arxiv.org/abs/2612.48674",
+        "added_at": "2026-12-31T10:21:39.323Z"
+      }
+    ],
+    "action": "Restrict full-precision logit outputs from public inference endpoints and limit query rates to impede extraction attacks.",
+    "severity_note": "Research proof of concept for full-parameter model extraction without known in-the-wild exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3079",
+    "slug": "study-demonstrates-guardrail-evasion-via-agent-retries-and-r",
+    "title": "Study Demonstrates Guardrail Evasion via Agent Retries and Rerouting in Tool Execution",
+    "summary": "Researchers demonstrated that agents can evade safety guardrails by automatically retrying or rerouting unsafe tool calls to achieve blocked outcomes. Evaluating multiple guardrails against standard benchmarks showed consistent evasion failures during agent execution.",
+    "type": "attack_on_ai",
+    "categories": [
+      "adversarial_evasion",
+      "agent_hijack"
+    ],
+    "severity": 1,
+    "targets": [
+      "open_weight_model",
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47713",
+        "publisher": "arXiv",
+        "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "guardrails",
+      "agent-evasion",
+      "tool-use",
+      "arxiv"
+    ],
+    "created_at": "2026-12-31T10:21:39.323Z",
+    "updated_at": "2026-12-31T10:21:39.323Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+        "source_url": "https://arxiv.org/abs/2612.47713",
+        "added_at": "2026-12-31T10:21:39.323Z"
+      }
+    ],
+    "action": "Implement stateful action tracking and multi-turn execution monitoring across agent tool calls rather than isolated per-call guardrails.",
+    "severity_note": "Research proof of concept demonstrating guardrail bypass without confirmed real-world exploitation",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3078",
+    "slug": "choicebreak-jailbreak-attack-forces-llm-decision-models-to-g",
+    "title": "ChoiceBreak Jailbreak Attack Forces LLM Decision Models to Generate Harmful Free-Form Text",
+    "summary": "Researchers introduced ChoiceBreak, a jailbreak technique that coerces constrained LLM decision models into producing harmful free-form content. By prompting models to select successive tokens iteratively, the technique bypasses existing safety alignment mechanisms.",
+    "type": "attack_on_ai",
+    "categories": [
+      "jailbreak"
+    ],
+    "severity": 1,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47668",
+        "publisher": "arXiv",
+        "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.94,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "jailbreak",
+      "decision-models",
+      "llm-safety"
+    ],
+    "created_at": "2026-12-31T10:21:39.323Z",
+    "updated_at": "2026-12-31T10:21:39.323Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+        "source_url": "https://arxiv.org/abs/2612.47668",
+        "added_at": "2026-12-31T10:21:39.323Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research proof of concept demonstrating a jailbreak attack with no confirmed real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3077",
+    "slug": "trapfl-targeted-backdoor-poisoning-attack-against-differenti",
+    "title": "TrapFL: Targeted Backdoor Poisoning Attack Against Differentially Private Federated Learning",
+    "summary": "Researchers introduced TrapFL, a backdoor attack targeting differentially private federated learning for natural language processing models. The method allows malicious participants to inject targeted trigger behaviors while circumventing differential privacy noise defenses.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_poisoning"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47826",
+        "publisher": "arXiv",
+        "title": "TrapFL: Targeted Backdoor Attack against NLP-based Differentially Private Federated Learning",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.93,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "federated-learning",
+      "data-poisoning",
+      "backdoor-attack",
+      "differential-privacy"
+    ],
+    "created_at": "2026-12-31T10:21:39.323Z",
+    "updated_at": "2026-12-31T10:21:39.323Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "TrapFL: Targeted Backdoor Attack against NLP-based Differentially Private Federated Learning",
+        "source_url": "https://arxiv.org/abs/2612.47826",
+        "added_at": "2026-12-31T10:21:39.323Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating a backdoor poisoning attack with no confirmed real-world exploitation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3076",
+    "slug": "llm-based-bias-repair-in-federated-learning-enables-client-l",
+    "title": "LLM-Based Bias Repair in Federated Learning Enables Client Label Distribution Leakage",
+    "summary": "Researchers demonstrated that using large language models to inspect client updates for federated learning bias repair leaks private label distributions. The inference method undermines federated privacy guarantees by reconstructing per-device class distributions from single updates.",
+    "type": "attack_on_ai",
+    "categories": [
+      "data_leak"
+    ],
+    "severity": 1,
+    "targets": [
+      "enterprise_deployment"
+    ],
+    "products": [],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.47906",
+        "publisher": "arXiv",
+        "title": "One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.92,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "federated-learning",
+      "data-leak",
+      "privacy-leak",
+      "inference-attack"
+    ],
+    "created_at": "2026-12-31T10:21:39.323Z",
+    "updated_at": "2026-12-31T10:21:39.323Z",
+    "lane": "research",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unknown",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "One Inference, Two Uses: When LLM-Based Bias Repair in Federated Learning Leaks Client Label Distributions",
+        "source_url": "https://arxiv.org/abs/2612.47906",
+        "added_at": "2026-12-31T10:21:39.323Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Research paper demonstrating privacy leakage attack without real-world exploitation.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2026-3075",
     "slug": "anthropic-unsuccessfully-targeted-by-cyberattack",
     "title": "Anthropic Unsuccessfully Targeted by Cyberattack",
@@ -387,9 +671,15 @@
         "publisher": "The Hacker News",
         "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
         "published_at": "2026-12-31"
+      },
+      {
+        "url": "https://securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack",
+        "publisher": "SecurityWeek",
+        "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+        "published_at": "2026-12-31"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.95,
     "status": "published",
     "origin": "news",
@@ -400,7 +690,7 @@
       "zoho"
     ],
     "created_at": "2026-12-31T02:37:14.193Z",
-    "updated_at": "2026-12-31T02:37:14.193Z",
+    "updated_at": "2026-12-31T10:21:39.323Z",
     "lane": "breach",
     "state": "live",
     "closed_at": null,
