@@ -1,5 +1,195 @@
 [
   {
+    "id": "AIR-2026-3072",
+    "slug": "cve-2026-162881-dify-plus-improper-authentication-in-dingtal",
+    "title": "CVE-2026-162881: Dify-Plus improper authentication in DingTalkService",
+    "summary": "Dify-Plus before 1.21.1-plus.2 has an improper authentication vulnerability in DingTalk integration allowing account takeover. Attackers can obtain super administrator tokens.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Dify-Plus"
+    ],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162881",
+        "publisher": "NVD",
+        "title": "CVE-2026-162881: Dify-Plus before 1.21.1-plus.2 contains an improper authentication vulnerability in DingTalkService.auto_create_user() that…",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-162881",
+      "authentication-bypass",
+      "dify-plus"
+    ],
+    "created_at": "2026-12-31T04:26:29.855Z",
+    "updated_at": "2026-12-31T04:26:29.855Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-31",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-162881"
+    ],
+    "affected": [
+      "Dify-Plus < 1.21.1-plus.2"
+    ],
+    "fixed_in": [
+      "Dify-Plus 1.21.1-plus.2"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "CVE-2026-162881: Dify-Plus before 1.21.1-plus.2 contains an improper authentication vulnerability in DingTalkService.auto_create_user() that…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162881",
+        "added_at": "2026-12-31T04:26:29.855Z"
+      }
+    ],
+    "action": "Update to Dify-Plus 1.21.1-plus.2 or later.",
+    "severity_note": "Disclosed high severity vulnerability with a fix and no exploitation reported.",
+    "cvss": 7.7
+  },
+  {
+    "id": "AIR-2026-3071",
+    "slug": "cve-2026-162909-weaviate-rbac-bypass-in-graphql-nearobject-s",
+    "title": "CVE-2026-162909: Weaviate RBAC bypass in GraphQL nearObject search",
+    "summary": "Weaviate before 1.39.3 lacks RBAC enforcement on the target of GraphQL nearObject searches, permitting cross-collection data access. A patched version is available.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Weaviate"
+    ],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162909",
+        "publisher": "NVD",
+        "title": "CVE-2026-162909: Weaviate before 1.39.3 does not enforce RBAC on the target of a GraphQL nearObject search.",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-162909",
+      "rbac-bypass",
+      "weaviate"
+    ],
+    "created_at": "2026-12-31T04:26:29.855Z",
+    "updated_at": "2026-12-31T04:26:29.855Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-31",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-162909"
+    ],
+    "affected": [
+      "Weaviate < 1.39.3"
+    ],
+    "fixed_in": [
+      "Weaviate 1.39.3"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "CVE-2026-162909: Weaviate before 1.39.3 does not enforce RBAC on the target of a GraphQL nearObject search.",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162909",
+        "added_at": "2026-12-31T04:26:29.855Z"
+      }
+    ],
+    "action": "Update to Weaviate 1.39.3.",
+    "severity_note": "Disclosed vulnerability with a fix and no confirmed exploitation.",
+    "cvss": 6
+  },
+  {
+    "id": "AIR-2026-3070",
+    "slug": "cve-2026-162908-weaviate-apiendpoint-validation-flaw-exposes",
+    "title": "CVE-2026-162908: Weaviate apiEndpoint validation flaw exposes credentials",
+    "summary": "Weaviate before 1.39.3 fails to validate the apiEndpoint setting, allowing users to redirect outbound requests and expose Google credentials. No exploitation has been confirmed.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling",
+      "Google"
+    ],
+    "products": [
+      "Weaviate"
+    ],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162908",
+        "publisher": "NVD",
+        "title": "CVE-2026-162908: Weaviate before 1.39.3 does not validate the apiEndpoint setting of the text2vec-google, multi2vec-google, and generative-google…",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-162908",
+      "credential-leak",
+      "weaviate"
+    ],
+    "created_at": "2026-12-31T04:26:29.855Z",
+    "updated_at": "2026-12-31T04:26:29.855Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-31",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-162908"
+    ],
+    "affected": [
+      "Weaviate < 1.39.3"
+    ],
+    "fixed_in": [
+      "Weaviate 1.39.3"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "CVE-2026-162908: Weaviate before 1.39.3 does not validate the apiEndpoint setting of the text2vec-google, multi2vec-google, and generative-google…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162908",
+        "added_at": "2026-12-31T04:26:29.855Z"
+      }
+    ],
+    "action": "Update to Weaviate 1.39.3 or later.",
+    "severity_note": "Disclosed vulnerability with a fixed version available and no exploitation reported.",
+    "cvss": 8.5
+  },
+  {
     "id": "AIR-2026-3069",
     "slug": "zoho-confirms-customer-data-breach-following-employee-accoun",
     "title": "Zoho Confirms Customer Data Breach Following Employee Account Compromise",
