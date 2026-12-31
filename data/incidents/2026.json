@@ -1,5 +1,127 @@
 [
   {
+    "id": "AIR-2026-3084",
+    "slug": "france-takes-tax-website-offline-after-cyber-intrusion",
+    "title": "France takes tax website offline after cyber intrusion",
+    "summary": "A cyber intrusion forced the French government to take its tax website offline and suspend driver’s license applications. The attack disrupted public services but no specific data loss was reported.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://therecord.media/france-cyberattacks-website-offline",
+        "publisher": "The Record",
+        "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "france",
+      "government",
+      "website",
+      "intrusion",
+      "service_outage"
+    ],
+    "created_at": "2026-12-31T14:41:05.015Z",
+    "updated_at": "2026-12-31T14:41:05.015Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+        "source_url": "https://therecord.media/france-cyberattacks-website-offline",
+        "added_at": "2026-12-31T14:41:05.015Z"
+      }
+    ],
+    "action": "Conduct a thorough investigation and restore services securely",
+    "severity_note": "Confirmed exploitation with service disruption, no loss quantified",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2026-3083",
+    "slug": "cve-2026-163495-comfyui-login-before-1-0-1-authentication-by",
+    "title": "CVE-2026-163495: ComfyUI-Login before 1.0.1 authentication bypass",
+    "summary": "A authentication bypass vulnerability was found in ComfyUI-Login versions prior to 1.0.1, allowing unauthenticated attackers to read, rename, overwrite, and delete user data via specially crafted file paths. The flaw has a CVSS score of 9.3 and is mitigated by upgrading to version 1.0.1.",
+    "type": "attack_on_ai",
+    "categories": [
+      "infra_vuln"
+    ],
+    "severity": 2,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "ComfyUI-Login"
+    ],
+    "incident_date": "2026-12-31",
+    "incident_date_precision": "day",
+    "first_reported": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163495",
+        "publisher": "NVD",
+        "title": "CVE-2026-163495: ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability in the check_login_status middleware in password.py…",
+        "published_at": "2026-12-31"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "seed_nvd",
+    "tags": [
+      "CVE-2026-163495",
+      "auth_bypass",
+      "critical",
+      "comfyui",
+      "infra_vuln"
+    ],
+    "created_at": "2026-12-31T14:41:05.015Z",
+    "updated_at": "2026-12-31T14:41:05.015Z",
+    "lane": "patch",
+    "state": "closed",
+    "closed_at": "2026-12-31",
+    "patch_status": "patched",
+    "cve_ids": [
+      "CVE-2026-163495"
+    ],
+    "affected": [
+      "ComfyUI-Login < 1.0.1"
+    ],
+    "fixed_in": [
+      "ComfyUI-Login 1.0.1"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-31",
+        "title": "CVE-2026-163495: ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability in the check_login_status middleware in password.py…",
+        "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163495",
+        "added_at": "2026-12-31T14:41:05.015Z"
+      }
+    ],
+    "action": "Upgrade to ComfyUI-Login 1.0.1",
+    "severity_note": "Critical CVSS 9.3, no exploitation reported",
+    "cvss": 9.3
+  },
+  {
     "id": "AIR-2026-3082",
     "slug": "spanish-soccer-federation-hit-by-cyberattack-ahead-of-winter",
     "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
