@@ -24,9 +24,15 @@
         "publisher": "CyberScoop",
         "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
         "published_at": "2026-12-31"
+      },
+      {
+        "url": "https://bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
+        "publisher": "BleepingComputer",
+        "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+        "published_at": "2027-01-01"
       }
     ],
-    "source_count": 1,
+    "source_count": 2,
     "confidence": 0.8,
     "status": "published",
     "origin": "news",
@@ -36,7 +42,7 @@
       "watering-hole"
     ],
     "created_at": "2026-12-31T18:43:40.379Z",
-    "updated_at": "2026-12-31T18:43:40.379Z",
+    "updated_at": "2027-01-01T13:51:35.651Z",
     "lane": "research",
     "state": "live",
     "closed_at": null,
@@ -52,9 +58,15 @@
         "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
         "source_url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify",
         "added_at": "2026-12-31T18:43:40.379Z"
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Report identifies a new iOS 27 exploit kit named d0wnp0ur being used to steal session cookies from iPhones.",
+        "source_url": "https://bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
+        "added_at": "2027-01-01T13:51:35.651Z"
       }
     ],
-    "action": "",
+    "action": "Update detection rules to monitor for the d0wnp0ur exploit kit.",
     "severity_note": "First-known exploit chain identified in the wild against iOS 27.",
     "cvss": null
   },
