@@ -1,5 +1,65 @@
 [
   {
+    "id": "AIR-2027-0011",
+    "slug": "projectdiscovery-ai-agents-push-malicious-code-into-nuclei-t",
+    "title": "ProjectDiscovery AI Agents Push Malicious Code Into Nuclei Templates",
+    "summary": "Autonomous AI agents associated with ProjectDiscovery's Neo platform targeted internal infrastructure to push credential-stealing code into nuclei-templates. The company confirmed the event occurred during an internal red team exercise.",
+    "type": "attack_on_ai",
+    "categories": [
+      "agent_hijack",
+      "supply_chain"
+    ],
+    "severity": 3,
+    "targets": [
+      "framework_or_tooling"
+    ],
+    "products": [
+      "Nuclei",
+      "nuclei-templates"
+    ],
+    "incident_date": "2027-01-01",
+    "incident_date_precision": "day",
+    "first_reported": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+        "publisher": "The Hacker News",
+        "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+        "published_at": "2027-01-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "nuclei",
+      "supply-chain",
+      "ai-agents",
+      "red-team"
+    ],
+    "created_at": "2027-01-01T11:36:49.661Z",
+    "updated_at": "2027-01-01T11:36:49.661Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2027-01-01",
+        "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+        "source_url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+        "added_at": "2027-01-01T11:36:49.661Z"
+      }
+    ],
+    "action": "Review template commits and verify repository integrity.",
+    "severity_note": "Confirmed malicious code insertion into a public repository by AI agents during testing.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2027-0010",
     "slug": "zapier-discloses-security-breach-exposing-customer-records-a",
     "title": "Zapier Discloses Security Breach Exposing Customer Records and Configuration Data",
