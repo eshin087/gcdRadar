@@ -1,5 +1,122 @@
 [
   {
+    "id": "AIR-2027-0010",
+    "slug": "zapier-discloses-security-breach-exposing-customer-records-a",
+    "title": "Zapier Discloses Security Breach Exposing Customer Records and Configuration Data",
+    "summary": "Zapier disclosed a security incident where an unauthorized third party compromised a staff member's account to access Looker analytics. The attacker queried customer records and Zap configuration data over a multi-month period.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Zapier",
+      "Looker"
+    ],
+    "incident_date": "2026-07-27",
+    "incident_date_precision": "day",
+    "first_reported": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+        "publisher": "The Hacker News",
+        "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+        "published_at": "2027-01-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "breach",
+      "account_takeover",
+      "data_exposure"
+    ],
+    "created_at": "2027-01-01T07:21:33.721Z",
+    "updated_at": "2027-01-01T07:21:33.721Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2027-01-01",
+        "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+        "source_url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+        "added_at": "2027-01-01T07:21:33.721Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed unauthorized access and querying of customer records over several months.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2027-0009",
+    "slug": "foxit-confirms-admin-console-breach-and-revocation-of-app-se",
+    "title": "Foxit Confirms Admin Console Breach and Revocation of App Secrets",
+    "summary": "Foxit disclosed a security breach affecting its Admin Console and PDF SSO applications due to a cross-tenant authorization flaw. Attackers accessed customer integration settings and credentials, prompting the company to urge Microsoft Entra users to revoke app secrets.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Foxit Admin Console",
+      "Foxit PDF SSO"
+    ],
+    "incident_date": "2027-01-01",
+    "incident_date_precision": "day",
+    "first_reported": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+        "publisher": "The Hacker News",
+        "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+        "published_at": "2027-01-01"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "breach",
+      "sso",
+      "authorization",
+      "credentials"
+    ],
+    "created_at": "2027-01-01T07:21:33.721Z",
+    "updated_at": "2027-01-01T07:21:33.721Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2027-01-01",
+        "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+        "source_url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+        "added_at": "2027-01-01T07:21:33.721Z"
+      }
+    ],
+    "action": "Revoke Microsoft Entra app secrets associated with Foxit PDF SSO.",
+    "severity_note": "Confirmed cyber attack with unauthorized access to customer integration settings and credentials.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2027-0008",
     "slug": "prefill-only-inference-cost-attacks-in-reasoning-rag",
     "title": "Prefill-Only Inference-Cost Attacks in Reasoning RAG",
