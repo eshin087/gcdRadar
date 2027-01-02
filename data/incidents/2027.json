@@ -1,5 +1,185 @@
 [
   {
+    "id": "AIR-2027-0014",
+    "slug": "attackers-harvest-whatsapp-business-tokens-for-impersonation",
+    "title": "Attackers Harvest WhatsApp Business Tokens for Impersonation",
+    "summary": "Attackers harvested over 23,900 WhatsApp Business tokens from messaging providers to impersonate legitimate organizations. The stolen credentials allow sending fraudulent messages directly within official customer chats.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "WhatsApp Business"
+    ],
+    "incident_date": "2027-01-02",
+    "incident_date_precision": "day",
+    "first_reported": "2027-01-02",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+        "published_at": "2027-01-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "whatsapp",
+      "credential-harvesting",
+      "impersonation",
+      "fraud"
+    ],
+    "created_at": "2027-01-02T13:07:40.114Z",
+    "updated_at": "2027-01-02T13:07:40.114Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [
+      "WhatsApp Business API providers"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2027-01-02",
+        "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+        "source_url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+        "added_at": "2027-01-02T13:07:40.114Z"
+      }
+    ],
+    "action": "Business messaging providers must revoke compromised tokens and audit API access logs.",
+    "severity_note": "Confirmed harvest of thousands of active tokens used for impersonation.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2027-0013",
+    "slug": "almalinux-bug-tracker-breached-via-mantisbt-flaw",
+    "title": "AlmaLinux Bug Tracker Breached via MantisBT Flaw",
+    "summary": "Attackers compromised the AlmaLinux bug tracker by exploiting a flaw in MantisBT software. The platform was forced to reset all account passwords as a security response.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "MantisBT",
+      "AlmaLinux Bug Tracker"
+    ],
+    "incident_date": "2027-01-01",
+    "incident_date_precision": "day",
+    "first_reported": "2027-01-02",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+        "publisher": "The Hacker News",
+        "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+        "published_at": "2027-01-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "mantisbt",
+      "almalinux",
+      "bug-tracker",
+      "breach"
+    ],
+    "created_at": "2027-01-02T13:07:40.114Z",
+    "updated_at": "2027-01-02T13:07:40.114Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [
+      "MantisBT"
+    ],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2027-01-02",
+        "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+        "source_url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+        "added_at": "2027-01-02T13:07:40.114Z"
+      }
+    ],
+    "action": "Reset your password if you previously signed in to the AlmaLinux public bug tracker.",
+    "severity_note": "Confirmed intrusion and credential compromise affecting a major Linux distribution.",
+    "cvss": null
+  },
+  {
+    "id": "AIR-2027-0012",
+    "slug": "alby-confirms-bitcoin-theft-from-cloud-wallets",
+    "title": "Alby Confirms Bitcoin Theft From Cloud Wallets",
+    "summary": "Attackers breached Alby and drained funds from Alby Cloud customers, prompting warnings for self-hosted Alby Hub users to shut down their wallets. The company took affected services offline while investigating the theft.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 4,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Alby Hub",
+      "Alby Cloud"
+    ],
+    "incident_date": "2027-01-02",
+    "incident_date_precision": "day",
+    "first_reported": "2027-01-02",
+    "sources": [
+      {
+        "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+        "publisher": "The Hacker News",
+        "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+        "published_at": "2027-01-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "cryptocurrency",
+      "cloud-wallet",
+      "bitcoin",
+      "breach"
+    ],
+    "created_at": "2027-01-02T13:07:40.114Z",
+    "updated_at": "2027-01-02T13:07:40.114Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2027-01-02",
+        "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+        "source_url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+        "added_at": "2027-01-02T13:07:40.114Z"
+      }
+    ],
+    "action": "Shut down self-hosted Alby Hub instances with linked Alby accounts until further notice.",
+    "severity_note": "Confirmed real-world financial loss from customer cloud wallets.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2027-0011",
     "slug": "projectdiscovery-ai-agents-push-malicious-code-into-nuclei-t",
     "title": "ProjectDiscovery AI Agents Push Malicious Code Into Nuclei Templates",
