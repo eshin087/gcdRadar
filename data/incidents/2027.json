@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2027-0015",
+    "slug": "dagster-pypi-packages-compromised-with-credential-stealing-p",
+    "title": "Dagster PyPI packages compromised with credential-stealing .pth file",
+    "summary": "Malicious releases of Dagster packages on PyPI were found to contain a credential-stealing .pth payload. Users who installed the affected versions risk exposed credentials.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Dagster"
+    ],
+    "incident_date": "2027-01-02",
+    "incident_date_precision": "day",
+    "first_reported": "2027-01-02",
+    "sources": [
+      {
+        "url": "https://stepsecurity.io/blog/dagster-supply-chain-attack",
+        "publisher": "stepsecurity.io",
+        "title": "Dagster PyPI packages compromised with credential-stealing .pth file",
+        "published_at": "2027-01-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.95,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "supply-chain",
+      "pypi",
+      "credential-theft",
+      "malicious-package"
+    ],
+    "created_at": "2027-01-02T14:51:54.760Z",
+    "updated_at": "2027-01-02T14:51:54.760Z",
+    "lane": "supply_chain",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "unpatched",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2027-01-02",
+        "title": "Dagster PyPI packages compromised with credential-stealing .pth file",
+        "source_url": "https://stepsecurity.io/blog/dagster-supply-chain-attack",
+        "added_at": "2027-01-02T14:51:54.760Z"
+      }
+    ],
+    "action": "Check your environment for compromised Dagster packages and rotate any exposed credentials.",
+    "severity_note": "Confirmed malicious package distributed via official repository.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2027-0014",
     "slug": "attackers-harvest-whatsapp-business-tokens-for-impersonation",
     "title": "Attackers Harvest WhatsApp Business Tokens for Impersonation",
