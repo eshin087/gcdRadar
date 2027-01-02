@@ -1,5 +1,63 @@
 [
   {
+    "id": "AIR-2027-0016",
+    "slug": "roblox-warns-of-malicious-games-exploiting-rce-on-windows-pc",
+    "title": "Roblox warns of malicious games exploiting RCE on Windows PCs",
+    "summary": "Attackers exploited remote code execution flaws within malicious Roblox games to compromise Windows PCs. The activity allowed unauthorized code execution, potential credential theft, and malware installation.",
+    "type": "not_ai",
+    "categories": [
+      "general"
+    ],
+    "severity": 3,
+    "targets": [
+      "n/a"
+    ],
+    "products": [
+      "Roblox"
+    ],
+    "incident_date": "2027-01-02",
+    "incident_date_precision": "day",
+    "first_reported": "2027-01-02",
+    "sources": [
+      {
+        "url": "https://bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs",
+        "publisher": "BleepingComputer",
+        "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+        "published_at": "2027-01-02"
+      }
+    ],
+    "source_count": 1,
+    "confidence": 0.9,
+    "status": "published",
+    "origin": "news",
+    "tags": [
+      "rce",
+      "roblox",
+      "malware",
+      "credential-theft"
+    ],
+    "created_at": "2027-01-02T16:07:31.387Z",
+    "updated_at": "2027-01-02T16:07:31.387Z",
+    "lane": "breach",
+    "state": "live",
+    "closed_at": null,
+    "patch_status": "no_fix_needed",
+    "cve_ids": [],
+    "affected": [],
+    "fixed_in": [],
+    "timeline": [
+      {
+        "date": "2027-01-02",
+        "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+        "source_url": "https://bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs",
+        "added_at": "2027-01-02T16:07:31.387Z"
+      }
+    ],
+    "action": "",
+    "severity_note": "Confirmed exploitation in the wild via malicious games.",
+    "cvss": null
+  },
+  {
     "id": "AIR-2027-0015",
     "slug": "dagster-pypi-packages-compromised-with-credential-stealing-p",
     "title": "Dagster PyPI packages compromised with credential-stealing .pth file",
