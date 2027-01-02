@@ -30,24 +30,33 @@
         "publisher": "BleepingComputer",
         "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
         "published_at": "2027-01-01"
+      },
+      {
+        "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+        "publisher": "The Hacker News",
+        "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+        "published_at": "2027-01-02"
       }
     ],
-    "source_count": 2,
+    "source_count": 3,
     "confidence": 0.8,
     "status": "published",
     "origin": "news",
     "tags": [
       "ios",
       "exploit-chain",
-      "watering-hole"
+      "watering-hole",
+      "CVE-2026-132519"
     ],
     "created_at": "2026-12-31T18:43:40.379Z",
-    "updated_at": "2027-01-01T13:51:35.651Z",
+    "updated_at": "2027-01-02T02:51:36.624Z",
     "lane": "research",
     "state": "live",
     "closed_at": null,
     "patch_status": "unknown",
-    "cve_ids": [],
+    "cve_ids": [
+      "CVE-2026-132519"
+    ],
     "affected": [
       "iOS 27"
     ],
@@ -64,6 +73,12 @@
         "title": "Report identifies a new iOS 27 exploit kit named d0wnp0ur being used to steal session cookies from iPhones.",
         "source_url": "https://bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
         "added_at": "2027-01-01T13:51:35.651Z"
+      },
+      {
+        "date": "2027-01-02",
+        "title": "New report links the iOS 27 exploit kit d0wnp0ur to the exploitation of CVE-2026-132519.",
+        "source_url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+        "added_at": "2027-01-02T02:51:36.624Z"
       }
     ],
     "action": "Update detection rules to monitor for the d0wnp0ur exploit kit.",
